@@ -64,7 +64,7 @@ export default async function InsightsAiOverviewPage({
         ))}
       </StatRail>
 
-      <div className="grid grid-cols-1 gap-4 lg:grid-cols-3">
+      <div className="og-rail-lg grid grid-cols-1 gap-4 lg:grid-cols-3">
         <LeafLink
           href="/insights/ai/traces"
           title="Trace behavior"

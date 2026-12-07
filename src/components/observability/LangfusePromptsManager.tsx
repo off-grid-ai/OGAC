@@ -101,7 +101,7 @@ export function LangfusePromptsManager() {
 
   return (
     <div className="grid gap-5 lg:grid-cols-3">
-      <Card className="h-fit shadow-sm lg:col-span-1">
+      <Card className="order-last h-fit shadow-sm lg:order-none lg:col-span-1">
         <CardHeader className="pb-2">
           <CardTitle className="text-sm">New prompt / version</CardTitle>
           <CardDescription className="text-xs">
