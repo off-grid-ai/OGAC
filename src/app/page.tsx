@@ -28,48 +28,55 @@ import { Spotlight } from '@/components/ui/spotlight';
 import { LANDING } from '@/lib/landing-copy';
 import type { TourShot } from '@/lib/landing-hero';
 
-// Six real surfaces from the running product — proof, not promise. The Studio shot leads (the
-// plain-language authoring moment), then the governed path in order. Ids drive the ?shot= URL.
+// Seven real surfaces from the running product — proof, not promise. Chat leads (the private
+// assistant everyone uses), then plain-language authoring, then the governed path in order. Ids drive the ?shot= URL.
 const SHOTS: TourShot[] = [
   {
+    id: 'chat',
+    src: '/tour/chat.jpg',
+    alt: 'A private AI assistant answering a home-loan question from the lending policy, in rupees',
+    label: 'Ask',
+    caption: 'Ask anything and get the answer from your own policy. Nothing you type leaves the company.',
+  },
+  {
     id: 'studio',
-    src: '/docs-shots/studio.png',
-    alt: 'A business team stands up a governed app in plain language',
+    src: '/tour/apps.jpg',
+    alt: 'Apps a business team built in plain language, with the decisions waiting for a person',
     label: 'Act',
     caption: 'A business team builds a governed app in plain language. No code.',
   },
   {
     id: 'route',
-    src: '/docs-shots/gateways-list.png',
-    alt: 'Model-serving gateways, on-prem and cloud, each observed',
+    src: '/tour/nodes.jpg',
+    alt: 'The servers running your models: gateways, model servers and their routing',
     label: 'Route',
     caption: 'Many models, on your servers or in the cloud. Each one observed.',
   },
   {
     id: 'pipelines',
-    src: '/docs-shots/pipeline-overview.png',
-    alt: 'A pipeline: model, evals, guardrails, policy, and drift bound to one use case',
+    src: '/tour/runtime-pipelines.jpg',
+    alt: 'Pipelines: each use case bound to a gateway, a data ceiling, and its rules',
     label: 'Govern',
     caption: 'Bind the rules to a use case once. Everything inherits them.',
   },
   {
     id: 'watch',
-    src: '/docs-shots/observability.png',
-    alt: 'Observability: live eval scores, drift detection, and per-run traces',
+    src: '/tour/quality-results.jpg',
+    alt: 'Quality: every run scored against known-good answers, with the score history and any slip',
     label: 'Watch',
-    caption: 'Live scoring on real traffic. Drift caught as it starts.',
+    caption: 'Every run scored against known-good answers. A slip caught as it starts.',
   },
   {
     id: 'oversee',
-    src: '/docs-shots/app-review.png',
-    alt: 'The review inbox: a run paused for a person to approve, reject, or edit',
+    src: '/tour/reviews.jpg',
+    alt: 'The review queue: runs paused for a person to approve or reject',
     label: 'Review',
     caption: 'A run pauses for a person, then finishes on its own.',
   },
   {
     id: 'prove',
-    src: '/docs-shots/regulatory.png',
-    alt: 'Regulatory: controls mapped to ISO 42001, NIST AI RMF, and the EU AI Act',
+    src: '/tour/trust.jpg',
+    alt: 'Trust and security: controls and their status, mapped to the frameworks a regulator asks for',
     label: 'Prove',
     caption: 'Controls mapped to the frameworks a regulator asks for.',
   },
