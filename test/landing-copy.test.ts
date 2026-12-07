@@ -47,7 +47,7 @@ test('Managed shows the early-bird price against the regular price, with setup w
   assert.ok(managed && 'offer' in managed, 'Managed plan carries an offer');
   assert.equal(managed.price, '$149.50');
   assert.equal(managed.suffix, '/month');
-  assert.equal(managed.offer.badge, 'Early bird');
+  assert.equal(managed.offer.badge, 'Early bird, 90% off');
   // The early-bird price is 10% of the regular price.
   const num = (s: string) => Number(s.replace(/[$,]/g, ''));
   assert.equal(num(managed.offer.regularPrice), num(managed.price) * 10);

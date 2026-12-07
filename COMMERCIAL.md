@@ -13,6 +13,8 @@ with an organization's existing people, data, systems, and infrastructure.
 | Off Grid AI installed and managed, more than 50 users | $2.99/user/month (early bird; regular $29.99/user/month) | Installation, ongoing management, and the right to use the managed deployment while subscribed.                               |
 | Enterprise                                            |       Contact us | A custom, unlimited-user perpetual commercial license, annual maintenance, and negotiated enterprise support and legal terms. |
 
+Managed prices are early-bird prices, 90% off the regular price: $149.50 instead of $1,495 a month, $2.99 instead of $29.99 per extra user, and $0 instead of $3,000 for setup.
+
 ## Enterprise proof of concept
 
 The initial enterprise proof of concept is provided at no cost. The 14-day delivery clock starts

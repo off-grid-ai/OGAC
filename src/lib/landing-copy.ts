@@ -111,7 +111,7 @@ export const LANDING = {
     intro: 'First five use cases free, outcomes agreed upfront. See it work, then decide.',
     plans: [
       { name: 'Self-installed', price: 'Free', suffix: '', description: 'The platform for business, free for up to 25 users.', cta: { label: 'View the source', href: 'source' as const }, features: ['Up to 25 users', 'Run it yourself', 'Source available', 'Your infrastructure'] },
-      { name: 'Managed', price: '$149.50', suffix: '/month', offer: { badge: 'Early bird', regularPrice: '$1,495', setupLabel: 'One-time setup', setupRegular: '$3,000', setupPrice: '$0' }, description: 'Installed and managed for teams up to 50.', cta: { label: 'Book a call', href: 'book' as const }, features: ['Up to 50 users included', '$2.99 per user above 50 (regular $29.99)', 'Installation included', 'Platform updates included'] },
+      { name: 'Managed', price: '$149.50', suffix: '/month', offer: { badge: 'Early bird, 90% off', regularPrice: '$1,495', setupLabel: 'One-time setup', setupRegular: '$3,000', setupPrice: '$0' }, description: 'Installed and managed for teams up to 50.', cta: { label: 'Book a call', href: 'book' as const }, features: ['Up to 50 users included', '$2.99 per user above 50 (regular $29.99)', 'Installation included', 'Platform updates included'] },
       { name: 'Enterprise', price: 'Custom', suffix: '', description: 'Five working use cases in 14 days, at no cost.', cta: { label: 'Start with five', href: 'book' as const }, features: ['Five-use-case proof', 'Outcomes agreed upfront', 'Unlimited-user licensing available', 'Enterprise support available'] },
     ],
     comparison: {
