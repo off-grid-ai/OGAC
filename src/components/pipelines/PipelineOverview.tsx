@@ -122,7 +122,7 @@ function SectionCard({
 }>) {
   return (
     <Card className="flex flex-col shadow-sm">
-      <CardHeader className="flex flex-row items-center justify-between space-y-0 pb-2">
+      <CardHeader className="flex flex-row items-center justify-between space-y-0 pb-2 max-sm:flex-wrap max-sm:gap-y-3">
         <CardTitle className="flex items-center gap-2 text-sm">
           {icon}
           {title}
@@ -439,7 +439,7 @@ export function PipelineOverview({ pipeline: p }: Readonly<{ pipeline: PipelineO
 
       {/* ── recent versions (full-width band) ── */}
       <Card className="shadow-sm">
-        <CardHeader className="flex flex-row items-center justify-between space-y-0 pb-2">
+        <CardHeader className="flex flex-row items-center justify-between space-y-0 pb-2 max-sm:flex-wrap max-sm:gap-y-3">
           <CardTitle className="text-sm">Recent versions</CardTitle>
           <Link
             href={href('versions')}

@@ -72,7 +72,7 @@ export function TableQualityCheck({
 
   return (
     <Card className="shadow-sm">
-      <CardHeader className="flex flex-row items-center justify-between space-y-0 pb-2">
+      <CardHeader className="flex flex-row items-center justify-between space-y-0 pb-2 max-sm:flex-wrap max-sm:gap-y-3">
         <CardTitle className="text-sm">Data-quality check</CardTitle>
         <Button size="sm" onClick={run} disabled={running}>
           <Play className="size-4" />

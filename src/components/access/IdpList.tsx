@@ -256,7 +256,7 @@ export function IdpList() {
 
   return (
     <Card className="shadow-sm">
-      <CardHeader className="flex flex-row items-center justify-between space-y-0 pb-3">
+      <CardHeader className="flex flex-row items-center justify-between space-y-0 pb-3 max-sm:flex-wrap max-sm:gap-y-3">
         <CardTitle className="flex items-center gap-2 text-sm">
           <LinkSimple className="size-4 text-primary" />
           Identity providers

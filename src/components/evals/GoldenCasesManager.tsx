@@ -168,7 +168,7 @@ export function GoldenCasesManager() {
 
   return (
     <Card className="shadow-sm">
-      <CardHeader className="flex flex-row items-center justify-between gap-2 pb-3">
+      <CardHeader className="flex flex-row items-center justify-between gap-2 pb-3 max-sm:flex-wrap max-sm:gap-y-3">
         <CardTitle className="text-sm">Golden cases ({cases.length})</CardTitle>
         <div className="flex items-center gap-2">
           {RUN_ENGINES.map((eng) => (

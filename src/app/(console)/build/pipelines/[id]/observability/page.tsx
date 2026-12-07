@@ -62,7 +62,7 @@ export default async function PipelineObservabilityPage({
 
   return (
     <div className="w-full space-y-5">
-      <div className="flex items-center flex-wrap justify-between gap-y-3">
+      <div className="flex items-center justify-between max-sm:flex-wrap max-sm:gap-y-3">
         <div>
           <p className="text-xs uppercase tracking-wide text-muted-foreground">Observe</p>
           <h1 className="text-lg font-semibold">Traces, cost & quality</h1>

@@ -114,7 +114,7 @@ export function AppRoiCard({ appId, initial, orgDefault, hasOverride }: Readonly
 
   return (
     <Card className="shadow-sm">
-      <CardHeader className="flex flex-row items-start justify-between space-y-0">
+      <CardHeader className="flex flex-row items-start justify-between space-y-0 max-sm:flex-wrap max-sm:gap-y-3">
         <div>
           <CardTitle className="text-sm">Return on investment</CardTitle>
           <p className="mt-1 max-w-2xl text-xs text-muted-foreground">

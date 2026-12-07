@@ -39,7 +39,7 @@ export async function DurabilityPanel() {
   const attention = topologyNeedsAttention(view);
   return (
     <Card className="shadow-sm">
-      <CardHeader className="flex flex-row items-start justify-between space-y-0 pb-2">
+      <CardHeader className="flex flex-row items-start justify-between space-y-0 pb-2 max-sm:flex-wrap max-sm:gap-y-3">
         <div>
           <CardTitle className="text-sm">If a disk fails, what happens to these files?</CardTitle>
           <CardDescription className="text-xs">{describeCapacity(view)}</CardDescription>

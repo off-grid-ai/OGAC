@@ -111,7 +111,7 @@ export function DomainCard({
   return (
     <>
       <Card className="flex h-full flex-col shadow-sm">
-        <CardHeader className="flex flex-row items-start justify-between gap-2 space-y-0">
+        <CardHeader className="flex flex-row items-start justify-between gap-2 space-y-0 max-sm:flex-wrap max-sm:gap-y-3">
           <CardTitle className="text-sm font-semibold text-foreground">
             <Link href={`/data/domains/${domain.id}`} className="hover:text-primary hover:underline">
               {domain.label}

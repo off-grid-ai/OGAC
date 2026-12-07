@@ -49,7 +49,7 @@ export function GatewayNodesCard({ initial }: Readonly<{ initial: Node[] }>) {
 
   return (
     <Card className="shadow-sm">
-      <CardHeader className="flex flex-row items-center justify-between space-y-0">
+      <CardHeader className="flex flex-row items-center justify-between space-y-0 max-sm:flex-wrap max-sm:gap-y-3">
         <CardTitle className="text-sm">Nodes</CardTitle>
         <div className="flex items-center gap-3">
           <span className="font-mono text-xs text-muted-foreground">

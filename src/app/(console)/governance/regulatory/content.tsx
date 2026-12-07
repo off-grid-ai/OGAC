@@ -91,7 +91,7 @@ export async function RegulatorySurface({
               </CardContent>
             </Card>
             <Card className="shadow-sm lg:col-span-2">
-              <CardHeader className="flex flex-row items-center justify-between space-y-0 pb-2">
+              <CardHeader className="flex flex-row items-center justify-between space-y-0 pb-2 max-sm:flex-wrap max-sm:gap-y-3">
                 <CardTitle className="text-sm">Full evidence pack</CardTitle>
                 <Button asChild size="sm">
                   <a href="/api/v1/admin/compliance/export">
@@ -110,7 +110,7 @@ export async function RegulatorySurface({
           <div className="og-rail-lg grid grid-cols-1 gap-6 lg:grid-cols-2">
             {c.frameworks.map((f) => (
               <Card key={f.id} className="shadow-sm">
-                <CardHeader className="flex flex-row items-center justify-between space-y-0">
+                <CardHeader className="flex flex-row items-center justify-between space-y-0 max-sm:flex-wrap max-sm:gap-y-3">
                   <CardTitle className="text-sm">{f.name}</CardTitle>
                   <Button asChild variant="outline" size="sm">
                     <a href={`/api/v1/admin/compliance/export?framework=${f.id}`}>
@@ -330,7 +330,7 @@ export async function RegulatorySurface({
           </Card>
 
           <Card className="shadow-sm">
-            <CardHeader className="flex flex-row items-center justify-between space-y-0">
+            <CardHeader className="flex flex-row items-center justify-between space-y-0 max-sm:flex-wrap max-sm:gap-y-3">
               <div>
                 <CardTitle className="text-sm">Governance registry</CardTitle>
                 <p className="mt-1 text-xs text-muted-foreground">

@@ -85,7 +85,7 @@ export default async function TrustCenterPage() {
                 <CardTitle className="text-base">Trust &amp; Security Center</CardTitle>
               </CardHeader>
               <CardContent className="space-y-4 text-sm text-muted-foreground">
-                <p>
+                <p className="line-clamp-4 sm:line-clamp-none">
                   Everything a security, risk, or procurement reviewer needs to clear their
                   due-diligence gate — the platform&apos;s security posture, how your data is
                   governed and kept resident, how every AI action is made observable, attributable,
@@ -233,7 +233,7 @@ export default async function TrustCenterPage() {
 
           {/* Compliance-artifact checklist — honest statuses */}
           <Card className="shadow-sm">
-            <CardHeader className="flex flex-row items-start justify-between space-y-0">
+            <CardHeader className="flex flex-row items-start justify-between space-y-0 max-sm:flex-wrap max-sm:gap-y-3">
               <div>
                 <CardTitle className="text-sm">Compliance artifacts</CardTitle>
                 <p className="mt-1 text-xs text-muted-foreground">

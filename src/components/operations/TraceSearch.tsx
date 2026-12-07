@@ -235,7 +235,7 @@ export function TraceSearch() {
 
       {/* Results — table fills the width. */}
       <Card className="shadow-sm">
-        <CardHeader className="flex flex-row items-center justify-between space-y-0 pb-2">
+        <CardHeader className="flex flex-row items-center justify-between space-y-0 pb-2 max-sm:flex-wrap max-sm:gap-y-3">
           <div>
             <CardTitle className="text-sm">{service ? `Traces · ${service}` : 'Traces'}</CardTitle>
             <CardDescription className="text-xs">

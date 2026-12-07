@@ -64,7 +64,7 @@ function ProjectCard({
 }: Readonly<{ p: ProjectCardData; onDelete: (p: ProjectCardData) => void }>) {
   return (
     <Card className="flex flex-col shadow-sm transition-colors hover:border-primary/40">
-      <CardHeader className="flex flex-row items-start justify-between space-y-0 pb-2">
+      <CardHeader className="flex flex-row items-start justify-between space-y-0 pb-2 max-sm:flex-wrap max-sm:gap-y-3">
         <div className="min-w-0">
           {/* truncate has to sit on the TEXT, not on a box whose child is a flex row: an overflowing
               flex child is hard-clipped with no ellipsis, which cut "Loan underwriting drift" off
@@ -273,7 +273,7 @@ export function DriftMonitoringProjects({ projects }: Readonly<{ projects: Proje
 
   return (
     <div className="w-full space-y-6">
-      <div className="flex items-start flex-wrap justify-between gap-y-3 gap-4">
+      <div className="flex items-start justify-between max-sm:flex-wrap max-sm:gap-y-3 gap-4">
         {/* No <h1> here. The console layout already titles this page "Drift monitoring" with its own
             description, so this component was printing the same heading a second line below the first.
             What it keeps is the part the short layout description does not say: what a project IS. */}

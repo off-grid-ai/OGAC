@@ -85,7 +85,7 @@ function ExporterCard({
   const busy = busyId === t.id;
   return (
     <Card className="flex flex-col shadow-sm transition-colors hover:border-primary/40">
-      <CardHeader className="flex flex-row items-start justify-between space-y-0 pb-2">
+      <CardHeader className="flex flex-row items-start justify-between space-y-0 pb-2 max-sm:flex-wrap max-sm:gap-y-3">
         <div className="min-w-0">
           <CardTitle className="flex items-center gap-2 truncate text-sm">
             <Broadcast className="size-4 text-primary" /> {t.label}
@@ -364,7 +364,7 @@ export function ExportersManager({
 
   return (
     <div className="w-full space-y-6">
-      <div className="flex items-center flex-wrap justify-between gap-y-3">
+      <div className="flex items-center justify-between max-sm:flex-wrap max-sm:gap-y-3">
         {!embedded ? (
           <div>
             <h1 className="text-lg font-medium text-foreground">Export to your stack</h1>

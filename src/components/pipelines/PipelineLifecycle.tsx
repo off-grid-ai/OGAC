@@ -253,7 +253,7 @@ export function PipelineLifecycle({ data }: Readonly<{ data: PipelineLifecycleDa
 
   return (
     <Card className="shadow-sm">
-      <CardHeader className="flex flex-row items-center justify-between space-y-0 pb-2">
+      <CardHeader className="flex flex-row items-center justify-between space-y-0 pb-2 max-sm:flex-wrap max-sm:gap-y-3">
         <CardTitle className="text-sm">Lifecycle &amp; ownership</CardTitle>
         {statusBadge(data.status)}
       </CardHeader>

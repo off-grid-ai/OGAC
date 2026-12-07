@@ -220,7 +220,7 @@ export function GatewayTraffic() {
   return (
     <>
       <Card className="shadow-sm">
-        <CardHeader className="flex flex-row items-center justify-between space-y-0 pb-2">
+        <CardHeader className="flex flex-row items-center justify-between space-y-0 pb-2 max-sm:flex-wrap max-sm:gap-y-3">
           <CardTitle className="text-sm">Traffic by gateway</CardTitle>
           <span className="flex items-center gap-1.5 text-xs text-primary">
             <Pulse className="size-3.5 animate-pulse" />

@@ -14,7 +14,7 @@ export default function EvidenceExportPage() {
   return (
     <div className="w-full space-y-6">
       <Card className="shadow-sm">
-        <CardHeader className="flex flex-row items-center justify-between space-y-0">
+        <CardHeader className="flex flex-row items-center justify-between space-y-0 max-sm:flex-wrap max-sm:gap-y-3">
           <CardTitle className="text-sm">The regulator pack you hand over</CardTitle>
           <Button asChild size="sm">
             <a href="/api/v1/admin/compliance/export">

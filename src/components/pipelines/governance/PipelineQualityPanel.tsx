@@ -305,7 +305,7 @@ export function PipelineQualityPanel({
       {/* ── Release gate + auto-rollback (M1 close-the-loop) ── */}
       <div className="grid gap-6 xl:grid-cols-2">
         <Card className="shadow-sm">
-          <CardHeader className="flex flex-row items-center justify-between space-y-0">
+          <CardHeader className="flex flex-row items-center justify-between space-y-0 max-sm:flex-wrap max-sm:gap-y-3">
             <CardTitle className="text-sm">Release gate</CardTitle>
             <Badge variant="outline" className="capitalize">
               {status} · v{version}
@@ -372,7 +372,7 @@ export function PipelineQualityPanel({
         </Card>
 
         <Card className="shadow-sm">
-          <CardHeader className="flex flex-row items-center justify-between space-y-0">
+          <CardHeader className="flex flex-row items-center justify-between space-y-0 max-sm:flex-wrap max-sm:gap-y-3">
             <CardTitle className="text-sm">Auto-rollback</CardTitle>
             <span className="text-xs text-muted-foreground">{rollbacks.length} event(s)</span>
           </CardHeader>
@@ -414,7 +414,7 @@ export function PipelineQualityPanel({
       <div className="grid gap-6 xl:grid-cols-2">
         {/* This pipeline's evals */}
         <Card className="shadow-sm">
-          <CardHeader className="flex flex-row items-center justify-between space-y-0">
+          <CardHeader className="flex flex-row items-center justify-between space-y-0 max-sm:flex-wrap max-sm:gap-y-3">
             <CardTitle className="text-sm">Evals for this pipeline</CardTitle>
             <span className="text-xs text-muted-foreground">{evals.length} attached</span>
           </CardHeader>
@@ -454,7 +454,7 @@ export function PipelineQualityPanel({
 
         {/* Golden set for this pipeline */}
         <Card className="shadow-sm">
-          <CardHeader className="flex flex-row items-center justify-between space-y-0">
+          <CardHeader className="flex flex-row items-center justify-between space-y-0 max-sm:flex-wrap max-sm:gap-y-3">
             <CardTitle className="text-sm">Golden set for this pipeline ({golden.length})</CardTitle>
             {feedbackCount > 0 ? (
               <Badge variant="outline">{feedbackCount} from feedback</Badge>

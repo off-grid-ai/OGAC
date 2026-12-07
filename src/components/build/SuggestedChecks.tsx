@@ -87,7 +87,7 @@ export function SuggestedChecks({ appId, appTitle }: Readonly<{ appId: string; a
 
   return (
     <Card className="shadow-sm">
-      <CardHeader className="flex flex-row items-start justify-between gap-3 space-y-0">
+      <CardHeader className="flex flex-row items-start justify-between gap-3 space-y-0 max-sm:flex-wrap max-sm:gap-y-3">
         <div>
           <CardTitle className="flex items-center gap-2 text-sm">
             <Sparkle className="size-4 text-primary" /> Derived checks

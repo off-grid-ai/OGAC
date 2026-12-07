@@ -49,7 +49,7 @@ export function WorkerReadinessPanel() {
 
   return (
     <Card className="shadow-sm">
-      <CardHeader className="flex flex-row items-center justify-between gap-3">
+      <CardHeader className="flex flex-row items-center justify-between gap-3 max-sm:flex-wrap max-sm:gap-y-3">
         <div>
           <CardTitle className="text-sm">Durable worker readiness</CardTitle>
           <p className="mt-1 text-xs text-muted-foreground">

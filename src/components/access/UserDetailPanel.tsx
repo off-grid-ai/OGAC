@@ -520,7 +520,7 @@ function SessionsCard({ userId, label }: Readonly<{ userId: string; label: strin
 
   return (
     <Card className="shadow-sm lg:col-span-2">
-      <CardHeader className="flex flex-row items-center justify-between space-y-0 pb-3">
+      <CardHeader className="flex flex-row items-center justify-between space-y-0 pb-3 max-sm:flex-wrap max-sm:gap-y-3">
         <CardTitle className="flex items-center gap-2 text-sm">
           <Monitor className="size-4 text-primary" />
           Active sessions

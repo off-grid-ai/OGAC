@@ -80,7 +80,7 @@ export function PromptObservabilityPanel({
 
   return (
     <Card className="shadow-sm">
-      <CardHeader className="flex flex-row items-center justify-between">
+      <CardHeader className="flex flex-row items-center justify-between max-sm:flex-wrap max-sm:gap-y-3">
         <CardTitle className="flex items-center gap-2 text-sm">
           <ChartLineUp className="size-4 text-primary" /> Performance
         </CardTitle>

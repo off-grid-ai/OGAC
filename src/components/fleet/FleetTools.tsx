@@ -314,7 +314,7 @@ function PoliciesPanel() {
   return (
     <div className="grid grid-cols-1 gap-4 lg:grid-cols-3">
       <Card className="shadow-sm lg:col-span-2">
-        <CardHeader className="flex flex-row items-center justify-between space-y-0">
+        <CardHeader className="flex flex-row items-center justify-between space-y-0 max-sm:flex-wrap max-sm:gap-y-3">
           <CardTitle className="text-sm">FleetDM policies</CardTitle>
           <Button size="sm" onClick={() => setForm({ ...EMPTY_FORM })}>
             <Plus className="size-4" />
@@ -387,7 +387,7 @@ function PoliciesPanel() {
 
       {form ? (
         <Card className="shadow-sm">
-          <CardHeader className="flex flex-row items-center justify-between space-y-0">
+          <CardHeader className="flex flex-row items-center justify-between space-y-0 max-sm:flex-wrap max-sm:gap-y-3">
             <CardTitle className="text-sm">{form.id != null ? 'Edit policy' : 'New policy'}</CardTitle>
             <Button variant="ghost" size="icon" aria-label="Close" onClick={() => setForm(null)}>
               <X className="size-4" />

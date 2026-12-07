@@ -171,7 +171,7 @@ export function DataLakeManager() {
       </Card>
 
       <Card className="shadow-sm lg:col-span-2">
-        <CardHeader className="flex flex-row items-center justify-between space-y-0 pb-2">
+        <CardHeader className="flex flex-row items-center justify-between space-y-0 pb-2 max-sm:flex-wrap max-sm:gap-y-3">
           <div className="min-w-0">
             <CardTitle className="text-sm">{bucket ? `Objects · ${bucket}` : 'Objects'}</CardTitle>
             <CardDescription className="text-xs">

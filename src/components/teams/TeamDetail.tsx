@@ -291,7 +291,7 @@ export function TeamDetail({
       <div className="grid gap-4 lg:grid-cols-2">
         {/* Members */}
         <Card className="shadow-sm">
-          <CardHeader className="flex flex-row items-center justify-between space-y-0 pb-2">
+          <CardHeader className="flex flex-row items-center justify-between space-y-0 pb-2 max-sm:flex-wrap max-sm:gap-y-3">
             <CardTitle className="text-sm">Members ({team.members.length})</CardTitle>
             <Button size="sm" variant="outline" onClick={() => setPanel('add-member')}>
               <UserPlus className="size-4" /> Add member
@@ -327,7 +327,7 @@ export function TeamDetail({
 
         {/* Assigned pipelines */}
         <Card className="shadow-sm">
-          <CardHeader className="flex flex-row items-center justify-between space-y-0 pb-2">
+          <CardHeader className="flex flex-row items-center justify-between space-y-0 pb-2 max-sm:flex-wrap max-sm:gap-y-3">
             <CardTitle className="flex items-center gap-2 text-sm">
               <FlowArrow className="size-4 text-primary" /> Pipelines ({team.pipelines.length})
             </CardTitle>

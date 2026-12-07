@@ -144,7 +144,7 @@ export function AppQualityPanel({
           to hold one in their head while scrolling to the other. */}
       <div className="grid gap-4 lg:grid-cols-2">
       <Card className="shadow-sm">
-        <CardHeader className="flex flex-row items-center justify-between space-y-0">
+        <CardHeader className="flex flex-row items-center justify-between space-y-0 max-sm:flex-wrap max-sm:gap-y-3">
           <CardTitle className="text-sm">Evals for this pipeline</CardTitle>
           <span className="text-xs text-muted-foreground">{evals.length} attached</span>
         </CardHeader>

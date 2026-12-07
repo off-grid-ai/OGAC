@@ -202,7 +202,7 @@ export function PipelineVersionsManager({ data }: Readonly<{ data: PipelineVersi
             <Card className="shadow-sm">
               {diff ? (
                 <>
-                  <CardHeader className="flex flex-row items-center justify-between space-y-0 pb-2">
+                  <CardHeader className="flex flex-row items-center justify-between space-y-0 pb-2 max-sm:flex-wrap max-sm:gap-y-3">
                     <CardTitle className="flex items-center gap-2 text-sm">
                       <GitDiff className="size-4" />
                       Diff · v{diff.older.version} → v{diff.newer.version}
@@ -245,7 +245,7 @@ export function PipelineVersionsManager({ data }: Readonly<{ data: PipelineVersi
                 </>
               ) : (
                 <>
-                  <CardHeader className="flex flex-row items-start justify-between space-y-0 pb-2">
+                  <CardHeader className="flex flex-row items-start justify-between space-y-0 pb-2 max-sm:flex-wrap max-sm:gap-y-3">
                     <div>
                       <CardTitle className="flex items-center gap-2 text-sm">
                         <Badge variant="outline">v{selected.version}</Badge>

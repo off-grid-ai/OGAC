@@ -110,7 +110,7 @@ export default async function DataPage() {
           <DataPlaneHealthBand />
 
           <Card className="shadow-sm">
-            <CardHeader className="flex flex-row items-center justify-between space-y-0">
+            <CardHeader className="flex flex-row items-center justify-between space-y-0 max-sm:flex-wrap max-sm:gap-y-3">
               <CardTitle className="text-sm">Connectors</CardTitle>
               <AddConnectorButton />
             </CardHeader>
@@ -189,7 +189,7 @@ export default async function DataPage() {
             </Card>
 
             <Card className="shadow-sm">
-              <CardHeader className="flex flex-row items-center justify-between space-y-0">
+              <CardHeader className="flex flex-row items-center justify-between space-y-0 max-sm:flex-wrap max-sm:gap-y-3">
                 <CardTitle className="text-sm">PII masking rules</CardTitle>
                 <AddMaskingRuleButton />
               </CardHeader>

@@ -79,7 +79,7 @@ export default async function FinOpsPage({
           </StatRail>
 
           <Card className="shadow-sm">
-            <CardHeader className="flex flex-row items-center justify-between space-y-0">
+            <CardHeader className="flex flex-row items-center justify-between space-y-0 max-sm:flex-wrap max-sm:gap-y-3">
               <div>
                 <CardTitle className="text-sm">Virtual keys · {f.byKey.length}</CardTitle>
                 <p className="mt-1 text-xs text-muted-foreground">

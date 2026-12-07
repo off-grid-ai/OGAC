@@ -66,7 +66,7 @@ export function ConnectionScheduleManager({
     <div className="grid grid-cols-1 gap-4 xl:grid-cols-3">
       {/* Schedule card. */}
       <Card className="shadow-sm">
-        <CardHeader className="flex flex-row items-center justify-between space-y-0 pb-2">
+        <CardHeader className="flex flex-row items-center justify-between space-y-0 pb-2 max-sm:flex-wrap max-sm:gap-y-3">
           <CardTitle className="flex items-center gap-1.5 text-sm">
             <Clock className="size-4 text-muted-foreground" /> Schedule
           </CardTitle>

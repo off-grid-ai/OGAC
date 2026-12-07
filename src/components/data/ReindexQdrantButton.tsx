@@ -36,7 +36,7 @@ export function ReindexQdrantButton({
   }
 
   return (
-    <div className="flex flex-wrap items-center gap-3">
+    <div className="flex items-center gap-3 max-sm:flex-wrap">
       <div className="text-xs text-muted-foreground">
         Collection <span className="font-mono text-foreground">{collection}</span> ·{' '}
         {count == null ? 'unreachable' : `${count} indexed`} · {sourceDocs} source doc(s)

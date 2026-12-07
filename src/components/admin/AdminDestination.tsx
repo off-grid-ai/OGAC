@@ -121,7 +121,7 @@ function TenantsDestination({
 }: Readonly<{ tenants: TenantRow[]; modules: { id: string; label: string }[] }>) {
   return (
     <Card className="shadow-sm">
-      <CardHeader className="flex flex-row items-center justify-between gap-4 space-y-0">
+      <CardHeader className="flex flex-row items-center justify-between gap-4 space-y-0 max-sm:flex-wrap max-sm:gap-y-3">
         <div>
           <CardTitle className="text-sm">Tenant provisioning</CardTitle>
           <p className="mt-1 text-xs text-muted-foreground">

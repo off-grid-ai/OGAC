@@ -126,7 +126,7 @@ export function PromptDetail({ prompt, isOwner }: Readonly<{ prompt: PromptView;
         {/* Template + rendered preview fill the wide columns; metadata sidebar on the right. */}
         <div className="space-y-6 lg:col-span-2">
           <Card className="shadow-sm">
-            <CardHeader className="flex flex-row items-center justify-between">
+            <CardHeader className="flex flex-row items-center justify-between max-sm:flex-wrap max-sm:gap-y-3">
               <CardTitle className="text-sm">Template</CardTitle>
               <button
                 onClick={() => copy(prompt.content, 'template')}

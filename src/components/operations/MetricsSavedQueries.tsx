@@ -103,7 +103,7 @@ export function MetricsSavedQueries({
 
   return (
     <Card className="lg:col-span-1">
-      <CardHeader className="flex flex-row items-center justify-between pb-2">
+      <CardHeader className="flex flex-row items-center justify-between pb-2 max-sm:flex-wrap max-sm:gap-y-3">
         <CardTitle className="text-sm font-medium">Saved queries</CardTitle>
         <Button size="sm" variant="outline" onClick={openCreate}>
           + Save current

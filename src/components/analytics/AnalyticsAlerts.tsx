@@ -383,7 +383,7 @@ export function AnalyticsAlerts() {
   return (
     <>
       <Card className="shadow-sm">
-        <CardHeader className="flex flex-row items-center justify-between space-y-0 pb-2">
+        <CardHeader className="flex flex-row items-center justify-between space-y-0 pb-2 max-sm:flex-wrap max-sm:gap-y-3">
           <CardTitle className="flex items-center gap-1.5 text-sm">
             <BellRinging className="size-4 text-primary" />
             Alert rules · {rules.length}
@@ -477,7 +477,7 @@ export function AnalyticsAlerts() {
       </Card>
 
       <Card className="shadow-sm">
-        <CardHeader className="flex flex-row items-center justify-between space-y-0 pb-2">
+        <CardHeader className="flex flex-row items-center justify-between space-y-0 pb-2 max-sm:flex-wrap max-sm:gap-y-3">
           <CardTitle className="text-sm">Saved views · {views.length}</CardTitle>
           <Button size="sm" className="gap-1.5" onClick={() => setPanel({ panel: 'new-view' })}>
             <Plus className="size-4" />

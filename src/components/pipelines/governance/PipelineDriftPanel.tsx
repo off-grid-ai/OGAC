@@ -213,7 +213,7 @@ export function PipelineDriftPanel({
 
         {/* Result */}
         <Card className="shadow-sm">
-          <CardHeader className="flex flex-row items-center justify-between space-y-0">
+          <CardHeader className="flex flex-row items-center justify-between space-y-0 max-sm:flex-wrap max-sm:gap-y-3">
             <CardTitle className="text-sm">Result</CardTitle>
             {result?.data ? (
               <Badge variant="secondary" className={STATUS_VARIANT[result.data.status]}>

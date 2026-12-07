@@ -91,7 +91,7 @@ function UsageOverview({ analytics }: Readonly<{ analytics: Analytics }>) {
       <StatRail>
         {stats.map((stat) => (
           <Card key={stat.label} className="shadow-sm">
-            <CardHeader className="flex flex-row items-center justify-between space-y-0 pb-2">
+            <CardHeader className="flex flex-row items-center justify-between space-y-0 pb-2 max-sm:flex-wrap max-sm:gap-y-3">
               <CardTitle className="text-xs font-normal uppercase tracking-wide text-muted-foreground">
                 {stat.label}
               </CardTitle>

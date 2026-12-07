@@ -186,7 +186,7 @@ export function CloudEgressPanel({
 
       {/* Recent decisions — full width */}
       <Card className="lg:col-span-3">
-        <CardHeader className="flex flex-row items-center justify-between space-y-0">
+        <CardHeader className="flex flex-row items-center justify-between space-y-0 max-sm:flex-wrap max-sm:gap-y-3">
           <CardTitle className="text-sm">Recent egress decisions</CardTitle>
           <Badge variant="secondary">{decisions.length}</Badge>
         </CardHeader>

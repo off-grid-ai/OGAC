@@ -189,7 +189,7 @@ export function MessagingManager() {
     <div className="w-full space-y-6">
       {/* Resend API key — vaulted */}
       <Card>
-        <CardHeader className="flex flex-row items-center justify-between">
+        <CardHeader className="flex flex-row items-center justify-between max-sm:flex-wrap max-sm:gap-y-3">
           <CardTitle className="text-base">Resend API key (vaulted)</CardTitle>
           <div className="flex items-center gap-2">
             <Badge variant={keyState?.configured ? 'default' : 'secondary'}>
@@ -210,7 +210,7 @@ export function MessagingManager() {
       {/* Sending domains — list → detail (records) */}
       <div className="grid gap-4 lg:grid-cols-2">
         <Card>
-          <CardHeader className="flex flex-row items-center justify-between">
+          <CardHeader className="flex flex-row items-center justify-between max-sm:flex-wrap max-sm:gap-y-3">
             <CardTitle className="text-base">Sending domains</CardTitle>
             <Button size="sm" onClick={() => setParam({ panel: 'add-domain' })}>
               <Plus className="mr-1 size-4" /> Add domain
@@ -264,7 +264,7 @@ export function MessagingManager() {
 
         {/* Detail: the selected domain's DNS records (SPF/DKIM/DMARC/return-path) to paste */}
         <Card>
-          <CardHeader className="flex flex-row items-center justify-between">
+          <CardHeader className="flex flex-row items-center justify-between max-sm:flex-wrap max-sm:gap-y-3">
             <CardTitle className="text-base">
               {selectedDomain ? `DNS records — ${selectedDomain.domain}` : 'DNS records'}
             </CardTitle>
@@ -322,7 +322,7 @@ export function MessagingManager() {
 
       {/* Forward-to-address inbound */}
       <Card>
-        <CardHeader className="flex flex-row items-center justify-between">
+        <CardHeader className="flex flex-row items-center justify-between max-sm:flex-wrap max-sm:gap-y-3">
           <CardTitle className="text-base">Inbound email addresses</CardTitle>
           <Button size="sm" onClick={() => setParam({ panel: 'add-inbound' })}>
             <Envelope className="mr-1 size-4" /> New address

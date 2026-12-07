@@ -92,7 +92,7 @@ export function RunCodePanel({
 
   return (
     <Card className="shadow-sm">
-      <CardHeader className="flex flex-row items-center justify-between space-y-0">
+      <CardHeader className="flex flex-row items-center justify-between space-y-0 max-sm:flex-wrap max-sm:gap-y-3">
         <CardTitle className="text-sm">Run code</CardTitle>
         <div className="flex gap-1">
           {(['python', 'node'] as RunLanguage[]).map((lang) => (

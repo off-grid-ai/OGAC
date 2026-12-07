@@ -154,7 +154,7 @@ export function TokenBudgets() {
 
   return (
     <Card className="shadow-sm">
-      <CardHeader className="flex flex-row items-center justify-between space-y-0 pb-2">
+      <CardHeader className="flex flex-row items-center justify-between space-y-0 pb-2 max-sm:flex-wrap max-sm:gap-y-3">
         <CardTitle className="flex items-center gap-1.5 text-sm">
           <Gauge className="size-4 text-primary" />
           Token budgets · {rows.length}

@@ -47,7 +47,7 @@ export default async function StudioPage() {
   return (
     <PageFrame>
       <div className="w-full space-y-6">
-        <div className="flex items-start flex-wrap justify-between gap-y-3 gap-4">
+        <div className="flex items-start justify-between max-sm:flex-wrap max-sm:gap-y-3 gap-4">
           <div>
             <h1 className="flex items-center gap-2 text-lg font-semibold text-foreground">
               <Sparkle className="size-5 text-primary" />

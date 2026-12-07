@@ -63,7 +63,7 @@ function GatewayOverviewSkeleton() {
   return (
     <div className="space-y-6" aria-busy="true" aria-live="polite">
       <Card className="shadow-sm">
-        <CardHeader className="flex flex-row items-center justify-between space-y-0 pb-2">
+        <CardHeader className="flex flex-row items-center justify-between space-y-0 pb-2 max-sm:flex-wrap max-sm:gap-y-3">
           <div className="space-y-2">
             <Skeleton className="h-4 w-40" />
             <Skeleton className="h-3 w-56" />
@@ -97,7 +97,7 @@ async function GatewayOverviewBody() {
   return (
     <div className="space-y-6">
       <Card className="shadow-sm">
-        <CardHeader className="flex flex-row items-center justify-between space-y-0 pb-2">
+        <CardHeader className="flex flex-row items-center justify-between space-y-0 pb-2 max-sm:flex-wrap max-sm:gap-y-3">
           <div>
             <CardTitle className="text-sm">{info.name}</CardTitle>
             <p className="mt-1 font-mono text-xs text-muted-foreground">

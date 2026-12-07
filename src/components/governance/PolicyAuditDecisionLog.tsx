@@ -203,7 +203,7 @@ function DecisionDetail({
 
   return (
     <Card>
-      <CardHeader className="flex flex-row items-center justify-between space-y-0">
+      <CardHeader className="flex flex-row items-center justify-between space-y-0 max-sm:flex-wrap max-sm:gap-y-3">
         <CardTitle className="text-sm">Decision detail</CardTitle>
         <div className="flex items-center gap-2">
           {confirm ? (
