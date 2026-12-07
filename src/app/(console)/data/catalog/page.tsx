@@ -74,7 +74,7 @@ export default async function DataCatalogPage() {
   return (
     <div className="w-full space-y-6">
       {/* Stat band — fills the width. */}
-      <div className="grid grid-cols-2 gap-3 sm:grid-cols-4">
+      <div className="og-rail og-rail-narrow grid grid-cols-2 gap-3 sm:grid-cols-4">
         <StatCard label="Datasets" value={String(assets.length)} />
         <StatCard label="Holding PII" value={String(withPii)} tone={withPii ? 'warn' : undefined} />
         <StatCard

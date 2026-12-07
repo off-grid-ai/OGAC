@@ -136,7 +136,7 @@ function RunDetail({
   const s = history.summary;
   return (
     <div className="space-y-4">
-      <div className="grid grid-cols-2 gap-3 sm:grid-cols-4">
+      <div className="og-rail og-rail-narrow grid grid-cols-2 gap-3 sm:grid-cols-4">
         <Stat label="Runs" value={String(s.total)} />
         <Stat label="Success rate" value={pct(s.successRate)} />
         <Stat label="Avg duration" value={formatDuration(s.avgDurationMs)} />

@@ -27,6 +27,7 @@ import {
   pageExplanationQuestion,
   type PageExplanationRequest,
 } from '@/lib/guide-events';
+import { composerOwnsCorner } from '@/lib/mobile-nav';
 import { publicLabel } from '@/lib/lineage-labels';
 import { actionLabel, isOfferableAction } from '@/lib/screen-actions';
 import { routeIdentityForPath } from '@/modules/route-identity';
@@ -357,10 +358,17 @@ export function GuideCopilot({ tenantSlug }: Readonly<{ tenantSlug: string | nul
   const shownResult = restored ? restored.result : result;
   const shownLoading = restored ? false : loading;
 
+  // On a phone the panel covers the whole screen, so after "take me there" it steps aside to show the
+  // page it went to; the answer is still in it when reopened. From `md` it sits beside the page.
+  const closeIfCoveringScreen = useCallback(() => {
+    if (window.matchMedia('(max-width: 47.98rem)').matches) changeOpen(false);
+  }, [changeOpen]);
+
   const goTo = useCallback(
     (destination: GuideDestination) => {
       // Navigation lives in the URL: a push, so Back steps out and the destination is shareable.
       router.push(destination.href);
+      closeIfCoveringScreen();
       // ...and the guide then reads the screen it just took you to.
       //
       // Taking someone somewhere and leaving the PREVIOUS answer sitting above the new page is the
@@ -381,15 +389,16 @@ export function GuideCopilot({ tenantSlug }: Readonly<{ tenantSlug: string | nul
         submit(`What am I looking at on ${destination.label}, and what should I check here?`);
       }
     },
-    [identity, mode, pathname, router, submit],
+    [closeIfCoveringScreen, identity, mode, pathname, router, submit],
   );
 
   /** Go to a route the SCREEN offered. Same rule as every destination: a real push, nothing else. */
   const goToHref = useCallback(
     (href: string) => {
       router.push(href);
+      closeIfCoveringScreen();
     },
-    [router],
+    [closeIfCoveringScreen, router],
   );
 
   const startOver = useCallback(() => {
@@ -456,8 +465,8 @@ export function GuideCopilot({ tenantSlug }: Readonly<{ tenantSlug: string | nul
   if (dismissed) return null;
 
   return (
-    // Hidden below `md`: the console already shows a "use a bigger screen" gate there, and a launcher
-    // floating over that gate would be the one thing on top of an otherwise deliberate dead end.
+    // On a phone the panel covers the screen (max-w-full) and the launcher is a round icon button;
+    // from `md` the panel sits beside the console and the shell makes room for it (globals.css).
     <>
       {open ? (
         <section
@@ -469,7 +478,7 @@ export function GuideCopilot({ tenantSlug }: Readonly<{ tenantSlug: string | nul
           // pure white, so a panel on `bg-background` renders the SAME grey as the page it floats over
           // and reads as flat and dingy — with only its header (which did use bg-card) showing white.
           // An overlay is an elevated surface; it should be the lighter one.
-          className="fixed inset-y-0 right-0 z-40 hidden flex-col border-l border-border bg-card shadow-2xl animate-in slide-in-from-right fade-in-0 md:flex"
+          className="fixed inset-y-0 right-0 z-40 flex max-w-full flex-col border-l border-border bg-card shadow-2xl animate-in slide-in-from-right fade-in-0"
           style={{ width }}
         >
           {/* Resize handle on the left edge. 6px of grab area for a 1px visual line — a hairline is
@@ -719,16 +728,17 @@ export function GuideCopilot({ tenantSlug }: Readonly<{ tenantSlug: string | nul
             setTimeout(() => inputRef.current?.focus(), 60);
           }}
           aria-expanded={false}
-          // Hidden below `md`: the console already shows a "use a bigger screen" gate there, and a
-          // launcher floating over that gate would be the one thing on top of a deliberate dead end.
-          className="fixed bottom-4 right-4 z-40 hidden items-center gap-2 rounded-full border border-primary bg-primary px-4 py-2.5 font-mono text-[11px] uppercase tracking-widest text-primary-foreground shadow-lg transition-opacity hover:opacity-90 md:flex"
+          aria-label="Ask anything"
+          // A 48px round icon on a phone so it never covers content it should be guiding to; the
+          // labelled pill from `md`.
+          className={`fixed bottom-4 right-4 z-40 ${composerOwnsCorner(pathname) ? 'hidden md:flex' : 'flex'} size-12 items-center justify-center gap-2 rounded-full border border-primary bg-primary font-mono text-[11px] uppercase tracking-widest text-primary-foreground shadow-lg transition-opacity hover:opacity-90 md:size-auto md:px-4 md:py-2.5`}
         >
-          <Compass className="size-4" />
+          <Compass className="size-5 md:size-4" />
           {/* NOT "Show me around" any more: that is now one of the two MODES inside the panel, so
               using it for the launcher too promised the tour and could open the page explainer. This
               names what the surface is for rather than one thing it does, and it matches the
               composer's own placeholder, so the invitation and the input agree. */}
-          Ask anything
+          <span className="hidden md:inline">Ask anything</span>
         </button>
       )}
     </>

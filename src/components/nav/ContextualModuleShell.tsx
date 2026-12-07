@@ -35,7 +35,7 @@ export function ContextualModuleShell({
             <p className="line-clamp-2 max-w-3xl text-xs text-muted-foreground sm:line-clamp-none">{destination.description}</p>
           </div>
           {actions ? (
-            <div className="flex shrink-0 flex-wrap items-center gap-2 sm:justify-end">
+            <div className="og-chips flex shrink-0 flex-wrap items-center gap-2 sm:justify-end">
               {actions}
             </div>
           ) : null}

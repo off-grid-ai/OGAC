@@ -60,7 +60,7 @@ export function PolicyAuditDecisionLog({
   return (
     <div className="w-full space-y-4">
       {/* aggregate band — full-width multi-column */}
-      <div className="grid grid-cols-2 gap-3 sm:grid-cols-4">
+      <div className="og-rail og-rail-narrow grid grid-cols-2 gap-3 sm:grid-cols-4">
         <Stat label="Decisions" value={aggregate.total} />
         <Stat label="Allowed" value={aggregate.allow} tone="allow" />
         <Stat label="Denied" value={aggregate.deny} tone="deny" />

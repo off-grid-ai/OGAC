@@ -52,7 +52,7 @@ export default async function ReviewInboxPage() {
           </header>
 
           {/* At-a-glance count band. */}
-          <div className="grid grid-cols-2 gap-3 sm:grid-cols-4">
+          <div className="og-rail og-rail-narrow grid grid-cols-2 gap-3 sm:grid-cols-4">
             <Stat label="Awaiting you" value={String(items.length)} tone="warn" />
             <Stat
               label="You can approve"

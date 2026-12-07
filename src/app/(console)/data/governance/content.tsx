@@ -126,7 +126,7 @@ export async function DataGovernanceContent({
           ) : null}
 
           {/* Freshness band. */}
-          <div className="grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-6">
+          <div className="og-rail og-rail-narrow grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-6">
             <StatCard label="Datasets" value={String(freshnessSummary.total)} />
             <StatCard label="Fresh" value={String(freshnessSummary.fresh)} />
             <StatCard

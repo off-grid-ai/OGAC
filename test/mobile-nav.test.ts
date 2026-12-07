@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
-import { drawerReducer, type DrawerAction } from '../src/lib/mobile-nav.ts';
+import { composerOwnsCorner, drawerReducer, type DrawerAction } from '../src/lib/mobile-nav.ts';
 
 // Unit tests for the mobile-drawer state machine — pure function, NO React, NO router, NO mocks.
 // This owns the close-on-nav invariant that keeps the phone drawer coherent (tapping a nav row
@@ -44,4 +44,18 @@ test('unknown action type is inert (defensive default keeps prior state)', () =>
   const bogus = { type: 'nope' } as unknown as DrawerAction;
   assert.equal(drawerReducer(true, bogus), true);
   assert.equal(drawerReducer(false, bogus), false);
+});
+
+test('composerOwnsCorner: the chat screens keep the bottom-right corner for their composer', () => {
+  assert.equal(composerOwnsCorner('/work/chat'), true);
+  assert.equal(composerOwnsCorner('/work/chat/abc123'), true);
+  assert.equal(composerOwnsCorner('/workspace/chat'), true);
+});
+
+test('composerOwnsCorner: every other screen leaves the corner to the guide', () => {
+  assert.equal(composerOwnsCorner('/overview'), false);
+  assert.equal(composerOwnsCorner('/work/chatter'), false);
+  assert.equal(composerOwnsCorner('/solutions/apps/chat'), false);
+  assert.equal(composerOwnsCorner(null), false);
+  assert.equal(composerOwnsCorner(undefined), false);
 });

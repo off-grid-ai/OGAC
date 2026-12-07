@@ -947,7 +947,7 @@ export function UserDetailPanel({ userId }: Readonly<{ userId: string }>) {
         />
       )}
 
-      <div className="grid grid-cols-2 gap-4 sm:grid-cols-4">
+      <div className="og-rail og-rail-narrow grid grid-cols-2 gap-4 sm:grid-cols-4">
         {facts.map((f) => (
           <Card key={f.label} className="shadow-sm">
             <CardHeader className="pb-2">

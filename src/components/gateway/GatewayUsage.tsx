@@ -145,7 +145,7 @@ export function GatewayUsage() {
         </span>
       </CardHeader>
       <CardContent className="space-y-4">
-        <div className="grid grid-cols-2 gap-2 sm:grid-cols-3 lg:grid-cols-5">
+        <div className="og-rail og-rail-narrow grid grid-cols-2 gap-2 sm:grid-cols-3 lg:grid-cols-5">
           <Kpi label="requests" value={t ? num(t.requests) : '—'} />
           <Kpi
             label="tokens in→out"

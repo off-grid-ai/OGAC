@@ -119,7 +119,7 @@ export function PromptObservabilityPanel({
         ) : (
           <>
             {/* Overall stat band — full width, multi-column. */}
-            <div className="grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-5">
+            <div className="og-rail og-rail-narrow grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-5">
               <Stat label="Runs" value={fmtNum(data.runs)} />
               <Stat label="Latency p50" value={fmtMs(data.p50)} />
               <Stat label="Latency p95" value={fmtMs(data.p95)} />

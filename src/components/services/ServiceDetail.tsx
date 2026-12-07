@@ -131,7 +131,7 @@ export function ServiceDetail({
         </div>
       </div>
 
-      <div className="grid grid-cols-2 gap-3 lg:grid-cols-5">
+      <div className="og-rail og-rail-narrow grid grid-cols-2 gap-3 lg:grid-cols-5">
         {READINESS_GATES.map((gate) => (
           <Card key={gate} className={`shadow-sm ${READINESS_UI[readiness[gate]]}`}>
             <CardHeader className="pb-2">

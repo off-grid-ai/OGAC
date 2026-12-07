@@ -57,7 +57,7 @@ export function CockpitDashboard({
   return (
     <div className="space-y-5">
       {/* KPI band — the headline the RM reads first */}
-      <div className="grid grid-cols-2 gap-4 lg:grid-cols-4">
+      <div className="og-rail og-rail-narrow grid grid-cols-2 gap-4 lg:grid-cols-4">
         {kpis.map((k) => {
           const Icon = k.icon;
           return (

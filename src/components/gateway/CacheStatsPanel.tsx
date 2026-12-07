@@ -51,7 +51,7 @@ export function CacheStatsPanel({
           </p>
         ) : (
           <>
-            <div className="grid grid-cols-2 gap-3 lg:grid-cols-4">
+            <div className="og-rail og-rail-narrow grid grid-cols-2 gap-3 lg:grid-cols-4">
               <Tile
                 label="Hit rate"
                 value={unavailable ? 'n/a' : fmtPct(stats!.hitRate)}

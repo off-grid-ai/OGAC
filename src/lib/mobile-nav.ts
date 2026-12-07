@@ -34,3 +34,12 @@ export function drawerReducer(open: boolean, action: DrawerAction): boolean {
       return open;
   }
 }
+
+// Screens whose bottom-right corner belongs to a composer (the chat input and its send button). On
+// a phone the floating guide button would sit on top of "send", so it stays off these screens below
+// `md`; from `md` it is a small pill that clears the composer and stays.
+const COMPOSER_SCREEN = /^\/(work|workspace)\/chat(\/|$)/;
+
+export function composerOwnsCorner(pathname: string | null | undefined): boolean {
+  return COMPOSER_SCREEN.test(pathname ?? '');
+}

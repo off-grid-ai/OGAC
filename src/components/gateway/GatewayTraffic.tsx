@@ -227,7 +227,7 @@ export function GatewayTraffic() {
             live
           </span>
         </CardHeader>
-        <CardContent className="grid grid-cols-2 gap-2 lg:grid-cols-3">
+        <CardContent className="og-rail og-rail-narrow grid grid-cols-2 gap-2 lg:grid-cols-3">
           {stats.map((s) => {
             const h = HEALTH_META[s.health ?? 'unknown'];
             return (

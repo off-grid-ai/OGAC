@@ -50,7 +50,7 @@ export default async function PipelineCostPage({ params }: Readonly<{ params: Pr
     <div className="w-full space-y-4">
       <LensLink pipelineName={p.name} surface="FinOps" href="/runtime/api-budgets" />
 
-      <div className="grid grid-cols-2 gap-4 lg:grid-cols-4">
+      <div className="og-rail og-rail-narrow grid grid-cols-2 gap-4 lg:grid-cols-4">
         <Stat label="Spend" value={usd(slice.costUsd)} />
         <Stat label="Requests" value={slice.requests.toLocaleString()} />
         <Stat label="Tokens" value={slice.tokens.toLocaleString()} />

@@ -200,7 +200,7 @@ export function UserActivityPanel({ userId }: Readonly<{ userId: string }>) {
     <div className="w-full space-y-4">
       {/* Rollup band — full-width multi-column */}
       {rollup && (
-        <div className="grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-6">
+        <div className="og-rail og-rail-narrow grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-6">
           {stats.map((s) => (
             <Card key={s.label} className="shadow-sm">
               <CardHeader className="pb-1">

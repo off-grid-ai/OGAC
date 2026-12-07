@@ -29,7 +29,7 @@ export function SkeletonPageHeader({ action = true }: Readonly<{ action?: boolea
 /** A horizontal band of stat tiles — mirrors the `grid grid-cols-2 lg:grid-cols-4` stat rows. */
 export function SkeletonStatBand({ count = 4 }: Readonly<{ count?: number }>) {
   return (
-    <div className="grid grid-cols-2 gap-3 lg:grid-cols-4">
+    <div className="og-rail og-rail-narrow grid grid-cols-2 gap-3 lg:grid-cols-4">
       {Array.from({ length: count }).map((_, i) => (
         <Card
           key={i}

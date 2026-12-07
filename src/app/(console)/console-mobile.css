@@ -22,6 +22,8 @@
     scroll-snap-type: x mandatory;
     scrollbar-width: none;
     padding-bottom: 0.25rem;
+    /* A row this long must not widen whatever holds it: its own width comes from the container. */
+    contain: inline-size;
   }
   [data-og-app-shell] .og-rail > * {
     flex: 0 0 82%;
@@ -46,6 +48,7 @@
     scroll-snap-type: x mandatory;
     scrollbar-width: none;
     padding-bottom: 0.25rem;
+    contain: inline-size;
   }
   [data-og-app-shell] .og-rail-lg > * {
     flex: 0 0 min(82%, 22rem);
@@ -59,4 +62,26 @@
 
 [data-og-app-shell] :is(.og-rail, .og-rail-lg, .og-chips)::-webkit-scrollbar {
   display: none;
+}
+
+/* The first fold on a phone belongs to the page's content and its primary action, not to its
+   introduction: the paragraph under a page heading stops at three lines below sm. The full text is
+   there from sm up, where it costs no fold. */
+@media (max-width: 639.98px) {
+  [data-og-app-shell] [data-og-shell='page'] h1 + p {
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 3;
+    line-clamp: 3;
+    overflow: hidden;
+  }
+}
+
+/* A one-column grid on a phone sizes its column to the screen, but a grid item still refuses to get
+   narrower than its widest content (a chart, a long token), and that pushes the page sideways. Let
+   grid items shrink to their track; anything genuinely wide scrolls inside its own container. */
+@media (max-width: 767.98px) {
+  [data-og-app-shell] [data-og-shell='page'] .grid > * {
+    min-width: 0;
+  }
 }

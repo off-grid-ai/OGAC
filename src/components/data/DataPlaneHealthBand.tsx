@@ -14,7 +14,7 @@ export async function DataPlaneHealthBand() {
   const views = deriveDataPlaneHealth(probes.map((p) => ({ id: p.id, status: p.status })));
 
   return (
-    <div className="grid grid-cols-2 gap-3 lg:grid-cols-4">
+    <div className="og-rail og-rail-narrow grid grid-cols-2 gap-3 lg:grid-cols-4">
       {views.map((v) => (
         <Card key={v.serviceId} className="shadow-sm">
           <CardContent className="flex items-start justify-between gap-2 py-3">

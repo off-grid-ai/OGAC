@@ -192,7 +192,7 @@ export function SnapshotManager({ collectionName, basePath = '/data/retrieval' }
           <CardDescription className="text-xs">Live vector-store health &amp; config.</CardDescription>
         </CardHeader>
         <CardContent>
-          <div className="grid grid-cols-2 gap-4 sm:grid-cols-4 lg:grid-cols-7">
+          <div className="og-rail og-rail-narrow grid grid-cols-2 gap-4 sm:grid-cols-4 lg:grid-cols-7">
             {stats.map((s) => (
               <div key={s.label}>
                 <div className="text-[10px] uppercase tracking-wide text-muted-foreground">

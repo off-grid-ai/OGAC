@@ -89,7 +89,7 @@ export default async function WarehouseTableDetailPage({
           </div>
 
           {/* Stats band. */}
-          <div className="grid grid-cols-2 gap-3 sm:grid-cols-4">
+          <div className="og-rail og-rail-narrow grid grid-cols-2 gap-3 sm:grid-cols-4">
             <Stat label="Rows" value={formatRows(stats?.rows ?? 0)} />
             <Stat label="On disk" value={formatBytes(stats?.bytes ?? 0)} />
             <Stat label="Columns" value={String(columnNames.length)} />

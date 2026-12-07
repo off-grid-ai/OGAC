@@ -39,7 +39,7 @@ export default async function OrchestrationCatalogPage({
             <KestraCatalogSearch initial={q} />
           </div>
 
-          <div className="grid grid-cols-2 gap-3 sm:grid-cols-4">
+          <div className="og-rail og-rail-narrow grid grid-cols-2 gap-3 sm:grid-cols-4">
             <StatTile label="Plugins" value={summary.groups} icon={<PuzzlePiece className="size-4" />} />
             <StatTile label="Actions" value={summary.tasks} icon={<Lightning className="size-4" />} />
             <StatTile label="Triggers" value={summary.triggers} />

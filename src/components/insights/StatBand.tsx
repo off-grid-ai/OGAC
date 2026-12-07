@@ -17,7 +17,7 @@ const TONE_CLASS: Record<StatTile['tone'], string> = {
 
 export function StatBand({ stats }: Readonly<{ stats: StatTile[] }>) {
   return (
-    <div className="grid grid-cols-2 gap-4 lg:grid-cols-4">
+    <div className="og-rail og-rail-narrow grid grid-cols-2 gap-4 lg:grid-cols-4">
       {stats.map((s) => (
         <Card key={s.label} className="shadow-sm">
           <CardHeader className="pb-2">
