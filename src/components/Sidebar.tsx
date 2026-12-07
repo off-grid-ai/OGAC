@@ -226,7 +226,7 @@ export function SidebarNav({ onNavigate }: Readonly<{ onNavigate?: () => void }>
                           data-og-surface={active ? 'raised' : undefined}
                           data-active={active || undefined}
                           className={cn(
-                            'min-h-9 rounded-md border px-2.5 py-1.5 text-[13px] transition-colors',
+                            'min-h-11 rounded-md border px-2.5 py-1.5 text-[13px] transition-colors md:min-h-9',
                             active ? ACTIVE_NAV_ITEM : INACTIVE_NAV_ITEM,
                           )}
                         >
@@ -246,7 +246,7 @@ export function SidebarNav({ onNavigate }: Readonly<{ onNavigate?: () => void }>
                                   onClick={onNavigate}
                                   aria-current={destinationActive ? 'page' : undefined}
                                   className={cn(
-                                    'relative flex min-h-8 items-center rounded-md border px-2 py-1 text-[12px] transition-colors',
+                                    'relative flex min-h-11 items-center rounded-md border px-2 py-1 text-[12px] transition-colors md:min-h-8',
                                     destinationActive ? ACTIVE_NAV_ITEM : INACTIVE_NAV_ITEM,
                                   )}
                                 >
@@ -277,7 +277,7 @@ export function SidebarNav({ onNavigate }: Readonly<{ onNavigate?: () => void }>
                       onClick={onNavigate}
                       aria-current={active ? 'page' : undefined}
                       className={cn(
-                        'group relative flex min-h-9 items-center gap-2 rounded-md border px-2.5 py-1.5 text-[13px] transition-[background-color,border-color,color,transform] duration-150 active:scale-[0.99]',
+                        'group relative flex min-h-11 items-center gap-2 rounded-md border px-2.5 md:min-h-9 py-1.5 text-[13px] transition-[background-color,border-color,color,transform] duration-150 active:scale-[0.99]',
                         active ? ACTIVE_NAV_ITEM : INACTIVE_NAV_ITEM,
                       )}
                     >
@@ -329,7 +329,7 @@ export function SidebarNav({ onNavigate }: Readonly<{ onNavigate?: () => void }>
                                 data-og-interactive
                                 aria-current={tabActive ? 'page' : undefined}
                                 className={cn(
-                                  'flex min-h-8 items-center rounded-md border px-2 py-1 text-[12px] transition-colors',
+                                  'flex min-h-11 items-center rounded-md border px-2 py-1 text-[12px] transition-colors md:min-h-8',
                                   tabActive ? ACTIVE_NAV_ITEM : INACTIVE_NAV_ITEM,
                                 )}
                               >
