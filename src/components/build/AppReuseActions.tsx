@@ -142,7 +142,7 @@ export function AppReuseActions({
   }
 
   return (
-    <div className="flex flex-wrap items-center gap-2">
+    <div className="og-chips flex flex-wrap items-center gap-2">
       {lineage ? (
         <span
           className="rounded-md border border-border/60 px-2 py-1 text-[11px] text-muted-foreground"

@@ -1,4 +1,5 @@
-/* Console on phones. The signed-in app's own scope (`[data-og-app-shell]`), kept apart from the
+/* Console on phones. The signed-in app's own scope (`[data-og-app-shell]`, plus the department
+   app page `[data-og-app-use]`), kept apart from the
    public page rules in globals.css so the two can change independently.
 
    Founder rule: on a phone a collection swipes sideways instead of stacking into a tall column, and
@@ -13,8 +14,8 @@
    it the desktop grid is untouched. The next card peeks in at the edge as the swipe cue. */
 
 @media (max-width: 639.98px) {
-  [data-og-app-shell] .og-rail,
-  [data-og-app-shell] .og-chips {
+  :where([data-og-app-shell], [data-og-app-use]) .og-rail,
+  :where([data-og-app-shell], [data-og-app-use]) .og-chips {
     display: flex;
     flex-wrap: nowrap;
     overflow-x: auto;
@@ -27,22 +28,22 @@
     contain: inline-size;
     width: 100%;
   }
-  [data-og-app-shell] .og-rail > * {
+  :where([data-og-app-shell], [data-og-app-use]) .og-rail > * {
     flex: 0 0 82%;
     min-width: 0;
     scroll-snap-align: start;
   }
-  [data-og-app-shell] .og-rail.og-rail-narrow > * {
+  :where([data-og-app-shell], [data-og-app-use]) .og-rail.og-rail-narrow > * {
     flex-basis: max(44%, 9rem);
   }
-  [data-og-app-shell] .og-chips > * {
+  :where([data-og-app-shell], [data-og-app-use]) .og-chips > * {
     flex: 0 0 auto;
     scroll-snap-align: start;
   }
 }
 
 @media (max-width: 1023.98px) {
-  [data-og-app-shell] .og-rail-lg {
+  :where([data-og-app-shell], [data-og-app-use]) .og-rail-lg {
     display: flex;
     flex-wrap: nowrap;
     overflow-x: auto;
@@ -53,17 +54,17 @@
     contain: inline-size;
     width: 100%;
   }
-  [data-og-app-shell] .og-rail-lg > * {
+  :where([data-og-app-shell], [data-og-app-use]) .og-rail-lg > * {
     flex: 0 0 min(82%, 22rem);
     min-width: 0;
     scroll-snap-align: start;
   }
-  [data-og-app-shell] .og-rail-lg.og-rail-narrow > * {
+  :where([data-og-app-shell], [data-og-app-use]) .og-rail-lg.og-rail-narrow > * {
     flex-basis: min(44%, 12rem);
   }
 }
 
-[data-og-app-shell] :is(.og-rail, .og-rail-lg, .og-chips)::-webkit-scrollbar {
+:where([data-og-app-shell], [data-og-app-use]) :is(.og-rail, .og-rail-lg, .og-chips)::-webkit-scrollbar {
   display: none;
 }
 
@@ -71,7 +72,7 @@
    introduction: the paragraph under a page heading stops at three lines below sm. The full text is
    there from sm up, where it costs no fold. */
 @media (max-width: 639.98px) {
-  [data-og-app-shell] [data-og-shell='page'] h1 + p {
+  :where([data-og-app-shell], [data-og-app-use]) [data-og-shell='page'] h1 + p {
     display: -webkit-box;
     -webkit-box-orient: vertical;
     -webkit-line-clamp: 3;
@@ -84,7 +85,7 @@
    narrower than its widest content (a chart, a long token), and that pushes the page sideways. Let
    grid items shrink to their track; anything genuinely wide scrolls inside its own container. */
 @media (max-width: 767.98px) {
-  [data-og-app-shell] [data-og-shell='page'] .grid > * {
+  :where([data-og-app-shell], [data-og-app-use]) [data-og-shell='page'] .grid > * {
     min-width: 0;
   }
 }

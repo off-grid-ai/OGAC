@@ -2,6 +2,7 @@ import { notFound } from 'next/navigation';
 import { auth } from '@/auth';
 import { AppUseShell } from '@/components/app-use/AppUseShell';
 import { Toaster } from '@/components/ui/sonner';
+import '@/app/(console)/console-mobile.css';
 import { ViewerModeProvider } from '@/components/ViewerModeProvider';
 import { ViewerWriteInterceptor } from '@/components/ViewerWriteInterceptor';
 import { CrossSellSourceUnavailable } from '@/components/app-use/CrossSellCustomerJourney';
@@ -293,7 +294,7 @@ export default async function DeployedAppPage({ params }: Readonly<{ params: Pro
 
   return (
     <ViewerModeProvider role={session?.user?.role}>
-    <div className="min-h-screen w-full bg-background px-4 py-6 md:px-8">
+    <div data-og-app-use className="min-h-screen w-full bg-background px-4 py-6 md:px-8">
       <div className="mx-auto w-full max-w-[100rem]">
         <AppUseShell
           title={resolved.title}
