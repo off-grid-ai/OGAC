@@ -100,7 +100,7 @@ export function CollectionsManager({ basePath = '/data/retrieval' }: Readonly<{ 
               <IndexStat label="Segments" value={fmtCount(sumCounts(collections, 'segmentsCount'))} />
             </div>
           ) : null}
-        <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
+        <div className="og-rail grid gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
           {collections.map((c) => (
             <Link key={c.name} href={`${basePath}/collections/${encodeURIComponent(c.name)}`}>
               <Card className="h-full transition-colors hover:border-primary/50 hover:bg-muted/30">

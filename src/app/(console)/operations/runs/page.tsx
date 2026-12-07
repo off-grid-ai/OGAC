@@ -40,11 +40,14 @@ export default async function RunsPage({
 
   return (
     <PageFrame>
-      <div className="space-y-4">
-        {/* Durable-worker health up top: when runs pile up in `running`, this immediately shows
+      <div className="flex flex-col gap-4">
+        {/* On a phone the runs come first and this diagnostic follows them (order-last below md).
+            Durable-worker health up top: when runs pile up in `running`, this immediately shows
             WHETHER a worker is actually draining each queue (e.g. agent-worker: no poller) — the
             signal that was previously buried in the per-service detail page. */}
-        <WorkerReadinessPanel />
+        <div className="order-last md:order-none">
+          <WorkerReadinessPanel />
+        </div>
         <Suspense fallback={null}>
           <RunsMonitor initial={initial} />
         </Suspense>

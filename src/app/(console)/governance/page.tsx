@@ -112,7 +112,7 @@ export default async function GovernancePage() {
             Set policy, guardrails, secrets, access, and evidence — inherited everywhere they apply.
           </p>
         </div>
-        <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+        <div className="og-rail grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
           {GOVERNANCE_MODULES.map((m) => (
             <ModuleCard key={m.href} {...m} />
           ))}

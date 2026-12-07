@@ -590,7 +590,7 @@ export function ReviewDecision({
                   />
                 </div>
 
-                <div className="flex flex-wrap items-center gap-2">
+                <div className="og-chips flex flex-wrap items-center gap-2">
                   <Button
                     variant="outline"
                     onClick={() => decide('reject')}

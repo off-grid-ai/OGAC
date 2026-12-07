@@ -46,7 +46,7 @@ export default async function TemplateLibraryPage() {
             </Link>
           </div>
         ) : (
-          <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
+          <div className="og-rail grid gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
             {templates.map((t) => (
               <Link
                 key={t.id}

@@ -171,7 +171,7 @@ export function AlertDestinationCard({ destination, activeSource, paused }: Read
               spellCheck={false}
             />
           </div>
-          <div className="flex flex-wrap gap-2">
+          <div className="og-chips flex flex-wrap gap-2">
             <Button size="sm" onClick={() => save(true)} disabled={busy !== null || (!url.trim() && channel !== 'slack')}>
               {busy === 'save' ? 'Saving…' : 'Save'}
             </Button>

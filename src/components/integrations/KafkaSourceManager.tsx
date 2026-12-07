@@ -57,7 +57,7 @@ export function KafkaSourceSummary({
           </Button>
         </div>
       </CardHeader>
-      <CardContent className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
+      <CardContent className="og-rail og-rail-narrow grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
         <Fact label="Topic" value={<code className="font-mono text-xs">{source.topic}</code>} />
         <Fact
           label="Bootstrap"

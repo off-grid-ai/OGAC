@@ -305,7 +305,7 @@ export default async function AppWorkPage({
 
         {/* The numbers, then the work. One screen. */}
         {!queue.isEmpty ? (
-          <div className="grid gap-3 sm:grid-cols-3 xl:grid-cols-5">
+          <div className="og-rail og-rail-narrow grid gap-3 sm:grid-cols-3 xl:grid-cols-5">
             {dashboard.metrics.map((metric) => (
               <Card
                 key={metric.label}

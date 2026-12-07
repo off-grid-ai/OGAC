@@ -68,7 +68,7 @@ export function PolicyAuditDecisionLog({
       </div>
 
       {/* filter band */}
-      <div className="flex flex-wrap items-center gap-2">
+      <div className="og-chips flex flex-wrap items-center gap-2">
         {DECISION_TABS.map((t) => (
           <Button
             key={t.key}

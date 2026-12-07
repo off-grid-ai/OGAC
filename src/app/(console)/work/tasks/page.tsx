@@ -222,7 +222,7 @@ export default async function MyTasksPage({
             <p className="mt-1 text-xs text-muted-foreground">
               Nothing of yours is waiting in these — open one to start a case.
             </p>
-            <div className="mt-3 grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
+            <div className="og-rail mt-3 grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
               {work.idle.map((a) => (
                 <Link
                   key={a.id}

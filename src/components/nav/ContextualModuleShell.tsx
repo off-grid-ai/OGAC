@@ -32,7 +32,7 @@ export function ContextualModuleShell({
             <h2 id={`context-heading-${destination.id}`} className="text-base font-medium">
               {destination.label}
             </h2>
-            <p className="max-w-3xl text-xs text-muted-foreground">{destination.description}</p>
+            <p className="line-clamp-2 max-w-3xl text-xs text-muted-foreground sm:line-clamp-none">{destination.description}</p>
           </div>
           {actions ? (
             <div className="flex shrink-0 flex-wrap items-center gap-2 sm:justify-end">

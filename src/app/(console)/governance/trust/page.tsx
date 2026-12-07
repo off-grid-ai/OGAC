@@ -94,7 +94,7 @@ export default async function TrustCenterPage() {
                   <span className="font-medium text-amber-600">in progress</span>, never claimed
                   complete.
                 </p>
-                <div className="flex flex-wrap gap-2">
+                <div className="og-chips flex flex-wrap gap-2">
                   <Button asChild size="sm">
                     <a href="/api/v1/admin/trust/export">
                       <Download className="size-4" />
@@ -172,7 +172,7 @@ export default async function TrustCenterPage() {
                   <CardTitle className="text-sm">{PILLAR_LABELS[pillar]}</CardTitle>
                 </CardHeader>
                 <CardContent>
-                  <div className="grid grid-cols-1 gap-4 md:grid-cols-2 xl:grid-cols-3">
+                  <div className="og-rail grid grid-cols-1 gap-4 md:grid-cols-2 xl:grid-cols-3">
                     {items.map((it) => (
                       <PostureCard key={it.id} item={it} />
                     ))}
@@ -249,7 +249,7 @@ export default async function TrustCenterPage() {
               </div>
             </CardHeader>
             <CardContent>
-              <div className="grid grid-cols-1 gap-3 md:grid-cols-2 xl:grid-cols-4">
+              <div className="og-rail grid grid-cols-1 gap-3 md:grid-cols-2 xl:grid-cols-4">
                 {artifacts.map((a) => (
                   <div key={a.id} className="rounded-lg border border-border/60 p-3">
                     <div className="flex items-start justify-between gap-2">

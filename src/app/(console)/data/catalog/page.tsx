@@ -98,7 +98,7 @@ export default async function DataCatalogPage() {
           </CardContent>
         </Card>
       ) : (
-        <div className="grid grid-cols-1 gap-4 md:grid-cols-2 xl:grid-cols-3">
+        <div className="og-rail grid grid-cols-1 gap-4 md:grid-cols-2 xl:grid-cols-3">
           {rows.map(({ asset, posture, freshness }) => (
             <Link key={asset.id} href={`/data/catalog/${asset.id}`} className="group">
               <Card className="h-full shadow-sm transition-colors group-hover:border-primary/40">

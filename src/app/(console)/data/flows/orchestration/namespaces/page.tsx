@@ -40,7 +40,7 @@ export default async function OrchestrationNamespacesPage() {
             </p>
           </div>
         ) : (
-          <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
+          <div className="og-rail grid gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
             {namespaces.map((n) => (
               <Link
                 key={n.id}

@@ -245,7 +245,7 @@ export function RunsMonitor({ initial }: Readonly<{ initial: RunsResponse }>) {
         </div>
 
         {/* Status filter */}
-        <div className="inline-flex flex-wrap gap-1">
+        <div className="og-chips inline-flex max-w-full flex-wrap gap-1">
           <FilterChip active={status === 'all'} onClick={() => setParam('status', 'all')}>
             Any status
           </FilterChip>
@@ -259,7 +259,7 @@ export function RunsMonitor({ initial }: Readonly<{ initial: RunsResponse }>) {
         {/* GOVERNANCE FILTERS. The audit question — "which runs read sensitive data, and which of
             those cannot say why we were allowed to" — is now two clicks, not an inspection of every
             run in turn. */}
-        <div className="inline-flex flex-wrap gap-1">
+        <div className="og-chips inline-flex max-w-full flex-wrap gap-1">
           {(['restricted', 'confidential'] as const).map((level) => (
             <FilterChip
               key={level}

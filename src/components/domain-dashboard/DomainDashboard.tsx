@@ -38,7 +38,7 @@ export function DomainDashboard({
           >
             {model.headline}
           </h1>
-          <p className="mt-2 text-sm text-muted-foreground">{model.summary}</p>
+          <p className="mt-2 line-clamp-2 text-sm text-muted-foreground sm:line-clamp-none">{model.summary}</p>
         </div>
       </div>
 
@@ -53,7 +53,7 @@ export function DomainDashboard({
           <p className="text-xs text-muted-foreground">Current console records</p>
         </div>
         {model.facts.length ? (
-          <div className="grid gap-3 sm:grid-cols-2 xl:grid-cols-4">
+          <div className="og-rail og-rail-narrow grid gap-3 sm:grid-cols-2 xl:grid-cols-4">
             {model.facts.map((fact) => {
               const content = (
                 <Card
@@ -101,7 +101,7 @@ export function DomainDashboard({
         <h2 id={`${model.id}-actions-title`} className="mb-3 text-sm font-normal text-foreground">
           Next best actions
         </h2>
-        <div className="flex flex-wrap gap-2">
+        <div className="og-chips flex flex-wrap gap-2">
           <Button asChild>
             <Link href={model.primaryAction.href}>{model.primaryAction.label}</Link>
           </Button>
@@ -161,7 +161,7 @@ export function DomainDashboard({
           </h2>
           <p className="mt-1 text-xs text-muted-foreground">{model.purpose}</p>
         </div>
-        <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
+        <div className="og-rail grid gap-3 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
           {model.modules.map((module) => (
             <Link
               key={module.id}

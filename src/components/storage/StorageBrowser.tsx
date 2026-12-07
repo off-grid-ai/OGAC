@@ -743,7 +743,7 @@ export function StorageBrowser() {
             <h3 className="font-mono text-sm font-medium text-foreground">{openFolder}</h3>
             <span className="font-mono text-xs text-muted-foreground">{current[1].length}</span>
           </div>
-          <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
+          <div className="og-rail grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
             {filePage.pageItems.map((f) => (
               <FileCard key={f.id} file={f} onDelete={deleteFile} onToggleVisibility={toggleVisibility} onShare={(file) => setShareId(file.id)} />
             ))}
@@ -759,7 +759,7 @@ export function StorageBrowser() {
       ) : (
         // Top level: folders only.
         <div className="space-y-4">
-          <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
+          <div className="og-rail grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
             {folderPage.pageItems.map(([folder, group]) => (
               <FolderCard key={folder} name={folder} files={group} onOpen={() => setOpenFolder(folder)} />
             ))}

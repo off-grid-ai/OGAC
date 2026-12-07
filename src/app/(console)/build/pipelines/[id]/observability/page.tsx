@@ -62,7 +62,7 @@ export default async function PipelineObservabilityPage({
 
   return (
     <div className="w-full space-y-5">
-      <div className="flex items-center justify-between">
+      <div className="flex items-center flex-wrap justify-between gap-y-3">
         <div>
           <p className="text-xs uppercase tracking-wide text-muted-foreground">Observe</p>
           <h1 className="text-lg font-semibold">Traces, cost & quality</h1>
@@ -89,7 +89,7 @@ export default async function PipelineObservabilityPage({
         </Card>
       ) : (
         <>
-          <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-5">
+          <div className="og-rail og-rail-narrow grid gap-3 sm:grid-cols-2 lg:grid-cols-5">
             <Stat label={`Traces (${range})`} value={n(view.traceCount)} />
             <Stat label="Total cost" value={money(view.totalCost)} />
             <Stat label="Avg cost / run" value={money(view.avgCostPerRun)} />

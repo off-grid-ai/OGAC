@@ -57,7 +57,7 @@ export async function AdaptersDestination() {
             </CardContent>
           </Card>
         ) : (
-          <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
+          <div className="og-rail grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
             {connectors.map((connector) => (
               <ConnectorCard
                 key={connector.id}

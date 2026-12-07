@@ -64,7 +64,7 @@ export default async function QualityPerformancePage() {
             least 15 points below the prior window; warning starts at 7 points. No verdict is shown
             until four runs exist.
           </p>
-          <div className="flex flex-wrap gap-2">
+          <div className="og-chips flex flex-wrap gap-2">
             <Button asChild size="sm" variant="outline">
               <Link href="/solutions/quality/golden-cases">Maintain golden cases</Link>
             </Button>
@@ -115,7 +115,7 @@ export default async function QualityPerformancePage() {
         </p>
       ) : null}
 
-      <div className="grid gap-4 sm:grid-cols-2 xl:grid-cols-5">
+      <div className="og-rail og-rail-narrow grid gap-4 sm:grid-cols-2 xl:grid-cols-5">
         <Metric label="Performance">
           <Badge variant="secondary" className={STATUS_CLASS[performance.status]}>
             {performance.status}

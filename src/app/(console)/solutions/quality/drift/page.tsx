@@ -50,7 +50,7 @@ export default async function QualityDriftPage() {
   return (
     <div className="grid w-full gap-6 xl:grid-cols-5">
       <div className="space-y-6 xl:col-span-3">
-        <div className="grid gap-4 sm:grid-cols-2 xl:grid-cols-4">
+        <div className="og-rail og-rail-narrow grid gap-4 sm:grid-cols-2 xl:grid-cols-4">
           <Signal label="Verdict">
             <Badge variant="secondary" className={data ? STATUS_CLASS[data.status] : ''}>
               {data?.status ?? 'unavailable'}

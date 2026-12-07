@@ -920,7 +920,7 @@ export function UserDetailPanel({ userId }: Readonly<{ userId: string }>) {
           <p className="mt-1 font-mono text-xs text-muted-foreground">{subtitle}</p>
           <p className="font-mono text-[10px] text-muted-foreground/70">{user.id}</p>
         </div>
-        <div className="flex flex-wrap items-center gap-2">
+        <div className="og-chips flex flex-wrap items-center gap-2">
           <Button size="sm" variant="outline" onClick={() => setEditing((v) => !v)}>
             <PencilSimple className="size-3.5 mr-1" />
             {editing ? 'Close' : 'Edit'}

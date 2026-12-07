@@ -53,7 +53,7 @@ export default async function AgentsPage() {
   return (
     <PageFrame>
       <div className="w-full space-y-6">
-        <div className="flex items-start justify-between gap-4">
+        <div className="flex items-start flex-wrap justify-between gap-y-3 gap-4">
           <div>
             <h1 className="flex items-center gap-2 text-lg font-semibold text-foreground">
               <Robot className="size-5 text-primary" />

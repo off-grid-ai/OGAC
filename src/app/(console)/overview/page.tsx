@@ -152,7 +152,7 @@ export default async function ConsoleHome() {
             <h1 className="text-xl font-semibold text-foreground">
               {firstName ? `Welcome back, ${firstName}` : 'Overview'}
             </h1>
-            <p className="mt-1 text-sm text-muted-foreground">
+            <p className="mt-1 line-clamp-2 text-sm text-muted-foreground sm:line-clamp-none">
               Everything your platform is doing right now — what it stopped, what it cost, and
               whether it&apos;s healthy — in one place, so you can run it without digging through
               five modules.
@@ -190,7 +190,7 @@ export default async function ConsoleHome() {
             </section>
           ) : null}
 
-          <div className="flex flex-wrap gap-2">
+          <div className="og-chips flex flex-wrap gap-2">
             {QUICK_ACTIONS.map((a) => (
               <Link
                 key={a.href}
@@ -206,7 +206,7 @@ export default async function ConsoleHome() {
           {/* Governance posture — the synthesized "is it controlled right now?" answer */}
           {home.posture.length > 0 ? (
             <Section title="Governance posture" href="/governance/posture" linkLabel="Governance">
-              <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-4">
+              <div className="og-rail og-rail-narrow grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-4">
                 {home.posture.map((t) => (
                   <TileCard key={t.label} t={t} />
                 ))}
@@ -220,7 +220,7 @@ export default async function ConsoleHome() {
           <div className="grid grid-cols-1 gap-8 lg:grid-cols-2">
             {home.cost.length > 0 ? (
               <Section title="Cost" href="/runtime/api-budgets" linkLabel="FinOps">
-                <div className="grid grid-cols-1 gap-3 sm:grid-cols-3">
+                <div className="og-rail og-rail-narrow grid grid-cols-1 gap-3 sm:grid-cols-3">
                   {home.cost.map((t) => (
                     <TileCard key={t.label} t={t} />
                   ))}

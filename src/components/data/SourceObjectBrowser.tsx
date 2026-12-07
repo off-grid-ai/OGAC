@@ -363,7 +363,7 @@ export function SourceObjectBrowser({
             <ErrorState title="This approved location could not be opened" description={error} />
           ) : objectKey && detail ? (
             <div className="space-y-5">
-              <div className="grid gap-3 sm:grid-cols-2 xl:grid-cols-4">
+              <div className="og-rail og-rail-narrow grid gap-3 sm:grid-cols-2 xl:grid-cols-4">
                 {[
                   ['Size', formatBytes(detail.object.size)],
                   ['Type', detail.object.contentType || 'Unknown'],
@@ -380,7 +380,7 @@ export function SourceObjectBrowser({
                 <div className="text-[10px] uppercase tracking-wider text-muted-foreground">Approved path</div>
                 <code className="mt-2 block break-all text-sm">{detail.source.bucket}/{detail.source.prefix}{detail.object.key}</code>
               </div>
-              <div className="flex flex-wrap gap-2">
+              <div className="og-chips flex flex-wrap gap-2">
                 <Button asChild>
                   <a href={apiUrl({ key: objectKey, download: '1' })}>
                     <DownloadSimple className="size-4" /> Download

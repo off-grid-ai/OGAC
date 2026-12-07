@@ -115,7 +115,7 @@ export function GatewayProviders() {
         </div>
       )}
 
-      <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+      <div className="og-rail grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
         {providers.map((p) => {
           let dot = 'bg-muted-foreground/40';
           if (p.health === 'up') dot = 'bg-emerald-500';

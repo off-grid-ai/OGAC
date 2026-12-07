@@ -161,7 +161,7 @@ export function GatewayRouter() {
             The router reports no deployments yet — check the generated config.yaml.
           </p>
         ) : (
-          <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
+          <div className="og-rail grid gap-3 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
             {deployments.map((d) => {
               let dot = 'bg-muted-foreground/40';
               if (d.health === 'healthy') dot = 'bg-emerald-500';
@@ -224,7 +224,7 @@ export function GatewayRouter() {
             No budgets reported — set a per-key budget on the router to enforce spend ceilings.
           </p>
         ) : (
-          <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+          <div className="og-rail grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
             {budgets.map((b, i) => (
               <Card key={b.keyAlias ?? i} className="shadow-sm">
                 <CardHeader className="pb-2">

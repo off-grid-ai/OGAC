@@ -365,7 +365,7 @@ function PendingAuditDetail({ entry }: Readonly<{ entry: LogicalServiceInventory
         </Button>
       </div>
 
-      <div className="grid gap-3 sm:grid-cols-2 xl:grid-cols-4">
+      <div className="og-rail og-rail-narrow grid gap-3 sm:grid-cols-2 xl:grid-cols-4">
         {[
           { label: 'Operational evidence', value: READINESS_LABELS[readiness] },
           { label: 'Capability audit', value: 'Pending' },

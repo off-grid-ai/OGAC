@@ -400,7 +400,7 @@ export function GatewaysManager({ gateways }: Readonly<{ gateways: GatewayView[]
 
   return (
     <div className="w-full space-y-6">
-      <div className="flex items-center justify-between">
+      <div className="flex items-center flex-wrap justify-between gap-y-3">
         <div>
           <h1 className="text-lg font-medium text-foreground">Gateways</h1>
           <p className="text-sm text-muted-foreground">
@@ -421,7 +421,7 @@ export function GatewaysManager({ gateways }: Readonly<{ gateways: GatewayView[]
           </CardContent>
         </Card>
       ) : (
-        <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
+        <div className="og-rail grid gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
           {gateways.map((gw) => (
             <GatewayCard
               key={gw.id}

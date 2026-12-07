@@ -39,7 +39,7 @@ export default async function EvaluatorDetailPage({
         <EvalDefinitionActions definition={definition} />
       </div>
 
-      <div className="grid gap-4 sm:grid-cols-2 xl:grid-cols-4">
+      <div className="og-rail og-rail-narrow grid gap-4 sm:grid-cols-2 xl:grid-cols-4">
         <Fact label="Checker">
           <Badge variant="outline">{evalEngineLabel(definition.engine)}</Badge>
         </Fact>

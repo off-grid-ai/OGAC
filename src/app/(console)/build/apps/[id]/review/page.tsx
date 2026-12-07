@@ -48,7 +48,7 @@ export default async function AppReviewTab({ params }: Readonly<{ params: Promis
           <p className="text-sm text-muted-foreground">Nothing awaiting review. You&apos;re all caught up.</p>
         </div>
       ) : (
-        <div className="grid grid-cols-1 gap-3 md:grid-cols-2 xl:grid-cols-3">
+        <div className="og-rail grid grid-cols-1 gap-3 md:grid-cols-2 xl:grid-cols-3">
           {awaiting.map((r) => {
             const p = progress(r.steps);
             const pending = r.steps.find((s) => s.status === 'awaiting_human');

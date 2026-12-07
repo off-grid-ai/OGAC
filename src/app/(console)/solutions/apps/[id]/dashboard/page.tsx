@@ -56,7 +56,7 @@ export default async function AppDashboardTab({
           </p>
         </header>
 
-        <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5">
+        <div className="og-rail og-rail-narrow grid gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5">
           {dashboard.metrics.map((metric) => (
             <Card
               key={metric.label}

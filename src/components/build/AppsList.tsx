@@ -61,7 +61,7 @@ export function AppsList({
   );
 
   return (
-    <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
+    <div className="og-rail grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
       {ordered.map(({ app, ...entry }) => {
         const shape = isSimpleAgent(app) ? 'agent' : `${app.steps.length} steps`;
         const note = appStateNote(entry);

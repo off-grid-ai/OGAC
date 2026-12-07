@@ -52,7 +52,7 @@ export async function DurabilityPanel() {
         <p className={attention ? 'text-sm font-medium text-destructive' : 'text-sm'}>
           {describeDurability(view)}
         </p>
-        <div className="grid gap-3 text-xs sm:grid-cols-2 lg:grid-cols-4">
+        <div className="og-rail og-rail-narrow grid gap-3 text-xs sm:grid-cols-2 lg:grid-cols-4">
           <Stat label="Copies of each file" value={view.replication ? String(view.replication.copies) : 'unknown'} />
           <Stat label="Machines storing them" value={String(view.nodes.length)} />
           <Stat label="Separate racks" value={String(view.racks)} />

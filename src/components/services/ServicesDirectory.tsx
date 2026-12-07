@@ -224,7 +224,7 @@ export function ServicesDirectory({
                 </span>
               )}
             </div>
-            <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
+            <div className="og-rail grid gap-3 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
               {group.map((s) => (
                 <ServiceCard key={s.id} s={s} h={health[s.id]} />
               ))}

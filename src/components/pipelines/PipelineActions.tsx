@@ -95,7 +95,7 @@ export function PipelineActions({
   const transitions = showTransitions ? pipelineTransitions(status) : [];
 
   return (
-    <div className="flex flex-wrap items-center gap-2">
+    <div className="og-chips flex flex-wrap items-center gap-2">
       <Button size="sm" variant="outline" onClick={openEdit}>
         <PencilSimple className="size-4" /> Edit
       </Button>

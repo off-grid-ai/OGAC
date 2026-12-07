@@ -167,7 +167,7 @@ export function SnapshotManager({ collectionName, basePath = '/data/retrieval' }
             ) : null}
           </h1>
         </div>
-        <div className="flex flex-wrap items-center gap-2">
+        <div className="og-chips flex flex-wrap items-center gap-2">
           <Button variant="outline" size="sm" onClick={() => void reload()} disabled={busy}>
             <ArrowClockwise className="mr-1 h-4 w-4" /> Refresh
           </Button>

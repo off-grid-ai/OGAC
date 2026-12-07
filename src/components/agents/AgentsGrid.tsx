@@ -119,7 +119,7 @@ function AgentCard({ a }: Readonly<{ a: AgentCardModel }>) {
 // and render through AppsList instead, so there is one editor and one lifecycle owner.
 export function AgentsGrid({ agents }: Readonly<{ agents: AgentCardModel[] }>) {
   return (
-    <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
+    <div className="og-rail grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
       {agents.map((a) => (
         <AgentCard key={a.id} a={a} />
       ))}

@@ -64,7 +64,7 @@ export function WorkerReadinessPanel() {
       <CardContent className="space-y-3">
         {error && <p className="text-xs text-red-600 dark:text-red-400">{error}</p>}
         {!summary && !error && <p className="text-xs text-muted-foreground">Probing…</p>}
-        <div className="grid gap-3 md:grid-cols-2 xl:grid-cols-3">
+        <div className="og-rail grid gap-3 md:grid-cols-2 xl:grid-cols-3">
           {(summary?.queues ?? []).map((q) => {
             const ui = STATUS_UI[q.status];
             return (

@@ -1923,7 +1923,7 @@ export function ChatWorkspace({
                       <ClockCounterClockwise className="size-3.5" />
                       {activeProject ? `Recent in ${activeProject.name}` : 'Recent chats'}
                     </div>
-                    <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3">
+                    <div className="og-rail grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3">
                       {visibleConversations.slice(0, 9).map((c) => (
                         <button
                           key={c.id}

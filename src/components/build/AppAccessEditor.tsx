@@ -186,7 +186,7 @@ export function AppAccessEditor({
         </div>
       </div>
 
-      <div className="grid gap-4 sm:grid-cols-2 xl:grid-cols-3">
+      <div className="og-rail grid gap-4 sm:grid-cols-2 xl:grid-cols-3">
         {APP_ACTIONS.map((a) => (
           <Card key={a}>
             <CardHeader>

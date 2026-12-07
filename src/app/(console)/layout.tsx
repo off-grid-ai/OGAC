@@ -7,6 +7,7 @@ import { GlobalSearch } from '@/components/GlobalSearch';
 import { Hellobar } from '@/components/Hellobar';
 import { Sidebar } from '@/components/Sidebar';
 import { Topbar } from '@/components/Topbar';
+import './console-mobile.css';
 import { Toaster } from '@/components/ui/sonner';
 import { TooltipProvider } from '@/components/ui/tooltip';
 import { ViewerModeProvider } from '@/components/ViewerModeProvider';

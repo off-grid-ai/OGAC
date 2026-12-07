@@ -20,7 +20,7 @@ export function SubNav({ children, className }: Readonly<{ children: ReactNode; 
         // A faint emerald wash (the Off Grid AI accent) makes the strip read clearly as its own nav
         // zone — plain `bg-muted` gray (#f1f2f4, ~6% off white) was too subtle to notice. The
         // primary-tinted bottom border brackets the band. Bleeds to the console <main> edges.
-        '-mx-6 -mt-6 border-b border-primary/20 bg-primary/[0.07] px-6 py-3',
+        '-mx-4 -mt-4 border-b border-primary/20 bg-primary/[0.07] px-4 py-3 md:-mx-6 md:-mt-6 md:px-6',
         className,
       )}
     >

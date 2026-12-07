@@ -84,7 +84,7 @@ export default async function FleetPage() {
             </CardContent>
           </Card>
 
-          <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+          <div className="og-rail grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
             {UPCOMING.map((u) => (
               <Card key={u.title} className="shadow-sm">
                 <CardContent className="space-y-2 py-5">

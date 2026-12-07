@@ -58,7 +58,7 @@ export default async function OrchestrationCatalogPage({
             body={q ? `Nothing matches "${q}". Clear the search to see the full catalog.` : 'No plugins are installed on the engine.'}
           />
         ) : (
-          <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
+          <div className="og-rail grid gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
             {groups.map((g) => (
               <Link
                 key={g.group}

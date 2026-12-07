@@ -129,7 +129,7 @@ export function AppRoiCard({ appId, initial, orgDefault, hasOverride }: Readonly
         </Button>
       </CardHeader>
       <CardContent className="space-y-4">
-        <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 xl:grid-cols-4">
+        <div className="og-rail og-rail-narrow grid grid-cols-1 gap-3 sm:grid-cols-2 xl:grid-cols-4">
           <Metric
             icon={Lightning}
             label="Runs completed"

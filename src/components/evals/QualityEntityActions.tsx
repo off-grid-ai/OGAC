@@ -120,7 +120,7 @@ export function EvalDefinitionActions({ definition }: Readonly<{ definition: Eva
   }
 
   return (
-    <div className="flex flex-wrap items-center gap-2">
+    <div className="og-chips flex flex-wrap items-center gap-2">
       <Button variant="outline" onClick={panel.show}>
         <PencilSimple className="size-4" />
         Edit
@@ -256,7 +256,7 @@ export function GoldenCaseActions({ goldenCase }: Readonly<{ goldenCase: GoldenC
   }
 
   return (
-    <div className="flex flex-wrap items-center gap-2">
+    <div className="og-chips flex flex-wrap items-center gap-2">
       <Button onClick={panel.show}>
         <PencilSimple className="size-4" />
         Edit case

@@ -53,7 +53,7 @@ export default async function QualityExecutionDetailPage({
         ) : null}
       </div>
 
-      <div className="grid gap-4 sm:grid-cols-2 xl:grid-cols-4">
+      <div className="og-rail og-rail-narrow grid gap-4 sm:grid-cols-2 xl:grid-cols-4">
         <Metric label="Score">
           <div className="text-2xl font-medium">{run.score}%</div>
           <Progress value={run.score} className="mt-3" />
@@ -182,7 +182,7 @@ function EngineAttribution({
         {v.note ? <p className="text-xs text-muted-foreground">{v.note}</p> : null}
       </CardHeader>
       <CardContent className="space-y-5">
-        <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+        <div className="og-rail og-rail-narrow grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
           <AttrField label="Engine" value={`${v.engine} ${v.ragasVersion}`} />
           <AttrField label="Sidecar" value={v.sidecarService} />
           <AttrField label="Judge model" value={v.judgeModel} />

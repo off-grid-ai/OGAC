@@ -41,7 +41,7 @@ export function CrossSellOpportunityQueue({
 
   return (
     <div className="space-y-4">
-      <div className="grid gap-3 sm:grid-cols-2 xl:grid-cols-4">
+      <div className="og-rail grid gap-3 sm:grid-cols-2 xl:grid-cols-4">
         {[
           ['Live customer records', live],
           ['Ready for your review', ready],

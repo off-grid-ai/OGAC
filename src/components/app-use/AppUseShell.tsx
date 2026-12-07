@@ -262,7 +262,7 @@ export function AppUseShell({
               not neutral — it competes with the ones that matter and teaches the reader to skim past all
               of them. */}
           {shownStats.length ? (
-            <div className="grid gap-3 sm:grid-cols-3 xl:grid-cols-5">
+            <div className="og-rail og-rail-narrow grid gap-3 sm:grid-cols-3 xl:grid-cols-5">
               {shownStats.map((stat) => (
                 <div
                   key={stat.label}
@@ -415,7 +415,7 @@ export function AppUseShell({
                   ))}
                 </ul>
               ) : null}
-              <ul className="mt-3 grid gap-2.5 sm:grid-cols-2 xl:grid-cols-3">
+              <ul className="og-rail mt-3 grid gap-2.5 sm:grid-cols-2 xl:grid-cols-3">
                 {protections.map((p) => (
                   <li key={p.title} className="rounded-md border border-border/70 bg-muted/25 p-3">
                     <p className="text-xs font-medium text-foreground">

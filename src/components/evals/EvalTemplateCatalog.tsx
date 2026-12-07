@@ -309,7 +309,7 @@ export function EvalTemplateCatalog({ onApplied }: Readonly<{ onApplied?: () => 
                   </p>
                 </div>
               ) : (
-                <div className="grid grid-cols-1 gap-2 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
+                <div className="og-rail grid grid-cols-1 gap-2 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
                   {filtered.map(renderCard)}
                 </div>
               )
@@ -319,7 +319,7 @@ export function EvalTemplateCatalog({ onApplied }: Readonly<{ onApplied?: () => 
                   <div className="text-[10px] font-medium uppercase tracking-wide text-muted-foreground">
                     {CATEGORY_LABEL[cat] ?? cat}
                   </div>
-                  <div className="grid grid-cols-1 gap-2 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
+                  <div className="og-rail grid grid-cols-1 gap-2 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
                     {grouped[cat].map(renderCard)}
                   </div>
                 </div>

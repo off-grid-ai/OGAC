@@ -59,7 +59,7 @@ export default async function QualityReleaseGatesPage() {
 
   return (
     <div className="w-full space-y-6">
-      <div className="grid gap-4 sm:grid-cols-2 xl:grid-cols-4">
+      <div className="og-rail og-rail-narrow grid gap-4 sm:grid-cols-2 xl:grid-cols-4">
         <Metric label="Pipelines">
           <span className="text-2xl">{rows.length}</span>
         </Metric>

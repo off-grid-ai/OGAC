@@ -198,7 +198,7 @@ export function ReportsManager({
 
   return (
     <div className="space-y-6">
-      <div className="flex items-start justify-between gap-4">
+      <div className="flex items-start flex-wrap justify-between gap-y-3 gap-4">
         {!embedded ? (
           <div>
             <h1 className="font-mono text-lg font-semibold">Reports</h1>

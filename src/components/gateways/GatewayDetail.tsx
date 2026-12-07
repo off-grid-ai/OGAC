@@ -325,7 +325,7 @@ export function GatewayDetail({
         Gateways
       </Link>
 
-      <div className="flex items-start justify-between gap-4">
+      <div className="flex items-start flex-wrap justify-between gap-y-3 gap-4">
         <div className="min-w-0">
           <div className="flex items-center gap-2">
             <h1 className="truncate text-lg font-semibold text-foreground">{gateway.name}</h1>

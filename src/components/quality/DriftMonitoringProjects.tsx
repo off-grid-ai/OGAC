@@ -273,7 +273,7 @@ export function DriftMonitoringProjects({ projects }: Readonly<{ projects: Proje
 
   return (
     <div className="w-full space-y-6">
-      <div className="flex items-start justify-between gap-4">
+      <div className="flex items-start flex-wrap justify-between gap-y-3 gap-4">
         {/* No <h1> here. The console layout already titles this page "Drift monitoring" with its own
             description, so this component was printing the same heading a second line below the first.
             What it keeps is the part the short layout description does not say: what a project IS. */}
@@ -295,7 +295,7 @@ export function DriftMonitoringProjects({ projects }: Readonly<{ projects: Proje
           </CardContent>
         </Card>
       ) : (
-        <div className="grid gap-4 sm:grid-cols-2 xl:grid-cols-3">
+        <div className="og-rail grid gap-4 sm:grid-cols-2 xl:grid-cols-3">
           {projects.map((p) => (
             <ProjectCard key={p.id} p={p} onDelete={onDelete} />
           ))}

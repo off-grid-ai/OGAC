@@ -178,7 +178,7 @@ export function ConnectorCatalog() {
               <h3 className="text-xs font-semibold uppercase tracking-wide text-muted-foreground/80">
                 {g.category}
               </h3>
-              <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
+              <div className="og-rail grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
                 {g.types.map((t) => (
                   <Card key={t.id} className="flex flex-col shadow-sm">
                     <CardHeader className="space-y-0 pb-3">

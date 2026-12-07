@@ -60,7 +60,7 @@ export default async function InsightsPage() {
             See how the AI behaves — quality, drift, cost, usage, and outcomes from real runs.
           </p>
         </div>
-        <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+        <div className="og-rail grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
           {INSIGHTS_MODULES.map((m) => (
             <ModuleCard key={m.href} {...m} />
           ))}

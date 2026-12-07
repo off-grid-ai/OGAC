@@ -133,7 +133,7 @@ export function SolutionRequirementList({
   requirements,
 }: Readonly<{ requirements: SolutionRequirementView[] }>) {
   return (
-    <div className="grid gap-3 sm:grid-cols-2 xl:grid-cols-3">
+    <div className="og-rail grid gap-3 sm:grid-cols-2 xl:grid-cols-3">
       {requirements.map((requirement) => (
         <Card key={requirement.id} className="min-w-0 shadow-none">
           <CardHeader className="space-y-2 pb-3">

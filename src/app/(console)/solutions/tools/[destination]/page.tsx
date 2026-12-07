@@ -249,7 +249,7 @@ function CatalogTab({
             <h2 className="text-sm font-semibold uppercase tracking-wide text-muted-foreground">
               {group.category}
             </h2>
-            <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
+            <div className="og-rail grid gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
               {group.servers.map((server) => (
                 <Card key={server.id} className="flex flex-col">
                   <CardHeader className="space-y-2">
@@ -333,7 +333,7 @@ function PrimitivesTab() {
         </CardContent>
       </Card>
 
-      <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+      <div className="og-rail grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
         {primitives.map((p) => (
           <Card key={p.id} className="flex flex-col">
             <CardHeader className="space-y-2">

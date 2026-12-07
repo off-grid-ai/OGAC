@@ -223,7 +223,7 @@ export function GuardrailCatalog({
                 {g.category}
               </h3>
             ) : null}
-            <div className="grid grid-cols-1 gap-3 md:grid-cols-2 xl:grid-cols-3">
+            <div className="og-rail grid grid-cols-1 gap-3 md:grid-cols-2 xl:grid-cols-3">
               {g.items.map((item) => {
                 const avail = itemAvailability(item, engineStatus);
                 const orgEnabled = isItemEnabled(item, enabledRules);

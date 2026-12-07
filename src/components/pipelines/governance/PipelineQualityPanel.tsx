@@ -352,7 +352,7 @@ export function PipelineQualityPanel({
                 </span>
               </div>
             ) : null}
-            <div className="flex flex-wrap gap-2">
+            <div className="og-chips flex flex-wrap gap-2">
               <Button size="sm" onClick={() => publish(false)} disabled={publishing}>
                 {publishing ? <Spinner /> : <CheckCircle className="size-4" />}{' '}
                 {gatingJobId ? 'Gating…' : 'Publish through gate'}

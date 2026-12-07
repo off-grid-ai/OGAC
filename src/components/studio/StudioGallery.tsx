@@ -235,7 +235,7 @@ export function StudioGallery({ apps }: Readonly<{ apps: StudioApp[] }>) {
 
   return (
     <>
-      <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
+      <div className="og-rail grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
         {apps.map((app) => (
           <AppCard
             key={app.id}

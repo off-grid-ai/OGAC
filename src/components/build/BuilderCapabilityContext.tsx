@@ -164,7 +164,7 @@ export function BuilderCapabilityContext({
           <CardTitle className="text-sm">Available to you</CardTitle>
           <CardDescription>Checking the data and capabilities you can use.</CardDescription>
         </CardHeader>
-        <CardContent className="grid gap-3 sm:grid-cols-2 xl:grid-cols-4">
+        <CardContent className="og-rail og-rail-narrow grid gap-3 sm:grid-cols-2 xl:grid-cols-4">
           {[0, 1, 2, 3].map((index) => (
             <Skeleton key={index} className="h-24 w-full" />
           ))}
@@ -231,7 +231,7 @@ export function BuilderCapabilityContext({
         <p className="text-[11px] leading-relaxed text-muted-foreground">
           Everything already connected and allowed for you. Your app inherits it — you never wire it up.
         </p>
-        <div className="grid gap-3 md:grid-cols-2 xl:grid-cols-4">
+        <div className="og-rail grid gap-3 md:grid-cols-2 xl:grid-cols-4">
           {slices.map((slice) => (
             <section key={slice.id} className="min-w-0 rounded-md border border-border p-3">
               <div className="flex items-start justify-between gap-2">

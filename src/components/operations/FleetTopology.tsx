@@ -129,7 +129,7 @@ export function FleetTopology({
             Compute cluster derived from registry head/member relationships.
           </p>
         </div>
-        <div className="grid gap-4 sm:grid-cols-2 xl:grid-cols-4">
+        <div className="og-rail grid gap-4 sm:grid-cols-2 xl:grid-cols-4">
           {members.map((node) => (
             <Link key={node.name} href={topologyResourceHref('nodes', node.name)}>
               <Card className="h-full transition-colors hover:border-primary/50">
@@ -155,7 +155,7 @@ export function FleetTopology({
   if (mode === 'clusters') {
     return (
       <div className="w-full space-y-6">
-        <div className="grid gap-4 sm:grid-cols-2 xl:grid-cols-4">
+        <div className="og-rail grid gap-4 sm:grid-cols-2 xl:grid-cols-4">
           {topology.clusters.map((cluster) => (
             <Link
               key={cluster.head.name}
@@ -183,7 +183,7 @@ export function FleetTopology({
 
   return (
     <div className="w-full space-y-6">
-      <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
+      <div className="og-rail grid gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
         {nodes.map((node) => (
           <Link key={node.name} href={topologyResourceHref('nodes', node.name)}>
             <Card className="h-full transition-colors hover:border-primary/50">

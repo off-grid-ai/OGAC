@@ -447,7 +447,7 @@ export function RedpandaManager() {
                   onChange={(event) => setSubject(event.target.value)}
                   placeholder="subject"
                 />
-                <div className="flex flex-wrap gap-2" aria-label="Schema format">
+                <div className="og-chips flex flex-wrap gap-2" aria-label="Schema format">
                   {(['JSON', 'AVRO', 'PROTOBUF'] as const).map((type) => (
                     <Button
                       key={type}

@@ -95,7 +95,7 @@ export function CrossSellDecisionPanel({
             {error}
           </p>
         ) : null}
-        <div className="flex flex-wrap justify-end gap-2">
+        <div className="og-chips flex flex-wrap justify-end gap-2">
           <Button
             variant="outline"
             disabled={saving !== null || reason.trim().length < 3}

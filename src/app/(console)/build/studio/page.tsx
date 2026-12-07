@@ -47,7 +47,7 @@ export default async function StudioPage() {
   return (
     <PageFrame>
       <div className="w-full space-y-6">
-        <div className="flex items-start justify-between gap-4">
+        <div className="flex items-start flex-wrap justify-between gap-y-3 gap-4">
           <div>
             <h1 className="flex items-center gap-2 text-lg font-semibold text-foreground">
               <Sparkle className="size-5 text-primary" />
@@ -81,7 +81,7 @@ export default async function StudioPage() {
         </div>
 
         {/* Stat band */}
-        <div className="grid grid-cols-2 gap-4 lg:grid-cols-5">
+        <div className="og-rail og-rail-narrow grid grid-cols-2 gap-4 lg:grid-cols-5">
           {/* The count an owner actually acts on leads. The band opened with taxonomy counts
               (single-step vs multi-step) which tell them nothing about their day. */}
           <Stat

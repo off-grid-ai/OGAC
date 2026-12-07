@@ -66,7 +66,7 @@ export default async function DriftMonitoringDetailPage({
       </div>
 
       {/* signal band */}
-      <div className="grid gap-4 sm:grid-cols-2 xl:grid-cols-4">
+      <div className="og-rail og-rail-narrow grid gap-4 sm:grid-cols-2 xl:grid-cols-4">
         <Signal label="Reports">
           <span className="text-2xl">{history.length}</span>
         </Signal>

@@ -364,7 +364,7 @@ export function ExportersManager({
 
   return (
     <div className="w-full space-y-6">
-      <div className="flex items-center justify-between">
+      <div className="flex items-center flex-wrap justify-between gap-y-3">
         {!embedded ? (
           <div>
             <h1 className="text-lg font-medium text-foreground">Export to your stack</h1>
@@ -392,7 +392,7 @@ export function ExportersManager({
           </CardContent>
         </Card>
       ) : (
-        <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
+        <div className="og-rail grid gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
           {targets.map((t) => (
             <ExporterCard
               key={t.id}

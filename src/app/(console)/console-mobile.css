@@ -1,0 +1,62 @@
+/* Console on phones. The signed-in app's own scope (`[data-og-app-shell]`), kept apart from the
+   public page rules in globals.css so the two can change independently.
+
+   Founder rule: on a phone a collection swipes sideways instead of stacking into a tall column, and
+   the first viewport carries the page's key content and its primary action.
+
+   - `og-rail`        a card grid that goes multi-column at sm: below sm it is one swipeable row.
+   - `og-rail-lg`     the same for a grid that only goes multi-column at lg: a row below lg.
+   - `og-rail-narrow` small tiles (stats, KPIs): two fit with the third peeking in.
+   - `og-chips`       a row of buttons or filter chips: one swipeable line instead of wrapping.
+
+   Unlayered, so it wins over the Tailwind grid utilities only below its breakpoint; at and above
+   it the desktop grid is untouched. The next card peeks in at the edge as the swipe cue. */
+
+@media (max-width: 639.98px) {
+  [data-og-app-shell] .og-rail,
+  [data-og-app-shell] .og-chips {
+    display: flex;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    overscroll-behavior-x: contain;
+    scroll-snap-type: x mandatory;
+    scrollbar-width: none;
+    padding-bottom: 0.25rem;
+  }
+  [data-og-app-shell] .og-rail > * {
+    flex: 0 0 82%;
+    min-width: 0;
+    scroll-snap-align: start;
+  }
+  [data-og-app-shell] .og-rail.og-rail-narrow > * {
+    flex-basis: 44%;
+  }
+  [data-og-app-shell] .og-chips > * {
+    flex: 0 0 auto;
+    scroll-snap-align: start;
+  }
+}
+
+@media (max-width: 1023.98px) {
+  [data-og-app-shell] .og-rail-lg {
+    display: flex;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    overscroll-behavior-x: contain;
+    scroll-snap-type: x mandatory;
+    scrollbar-width: none;
+    padding-bottom: 0.25rem;
+  }
+  [data-og-app-shell] .og-rail-lg > * {
+    flex: 0 0 min(82%, 22rem);
+    min-width: 0;
+    scroll-snap-align: start;
+  }
+  [data-og-app-shell] .og-rail-lg.og-rail-narrow > * {
+    flex-basis: min(44%, 12rem);
+  }
+}
+
+[data-og-app-shell] :is(.og-rail, .og-rail-lg, .og-chips)::-webkit-scrollbar {
+  display: none;
+}

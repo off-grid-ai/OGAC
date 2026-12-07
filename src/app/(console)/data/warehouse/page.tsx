@@ -94,7 +94,7 @@ export default async function WarehousePage({
                 {formatRows(group.totalRows)} rows · {formatBytes(group.totalBytes)}
               </span>
             </div>
-            <div className="grid grid-cols-1 gap-4 md:grid-cols-2 xl:grid-cols-3 2xl:grid-cols-4">
+            <div className="og-rail grid grid-cols-1 gap-4 md:grid-cols-2 xl:grid-cols-3 2xl:grid-cols-4">
               {group.tables.map((t) => (
                 <Link key={t.name} href={tableHref(t)} className="group">
                   <Card className="h-full shadow-sm transition-colors group-hover:border-primary/40">
