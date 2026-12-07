@@ -94,7 +94,7 @@ function EndpointRow({ endpoint }: Readonly<{ endpoint: ApiEndpoint }>) {
         >
           {endpoint.method}
         </span>
-        <code className="font-mono text-sm text-foreground">{endpoint.path}</code>
+        <code className="min-w-0 break-all font-mono text-sm text-foreground">{endpoint.path}</code>
         <Badge variant={AUTH_VARIANT[endpoint.auth]} className="ml-auto">
           {AUTH_LABEL[endpoint.auth]}
         </Badge>

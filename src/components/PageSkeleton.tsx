@@ -16,9 +16,9 @@ import { cn } from '@/lib/utils';
 /** Page title + subtitle + optional right-aligned action button placeholder. */
 export function SkeletonPageHeader({ action = true }: Readonly<{ action?: boolean }>) {
   return (
-    <div className="flex items-start justify-between gap-4">
-      <div className="space-y-2.5">
-        <Skeleton className="h-7 w-56" />
+    <div className="flex items-start justify-between gap-4 max-sm:flex-wrap">
+      <div className="min-w-0 space-y-2.5">
+        <Skeleton className="h-7 w-56 max-w-full" />
         <Skeleton className="h-4 w-80 max-w-full" />
       </div>
       {action ? <Skeleton className="h-9 w-32 shrink-0" /> : null}

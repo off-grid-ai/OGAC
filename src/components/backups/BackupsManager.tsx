@@ -258,7 +258,7 @@ export function BackupsManager({ initial }: Readonly<{ initial: BackupsPayload }
 
   return (
     <div className="space-y-6">
-      <div className="flex items-start justify-between gap-3">
+      <div className="flex items-start justify-between gap-3 max-sm:flex-wrap">
         <div className="flex items-center gap-3">
           <div className="flex size-8 items-center justify-center rounded-md bg-primary/10 text-primary">
             <Archive className="size-4" />
