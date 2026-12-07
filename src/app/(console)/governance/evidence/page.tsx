@@ -26,7 +26,7 @@ export default async function EvidencePage() {
   const byKey = new Map(cards.map((c) => [c.key, c]));
 
   return (
-    <div className="og-rail grid w-full gap-4 sm:grid-cols-2 xl:grid-cols-4">
+    <div className="grid w-full grid-cols-2 gap-3 sm:gap-4 xl:grid-cols-4">
       {EVIDENCE.map((item) => {
         const c = byKey.get(item.key);
         return (

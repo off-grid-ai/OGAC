@@ -77,7 +77,7 @@ export default async function DeploymentDetailPage({
         <section className="space-y-3">
           <h2 className="text-sm font-medium">Run-derived value and operator KPI claims</h2>
           {observations.length ? (
-            <div className="grid gap-3 lg:grid-cols-2 xl:grid-cols-3">
+            <div className="og-rail-lg grid gap-3 lg:grid-cols-2 xl:grid-cols-3">
               {observations.map((observation) => (
                 <article key={observation.id} className="rounded-lg border bg-card p-4 text-sm">
                   <div className="flex justify-between gap-3">

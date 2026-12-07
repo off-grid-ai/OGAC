@@ -68,7 +68,7 @@ export function PolicyAuditDecisionLog({
       </div>
 
       {/* filter band */}
-      <div className="og-chips flex flex-wrap items-center gap-2">
+      <div className="flex flex-wrap items-center gap-2">
         {DECISION_TABS.map((t) => (
           <Button
             key={t.key}
@@ -83,7 +83,7 @@ export function PolicyAuditDecisionLog({
           type="text"
           defaultValue={query.path}
           placeholder="filter by path…"
-          className="ml-auto h-9 rounded-md border bg-background px-3 font-mono text-sm"
+          className="h-11 w-full rounded-md border bg-background px-3 font-mono text-sm sm:ml-auto sm:h-9 sm:w-auto"
           onKeyDown={(e) => {
             if (e.key === 'Enter') setParam('path', (e.target as HTMLInputElement).value || null);
           }}

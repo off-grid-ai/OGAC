@@ -107,7 +107,7 @@ export function RetentionPanel({
             </Button>
           </div>
         </CardHeader>
-        <CardContent className="grid gap-4 lg:grid-cols-3">
+        <CardContent className="og-rail-lg grid gap-4 lg:grid-cols-3">
           {RETAINABLE_CLASSES.map((c) => {
             const d = draft[c.id];
             return (

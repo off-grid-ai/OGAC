@@ -194,7 +194,7 @@ export default async function TrustCenterPage() {
               </p>
             </CardHeader>
             <CardContent>
-              <div className="grid grid-cols-1 gap-4 lg:grid-cols-2">
+              <div className="og-rail-lg grid grid-cols-1 gap-4 lg:grid-cols-2">
                 {framings.map((f) => {
                   const briefs = controlBriefs(f.controlIds);
                   return (

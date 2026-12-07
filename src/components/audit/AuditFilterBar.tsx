@@ -38,9 +38,10 @@ export function AuditFilterBar({ actors, actions, projects, outcomes }: Readonly
   const outcomeChoices = outcomes.length ? outcomes : OUTCOME_OPTIONS;
 
   return (
-    <div className="grid grid-cols-1 gap-2 sm:grid-cols-2 lg:grid-cols-4">
+    // Two columns on a phone (search spans both), so seven filters take four rows instead of eight.
+    <div className="grid grid-cols-2 gap-2 lg:grid-cols-4">
       {/* Free-text search */}
-      <label className="flex flex-col gap-1 text-xs text-muted-foreground">
+      <label className="col-span-2 flex flex-col gap-1 text-xs text-muted-foreground sm:col-span-1">
         <span>Search</span>
         <input
           type="search"
@@ -50,7 +51,7 @@ export function AuditFilterBar({ actors, actions, projects, outcomes }: Readonly
             if (e.key === 'Enter') setParam('q', (e.target as HTMLInputElement).value.trim());
           }}
           onBlur={(e) => setParam('q', e.target.value.trim())}
-          className="rounded-md border border-border bg-background px-2 py-1 text-sm text-foreground"
+          className="min-h-11 w-full min-w-0 rounded-md border border-border bg-background px-2 py-1 text-sm text-foreground sm:min-h-0"
         />
       </label>
 
@@ -93,7 +94,7 @@ export function AuditFilterBar({ actors, actions, projects, outcomes }: Readonly
           type="datetime-local"
           defaultValue={toLocalInput(val('from'))}
           onChange={(e) => setParam('from', fromLocalInput(e.target.value))}
-          className="rounded-md border border-border bg-background px-2 py-1 text-sm text-foreground"
+          className="min-h-11 w-full min-w-0 rounded-md border border-border bg-background px-2 py-1 text-sm text-foreground sm:min-h-0"
         />
       </label>
       <label className="flex flex-col gap-1 text-xs text-muted-foreground">
@@ -102,7 +103,7 @@ export function AuditFilterBar({ actors, actions, projects, outcomes }: Readonly
           type="datetime-local"
           defaultValue={toLocalInput(val('to'))}
           onChange={(e) => setParam('to', fromLocalInput(e.target.value))}
-          className="rounded-md border border-border bg-background px-2 py-1 text-sm text-foreground"
+          className="min-h-11 w-full min-w-0 rounded-md border border-border bg-background px-2 py-1 text-sm text-foreground sm:min-h-0"
         />
       </label>
 
@@ -146,7 +147,7 @@ function SelectFilter({
       <select
         value={value}
         onChange={(e) => onChange(e.target.value)}
-        className="rounded-md border border-border bg-background px-2 py-1 text-sm text-foreground"
+        className="min-h-11 w-full min-w-0 rounded-md border border-border bg-background px-2 py-1 text-sm text-foreground sm:min-h-0"
       >
         <option value="">all</option>
         {opts.map((o) => (

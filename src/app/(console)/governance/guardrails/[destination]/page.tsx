@@ -259,9 +259,9 @@ function OverviewContent({
           ) : (
             <div className="flex flex-wrap gap-2">
               {protections.map((p) => (
-                <Badge key={p.id} variant="outline" className="gap-1.5 py-1 text-xs">
+                <Badge key={p.id} variant="outline" className="max-w-full gap-1.5 py-1 text-xs">
                   <span className="font-medium text-foreground">{p.action}</span>
-                  <span className="text-muted-foreground">{p.label}</span>
+                  <span className="min-w-0 truncate text-muted-foreground">{p.label}</span>
                 </Badge>
               ))}
             </div>

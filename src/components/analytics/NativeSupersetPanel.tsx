@@ -134,7 +134,7 @@ export function NativeSupersetPanel({ dashboard }: Readonly<{ dashboard: NativeS
         </p>
       ) : null}
 
-      <div className="grid grid-cols-1 gap-6 lg:grid-cols-2">
+      <div className="og-rail-lg grid grid-cols-1 gap-6 lg:grid-cols-2">
         {dashboard.charts.map((c) => (
           <NativeChartCard key={c.id} chart={c} />
         ))}

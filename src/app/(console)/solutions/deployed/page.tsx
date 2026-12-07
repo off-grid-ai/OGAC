@@ -67,7 +67,7 @@ export default async function DeployedSolutionsPage({
           </div>
         </details>
         {deployments.length ? (
-          <div className="grid gap-4 lg:grid-cols-2 xl:grid-cols-3">
+          <div className="og-rail-lg grid gap-4 lg:grid-cols-2 xl:grid-cols-3">
             {deployments.map((deployment) => {
               const blueprint = blueprintById.get(deployment.blueprintId);
               const app = appById.get(deployment.appId);

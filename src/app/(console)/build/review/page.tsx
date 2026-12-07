@@ -81,7 +81,7 @@ export default async function ReviewInboxPage() {
               </p>
             </div>
           ) : (
-            <div className="grid grid-cols-1 gap-3 lg:grid-cols-2 xl:grid-cols-3">
+            <div className="og-rail-lg grid grid-cols-1 gap-3 lg:grid-cols-2 xl:grid-cols-3">
               {items.map((item) => (
                 <Link
                   key={item.runId}

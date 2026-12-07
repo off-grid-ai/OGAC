@@ -31,7 +31,7 @@
     scroll-snap-align: start;
   }
   [data-og-app-shell] .og-rail.og-rail-narrow > * {
-    flex-basis: 44%;
+    flex-basis: max(44%, 9rem);
   }
   [data-og-app-shell] .og-chips > * {
     flex: 0 0 auto;

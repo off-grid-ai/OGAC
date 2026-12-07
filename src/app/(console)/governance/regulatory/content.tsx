@@ -107,7 +107,7 @@ export async function RegulatorySurface({
             </Card>
           </div>
 
-          <div className="grid grid-cols-1 gap-6 lg:grid-cols-2">
+          <div className="og-rail-lg grid grid-cols-1 gap-6 lg:grid-cols-2">
             {c.frameworks.map((f) => (
               <Card key={f.id} className="shadow-sm">
                 <CardHeader className="flex flex-row items-center justify-between space-y-0">

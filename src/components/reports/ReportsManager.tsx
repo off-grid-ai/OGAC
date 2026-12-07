@@ -306,7 +306,7 @@ function Grid({
   onDelete: (t: Template) => void;
 }>) {
   return (
-    <div className="grid grid-cols-1 gap-4 lg:grid-cols-2">
+    <div className="og-rail-lg grid grid-cols-1 gap-4 lg:grid-cols-2">
       {templates.map((t) => (
         <Card key={t.id} className="flex flex-col shadow-sm">
           <CardContent className="flex flex-1 flex-col gap-3 p-4">

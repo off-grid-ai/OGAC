@@ -70,7 +70,7 @@ async function MetricsDestination() {
           disconnected — a chart says so explicitly when it cannot read at all.
         </span>
       </div>
-      <div className="grid gap-4 lg:grid-cols-2">
+      <div className="og-rail-lg grid gap-4 lg:grid-cols-2">
         {charts.map((chart) => (
           <MetricChart key={chart.title} chart={chart} hint={hintByTitle.get(chart.title)} />
         ))}

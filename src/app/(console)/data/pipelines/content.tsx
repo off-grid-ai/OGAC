@@ -109,7 +109,7 @@ export async function PipelinesContent({
             </Card>
           ) : (
             <>
-              <div className="grid grid-cols-1 gap-4 lg:grid-cols-2 xl:grid-cols-3">
+              <div className="og-rail-lg grid grid-cols-1 gap-4 lg:grid-cols-2 xl:grid-cols-3">
                 {connections.map((c) => {
                   const jobs = jobsByConn.get(c.connectionId) ?? [];
                   const last = jobs[0];

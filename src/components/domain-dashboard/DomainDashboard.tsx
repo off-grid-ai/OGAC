@@ -69,7 +69,7 @@ export function DomainDashboard({
                     </CardDescription>
                     <CardTitle className="text-xl font-normal">{fact.value}</CardTitle>
                   </CardHeader>
-                  <CardContent className="text-xs text-muted-foreground">
+                  <CardContent className="line-clamp-3 text-xs text-muted-foreground sm:line-clamp-none">
                     {fact.description}
                   </CardContent>
                 </Card>

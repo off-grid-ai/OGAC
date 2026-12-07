@@ -70,7 +70,7 @@ export function FairnessEvidence({ rows }: Readonly<{ rows: FairnessAppRow[] }>)
           </CardContent>
         </Card>
       ) : (
-        <div className="grid gap-4 xl:grid-cols-2">
+        <div className="og-rail-lg grid gap-4 xl:grid-cols-2">
           {rows.map((r) => (
             <Card key={r.appId} className="shadow-sm">
               <CardHeader className="flex flex-row items-start justify-between space-y-0 pb-2">

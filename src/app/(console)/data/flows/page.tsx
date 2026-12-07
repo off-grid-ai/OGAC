@@ -50,7 +50,7 @@ export default async function DataFlowsPage() {
         />
       </StatRail>
 
-      <div className="grid gap-4 lg:grid-cols-2">
+      <div className="og-rail-lg grid gap-4 lg:grid-cols-2">
         {FLOW_TYPES.map((flow) => (
           <Link key={flow.href} href={flow.href}>
             <Card className="h-full transition-colors hover:border-primary/50">
