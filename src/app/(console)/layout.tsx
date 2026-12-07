@@ -5,7 +5,6 @@ import { ConsoleContent } from '@/components/ConsoleContent';
 import { GuideCopilot } from '@/components/copilot/GuideCopilot';
 import { GlobalSearch } from '@/components/GlobalSearch';
 import { Hellobar } from '@/components/Hellobar';
-import { MobileGate } from '@/components/MobileGate';
 import { Sidebar } from '@/components/Sidebar';
 import { Topbar } from '@/components/Topbar';
 import { Toaster } from '@/components/ui/sonner';
@@ -56,9 +55,6 @@ export default async function ConsoleLayout({ children }: Readonly<{ children: R
             entity that exists on one tenant only (a hardcoded run id returned an EMPTY page on the
             other tenant — org scoping working, but a dead destination). */}
         <GuideCopilot tenantSlug={slug} />
-        {/* Desktop-first: below `md` the console shows a "use a bigger screen" gate, not a broken
-            layout. CSS-only (md:hidden) so no hydration flash. Landing site stays mobile-friendly. */}
-        <MobileGate />
       </TooltipProvider>
     </ViewerModeProvider>
   );
