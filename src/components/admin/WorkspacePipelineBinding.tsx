@@ -147,7 +147,7 @@ export function WorkspacePipelineBinding({
       </div>
 
       <div className="lg:col-span-2">
-        <Button size="sm" onClick={save} disabled={busy}>
+        <Button size="sm" onClick={save} disabled={busy} className="max-sm:h-auto max-sm:min-h-11 max-sm:max-w-full max-sm:whitespace-normal">
           <Save className="size-4" />
           {busy ? 'Saving…' : 'Save Workspace pipeline binding'}
         </Button>

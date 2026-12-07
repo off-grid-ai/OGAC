@@ -64,7 +64,7 @@ export default async function StudioPage() {
               waiting, and check how it is doing.
             </p>
           </div>
-          <div className="flex shrink-0 items-center gap-2">
+          <div className="og-chips flex shrink-0 items-center gap-2">
             {/* Templates are contextual to Apps (a template IS an app, published for another team to
               clone), so they are deliberately not a sidebar row. This is the way in — without it the
               surface would be orphaned. */}

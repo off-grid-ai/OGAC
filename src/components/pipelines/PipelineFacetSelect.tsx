@@ -52,14 +52,14 @@ export function PipelineFacetSelect({
 
   return (
     <label
-      className={`flex items-center gap-1.5 text-xs text-muted-foreground ${className ?? ''}`}
+      className={`flex min-w-0 max-w-full items-center gap-1.5 text-xs text-muted-foreground ${className ?? ''}`}
     >
       <GitBranch className="size-3.5 text-primary" />
       <span className="whitespace-nowrap">Pipeline</span>
       <select
         value={current}
         onChange={(e) => set(e.target.value)}
-        className="max-w-[16rem] rounded-md border border-border bg-background px-2 py-1 text-sm text-foreground"
+        className="min-w-0 max-w-[16rem] rounded-md border border-border bg-background px-2 py-1 text-sm text-foreground"
       >
         <option value="">All pipelines</option>
         {!known && current ? <option value={current}>{current}</option> : null}

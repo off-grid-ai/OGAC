@@ -89,3 +89,11 @@
     min-width: 0;
   }
 }
+
+/* A row of buttons that does not fit a phone wraps instead of pushing the page sideways. A row that
+   fits is unchanged (wrapping only happens on overflow); swipe rows keep their single line. */
+@media (max-width: 639.98px) {
+  :where([data-og-app-shell], [data-og-app-use]) .flex:not(.og-chips):not(.og-rail):not(.og-rail-lg):has(> [data-slot='button']) {
+    flex-wrap: wrap;
+  }
+}
