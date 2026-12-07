@@ -439,13 +439,33 @@ export default function LandingPage() {
                 <MagicCard
                   className={`relative flex h-full flex-col overflow-hidden rounded-2xl border bg-background p-6 ${i === 2 ? 'border-primary/50 shadow-[0_20px_80px_-30px_rgba(5,150,105,0.25)]' : 'border-border'}`}
                 >
-                  <p className="text-sm font-semibold text-foreground">{plan.name}</p>
-                  <p className="mt-2 flex items-baseline gap-1">
+                  <p className="flex items-center gap-2 text-sm font-semibold text-foreground">
+                    {plan.name}
+                    {'offer' in plan && (
+                      <span className="rounded-full border border-primary/40 bg-primary/10 px-2 py-0.5 font-mono text-[10px] font-medium uppercase tracking-wider text-primary">
+                        {plan.offer.badge}
+                      </span>
+                    )}
+                  </p>
+                  <p className="mt-2 flex flex-wrap items-baseline gap-x-2 gap-y-1">
                     <span className="text-3xl font-semibold tracking-tight text-foreground">
                       {plan.price}
                     </span>
                     <span className="text-xs text-muted-foreground">{plan.suffix}</span>
+                    {'offer' in plan && (
+                      <span className="text-sm text-muted-foreground">
+                        <s>{plan.offer.regularPrice}</s>
+                        {plan.suffix}
+                      </span>
+                    )}
                   </p>
+                  {'offer' in plan && (
+                    <p className="mt-1 text-xs text-muted-foreground">
+                      {plan.offer.setupLabel}{' '}
+                      <s>{plan.offer.setupRegular}</s>{' '}
+                      <span className="font-semibold text-primary">{plan.offer.setupPrice}</span>
+                    </p>
+                  )}
                   <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
                     {plan.description}
                   </p>

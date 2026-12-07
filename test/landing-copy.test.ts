@@ -41,3 +41,16 @@ test('the core promise + offer are present verbatim', () => {
   assert.match(LANDING.hero.headline, /intelligence and capabilities of the entire enterprise/);
   assert.match(LANDING.hero.offer, /Five working AI use cases\. Live in 14 days\. Zero cost\. Outcomes guaranteed\./);
 });
+
+test('Managed shows the early-bird price against the regular price, with setup waived', () => {
+  const managed = LANDING.pricing.plans.find((p) => p.name === 'Managed');
+  assert.ok(managed && 'offer' in managed, 'Managed plan carries an offer');
+  assert.equal(managed.price, '$149.50');
+  assert.equal(managed.suffix, '/month');
+  assert.equal(managed.offer.badge, 'Early bird');
+  // The early-bird price is 10% of the regular price.
+  const num = (s: string) => Number(s.replace(/[$,]/g, ''));
+  assert.equal(num(managed.offer.regularPrice), num(managed.price) * 10);
+  assert.equal(managed.offer.setupRegular, '$3,000');
+  assert.equal(managed.offer.setupPrice, '$0');
+});
