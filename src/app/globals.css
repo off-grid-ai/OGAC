@@ -713,3 +713,56 @@ body {
   -webkit-mask-image: none;
   mask-image: none;
 }
+
+/* Mobile rails for the public pages. On a phone a card list swipes sideways instead of stacking
+   into a tall column (founder rule: lists scroll horizontally, minimise vertical scroll). Put
+   `og-rail` on a grid that goes multi-column at sm, `og-rail-lg` on one that only does at lg.
+   Unlayered, so it wins over the grid utilities only below its breakpoint; above it the grid is
+   untouched. The rail bleeds to the screen edge so the next card peeks in as a swipe cue. */
+@media (max-width: 639.98px) {
+  [data-og-public] .og-rail {
+    display: flex;
+    overflow-x: auto;
+    overscroll-behavior-x: contain;
+    scroll-snap-type: x mandatory;
+    margin-inline: -1rem;
+    padding-inline: 1rem;
+    scroll-padding-inline: 1rem;
+    padding-bottom: 0.25rem;
+    scrollbar-width: none;
+  }
+  [data-og-public] .og-rail > * {
+    flex: 0 0 82%;
+    scroll-snap-align: start;
+  }
+  [data-og-public] .og-rail.og-rail-narrow > * {
+    flex-basis: 44%;
+  }
+}
+@media (max-width: 1023.98px) {
+  [data-og-public] .og-rail-lg {
+    display: flex;
+    overflow-x: auto;
+    overscroll-behavior-x: contain;
+    scroll-snap-type: x mandatory;
+    margin-inline: -1rem;
+    padding-inline: 1rem;
+    scroll-padding-inline: 1rem;
+    padding-bottom: 0.25rem;
+    scrollbar-width: none;
+  }
+  [data-og-public] .og-rail-lg > * {
+    flex: 0 0 min(82%, 22rem);
+    scroll-snap-align: start;
+  }
+}
+@media (min-width: 640px) and (max-width: 1023.98px) {
+  [data-og-public] .og-rail-lg {
+    margin-inline: -1.5rem;
+    padding-inline: 1.5rem;
+    scroll-padding-inline: 1.5rem;
+  }
+}
+[data-og-public] :is(.og-rail, .og-rail-lg)::-webkit-scrollbar {
+  display: none;
+}

@@ -228,7 +228,7 @@ export default function LandingPage() {
       <section className="relative border-b border-border bg-card/30">
         <div className="mx-auto max-w-[100rem] px-4 py-10 sm:px-6 sm:py-12">
           <BlurFade delay={0.1} inView>
-            <ol className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+            <ol className="og-rail grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
               {c.hero.layers.map((layer) => (
                 <li key={layer.number} className="rounded-2xl border border-border bg-card p-5">
                   <div className="flex items-baseline gap-2">
@@ -268,7 +268,7 @@ export default function LandingPage() {
             intro={c.overview.body}
           />
           <BlurFade delay={0.12} inView>
-            <div className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+            <div className="og-rail mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
               {c.overview.steps.map((s) => (
                 <div key={s.number} className="rounded-2xl border border-border bg-card p-5">
                   <span className="font-mono text-xs text-primary">{s.number}</span>
@@ -281,7 +281,7 @@ export default function LandingPage() {
             </div>
           </BlurFade>
           <BlurFade delay={0.2} inView>
-            <div className="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+            <div className="og-rail mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
               {c.overview.pillars.map((p, i) => {
                 const Icon = PILLAR_ICONS[i] ?? Cpu;
                 return (
@@ -316,7 +316,7 @@ export default function LandingPage() {
             intro={c.capabilities.intro}
           />
           <BlurFade delay={0.1} inView>
-            <BentoGrid className="mt-10">
+            <BentoGrid className="og-rail-lg mt-10">
               {c.capabilities.items.map((it, i) => (
                 <BentoTile
                   key={it.number}
@@ -344,7 +344,7 @@ export default function LandingPage() {
             heading={c.numbers.heading}
             intro={c.numbers.intro}
           />
-          <div className="mt-10 grid grid-cols-2 gap-x-4 gap-y-10 sm:grid-cols-3 lg:grid-cols-7">
+          <div className="og-rail og-rail-narrow mt-10 grid grid-cols-2 gap-x-4 gap-y-10 sm:grid-cols-3 lg:grid-cols-7">
             {c.numbers.metrics.map((m, i) => (
               <BlurFade key={m.label} delay={0.06 * i} inView>
                 <div className="text-center">
@@ -371,7 +371,7 @@ export default function LandingPage() {
             heading={c.outcomes.heading}
             intro={c.outcomes.intro}
           />
-          <div className="mt-10 grid gap-4 lg:grid-cols-3">
+          <div className="og-rail-lg mt-10 grid gap-4 lg:grid-cols-3">
             {c.outcomes.items.map((it, i) => (
               <BlurFade key={it.number} delay={0.1 * i} inView>
                 <div className="flex h-full flex-col rounded-2xl border border-border bg-background p-6">
@@ -411,7 +411,7 @@ export default function LandingPage() {
               ))}
             </div>
           </BlurFade>
-          <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+          <div className="og-rail mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
             {c.trust.items.map((it, i) => (
               <BlurFade key={it.name} delay={0.06 * i} inView>
                 <div className="flex gap-3 rounded-2xl border border-border bg-card p-5">
@@ -440,7 +440,7 @@ export default function LandingPage() {
             heading={c.pricing.heading}
             intro={c.pricing.intro}
           />
-          <div className="mt-10 grid gap-4 lg:grid-cols-3">
+          <div className="og-rail-lg mt-10 grid gap-4 lg:grid-cols-3">
             {c.pricing.plans.map((plan, i) => (
               <BlurFade key={plan.name} delay={0.08 * i} inView>
                 <MagicCard
