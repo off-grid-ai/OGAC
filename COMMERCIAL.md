@@ -10,7 +10,7 @@ with an organization's existing people, data, systems, and infrastructure.
 | Self-installed, up to 25 users                        |             Free | Use Off Grid AI Console for business on your own infrastructure. Your team installs, operates, and supports it.               |
 | Self-installed, more than 25 users                    |       Contact us | A commercial license is required before exceeding the Community Use Limit.                                                    |
 | Off Grid AI installed and managed, up to 50 users     | $149.50/month (early bird; regular $1,495/month) | Setup and installation (regular $3,000, currently $0), ongoing management, and the right to use the managed deployment while subscribed. |
-| Off Grid AI installed and managed, more than 50 users | $2.99/user/month | Installation, ongoing management, and the right to use the managed deployment while subscribed.                               |
+| Off Grid AI installed and managed, more than 50 users | $2.99/user/month (early bird; regular $29.99/user/month) | Installation, ongoing management, and the right to use the managed deployment while subscribed.                               |
 | Enterprise                                            |       Contact us | A custom, unlimited-user perpetual commercial license, annual maintenance, and negotiated enterprise support and legal terms. |
 
 ## Enterprise proof of concept

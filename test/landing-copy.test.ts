@@ -54,3 +54,8 @@ test('Managed shows the early-bird price against the regular price, with setup w
   assert.equal(managed.offer.setupRegular, '$3,000');
   assert.equal(managed.offer.setupPrice, '$0');
 });
+
+test('Managed extra users show the early-bird $2.99 against the regular $29.99', () => {
+  const managed = LANDING.pricing.plans.find((p) => p.name === 'Managed');
+  assert.ok(managed?.features.includes('$2.99 per user above 50 (regular $29.99)'));
+});

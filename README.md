@@ -276,7 +276,7 @@ Off Grid AI's commercial model is simple:
 - **Self-installed:** use Off Grid AI for business at no charge for up to 25 users.
 - **Installed and managed by Off Grid AI:** $149.50/month for up to 50 users, early-bird pricing
   (regular $1,495/month). The one-time $3,000 setup is currently $0. Organizations with more than
-  50 users pay $2.99/user/month.
+  50 users pay $2.99/user/month (early bird; regular $29.99/user/month).
 - **Enterprise:** start with a no-cost proof of concept. Following CIO-sponsored discovery, Off Grid
   AI will deploy five production-grade apps or agents within 14 days of signing. Continued use is
   available under a custom, unlimited-user perpetual commercial license with annual maintenance.
