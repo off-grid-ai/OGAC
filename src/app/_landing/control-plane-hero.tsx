@@ -571,9 +571,25 @@ export function ControlPlaneHero({ fill = false }: Readonly<{ fill?: boolean }> 
       setOverlay(true);
       return;
     }
+    // A request that resolves is not proof: some browsers accept it and do nothing. If the page is not
+    // actually full screen shortly after, fall back to the overlay so the button never silently no-ops.
+    const fallBackUnlessFull = () =>
+      window.setTimeout(() => {
+        const d = document as Document & { webkitFullscreenElement?: Element | null };
+        if (!document.fullscreenElement && !d.webkitFullscreenElement) setOverlay(true);
+      }, 400);
     if (strategy === 'webkit') {
+      const d = document as Document & {
+        webkitFullscreenElement?: Element | null;
+        webkitExitFullscreen?: () => void;
+      };
+      if (d.webkitFullscreenElement) {
+        d.webkitExitFullscreen?.();
+        return;
+      }
       try {
         await el.webkitRequestFullscreen?.();
+        fallBackUnlessFull();
       } catch {
         setOverlay(true);
       }
@@ -597,6 +613,7 @@ export function ControlPlaneHero({ fill = false }: Readonly<{ fill?: boolean }> 
       setOverlay(true);
       return;
     }
+    fallBackUnlessFull();
     // The stage is 16:9, so on a phone fullscreen is only useful in landscape. Orientation lock
     // REQUIRES fullscreen first, hence the ordering. iOS Safari does not implement it — there the
     // fullscreen still works and the user rotates the device themselves, so this must not throw.
@@ -715,15 +732,18 @@ export function ControlPlaneHero({ fill = false }: Readonly<{ fill?: boolean }> 
   // Track fullscreen so the button reflects reality even when exited with Escape or the OS chrome.
   useEffect(() => {
     const onChange = () => {
-      setFullscreen(document.fullscreenElement === outerRef.current);
+      const d = document as Document & { webkitFullscreenElement?: Element | null };
+      setFullscreen((document.fullscreenElement ?? d.webkitFullscreenElement) === outerRef.current);
       // The box changes shape on entering/leaving fullscreen and on rotation; refit immediately rather
       // than waiting for the next frame, so there is no flash at the wrong size.
       requestAnimationFrame(measure);
     };
     document.addEventListener('fullscreenchange', onChange);
+    document.addEventListener('webkitfullscreenchange', onChange);
     window.addEventListener('orientationchange', onChange);
     return () => {
       document.removeEventListener('fullscreenchange', onChange);
+      document.removeEventListener('webkitfullscreenchange', onChange);
       window.removeEventListener('orientationchange', onChange);
     };
   }, [measure]);
