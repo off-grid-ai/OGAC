@@ -3,6 +3,8 @@
 import { ArrowClockwise, ArrowsOut, CornersIn, Pause, Play } from '@phosphor-icons/react/dist/ssr';
 import { useTheme } from 'next-themes';
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
+import { createPortal } from 'react-dom';
+import { fullscreenStrategy } from '@/lib/fullscreen-strategy';
 
 // ─── The control-plane hero animation ─────────────────────────────────────────────────────────────
 //
@@ -543,12 +545,40 @@ export function ControlPlaneHero({ fill = false }: Readonly<{ fill?: boolean }> 
   // next tick recomputes elapsed from the old base and stamps the reset straight back out.
   const [runKey, setRunKey] = useState(0);
   const [fullscreen, setFullscreen] = useState(false);
+  // iPhone Safari has no element Fullscreen API, so there the stage is pinned over the viewport with CSS
+  // (portalled to <body> so no transformed ancestor can trap `position: fixed`).
+  const [overlay, setOverlay] = useState(false);
+  const isFull = fullscreen || overlay;
   const reduce = useRef(false);
   const elapsedRef = useRef(0);
 
   const toggleFullscreen = useCallback(async () => {
     const host = outerRef.current;
     if (!host) return;
+    if (overlay) {
+      setOverlay(false);
+      return;
+    }
+    const doc = document as Document & { webkitFullscreenEnabled?: boolean };
+    const el = host as HTMLElement & { webkitRequestFullscreen?: () => Promise<void> | void };
+    const strategy = fullscreenStrategy({
+      fullscreenEnabled: doc.fullscreenEnabled,
+      webkitFullscreenEnabled: doc.webkitFullscreenEnabled,
+      hasRequest: typeof el.requestFullscreen === 'function',
+      hasWebkitRequest: typeof el.webkitRequestFullscreen === 'function',
+    });
+    if (strategy === 'overlay') {
+      setOverlay(true);
+      return;
+    }
+    if (strategy === 'webkit') {
+      try {
+        await el.webkitRequestFullscreen?.();
+      } catch {
+        setOverlay(true);
+      }
+      return;
+    }
     if (document.fullscreenElement) {
       // Release the orientation lock before leaving, or the phone can stay stuck landscape.
       try {
@@ -559,7 +589,14 @@ export function ControlPlaneHero({ fill = false }: Readonly<{ fill?: boolean }> 
       await document.exitFullscreen().catch(() => undefined);
       return;
     }
-    await host.requestFullscreen?.().catch(() => undefined);
+    const ok = await host.requestFullscreen().then(
+      () => true,
+      () => false,
+    );
+    if (!ok) {
+      setOverlay(true);
+      return;
+    }
     // The stage is 16:9, so on a phone fullscreen is only useful in landscape. Orientation lock
     // REQUIRES fullscreen first, hence the ordering. iOS Safari does not implement it — there the
     // fullscreen still works and the user rotates the device themselves, so this must not throw.
@@ -570,7 +607,22 @@ export function ControlPlaneHero({ fill = false }: Readonly<{ fill?: boolean }> 
     } catch {
       /* unsupported or refused — fullscreen is still correct, just not auto-rotated */
     }
-  }, []);
+  }, [overlay]);
+
+  // Overlay mode: stop the page scrolling underneath, close on Escape, refit to the new box.
+  useEffect(() => {
+    if (!overlay) return;
+    const prev = document.body.style.overflow;
+    document.body.style.overflow = 'hidden';
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') setOverlay(false);
+    };
+    window.addEventListener('keydown', onKey);
+    return () => {
+      document.body.style.overflow = prev;
+      window.removeEventListener('keydown', onKey);
+    };
+  }, [overlay]);
 
   useEffect(() => {
     setMounted(true);
@@ -635,7 +687,7 @@ export function ControlPlaneHero({ fill = false }: Readonly<{ fill?: boolean }> 
       ro.disconnect();
       window.removeEventListener('scroll', measure);
     };
-  }, [fill, measure, mounted]);
+  }, [fill, measure, mounted, overlay]);
 
   // Don't play until the stage is actually being looked at.
   //
@@ -658,7 +710,7 @@ export function ControlPlaneHero({ fill = false }: Readonly<{ fill?: boolean }> 
     );
     io.observe(host);
     return () => io.disconnect();
-  }, []);
+  }, [overlay]);
 
   // Track fullscreen so the button reflects reality even when exited with Escape or the OS chrome.
   useEffect(() => {
@@ -757,17 +809,18 @@ export function ControlPlaneHero({ fill = false }: Readonly<{ fill?: boolean }> 
   const stageInsetY = Math.max(0, (box.h - STAGE_H * scale) / 2);
 
   const label = paused ? 'Play the animation' : 'Pause the animation';
-  return (
+  const stage = (
     <div
       ref={outerRef}
-      className={`group relative w-full overflow-hidden border-border bg-[var(--stage-bg)] ${
-        fullscreen || fill ? 'rounded-none border-0' : 'rounded-xl border'
-      } ${fill ? 'h-full' : ''}`}
+      data-og-overlay-fs={overlay ? '' : undefined}
+      className={`group overflow-hidden border-border bg-[var(--stage-bg)] ${
+        overlay ? 'fixed inset-0 z-[1000] h-[100dvh] w-screen' : 'relative w-full'
+      } ${isFull || fill ? 'rounded-none border-0' : 'rounded-xl border'} ${fill && !overlay ? 'h-full' : ''}`}
       style={
         {
           // In fullscreen the element fills the display, and in `fill` mode the scroll wrapper owns
           // the box — a fixed aspect ratio would fight both.
-          ...(fullscreen || fill ? {} : { aspectRatio: `${STAGE_W} / ${STAGE_H}` }),
+          ...(isFull || fill ? {} : { aspectRatio: `${STAGE_W} / ${STAGE_H}` }),
           '--stage-bg': pal.bg,
         } as React.CSSProperties
       }
@@ -869,19 +922,20 @@ export function ControlPlaneHero({ fill = false }: Readonly<{ fill?: boolean }> 
             <button
               type="button"
               onClick={() => void toggleFullscreen()}
-              aria-label={fullscreen ? 'Exit full screen' : 'View full screen'}
+              aria-label={isFull ? 'Exit full screen' : 'View full screen'}
               className="inline-flex items-center gap-1.5 rounded-md border border-border bg-background px-2 py-1.5 font-mono text-[10px] uppercase tracking-[0.14em] text-muted-foreground shadow-sm hover:text-foreground md:hidden"
             >
-              {fullscreen ? (
+              {isFull ? (
                 <CornersIn className="size-3 text-primary" weight="bold" />
               ) : (
                 <ArrowsOut className="size-3 text-primary" weight="bold" />
               )}
-              {fullscreen ? 'Exit' : 'Full screen'}
+              {isFull ? 'Exit' : 'Full screen'}
             </button>
           </div>
         </>
       ) : null}
     </div>
   );
+  return overlay ? createPortal(stage, document.body) : stage;
 }
