@@ -194,11 +194,12 @@ export default function LandingPage() {
               <BlurFade delay={0.36} inView>
                 <div className="mt-7 flex flex-wrap gap-3">
                   <BookCallDialog
-                    label="Book a call"
+                    label={c.hero.cta}
                     variant="default"
                     size="lg"
                     className=""
                     autoOpenParam="book"
+                    trackAs="hero"
                   />
                 </div>
               </BlurFade>
@@ -490,6 +491,7 @@ export default function LandingPage() {
                       variant={i === 2 ? 'default' : 'outline'}
                       size="sm"
                       className="mt-6"
+                      trackAs={`pricing-${plan.name.toLowerCase()}`}
                     />
                   ) : (
                     <Button
@@ -585,7 +587,7 @@ export default function LandingPage() {
               {c.footer.ctaBody}
             </p>
             <div className="mt-7 flex flex-wrap items-center gap-3">
-              <BookCallDialog label={c.footer.ctaButton} variant="default" size="lg" className="" />
+              <BookCallDialog label={c.footer.ctaButton} variant="default" size="lg" className="" trackAs="footer" />
               <Button asChild size="lg" variant="outline">
                 <a href={LANDING.links.source} target="_blank" rel="noopener noreferrer">
                   <GithubLogo className="size-4" />

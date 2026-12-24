@@ -24,6 +24,7 @@ export const LANDING = {
     headline: 'Enable every person to operate with the intelligence and capabilities of the entire enterprise.',
     supporting: 'More done, better work, new capabilities. With enterprise reliability and control.',
     offer: 'Five working AI use cases. Live in 14 days. Zero cost. Outcomes guaranteed.',
+    cta: 'Start the 14-day proof',
     trustItems: ['Bank tenant', 'Insurer tenant', 'Source available'],
     layers: [
       { number: '01', name: 'Learn from work', points: ['Understand how work happens on phones and desktops.', 'Raw content stays on-device.', 'Only useful intelligence is shared.'] },

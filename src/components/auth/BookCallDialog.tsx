@@ -23,6 +23,7 @@ export function BookCallDialog({
   size = 'sm',
   className = 'w-full',
   autoOpenParam,
+  trackAs,
 }: {
   label?: string;
   variant?: 'outline' | 'default';
@@ -32,6 +33,9 @@ export function BookCallDialog({
   // opens on `/?book=1`). Lets an external link (the marketing site's "Book a demo") deep-link
   // straight into the booking modal instead of a dead waitlist page.
   autoOpenParam?: string;
+  // Where this button sits ("hero", "pricing-managed", "footer"). Each click sends book_call_click to
+  // PostHog with it, so we can see which button starts bookings.
+  trackAs?: string;
 } = {}) {
   const [open, setOpen] = useState(false);
 
@@ -55,7 +59,16 @@ export function BookCallDialog({
         className={className}
         aria-haspopup="dialog"
         aria-expanded={open}
-        onClick={() => setOpen(true)}
+        onClick={() => {
+          setOpen(true);
+          if (trackAs) {
+            try {
+              (window as unknown as { posthog?: { capture: (e: string, p: object) => void } }).posthog?.capture('book_call_click', { where: trackAs, label });
+            } catch {
+              /* analytics never blocks the booking */
+            }
+          }
+        }}
       >
         {label}
       </Button>
