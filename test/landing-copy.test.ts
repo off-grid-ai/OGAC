@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
-import { LANDING } from '../src/lib/landing-copy.ts';
+import { LANDING, splitAccent } from '../src/lib/landing-copy.ts';
 
 // Walk every string value in the copy tree so the brand rules are enforced across ALL copy, not a
 // hand-picked sample. These mirror the brand-approved writing rules (ogac-landing-page-copy · copy.json).
@@ -38,7 +38,7 @@ test('landing copy avoids the banned marketing buzzwords', () => {
 });
 
 test('the core promise + offer are present verbatim', () => {
-  assert.match(LANDING.hero.headline, /intelligence and capabilities of the entire enterprise/);
+  assert.equal(LANDING.hero.headline, "Run your company's AI on servers you own.");
   assert.match(LANDING.hero.offer, /Five working AI use cases\. Live in 14 days\. Zero cost\. Outcomes guaranteed\./);
 });
 
@@ -58,4 +58,23 @@ test('Managed shows the early-bird price against the regular price, with setup w
 test('Managed extra users show the early-bird $2.99 against the regular $29.99', () => {
   const managed = LANDING.pricing.plans.find((p) => p.name === 'Managed');
   assert.ok(managed?.features.includes('$2.99 per user above 50 (regular $29.99)'));
+});
+
+test('the hero headline says it once, short, and its accent is part of it', () => {
+  const words = LANDING.hero.headline.toLowerCase().match(/[a-z']+/g) ?? [];
+  assert.ok(words.length <= 10, `headline is ${words.length} words`);
+  assert.ok(LANDING.hero.headline.includes(LANDING.hero.headlineAccent));
+  // No word of 4+ letters appears twice (the old headline doubled "intelligence and capabilities").
+  const long = words.filter((w) => w.length >= 4);
+  assert.equal(new Set(long).size, long.length);
+});
+
+test('the supporting line names the buyer', () => {
+  assert.match(LANDING.hero.supporting, /banks, insurers and other regulated firms/);
+});
+
+test('splitAccent splits around the accent, and leaves the line whole when it is missing', () => {
+  assert.deepEqual(splitAccent('Run AI on servers you own.', 'servers you own'), ['Run AI on ', 'servers you own', '.']);
+  assert.deepEqual(splitAccent('Run AI.', 'nowhere'), ['Run AI.', '', '']);
+  assert.deepEqual(splitAccent('Run AI.', ''), ['Run AI.', '', '']);
 });

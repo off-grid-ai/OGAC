@@ -21,8 +21,12 @@ export const LANDING = {
   ],
   hero: {
     eyebrow: 'Off Grid AI',
-    headline: 'Enable every person to operate with the intelligence and capabilities of the entire enterprise.',
-    supporting: 'More done, better work, new capabilities. With enterprise reliability and control.',
+    // What it is, in the buyer's words. `headlineAccent` is the part the hero lights up; it must be a
+    // substring of `headline` (enforced by test/landing-copy.test.ts).
+    headline: "Run your company's AI on servers you own.",
+    headlineAccent: 'servers you own',
+    // Who it is for, and what they get.
+    supporting: 'For IT and security leaders at banks, insurers and other regulated firms. Your data stays in, every model follows your rules, and your staff build their own AI apps in plain language.',
     offer: 'Five working AI use cases. Live in 14 days. Zero cost. Outcomes guaranteed.',
     trustItems: ['Bank tenant', 'Insurer tenant', 'Source available'],
     layers: [
@@ -163,3 +167,10 @@ export const LANDING = {
 } as const;
 
 export type LandingCopy = typeof LANDING;
+
+/** Split a line around its accent so the page can light up just that part. Pure, so it is tested. */
+export function splitAccent(text: string, accent: string): [string, string, string] {
+  const at = accent ? text.indexOf(accent) : -1;
+  if (at < 0) return [text, '', ''];
+  return [text.slice(0, at), accent, text.slice(at + accent.length)];
+}

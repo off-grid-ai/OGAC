@@ -27,11 +27,11 @@ export const AuroraText = memo(function AuroraText({
   };
 
   return (
-    <span className={`relative inline-block ${className}`}>
-      <span className="sr-only">{children}</span>
-      <span className="og-aurora relative bg-clip-text" style={style} aria-hidden="true">
-        {children}
-      </span>
+    // The words render ONCE. An sr-only copy beside an aria-hidden visible copy put them in the DOM
+    // twice, so copy-paste, crawlers and link previews read the hero as "X X". Gradient-clipped text
+    // is still real text, so screen readers read this span as is.
+    <span className={`og-aurora relative inline-block bg-clip-text ${className}`} style={style}>
+      {children}
     </span>
   );
 });

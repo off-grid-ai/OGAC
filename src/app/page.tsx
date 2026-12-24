@@ -25,7 +25,7 @@ import { DotPattern } from '@/components/ui/dot-pattern';
 import { MagicCard } from '@/components/ui/magic-card';
 import { NumberTicker } from '@/components/ui/number-ticker';
 import { Spotlight } from '@/components/ui/spotlight';
-import { LANDING } from '@/lib/landing-copy';
+import { LANDING, splitAccent } from '@/lib/landing-copy';
 import type { TourShot } from '@/lib/landing-hero';
 
 // Seven real surfaces from the running product — proof, not promise. Chat leads (the private
@@ -145,6 +145,7 @@ function SectionHead({
 
 export default function LandingPage() {
   const c = LANDING;
+  const [heroBefore, heroAccent, heroAfter] = splitAccent(c.hero.headline, c.hero.headlineAccent);
   return (
     <PublicPage>
       <LandingThemeDefault />
@@ -174,9 +175,9 @@ export default function LandingPage() {
               </BlurFade>
               <BlurFade delay={0.12} inView>
                 <h1 className="mt-6 text-[2.1rem] font-semibold leading-[1.02] tracking-tight text-foreground sm:text-5xl lg:text-[3.6rem] xl:text-[4.4rem]">
-                  Enable every person to operate with the{' '}
-                  <AuroraText className="font-semibold">intelligence and capabilities</AuroraText>{' '}
-                  of the entire enterprise.
+                  {heroBefore}
+                  {heroAccent ? <AuroraText className="font-semibold">{heroAccent}</AuroraText> : null}
+                  {heroAfter}
                 </h1>
               </BlurFade>
             </div>

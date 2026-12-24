@@ -1,0 +1,25 @@
+[
+  {
+    "id": "hero-1440",
+    "name": "Home hero, desktop",
+    "group": "Home",
+    "what": "The first thing a visitor sees on console.getoffgridai.co, at 1440 wide.",
+    "file": "screens/v/hero-1440-2.png",
+    "clip": "screens/v/hero-1440-2.mp4",
+    "versions": [
+      {"v": 1, "label": "Before: long headline, words in the page twice", "at": "2026-12-24T07:41:00Z", "file": "screens/v/hero-1440-1.png", "what": "The old headline. 'intelligence and capabilities' sat in the page twice (a hidden copy plus the gradient copy), it ran to five lines, and it never said what the product is or who it's for."},
+      {"v": 2, "label": "After: says what it is and who it's for", "at": "2026-12-24T08:05:00Z", "file": "screens/v/hero-1440-2.png", "clip": "screens/v/hero-1440-2.mp4", "what": "New headline 'Run your company's AI on servers you own.' with a line under it naming the buyer. The accent words now render once."}
+    ]
+  },
+  {
+    "id": "hero-375",
+    "name": "Home hero, phone",
+    "group": "Home",
+    "what": "The same hero at 375 wide.",
+    "file": "screens/v/hero-375-2.png",
+    "versions": [
+      {"v": 1, "label": "Before: long headline, words in the page twice", "at": "2026-12-24T07:41:00Z", "file": "screens/v/hero-375-1.png"},
+      {"v": 2, "label": "After: says what it is and who it's for", "at": "2026-12-24T08:05:00Z", "file": "screens/v/hero-375-2.png"}
+    ]
+  }
+]
