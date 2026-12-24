@@ -7,6 +7,9 @@ import { PageSkeleton } from '@/components/PageSkeleton';
 import { CopilotConsole } from '@/components/copilot/CopilotConsole';
 import { PolicyTemplatesPanel } from '@/components/policy/PolicyTemplatesPanel';
 
+// The outline badge variant's own class (only `outline` carries it), as React escapes it in markup.
+const OUTLINE_BADGE = /data-slot="badge" class="[^"]*\[a&amp;\]:hover:bg-accent/;
+
 test('page loading uses shared, softly elevated surfaces with phased skeleton motion', () => {
   const html = renderToStaticMarkup(createElement(PageSkeleton, { stats: 4, cards: 8 }));
 
@@ -29,7 +32,8 @@ test('policy templates flow through one responsive grid and carry quiet group an
   assert.equal((html.match(/data-template-group="Egress control"/g) ?? []).length, 2);
   assert.equal((html.match(/data-template-group="Model governance"/g) ?? []).length, 2);
   assert.equal((html.match(/data-template-group="Operations"/g) ?? []).length, 1);
-  assert.match(html, /data-variant="outline"/);
+  // The library badge renders no data-variant attribute; the outline variant shows as its hover class.
+  assert.match(html, OUTLINE_BADGE);
   assert.match(html, /border-border bg-muted\/60 text-foreground/);
   assert.doesNotMatch(html, /border-destructive\/25 text-destructive/);
   assert.doesNotMatch(html, /data-variant="destructive"|bg-destructive(?:\s|\/)/);
@@ -58,7 +62,8 @@ test('copilot anomaly rail keeps its description in the shared header slot and u
   assert.match(html, /Anomalies right now/);
   assert.match(html, /not a fixed threshold/);
   assert.match(html, /xl:grid-cols-\[minmax\(36rem,1fr\)_minmax\(20rem,24rem\)\]/);
-  assert.match(html, /data-variant="outline"/);
+  // The library badge renders no data-variant attribute; the outline variant shows as its hover class.
+  assert.match(html, OUTLINE_BADGE);
   assert.match(html, /border-destructive\/25 bg-transparent text-destructive/);
   assert.doesNotMatch(html, /bg-destructive\/10|bg-amber-500/);
 });
