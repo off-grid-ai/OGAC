@@ -1,0 +1,79 @@
+[
+ {
+  "id": "hero-1440",
+  "name": "Hero, desktop",
+  "group": "Landing hero",
+  "what": "The first screen at 1440 wide",
+  "file": "screens/hero-1440.jpg",
+  "versions": [
+   {
+    "v": 1,
+    "label": "Before: main",
+    "at": "2026-12-24T07:00:00Z",
+    "file": "screens/v/hero-1440-1.jpg",
+    "what": "Live today: the 14-day offer sits under a generic Book a call button."
+   },
+   {
+    "v": 2,
+    "label": "PR: button names the offer",
+    "at": "2026-12-24T07:05:00Z",
+    "file": "screens/v/hero-1440-2.jpg",
+    "what": "The button reads Start the 14-day proof. The offer line is still smaller than the line above it."
+   },
+   {
+    "v": 3,
+    "label": "Offer leads the copy",
+    "at": "2026-12-24T07:35:00Z",
+    "file": "screens/v/hero-1440-3.jpg",
+    "what": "The offer line is now the bigger, brighter line right above the button; the supporting line steps down."
+   }
+  ]
+ },
+ {
+  "id": "hero-375",
+  "name": "Hero, phone",
+  "group": "Landing hero",
+  "what": "The first screen at 375 wide",
+  "file": "screens/hero-375.jpg",
+  "versions": [
+   {
+    "v": 1,
+    "label": "Before: main",
+    "at": "2026-12-24T07:00:00Z",
+    "file": "screens/v/hero-375-1.jpg",
+    "what": "Live today: the 14-day offer sits under a generic Book a call button."
+   },
+   {
+    "v": 2,
+    "label": "PR: button names the offer",
+    "at": "2026-12-24T07:05:00Z",
+    "file": "screens/v/hero-375-2.jpg",
+    "what": "The button reads Start the 14-day proof. The offer line is still smaller than the line above it."
+   },
+   {
+    "v": 3,
+    "label": "Offer leads the copy",
+    "at": "2026-12-24T07:35:00Z",
+    "file": "screens/v/hero-375-3.jpg",
+    "what": "The offer line is now the bigger, brighter line right above the button; the supporting line steps down."
+   }
+  ]
+ },
+ {
+  "id": "book-click",
+  "name": "Click: Start the 14-day proof",
+  "group": "Landing hero",
+  "what": "Clicking the hero button opens the booking dialog and sends book_call_click (where: hero)",
+  "file": "screens/book-click.jpg",
+  "clip": "screens/book-click.mp4",
+  "versions": [
+   {
+    "v": 1,
+    "label": "Click opens booking",
+    "at": "2026-12-24T07:36:00Z",
+    "file": "screens/book-click.jpg",
+    "clip": "screens/book-click.mp4"
+   }
+  ]
+ }
+]

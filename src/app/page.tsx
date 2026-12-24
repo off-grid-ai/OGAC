@@ -182,12 +182,13 @@ export default function LandingPage() {
             </div>
             <div>
               <BlurFade delay={0.24} inView>
-                <p className="max-w-xl text-base leading-relaxed text-muted-foreground sm:text-lg">
+                <p className="max-w-xl text-sm leading-relaxed text-muted-foreground sm:text-base">
                   {c.hero.supporting}
                 </p>
               </BlurFade>
               <BlurFade delay={0.3} inView>
-                <p className="mt-4 max-w-xl text-sm leading-relaxed text-foreground">
+                {/* The offer is the promise the button keeps, so it outranks the supporting line above it. */}
+                <p className="mt-4 max-w-xl text-base font-medium leading-relaxed text-foreground sm:text-lg">
                   {c.hero.offer}
                 </p>
               </BlurFade>
