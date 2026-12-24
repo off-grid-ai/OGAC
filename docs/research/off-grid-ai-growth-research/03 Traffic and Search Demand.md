@@ -5,7 +5,7 @@ This page contains no simulations and no judgement scores.
 
 ## Bottom line
 
-1. **A large European company found the console on its own and is running it.** A production and a dev install on its own domain (Vienna) have been in daily use since Dec 4, with about 31 people signed in. They use it for work chat, projects, tasks, data sources, governance and model routing. Nobody on our side has a thread about them in Gmail or Slack.
+1. **A large European company's technical team installed the console on its own and is building it out.** Production and dev installs on the company's own domain have been in use almost daily since Dec 4. From the outside, both domains redirect to the corporate homepage, which is normal for an internal-only app. The usage looks like a small technical team setting it up, likely 5 to 10 people on about 20 machines and screens, mostly Brave on Linux, working at all hours. It does not look like dozens of staff. Nobody on our side has a thread about them in Gmail or Slack.
 2. **The console's own website gets almost no traffic.** It had 168 visitors in six months. Most came from getoffgridai.co, and 9 came from Google.
 3. **The main site's articles already reach the team buyer.** About 125k people visited getoffgridai.co in six months. Pages about running AI for a whole team or office drew hundreds of them. Pages about professional-services jobs drew under ten each.
 4. **Online talk about the job is quiet everywhere we measured.** It's a small pond for every segment, and financial advisors and "AI agents for small business" are the only phrases with any measurable talk.
@@ -15,7 +15,9 @@ This page contains no simulations and no judgement scores.
 | Measure | Value |
 |---|---|
 | Live since | 2026-12-04 (prod) plus a separate dev install |
-| Distinct people | ~31 in Vienna, 3 elsewhere in Austria |
+| Distinct people | PostHog counts 31, inflated by cookie resets. About 22 device and screen combinations, 29 IPs, all on Austrian home or mobile ISPs (77.116/77.117, 2001:4bb8), none on the company's own network. Realistically 5 to 10 people |
+| Hours | All day and night, Vienna time, including heavy use between midnight and 3am. Looks like a build-out, not office use |
+| Reachable from outside? | No. Both hosts return 301 to the corporate homepage, so the app is internal-only |
 | Days active | 18 of 20 days, up to 9 people a day |
 | Most used | Home and sign-in (27), work chat (16), work (16), overview (15), projects, solutions, data and runtime (12 each) |
 | Admin depth | Roles, users, teams, policies, tenants, adapters, model routing, devices. Someone is running it as an operator |
@@ -23,7 +25,7 @@ This page contains no simulations and no judgement scores.
 
 The company is named in the founder chat only. It stays unnamed here because the repo is public.
 
-**What it shows:** an organisation with more than 20 people adopted the open-source console without a sales call. Under our licensing (free under 20 people, licence above that), they're past the line. That makes them our first real licence lead, and a source of the exact job and words a buyer uses.
+**What it shows:** a technical team inside a large regulated organisation picked the open-source console and is setting it up for internal use, with no sales call. If it rolls out to staff, the organisation is far past the 20-person free line, which makes it our first real licence lead.
 
 ## B. Console site traffic (console.getoffgridai.co, Jun 25 to Dec 24)
 
