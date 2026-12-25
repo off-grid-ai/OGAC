@@ -14,6 +14,15 @@ export type ArticleCopy = {
   hero: { headline: string };
 };
 
+/** Everything the shared article parts (src/app/_landing/article-parts.tsx) render from a page's copy. */
+export type ArticlePageCopy = ArticleCopy & {
+  meta: ArticleCopy['meta'] & { title: string };
+  hero: ArticleCopy['hero'] & { forWho: string; answer: string; offer: string };
+  happens: { heading: string; intro: string; steps: ReadonlyArray<{ name: string; body: string }> };
+  faq: { heading: string; items: ReadonlyArray<{ q: string; a: string }> };
+  close: { heading: string; body: string; homeLink: string };
+};
+
 /** FAQPage structured data, built from the same items the reader sees. */
 export function faqJsonLd(items: ReadonlyArray<{ q: string; a: string }>): JsonLd {
   return {

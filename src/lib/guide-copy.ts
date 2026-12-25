@@ -6,7 +6,7 @@
 // linked to that rival's own pricing page. The page (src/app/_landing/guide-page.tsx) renders it; the
 // tests (test/guides.test.ts) hold every guide to the owner copy rules, the one price and its length.
 
-import type { ArticlePageCopy } from '@/app/_landing/article-parts';
+import type { ArticlePageCopy } from './article-jsonld';
 import { FLAT_PRICE } from './flat-price-copy';
 
 export type GuideSource = { label: string; href: string };

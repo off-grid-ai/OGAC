@@ -5,7 +5,7 @@ import { OfferViewed } from '@/app/_landing/offer-viewed';
 import { ClosingAsk, OfferSteps, Questions } from '@/app/_landing/owner-parts';
 import { PAGE_CTA, WRAP } from '@/app/_landing/site-shell';
 import { BookCallDialog } from '@/components/auth/BookCallDialog';
-import { type ArticleCopy, articleJsonLd, faqJsonLd, jsonLdScript } from '@/lib/article-jsonld';
+import { type ArticlePageCopy, articleJsonLd, faqJsonLd, jsonLdScript } from '@/lib/article-jsonld';
 import { LANDING } from '@/lib/landing-copy';
 import { absoluteUrl, OG_IMAGE } from '@/lib/site-meta';
 
@@ -17,15 +17,8 @@ import { absoluteUrl, OG_IMAGE } from '@/lib/site-meta';
 // and the home page can never drift apart; the hero is the article's answer-first version of the home
 // hero, on the same owner layer (one ground, one type scale, one Book a call per view).
 
-type Faq = ReadonlyArray<{ q: string; a: string }>;
-
-export type ArticlePageCopy = ArticleCopy & {
-  meta: ArticleCopy['meta'] & { title: string };
-  hero: ArticleCopy['hero'] & { forWho: string; answer: string; offer: string };
-  happens: { heading: string; intro: string; steps: ReadonlyArray<{ name: string; body: string }> };
-  faq: { heading: string; items: Faq };
-  close: { heading: string; body: string; homeLink: string };
-};
+// The page copy type lives in src/lib/article-jsonld.ts so copy modules in src/lib can use it too.
+export type { ArticlePageCopy } from '@/lib/article-jsonld';
 
 /** Title, description, canonical and link-unfurl cards for an article page. */
 export function articleMetadata(c: ArticlePageCopy): Metadata {
