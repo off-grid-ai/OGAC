@@ -2,8 +2,8 @@ import assert from 'node:assert/strict';
 import test from 'node:test';
 import { LANDING } from '../src/lib/landing-copy.ts';
 
-// Walk every string value in the copy tree so the brand rules are enforced across ALL copy, not a
-// hand-picked sample. These mirror the brand-approved writing rules (ogac-landing-page-copy · copy.json).
+// Walk every string value in the copy tree so the rules hold across ALL copy, not a hand-picked sample.
+// The rules come from the settled positioning (docs/POSITIONING.md): the owner's words, one ask.
 function allStrings(v: unknown, out: string[] = []): string[] {
   if (typeof v === 'string') out.push(v);
   else if (Array.isArray(v)) for (const x of v) allStrings(x, out);
@@ -11,51 +11,81 @@ function allStrings(v: unknown, out: string[] = []): string[] {
   return out;
 }
 const STRINGS = allStrings(LANDING);
+const offenders = (re: RegExp) => STRINGS.filter((s) => re.test(s));
 
-test('landing copy uses NO em dashes (brand rule: plain punctuation)', () => {
-  const offenders = STRINGS.filter((s) => s.includes('—'));
-  assert.deepEqual(offenders, [], `em dash found in: ${offenders.join(' | ')}`);
+test('no em dashes (plain punctuation)', () => {
+  assert.deepEqual(offenders(/—/), []);
 });
 
-test('landing copy names the product "Off Grid AI", never the stale console branding', () => {
+test('no enterprise or infrastructure words: the buyer is an owner with a team under 10', () => {
+  const enterprise =
+    /control plane|gateway|governance|govern(ed)?\b|orchestrat|platform|self-hosted|on-prem|\bGPUs?\b|inference|open-weight|intelligent enterprise|compliance-first|enterprise/i;
+  assert.deepEqual(offenders(enterprise), []);
+});
+
+test('no builder words', () => {
+  assert.deepEqual(offenders(/\bnodes?\b|workflows?|triggers?|integrations?|no-code|low-code/i), []);
+});
+
+test('no hype words', () => {
+  assert.deepEqual(
+    offenders(/revolutionary|\bunlock|supercharge|seamless|game-?chang|leverage|empower|robust|cutting-edge|best-in-class/i),
+    [],
+  );
+});
+
+test('the company that runs it in production is never named or hinted at', () => {
+  assert.deepEqual(offenders(/europe/i), []);
+});
+
+test('never names the underlying open-source engines', () => {
+  const oss =
+    /\b(onyx|qdrant|litellm|kestra|openbao|clickhouse|lancedb|airbyte|marquez|superset|fleetdm|unleash|opensearch|langfuse|ragas|evidently|presidio|keycloak|redpanda|temporal|seaweedfs)\b/i;
+  assert.deepEqual(offenders(oss), []);
+});
+
+test('one ask: the CTA is "Book a call", with no form or "Get started" anywhere', () => {
+  assert.equal(LANDING.cta, 'Book a call');
+  assert.deepEqual(offenders(/get started|sign up|start (your )?free trial|request a demo/i), []);
+});
+
+test('the settled headline and offer are present verbatim', () => {
+  assert.equal(LANDING.hero.headline, "Describe your busywork. It's built and running by tomorrow.");
+  assert.match(LANDING.hero.offer, /first five in 14 days, at no cost/);
+  assert.equal(LANDING.hero.forWho, 'For owners with a team under 10');
+});
+
+test('the four reasons are the settled four, in order', () => {
+  const names = LANDING.reasons.items.map((r) => r.name);
+  assert.deepEqual(names, [
+    'Done for you in 14 days',
+    'One flat price, no credits',
+    'Private all the way to the AI',
+    "Describe it and it's built",
+  ]);
+  assert.match(LANDING.reasons.items[2].body, /Boost/);
+  assert.match(LANDING.reasons.items[2].body, /zero data retention/);
+});
+
+test('price: Managed is a flat $149.50 a month with no credits; self-install is free for up to 25', () => {
+  assert.equal(LANDING.price.managed.price, '$149.50');
+  assert.equal(LANDING.price.managed.suffix, 'a month');
+  assert.match(LANDING.price.heading, /No credits/);
+  assert.equal(LANDING.price.selfInstall.price, 'Free');
+  assert.match(LANDING.price.selfInstall.suffix, /25 people/);
+  // Every place that states the Managed price states the same number.
+  const prices = STRINGS.flatMap((s) => s.match(/\$\d[\d,.]*/g) ?? []);
+  assert.ok(prices.length > 0);
+  assert.deepEqual([...new Set(prices)], ['$149.50']);
+});
+
+test('the objections the buyer raises are all answered', () => {
+  const qs = LANDING.questions.items.map((i) => i.q).join(' | ');
+  for (const q of [/server/i, /really work/i, /move everything/i, /behind this/i]) assert.match(qs, q);
+});
+
+test('the product is "Off Grid AI Console"; the company is "Off Grid AI", never bare "Off Grid"', () => {
   assert.equal(LANDING.brand, 'Off Grid AI');
-  const stale = /off\s*grid\s*(ai\s*)?console|enterprise console/i;
-  const offenders = STRINGS.filter((s) => stale.test(s));
-  assert.deepEqual(offenders, [], `stale "Console" branding in: ${offenders.join(' | ')}`);
-});
-
-test('landing copy never names the underlying open-source technologies (brand rule)', () => {
-  // Sales copy must sell outcomes, not implementation. These are the wrapped OSS engines.
-  const oss = /\b(onyx|qdrant|litellm|kestra|openbao|clickhouse|lancedb|airbyte|marquez|superset|fleetdm|unleash|opensearch|victoriametrics|victorialogs|jaeger|langfuse|ragas|evidently|presidio|keycloak|redpanda|temporal|\bopa\b|seaweedfs)\b/i;
-  const offenders = STRINGS.filter((s) => oss.test(s));
-  assert.deepEqual(offenders, [], `underlying OSS named in sales copy: ${offenders.join(' | ')}`);
-});
-
-test('landing copy avoids the banned marketing buzzwords', () => {
-  const banned = /\b(revolutionary|seamless(ly)?|empower|leverage|robust|cutting-edge|best-in-class|synergy|game-?chang)/i;
-  const offenders = STRINGS.filter((s) => banned.test(s));
-  assert.deepEqual(offenders, [], `banned buzzword in: ${offenders.join(' | ')}`);
-});
-
-test('the core promise + offer are present verbatim', () => {
-  assert.match(LANDING.hero.headline, /intelligence and capabilities of the entire enterprise/);
-  assert.match(LANDING.hero.offer, /Five working AI use cases\. Live in 14 days\. Zero cost\. Outcomes guaranteed\./);
-});
-
-test('Managed shows the early-bird price against the regular price, with setup waived', () => {
-  const managed = LANDING.pricing.plans.find((p) => p.name === 'Managed');
-  assert.ok(managed && 'offer' in managed, 'Managed plan carries an offer');
-  assert.equal(managed.price, '$149.50');
-  assert.equal(managed.suffix, '/month');
-  assert.equal(managed.offer.badge, 'Early bird, 90% off');
-  // The early-bird price is 10% of the regular price.
-  const num = (s: string) => Number(s.replace(/[$,]/g, ''));
-  assert.equal(num(managed.offer.regularPrice), num(managed.price) * 10);
-  assert.equal(managed.offer.setupRegular, '$3,000');
-  assert.equal(managed.offer.setupPrice, '$0');
-});
-
-test('Managed extra users show the early-bird $2.99 against the regular $29.99', () => {
-  const managed = LANDING.pricing.plans.find((p) => p.name === 'Managed');
-  assert.ok(managed?.features.includes('$2.99 per user above 50 (regular $29.99)'));
+  assert.equal(LANDING.product, 'Off Grid AI Console');
+  assert.deepEqual(offenders(/Off Grid(?! AI)/), []);
 });

@@ -3,6 +3,7 @@
 import { useEffect, useState } from 'react';
 import { Button } from '@/components/ui/button';
 import { Dialog, DialogContent, DialogHeader, DialogTitle } from '@/components/ui/dialog';
+import { type BookCallButton, type Capturer, trackBookCallClicked } from '@/lib/landing-events';
 
 // "Book a call" → opens the cal.com booking widget inline in a modal. Uses cal.com's iframe embed
 // (?embed=true) rather than their JS snippet, so no third-party script loads — the auth-page CSP
@@ -23,6 +24,7 @@ export function BookCallDialog({
   size = 'sm',
   className = 'w-full',
   autoOpenParam,
+  track,
 }: {
   label?: string;
   variant?: 'outline' | 'default';
@@ -32,6 +34,9 @@ export function BookCallDialog({
   // opens on `/?book=1`). Lets an external link (the marketing site's "Book a demo") deep-link
   // straight into the booking modal instead of a dead waitlist page.
   autoOpenParam?: string;
+  // Which button this is on the page (hero, offer, pricing, faq, footer, nav). When set, a click sends
+  // book_call_clicked to PostHog with it, so we can see which button starts bookings.
+  track?: BookCallButton;
 } = {}) {
   const [open, setOpen] = useState(false);
 
@@ -55,7 +60,13 @@ export function BookCallDialog({
         className={className}
         aria-haspopup="dialog"
         aria-expanded={open}
-        onClick={() => setOpen(true)}
+        onClick={() => {
+          setOpen(true);
+          if (track) {
+            const ph = (window as unknown as { posthog?: Capturer }).posthog;
+            trackBookCallClicked(ph, window.location.pathname, track);
+          }
+        }}
       >
         {label}
       </Button>
