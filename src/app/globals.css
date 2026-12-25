@@ -1020,21 +1020,16 @@ body:has([data-og-owner]) .og-living-field {
 [data-theme='dark'] [data-og-owner] { --o-field: #10261d; }
 [data-og-owner] .o-field { background: var(--o-field); }
 
-/* The page's background is light, not decoration: emerald falls from above the hero and fades into
-   the ground, and tinted sections sit on full-width mint bands lit the same way, so the scroll has a
-   beat. Two radial lights, the brand's own colour, nothing that moves. */
+/* The page's background is light, not decoration: one quiet emerald light from above the hero that
+   fades into the ground, and tinted sections on full-width mint bands, so the scroll has a beat. No
+   corner glows (they read as mesh-gradient slop), nothing that moves. */
 [data-og-owner] {
-  --o-light: oklch(87% 0.1 165 / 0.85);
-  --o-light-2: oklch(93% 0.05 165 / 0.5);
-  background-image:
-    radial-gradient(80% 640px at 50% -120px, var(--o-light), transparent 72%),
-    radial-gradient(40% 420px at 90% 160px, var(--o-light-2), transparent 70%),
-    radial-gradient(40% 420px at 8% 260px, var(--o-light-2), transparent 70%);
+  --o-light: oklch(90% 0.07 165 / 0.7);
+  background-image: radial-gradient(90% 560px at 50% -160px, var(--o-light), transparent 75%);
   background-repeat: no-repeat;
 }
 [data-theme='dark'] [data-og-owner] {
-  --o-light: oklch(38% 0.09 165 / 0.6);
-  --o-light-2: oklch(30% 0.05 165 / 0.4);
+  --o-light: oklch(34% 0.07 165 / 0.5);
 }
 [data-og-owner] .o-band {
   background:
