@@ -1020,20 +1020,33 @@ body:has([data-og-owner]) .og-living-field {
 [data-theme='dark'] [data-og-owner] { --o-field: #10261d; }
 [data-og-owner] .o-field { background: var(--o-field); }
 
-/* The page's background is light, not decoration: one quiet emerald light from above the hero that
-   fades into the ground, and tinted sections on full-width mint bands, so the scroll has a beat. No
-   corner glows (they read as mesh-gradient slop), nothing that moves. */
+/* The page's background: a mesh in the brand's own colours (emerald, mint, a touch of teal and lime),
+   static, behind the hero, fading into the ground; tinted sections sit on full-width mint bands. Never
+   purple, nothing that moves. */
 [data-og-owner] {
   --o-light: oklch(90% 0.07 165 / 0.7);
-  background-image: radial-gradient(90% 560px at 50% -160px, var(--o-light), transparent 75%);
+  --o-mesh-1: oklch(86% 0.11 165 / 0.9);
+  --o-mesh-2: oklch(90% 0.08 195 / 0.75);
+  --o-mesh-3: oklch(93% 0.09 130 / 0.6);
+  --o-mesh-4: oklch(88% 0.1 155 / 0.7);
+  background-image:
+    radial-gradient(45% 520px at 18% 40px, var(--o-mesh-1), transparent 70%),
+    radial-gradient(40% 480px at 82% 0px, var(--o-mesh-2), transparent 70%),
+    radial-gradient(35% 420px at 60% 380px, var(--o-mesh-3), transparent 70%),
+    radial-gradient(35% 460px at 30% 620px, var(--o-mesh-4), transparent 72%);
   background-repeat: no-repeat;
 }
 [data-theme='dark'] [data-og-owner] {
   --o-light: oklch(34% 0.07 165 / 0.5);
+  --o-mesh-1: oklch(36% 0.09 165 / 0.7);
+  --o-mesh-2: oklch(32% 0.07 195 / 0.6);
+  --o-mesh-3: oklch(34% 0.07 130 / 0.4);
+  --o-mesh-4: oklch(30% 0.08 155 / 0.5);
 }
 [data-og-owner] .o-band {
   background:
-    radial-gradient(60% 360px at 50% 0, var(--o-light), transparent 75%),
+    radial-gradient(40% 320px at 15% 0, var(--o-mesh-2), transparent 75%),
+    radial-gradient(45% 360px at 85% 100%, var(--o-mesh-3), transparent 75%),
     var(--o-field);
 }
 
