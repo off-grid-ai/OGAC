@@ -10,18 +10,19 @@ import {
   BookingSteps,
 } from '@/app/_landing/article-parts';
 import { LandingThemeDefault } from '@/app/_landing/landing-theme';
-import { Heading, Section, SiteFooter, SiteNav } from '@/app/_landing/site-shell';
+import { Heading, PAGE_CTA, Section, SiteFooter, SiteNav } from '@/app/_landing/site-shell';
+import { SpotDrawing } from '@/app/_landing/spot';
 import { BookCallDialog } from '@/components/auth/BookCallDialog';
-import { PublicPage } from '@/components/PublicPage';
-import { BlurFade } from '@/components/ui/blur-fade';
+import { OwnerPage } from '@/components/OwnerPage';
 import { LANDING } from '@/lib/landing-copy';
+import { REASON_SPOTS } from '@/lib/landing-visuals';
 import { VS_LINDY } from '@/lib/vs-lindy-copy';
 
-// "OGAC vs Lindy": a comparison page for owners already shopping Lindy. Answer first with
-// a five-person month beside it, then the side-by-side table (Lindy's figures linked to its pricing
-// page), what the difference means, when Lindy is the better pick, what happens when you book and the
-// FAQ (also FAQPage JSON-LD from the same items). Same shell, buttons and tracking as the home page:
-// every button is Book a call and sends book_call_clicked with where it sits; offers send offer_viewed.
+// "OGAC vs Lindy": a comparison page for owners already shopping Lindy, on the owner layer. The answer
+// as a headline with a five-person month beside it, then the side-by-side table (Lindy's figures linked
+// to its pricing page), the three differences as drawings, when Lindy is the better pick, what happens
+// when you book and the FAQ (also FAQPage JSON-LD from the same items). Every button is Book a call and
+// sends book_call_clicked with where it sits; the hero and the steps send offer_viewed.
 
 const c = VS_LINDY;
 
@@ -35,186 +36,175 @@ const NAV = [
 
 export default function VsLindyPage() {
   const [ourCol, lindyCol] = c.compare.columns.slice(1);
+  const source = (
+    <a
+      href={c.compare.source.href}
+      target="_blank"
+      rel="noopener noreferrer"
+      className="inline-flex min-h-11 items-center underline underline-offset-4 hover:text-[var(--o-text)]"
+    >
+      {c.compare.source.label}
+    </a>
+  );
   return (
-    <PublicPage>
+    <OwnerPage>
       <LandingThemeDefault />
       <ArticleJsonLd c={c} />
       <SiteNav links={NAV} />
 
       <main>
-        {/* ── The answer, first, with what a five-person team pays on each beside it ─────────────── */}
+        {/* ── The answer as a headline, with what a five-person team pays on each beside it. */}
         <AnswerHero
           c={c}
           aside={
-            <div className="rounded-2xl border border-border bg-card p-6 sm:p-8">
-              <p className="text-base font-semibold text-foreground">{c.month.heading}</p>
-              <div className="mt-6 grid gap-4">
+            <div className="o-card p-6 sm:p-8">
+              <p className="o-read o-muted">{c.month.heading}</p>
+              <div className="mt-4 grid gap-2">
                 {[c.month.ours, c.month.lindy].map((m, i) => (
                   <div
                     key={m.label}
-                    className={`rounded-xl p-4 sm:p-5 ${i === 0 ? 'border border-primary/50 bg-primary/5' : 'border border-border bg-background'}`}
+                    className={`rounded-lg p-4 ${i === 0 ? 'bg-[var(--o-inset)]' : ''}`}
                   >
-                    <p className="text-sm font-medium text-muted-foreground">{m.label}</p>
+                    <p className="o-read font-medium">{m.label}</p>
                     <p className="mt-1 flex flex-wrap items-baseline gap-x-2">
-                      <span
-                        className={`text-4xl font-semibold tracking-tight ${i === 0 ? 'text-foreground' : 'text-muted-foreground'}`}
-                      >
+                      <span className={`o-display tabular-nums ${i === 0 ? '' : 'o-muted'}`}>
                         {m.price}
                       </span>
-                      <span className="text-sm text-muted-foreground">{c.month.suffix}</span>
+                      <span className="o-read o-muted">{c.month.suffix}</span>
                     </p>
-                    <p
-                      className={`mt-2 text-sm ${i === 0 ? 'text-primary' : 'text-muted-foreground'}`}
-                    >
-                      {m.note}
-                    </p>
+                    <p className="o-read o-muted mt-1">{m.note}</p>
                   </div>
                 ))}
               </div>
-              <a
-                href={c.compare.source.href}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="mt-4 inline-block text-xs text-muted-foreground underline underline-offset-4 hover:text-foreground"
-              >
-                {c.compare.source.label}
-              </a>
+              <p className="o-read o-muted mt-2">{source}</p>
             </div>
           }
         />
 
-        {/* ── Side by side ─────────────────────────────────────────────────────────────────────────── */}
-        <Section id="compare" tint>
-          <Heading intro={c.compare.intro}>{c.compare.heading}</Heading>
+        {/* ── Side by side: the proof. */}
+        <Section id="compare">
+          <Heading>{c.compare.heading}</Heading>
 
-          {/* Wide screens: one table, topic down the side. */}
-          <BlurFade delay={0.08} inView>
-            <div className="mt-10 hidden overflow-x-auto rounded-2xl border border-border bg-background md:block">
-              <table className="w-full table-fixed text-left text-base">
-                <colgroup>
-                  <col className="w-[20%]" />
-                  <col className="w-[40%]" />
-                  <col className="w-[40%]" />
-                </colgroup>
-                <thead>
-                  <tr className="border-b border-border text-sm">
-                    <th scope="col" className="px-6 py-4 font-medium text-muted-foreground">
-                      <span className="sr-only">Topic</span>
+          {/* Wide screens: one table on one raised surface; our column is the inset tone. */}
+          <div className="o-card mt-8 hidden overflow-x-auto p-2 md:block">
+            <table className="o-body w-full table-fixed border-separate border-spacing-0 text-left">
+              <colgroup>
+                <col className="w-[20%]" />
+                <col className="w-[40%]" />
+                <col className="w-[40%]" />
+              </colgroup>
+              <thead>
+                <tr className="o-small o-muted">
+                  <th scope="col" className="px-6 py-4 font-normal">
+                    <span className="sr-only">Topic</span>
+                  </th>
+                  <th scope="col" className="px-6 py-4 font-medium text-[var(--o-text)]">
+                    {ourCol}
+                  </th>
+                  <th scope="col" className="px-6 py-4 font-normal">
+                    {lindyCol}
+                  </th>
+                </tr>
+              </thead>
+              <tbody>
+                {c.compare.rows.map((r) => (
+                  <tr key={r.topic}>
+                    <th scope="row" className="px-6 py-4 align-top font-medium">
+                      {r.topic}
                     </th>
-                    <th
-                      scope="col"
-                      className="bg-primary/5 px-6 py-4 font-semibold text-foreground"
-                    >
-                      {ourCol}
-                    </th>
-                    <th scope="col" className="px-6 py-4 font-semibold text-foreground">
-                      {lindyCol}
-                    </th>
+                    <td className="rounded-lg bg-[var(--o-inset)] px-6 py-4 align-top">{r.ours}</td>
+                    <td className="o-muted px-6 py-4 align-top">{r.lindy}</td>
                   </tr>
-                </thead>
-                <tbody>
-                  {c.compare.rows.map((r) => (
-                    <tr key={r.topic} className="border-b border-border last:border-0">
-                      <th scope="row" className="px-6 py-5 align-top font-semibold text-foreground">
-                        {r.topic}
-                      </th>
-                      <td className="bg-primary/5 px-6 py-5 align-top text-foreground">{r.ours}</td>
-                      <td className="px-6 py-5 align-top text-muted-foreground">{r.lindy}</td>
-                    </tr>
-                  ))}
-                </tbody>
-              </table>
-            </div>
-          </BlurFade>
+                ))}
+              </tbody>
+            </table>
+          </div>
 
-          {/* Phones: one card per topic, ours on top. */}
-          <div className="mt-8 grid gap-3 md:hidden">
+          {/* Phones: one card per topic, ours first. */}
+          <ul className="mt-8 grid gap-2 md:hidden">
             {c.compare.rows.map((r) => (
-              <div key={r.topic} className="rounded-2xl border border-border bg-background p-5">
-                <p className="text-base font-semibold text-foreground">{r.topic}</p>
-                <p className="mt-3 text-xs font-medium text-primary">{ourCol}</p>
-                <p className="mt-1 text-base text-foreground">{r.ours}</p>
-                <p className="mt-3 text-xs font-medium text-muted-foreground">{lindyCol}</p>
-                <p className="mt-1 text-sm text-muted-foreground">{r.lindy}</p>
-              </div>
-            ))}
-          </div>
-
-          <BlurFade delay={0.1} inView>
-            <div className="mt-8 flex flex-col gap-4 lg:flex-row lg:items-center lg:justify-between lg:gap-10">
-              <div className="grid gap-2 text-sm text-muted-foreground">
-                <p>
-                  {c.compare.sourceLead}{' '}
-                  <a
-                    href={c.compare.source.href}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="underline underline-offset-4 hover:text-foreground"
-                  >
-                    {c.compare.source.label}
-                  </a>
-                  .
+              <li key={r.topic} className="o-card p-4">
+                <p className="o-body font-medium">{r.topic}</p>
+                <p className="o-read mt-2 rounded-lg bg-[var(--o-inset)] p-3">
+                  <span className="block font-medium">{ourCol}</span>
+                  {r.ours}
                 </p>
-                <Link
-                  href={c.compare.more.href}
-                  className="underline underline-offset-4 hover:text-foreground"
-                >
-                  {c.compare.more.label}
-                </Link>
-              </div>
-              <BookCallDialog
-                label={LANDING.cta}
-                variant="default"
-                size="lg"
-                className="w-full shrink-0 sm:w-auto"
-                track="pricing"
-              />
-            </div>
-          </BlurFade>
-        </Section>
+                <p className="o-read o-muted mt-2 px-3">
+                  <span className="block font-medium">{lindyCol}</span>
+                  {r.lindy}
+                </p>
+              </li>
+            ))}
+          </ul>
 
-        {/* ── What the difference means for your week ──────────────────────────────────────────────── */}
-        <Section>
-          <div className="grid gap-10 lg:grid-cols-[1fr_1.3fr] lg:gap-16">
-            <Heading>{c.why.heading}</Heading>
-            <div className="grid gap-8">
-              {c.why.points.map((p, i) => (
-                <BlurFade key={p.name} delay={0.06 * i} inView>
-                  <h3 className="text-xl font-semibold text-foreground">{p.name}</h3>
-                  <p className="mt-2 max-w-2xl text-lg leading-relaxed text-muted-foreground">
-                    {p.body}
-                  </p>
-                </BlurFade>
-              ))}
+          <div className="mt-8 flex flex-col gap-6 lg:flex-row lg:items-center lg:justify-between lg:gap-8">
+            <div className="o-read o-muted grid">
+              <p>
+                {c.compare.sourceLead} {source}.
+              </p>
+              <Link
+                href={c.compare.more.href}
+                className="inline-flex min-h-11 items-center underline underline-offset-4 hover:text-[var(--o-text)]"
+              >
+                {c.compare.more.label}
+              </Link>
             </div>
+            <BookCallDialog
+              label={LANDING.cta}
+              variant="default"
+              size="lg"
+              className={`${PAGE_CTA} shrink-0`}
+              track="pricing"
+            />
           </div>
         </Section>
 
-        {/* ── When Lindy is the better pick ────────────────────────────────────────────────────────── */}
-        <Section id="lindy" tint>
-          <div className="grid gap-10 lg:grid-cols-[1fr_1.3fr] lg:gap-16">
-            <Heading intro={c.lindyWins.intro}>{c.lindyWins.heading}</Heading>
-            <BlurFade delay={0.1} inView>
-              <ul className="grid gap-4">
+        {/* ── What the difference means for your week: three tiles, each with the drawing that shows it. */}
+        <Section>
+          <Heading>{c.why.heading}</Heading>
+          <ul className="mt-8 grid gap-4 md:grid-cols-3">
+            {c.why.points.map((p, i) => (
+              <li key={p.name} className="o-card flex flex-col gap-4 p-6">
+                {REASON_SPOTS[i] ? (
+                  <SpotDrawing spot={REASON_SPOTS[i]} className="w-24 sm:w-32" sizes="128px" />
+                ) : null}
+                <p className="o-lead">{p.name}</p>
+                <p className="o-read o-muted">{p.body}</p>
+              </li>
+            ))}
+          </ul>
+        </Section>
+
+        {/* ── When Lindy is the better pick: said plainly, on one card. */}
+        <Section id="lindy">
+          <div className="o-card grid gap-8 p-6 sm:p-8 lg:grid-cols-12 lg:p-12">
+            <div className="lg:col-span-5">
+              <Heading>{c.lindyWins.heading}</Heading>
+              <p className="o-read o-muted mt-4">{c.lindyWins.intro}</p>
+            </div>
+            <div className="lg:col-span-7">
+              <ul className="grid gap-2">
                 {c.lindyWins.items.map((it) => (
-                  <li key={it} className="flex gap-3 text-lg leading-relaxed text-foreground">
-                    <Check className="mt-1.5 size-4 shrink-0 text-muted-foreground" weight="bold" />
+                  <li
+                    key={it}
+                    className="o-read flex gap-3 rounded-lg bg-[var(--o-inset)] px-4 py-3"
+                  >
+                    <Check className="mt-1 size-4 shrink-0 text-[var(--o-muted)]" weight="bold" />
                     {it}
                   </li>
                 ))}
               </ul>
-              <p className="mt-8 max-w-2xl border-t border-border pt-6 text-lg leading-relaxed text-foreground">
-                {c.lindyWins.outro}
-              </p>
-            </BlurFade>
+              <p className="o-lead mt-6">{c.lindyWins.outro}</p>
+            </div>
           </div>
         </Section>
+
         <BookingSteps c={c} />
         <ArticleFaq c={c} />
         <ArticleClose c={c} />
       </main>
 
       <SiteFooter />
-    </PublicPage>
+    </OwnerPage>
   );
 }

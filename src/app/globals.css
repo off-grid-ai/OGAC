@@ -15,6 +15,11 @@
 @source '../../node_modules/@offgrid/ui/dist/sourced/alive';
 @source '../../node_modules/@offgrid/ui/dist/sourced/smoothui/packages/smoothui/components/smooth-button';
 @source '../../node_modules/@offgrid/ui/dist/sourced/smoothui/packages/smoothui/components/theme-toggle';
+/* Landing: the hero run's task list, the sliding chip highlight and the folded questions. */
+@source '../../node_modules/@offgrid/ui/dist/sourced/smoothui/packages/smoothui/components/ai-task-list';
+@source '../../node_modules/@offgrid/ui/dist/sourced/motion-primitives/animated-background.js';
+@source '../../node_modules/@offgrid/ui/dist/sourced/animateui/apps/www/registry/components/radix/accordion';
+@source '../../node_modules/@offgrid/ui/dist/sourced/animateui/apps/www/registry/primitives/radix/accordion';
 @source '../../node_modules/@offgrid/ui/dist/sourced/smoothui/packages/shadcn-ui/components/ui';
 @source '../../node_modules/@offgrid/ui/dist/sourced/magicui';
 @source '../../node_modules/@offgrid/ui/dist/sourced/motion-primitives/spotlight.js';
@@ -456,8 +461,9 @@ body {
 /* The website's type, on public pages only: Geist for reading text, titles, buttons and inputs;
    Geist Mono for small uppercase labels, numbers, timestamps and code. Both Tailwind font
    utilities resolve inside this scope, so `font-mono` here is Geist Mono. Titles are large, light
-   and slightly tightened (ui-library docs/direction/DESIGN_PHILOSOPHY.md section 4). */
-[data-og-public] {
+   and slightly tightened (ui-library docs/direction/DESIGN_PHILOSOPHY.md section 4). The owner pages
+   (components/OwnerPage.tsx) read in the same faces. */
+:is([data-og-public], [data-og-owner]) {
   --og-font-sans:
     'Geist Variable', 'Geist', -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI',
     system-ui, sans-serif;
@@ -779,4 +785,210 @@ body {
 }
 [data-og-public] :is(.og-rail, .og-rail-lg)::-webkit-scrollbar {
   display: none;
+}
+
+/* ── Owner pages: the marketing site for owners (home, flat price, comparisons) ──────────────────
+   Scoped to [data-og-owner] (components/OwnerPage.tsx). Built to Mac's ui-balance and ui-no-slop
+   rules (25 Dec 2026): one continuous flat ground, depth from one tonal step plus one soft shadow
+   (never borders, glass, glow or a dot field), one type scale (12 14 16 20 28 40), the 4px spacing
+   scale, and emerald only on Book a call. */
+[data-og-owner] {
+  --o-ground: #0a0a0a;
+  --o-raised: #161616;
+  --o-inset: #202020;
+  --o-text: #f5f5f5;
+  --o-muted: #a3a3a3;
+  --o-shadow: 0 1px 2px rgb(0 0 0 / 0.5), 0 24px 48px -24px rgb(0 0 0 / 0.7);
+  --color-border: transparent;
+  background-color: var(--o-ground);
+  color: var(--o-text);
+}
+[data-theme='light'] [data-og-owner] {
+  --o-ground: #f5f5f4;
+  --o-raised: #ffffff;
+  --o-inset: #f0f0ef;
+  --o-text: #0a0a0a;
+  --o-muted: #525252;
+  --o-shadow: 0 1px 2px rgb(0 0 0 / 0.05), 0 24px 48px -24px rgb(0 0 0 / 0.16);
+}
+/* One continuous ground: the page paints it, so the living field and the root colour never show. */
+html:has([data-og-owner]) {
+  background-color: var(--og-background);
+}
+body:has([data-og-owner]) .og-living-field {
+  display: none;
+}
+[data-og-owner] :is(h1, h2, h3) {
+  letter-spacing: -0.02em;
+}
+
+/* Type: six steps. 40 is the page's one display moment (the hero title); 28 on phones. */
+/* Fluid between two scale steps: 28 on a phone, 40 from about 1200px wide. */
+[data-og-owner] .o-display {
+  font-size: clamp(28px, 20px + 1.67vw, 40px);
+  line-height: 1.15;
+  font-weight: 500;
+}
+[data-og-owner] .o-title {
+  font-size: 28px;
+  line-height: 32px;
+  font-weight: 500;
+}
+[data-og-owner] .o-lead {
+  font-size: 20px;
+  line-height: 28px;
+  font-weight: 400;
+}
+[data-og-owner] .o-body {
+  font-size: 16px;
+  line-height: 24px;
+}
+[data-og-owner] .o-small {
+  font-size: 14px;
+  line-height: 20px;
+}
+/* Reading text in a tight spot: 16 on phones (touch body size), 14 from tablet up. */
+[data-og-owner] .o-read {
+  font-size: 16px;
+  line-height: 24px;
+}
+@media (min-width: 768px) {
+  [data-og-owner] .o-read {
+    font-size: 14px;
+    line-height: 20px;
+  }
+}
+[data-og-owner] .o-label {
+  font-size: 12px;
+  line-height: 16px;
+}
+[data-og-owner] .o-muted {
+  color: var(--o-muted);
+}
+
+/* Depth: paper laid on the ground. One recipe for every raised surface; an inset is one tone step in. */
+[data-og-owner] .o-card {
+  background-color: var(--o-raised);
+  border-radius: 16px;
+  box-shadow: var(--o-shadow);
+}
+[data-og-owner] .o-inset {
+  background-color: var(--o-inset);
+  border-radius: 8px;
+}
+
+/* The header shares the ground; one soft edge under it once content scrolls beneath. */
+[data-og-owner] header.sticky {
+  background-color: color-mix(in oklab, var(--o-ground) 92%, transparent);
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+  border-bottom: 0;
+  box-shadow: 0 1px 0 rgb(var(--og-rgb-text) / 0.06);
+}
+
+/* Buttons: solid, no halo, no sheen. Motion stays only as the press (cause and effect). */
+[data-og-owner] [data-slot='button'] {
+  box-shadow: none;
+}
+[data-og-owner] [data-slot='button']::after {
+  display: none;
+}
+[data-og-owner] [data-slot='button'][data-variant='secondary'] {
+  background-color: var(--o-inset);
+  color: var(--o-text);
+}
+
+/* Touch: every control on a phone is at least 44px (Fitts). */
+@media (max-width: 767px) {
+  [data-og-owner] .theme-ctl button {
+    width: 44px;
+    height: 44px;
+  }
+  [data-og-owner] [data-slot='button'] {
+    min-height: 44px;
+  }
+}
+/* The phone's Book a call, under the thumb: a bar on the ground at the bottom of the screen, shown
+   only while no page Book a call is on screen (one primary per view). */
+[data-og-owner] .o-thumb-bar {
+  background-color: color-mix(in oklab, var(--o-ground) 92%, transparent);
+  box-shadow: 0 -1px 0 rgb(var(--og-rgb-text) / 0.06);
+  transition:
+    transform var(--og-dur) var(--og-ease),
+    opacity var(--og-dur) var(--og-ease);
+}
+[data-og-owner] .o-thumb-bar[data-hidden='true'] {
+  transform: translateY(100%);
+  opacity: 0;
+  pointer-events: none;
+}
+
+/* Line drawings (SpotDrawing) carry the light ground; in dark mode dim them so they sit in the page. */
+[data-theme='dark'] [data-og-owner] .o-spot {
+  filter: brightness(0.86);
+}
+
+/* The hero run's steps land one after another when a chore is picked: cause and effect, not decoration. */
+@keyframes o-step-in {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+[data-og-owner] .o-step-in {
+  animation: o-step-in 240ms var(--og-ease-out) both;
+}
+
+/* The hero box's typing caret. */
+@keyframes o-blink {
+  50% {
+    opacity: 0;
+  }
+}
+[data-og-owner] .o-caret {
+  display: inline-block;
+  width: 2px;
+  height: 1em;
+  margin-left: 2px;
+  vertical-align: -0.15em;
+  background: var(--o-text);
+  animation: o-blink 1s steps(1) infinite;
+}
+
+/* The one hero headline per page: 32 on phones, 64 on wide screens (both on the type scale's display
+   steps), tight leading, so the promise is the loudest thing on the first screen. */
+[data-og-owner] .o-hero {
+  font-size: clamp(32px, 20px + 3.3vw, 64px);
+  line-height: 1.05;
+  font-weight: 500;
+  letter-spacing: -0.02em;
+}
+
+/* The closing ask: the one inverted surface on the page (text tone as ground), so the last ask stands
+   apart from every card above it. Its own muted text follows the flip. */
+[data-og-owner] .o-invert {
+  background: var(--o-text);
+  color: var(--o-ground);
+  box-shadow: var(--o-shadow);
+}
+[data-og-owner] .o-invert .o-muted {
+  color: color-mix(in srgb, var(--o-ground) 70%, transparent);
+}
+
+/* Folded answers open smoothly (native details keeps the answer in the HTML for search). */
+@supports (interpolate-size: allow-keywords) {
+  [data-og-owner] { interpolate-size: allow-keywords; }
+  [data-og-owner] details::details-content {
+    block-size: 0;
+    overflow: clip;
+    transition: block-size 0.25s ease, content-visibility 0.25s allow-discrete;
+  }
+  [data-og-owner] details[open]::details-content { block-size: auto; }
+}
+@media (prefers-reduced-motion: reduce) {
+  [data-og-owner] details::details-content { transition: none; }
 }

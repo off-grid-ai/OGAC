@@ -2,9 +2,9 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import type { ReactNode } from 'react';
 import { OfferViewed } from '@/app/_landing/offer-viewed';
-import { Heading, Section, WRAP } from '@/app/_landing/site-shell';
+import { ClosingAsk, OfferSteps, Questions } from '@/app/_landing/owner-parts';
+import { PAGE_CTA, WRAP } from '@/app/_landing/site-shell';
 import { BookCallDialog } from '@/components/auth/BookCallDialog';
-import { BlurFade } from '@/components/ui/blur-fade';
 import { type ArticleCopy, articleJsonLd, faqJsonLd, jsonLdScript } from '@/lib/article-jsonld';
 import { LANDING } from '@/lib/landing-copy';
 import { absoluteUrl, OG_IMAGE } from '@/lib/site-meta';
@@ -13,6 +13,9 @@ import { absoluteUrl, OG_IMAGE } from '@/lib/site-meta';
 // the answer-first hero, what happens when you book, the FAQ and the closing ask. Each article keeps
 // only what is its own (the copy and its middle sections), so the rhythm, the buttons and the tracking
 // (book_call_clicked with where the button sits, offer_viewed hero and lower) are the same everywhere.
+// The steps, questions and close are the home page's own owner parts (owner-parts.tsx), so an article
+// and the home page can never drift apart; the hero is the article's answer-first version of the home
+// hero, on the same owner layer (one ground, one type scale, one Book a call per view).
 
 type Faq = ReadonlyArray<{ q: string; a: string }>;
 
@@ -65,160 +68,58 @@ export function ArticleJsonLd({ c }: Readonly<{ c: ArticlePageCopy }>) {
   );
 }
 
-/** The answer, first: who it's for, the headline, the answer and Book a call with the offer. `aside` sits beside it. */
+/** The answer, first: who it's for, the headline, Book a call with the offer. `aside` sits beside it.
+ *  The longer answer (c.hero.answer) is for search and the page description, so the first phone screen
+ *  holds only the headline, the one button and the aside (landing-page-laws). */
 export function AnswerHero({ c, aside }: Readonly<{ c: ArticlePageCopy; aside: ReactNode }>) {
   return (
-    <section id="hero" className="relative border-b border-border">
+    <section id="hero">
       <div
-        className={`${WRAP} grid items-center gap-12 py-16 sm:py-24 lg:grid-cols-[1.2fr_1fr] lg:gap-16`}
+        className={`${WRAP} grid grid-cols-1 items-center gap-12 pb-8 pt-12 lg:grid-cols-12 lg:gap-8 lg:pb-12 lg:pt-16`}
       >
-        <div>
-          <BlurFade delay={0.05} inView>
-            <p className="text-sm font-medium text-primary">{c.hero.forWho}</p>
-          </BlurFade>
-          <BlurFade delay={0.1} inView>
-            <h1 className="mt-4 text-[2.25rem] font-semibold leading-[1.08] tracking-tight text-foreground sm:text-5xl xl:text-6xl">
-              {c.hero.headline}
-            </h1>
-          </BlurFade>
-          <BlurFade delay={0.18} inView>
-            <p className="mt-6 max-w-2xl text-lg leading-relaxed text-muted-foreground">
-              {c.hero.answer}
-            </p>
-          </BlurFade>
-          <BlurFade delay={0.24} inView>
-            <OfferViewed
-              position="hero"
-              className="mt-8 flex flex-col gap-4 sm:flex-row sm:items-center sm:gap-6"
-            >
-              <BookCallDialog
-                label={LANDING.cta}
-                variant="default"
-                size="lg"
-                className="w-full sm:w-auto"
-                track="hero"
-              />
-              <p className="max-w-sm text-sm leading-relaxed text-foreground">{c.hero.offer}</p>
-            </OfferViewed>
-          </BlurFade>
+        <div className="lg:col-span-7">
+          <p className="o-read o-muted">{c.hero.forWho}</p>
+          <h1 className="o-display mt-4 max-w-[22ch]">{c.hero.headline}</h1>
+          <OfferViewed position="hero" className="mt-8">
+            <BookCallDialog
+              label={LANDING.cta}
+              variant="default"
+              size="lg"
+              className={PAGE_CTA}
+              track="hero"
+            />
+            <p className="o-read o-muted mt-4 max-w-[44ch]">{c.hero.offer}</p>
+          </OfferViewed>
         </div>
-        <BlurFade delay={0.3} inView>
-          {aside}
-        </BlurFade>
+        <div className="min-w-0 lg:col-span-5">{aside}</div>
       </div>
     </section>
   );
 }
 
-/** What happens when you book: the 14-day offer as numbered steps, with its own Book a call. */
+/** What happens when you book: the 14-day offer as named steps, with its own Book a call. */
 export function BookingSteps({ c }: Readonly<{ c: ArticlePageCopy }>) {
-  return (
-    <Section id="how">
-      <OfferViewed position="lower">
-        <div className="grid gap-10 lg:grid-cols-[1fr_1.3fr] lg:gap-16">
-          <div>
-            <Heading intro={c.happens.intro}>{c.happens.heading}</Heading>
-            <BookCallDialog
-              label={LANDING.cta}
-              variant="default"
-              size="lg"
-              className="mt-8 w-full sm:w-auto"
-              track="offer"
-            />
-          </div>
-          <ol className="grid gap-4">
-            {c.happens.steps.map((s, i) => (
-              <li
-                key={s.name}
-                className="flex gap-4 rounded-2xl border border-border bg-card p-5 sm:p-6"
-              >
-                <span className="flex size-8 shrink-0 items-center justify-center rounded-full bg-primary text-sm font-semibold text-primary-foreground">
-                  {i + 1}
-                </span>
-                <span>
-                  <span className="block text-lg font-semibold text-foreground">{s.name}</span>
-                  <span className="mt-1 block text-base leading-relaxed text-muted-foreground">
-                    {s.body}
-                  </span>
-                </span>
-              </li>
-            ))}
-          </ol>
-        </div>
-      </OfferViewed>
-    </Section>
-  );
+  return <OfferSteps id="how" heading={c.happens.heading} steps={c.happens.steps} />;
 }
 
-/** The FAQ (mirrored by ArticleJsonLd), with a Book a call beside it. */
-export function ArticleFaq({ c }: Readonly<{ c: ArticlePageCopy }>) {
-  return (
-    <Section id="questions" tint>
-      <div className="grid gap-10 lg:grid-cols-[1fr_1.6fr] lg:gap-16">
-        <div>
-          <Heading>{c.faq.heading}</Heading>
-          <BlurFade delay={0.1} inView>
-            <div className="mt-8 rounded-2xl border border-border bg-background p-6">
-              <p className="text-lg font-semibold text-foreground">
-                {LANDING.questions.asideHeading}
-              </p>
-              <p className="mt-2 text-base leading-relaxed text-muted-foreground">
-                {LANDING.questions.asideBody}
-              </p>
-              <BookCallDialog
-                label={LANDING.cta}
-                variant="default"
-                size="default"
-                className="mt-5"
-                track="faq"
-              />
-            </div>
-          </BlurFade>
-        </div>
-        <div className="grid gap-3 sm:grid-cols-2">
-          {c.faq.items.map((it, i) => (
-            <BlurFade key={it.q} delay={0.04 * i} inView>
-              <div className="h-full rounded-2xl border border-border bg-background p-5 sm:p-6">
-                <h3 className="text-base font-semibold text-foreground">{it.q}</h3>
-                <p className="mt-2 text-base leading-relaxed text-muted-foreground">{it.a}</p>
-              </div>
-            </BlurFade>
-          ))}
-        </div>
-      </div>
-    </Section>
-  );
+/** The FAQ (mirrored by ArticleJsonLd), folded, with a Book a call beside it. `lead` folds in first. */
+export function ArticleFaq({
+  c,
+  lead = [],
+}: Readonly<{ c: ArticlePageCopy; lead?: ReadonlyArray<{ q: string; a: string }> }>) {
+  return <Questions heading={c.faq.heading} items={[...lead, ...c.faq.items]} />;
 }
 
 /** The closing ask, with a quiet link home. */
 export function ArticleClose({ c }: Readonly<{ c: ArticlePageCopy }>) {
   return (
-    <Section>
-      <BlurFade inView>
-        <div className="flex flex-col gap-8 lg:flex-row lg:items-end lg:justify-between">
-          <div>
-            <h2 className="max-w-3xl text-3xl font-semibold leading-tight tracking-tight text-foreground sm:text-4xl">
-              {c.close.heading}
-            </h2>
-            <p className="mt-4 max-w-2xl text-base leading-relaxed text-muted-foreground sm:text-lg">
-              {c.close.body}
-            </p>
-            <Link
-              href="/"
-              className="mt-4 inline-block text-sm text-muted-foreground underline underline-offset-4 hover:text-foreground"
-            >
-              {c.close.homeLink}
-            </Link>
-          </div>
-          <BookCallDialog
-            label={LANDING.cta}
-            variant="default"
-            size="lg"
-            className="w-full sm:w-auto"
-            track="footer"
-          />
-        </div>
-      </BlurFade>
-    </Section>
+    <ClosingAsk heading={c.close.heading}>
+      <Link
+        href="/"
+        className="o-read o-muted mt-4 inline-flex min-h-11 items-center underline underline-offset-4 hover:text-[var(--o-text)]"
+      >
+        {c.close.homeLink}
+      </Link>
+    </ClosingAsk>
   );
 }

@@ -1,234 +1,161 @@
 import { CheckIcon as Check, GithubLogoIcon as GithubLogo } from '@phosphor-icons/react/dist/ssr';
+import type { Metadata } from 'next';
 import Link from 'next/link';
+import { BeforeAfter } from '@/app/_landing/before-after';
+import { HeroRun } from '@/app/_landing/hero-run';
 import { LandingThemeDefault } from '@/app/_landing/landing-theme';
 import { OfferViewed } from '@/app/_landing/offer-viewed';
-import { Heading, Section, SiteFooter, SiteNav, WRAP } from '@/app/_landing/site-shell';
+import { ClosingAsk, OfferSteps, Questions } from '@/app/_landing/owner-parts';
+import { ReasonBento } from '@/app/_landing/reason-bento';
+import { Heading, PAGE_CTA, Section, SiteFooter, SiteNav, WRAP } from '@/app/_landing/site-shell';
+import { UseCaseTabs } from '@/app/_landing/use-case-tabs';
 import { BookCallDialog } from '@/components/auth/BookCallDialog';
-import { PublicPage } from '@/components/PublicPage';
-import { BlurFade } from '@/components/ui/blur-fade';
-import { Button } from '@/components/ui/button';
+import { OwnerPage } from '@/components/OwnerPage';
+import { FLAT_PRICE, FLAT_PRICE_PATH } from '@/lib/flat-price-copy';
 import { LANDING } from '@/lib/landing-copy';
+import { absoluteUrl } from '@/lib/site-meta';
 
 // The home page, written for owners of teams under 10 who want their busywork done (docs/POSITIONING.md).
 // One ask on the whole page: Book a call. Every button is the same booking dialog, tagged with where it
 // sits so book_call_clicked says which one works; the 14-day offer sends offer_viewed (landing-events).
+//
+// Structure (25 Dec 2026, from the automation-product pages that convert and the closest rival's own
+// page): the promise and the product doing it first (a sentence typed into the box becomes a run), what
+// makes saying yes safe, the same week before and after, how it works in three steps, the chores by kind
+// of business, the four reasons as a bento, the price beside what credit tools charge, the questions,
+// and the closing ask. One primary action per view (one-primary.ts steps the header's button back).
+
+// Only the canonical is set here; the title, description and cards come from the root layout.
+export const metadata: Metadata = { alternates: { canonical: absoluteUrl('/') } };
 
 export default function LandingPage() {
   const c = LANDING;
+  const ours = FLAT_PRICE.compare.rows.find((r) => 'ours' in r && r.ours);
+  const rivals = FLAT_PRICE.compare.rows.filter((r) => !('ours' in r && r.ours));
   return (
-    <PublicPage>
+    <OwnerPage>
       <LandingThemeDefault />
       <SiteNav links={c.nav} />
 
-      {/* ── Hero: the promise, the offer, one button. The right column shows what "describe it" means. */}
-      <section id="hero" className="relative border-b border-border">
-        <div className={`${WRAP} grid items-center gap-12 py-16 sm:py-24 lg:grid-cols-[1.15fr_1fr] lg:gap-16`}>
-          <div>
-            <BlurFade delay={0.05} inView>
-              <p className="text-sm font-medium text-primary">{c.hero.forWho}</p>
-            </BlurFade>
-            <BlurFade delay={0.1} inView>
-              <h1 className="mt-4 text-[2.5rem] font-semibold leading-[1.05] tracking-tight text-foreground sm:text-6xl xl:text-7xl">
-                {c.hero.headline}
-              </h1>
-            </BlurFade>
-            <BlurFade delay={0.18} inView>
-              <p className="mt-6 max-w-2xl text-lg leading-relaxed text-muted-foreground">{c.hero.supporting}</p>
-            </BlurFade>
-            <BlurFade delay={0.24} inView>
-              <OfferViewed position="hero" className="mt-8 flex flex-col gap-4 sm:flex-row sm:items-center sm:gap-6">
-                <BookCallDialog
-                  label={c.cta}
-                  variant="default"
-                  size="lg"
-                  className="w-full sm:w-auto"
-                  autoOpenParam="book"
-                  track="hero"
-                />
-                <p className="max-w-md text-sm leading-relaxed text-foreground">{c.hero.offer}</p>
-              </OfferViewed>
-            </BlurFade>
+      <main>
+        {/* ── Hero: who it's for, the promise, the one button, then the product turning a sentence into a run. */}
+        <section id="hero" className={`${WRAP} pb-8 pt-12 text-center lg:pb-12 lg:pt-16`}>
+          <p className="o-read o-muted">{c.hero.forWho}</p>
+          <h1 className="o-hero mx-auto mt-4 max-w-[18ch]">{c.hero.headline}</h1>
+          <OfferViewed position="hero" className="mt-8 flex flex-col items-center">
+            <BookCallDialog
+              label={c.cta}
+              variant="default"
+              size="lg"
+              className={PAGE_CTA}
+              autoOpenParam="book"
+              track="hero"
+            />
+            <p className="o-read o-muted mt-4 max-w-[44ch]">{c.hero.offer}</p>
+            {/* What makes saying yes safe, right under the button. */}
+            <ul className="o-read o-muted mt-6 grid grid-cols-1 justify-items-start gap-2 sm:flex sm:flex-wrap sm:justify-center sm:gap-x-6">
+              {c.trust.map((t) => (
+                <li key={t} className="flex items-center gap-2">
+                  <Check className="size-4 shrink-0" weight="bold" />
+                  {t}
+                </li>
+              ))}
+            </ul>
+          </OfferViewed>
+          <div className="mt-12">
+            <HeroRun />
           </div>
-          <BlurFade delay={0.3} inView>
-            <div className="rounded-2xl border border-border bg-card p-6 sm:p-8">
-              <p className="text-sm text-muted-foreground">{c.hero.examplesLabel}</p>
-              <ul className="mt-4 grid gap-3">
-                {c.hero.examples.map((e) => (
-                  <li
-                    key={e}
-                    className="rounded-xl border border-border bg-background px-4 py-3 text-base leading-snug text-foreground"
-                  >
-                    “{e}”
-                  </li>
-                ))}
-              </ul>
-            </div>
-          </BlurFade>
-        </div>
-      </section>
+        </section>
 
-      {/* ── Who it's for ────────────────────────────────────────────────────────────────────────────── */}
-      <Section>
-        <BlurFade inView>
-          <div className="grid gap-6 lg:grid-cols-2 lg:gap-16">
-            <h2 className="max-w-3xl text-3xl font-semibold leading-tight tracking-tight text-foreground sm:text-4xl">
-              {c.who.heading}
-            </h2>
-            <p className="max-w-2xl text-lg leading-relaxed text-muted-foreground">{c.who.body}</p>
-          </div>
-        </BlurFade>
-      </Section>
+        {/* ── The same week, by hand and on its own. */}
+        <Section>
+          <Heading>{c.beforeAfter.heading}</Heading>
+          <BeforeAfter />
+        </Section>
 
-      {/* ── The four reasons ───────────────────────────────────────────────────────────────────────── */}
-      <Section tint>
-        <Heading>{c.reasons.heading}</Heading>
-        <div className="mt-10 grid gap-4 md:grid-cols-2">
-          {c.reasons.items.map((r, i) => (
-            <BlurFade key={r.name} delay={0.06 * i} inView>
-              <div className="h-full rounded-2xl border border-border bg-background p-6 sm:p-8">
-                <h3 className="text-xl font-semibold text-foreground">{r.name}</h3>
-                <p className="mt-3 text-base leading-relaxed text-muted-foreground">{r.body}</p>
-              </div>
-            </BlurFade>
-          ))}
-        </div>
-      </Section>
+        <OfferSteps heading={c.offer.heading} steps={c.offer.steps} link={c.offer.pickLink} />
 
-      {/* ── The 14-day offer: the main ask ─────────────────────────────────────────────────────────── */}
-      <Section id="offer">
-        <OfferViewed position="lower">
-          <div className="rounded-3xl border border-primary/40 bg-primary/5 p-6 sm:p-12">
-            <div className="grid gap-10 lg:grid-cols-[1fr_1.1fr] lg:gap-16">
-              <div>
-                <h2 className="text-3xl font-semibold leading-tight tracking-tight text-foreground sm:text-4xl">
-                  {c.offer.heading}
-                </h2>
-                <BookCallDialog label={c.cta} variant="default" size="lg" className="mt-8 w-full sm:w-auto" track="offer" />
-                <Link
-                  href={c.offer.pickLink.href}
-                  className="mt-5 block max-w-sm text-base text-foreground underline underline-offset-4 hover:text-primary"
-                >
-                  {c.offer.pickLink.label}
-                </Link>
-              </div>
-              <ol className="grid gap-4">
-                {c.offer.steps.map((s, i) => (
-                  <li key={s.name} className="flex gap-4 rounded-2xl border border-border bg-background p-5">
-                    <span className="flex size-8 shrink-0 items-center justify-center rounded-full bg-primary text-sm font-semibold text-primary-foreground">
-                      {i + 1}
-                    </span>
-                    <span>
-                      <span className="block text-base font-semibold text-foreground">{s.name}</span>
-                      <span className="mt-1 block text-base leading-relaxed text-muted-foreground">{s.body}</span>
-                    </span>
-                  </li>
-                ))}
-              </ol>
-            </div>
-          </div>
-        </OfferViewed>
-      </Section>
+        {/* ── The chores owners hand over first, by kind of business. */}
+        <Section>
+          <Heading>{c.useCases.heading}</Heading>
+          <UseCaseTabs />
+        </Section>
 
-      {/* ── Price ──────────────────────────────────────────────────────────────────────────────────── */}
-      <Section id="price" tint>
-        <Heading intro={c.price.intro}>{c.price.heading}</Heading>
-        <div className="mt-10 grid gap-4 lg:grid-cols-[1.4fr_1fr]">
-          <BlurFade inView>
-            <div className="flex h-full flex-col rounded-2xl border border-primary/50 bg-background p-6 sm:p-8">
-              <p className="text-base font-semibold text-foreground">{c.price.managed.name}</p>
-              <p className="mt-3 flex items-baseline gap-2">
-                <span className="text-5xl font-semibold tracking-tight text-foreground">{c.price.managed.price}</span>
-                <span className="text-base text-muted-foreground">{c.price.managed.suffix}</span>
+        {/* ── The four reasons, as a bento. */}
+        <Section>
+          <Heading>{c.reasons.heading}</Heading>
+          <ReasonBento />
+        </Section>
+
+        {/* ── Price: the one plan, beside what the credit tools charge a small team. */}
+        <Section id="price">
+          <Heading>{c.price.heading}</Heading>
+          <div className="mt-8 grid gap-4 lg:grid-cols-12">
+            <div className="o-card flex flex-col p-6 sm:p-8 lg:col-span-5">
+              <p className="flex items-baseline gap-2">
+                <span className="o-display tabular-nums">{c.price.managed.price}</span>
+                <span className="o-body o-muted">{c.price.managed.suffix}</span>
               </p>
-              <p className="mt-3 text-base text-muted-foreground">{c.price.managed.description}</p>
-              <ul className="mt-6 grid flex-1 gap-3 sm:grid-cols-2">
+              <ul className="mt-6 grid gap-3">
                 {c.price.managed.features.map((f) => (
-                  <li key={f} className="flex gap-2 text-base text-foreground">
-                    <Check className="mt-1 size-4 shrink-0 text-primary" weight="bold" />
+                  <li key={f} className="o-body flex gap-2">
+                    <Check className="mt-1 size-4 shrink-0 text-[var(--o-muted)]" weight="bold" />
                     {f}
                   </li>
                 ))}
               </ul>
-              <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:items-center sm:gap-6">
-                <BookCallDialog label={c.cta} variant="default" size="lg" className="w-full sm:w-auto" track="pricing" />
-                <p className="text-sm text-muted-foreground">{c.price.note}</p>
-              </div>
-            </div>
-          </BlurFade>
-          <BlurFade delay={0.08} inView>
-            <div className="flex h-full flex-col rounded-2xl border border-border bg-background p-6 sm:p-8">
-              <p className="text-base font-semibold text-foreground">{c.price.selfInstall.name}</p>
-              <p className="mt-3 flex items-baseline gap-2">
-                <span className="text-5xl font-semibold tracking-tight text-foreground">{c.price.selfInstall.price}</span>
-                <span className="text-base text-muted-foreground">{c.price.selfInstall.suffix}</span>
-              </p>
-              <p className="mt-3 text-base text-muted-foreground">{c.price.selfInstall.description}</p>
-              <ul className="mt-6 grid flex-1 gap-3">
-                {c.price.selfInstall.features.map((f) => (
-                  <li key={f} className="flex gap-2 text-base text-foreground">
-                    <Check className="mt-1 size-4 shrink-0 text-muted-foreground" weight="bold" />
-                    {f}
-                  </li>
-                ))}
-              </ul>
+              <BookCallDialog
+                label={c.cta}
+                variant="default"
+                size="lg"
+                className={`${PAGE_CTA} mt-8 self-start`}
+                track="pricing"
+              />
               <a
                 href={c.links.source}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="mt-8 inline-flex items-center gap-2 text-sm text-muted-foreground underline underline-offset-4 hover:text-foreground"
+                className="o-read o-muted mt-4 inline-flex min-h-11 items-center gap-2 underline-offset-4 hover:text-[var(--o-text)] hover:underline"
               >
                 <GithubLogo className="size-4" />
-                {c.price.selfInstall.link}
+                {c.price.selfInstall.name}: {c.price.selfInstall.price.toLowerCase()}{' '}
+                {c.price.selfInstall.suffix}
               </a>
             </div>
-          </BlurFade>
-        </div>
-      </Section>
-
-      {/* ── Questions (the objections) ─────────────────────────────────────────────────────────────── */}
-      <Section id="questions">
-        <div className="grid gap-10 lg:grid-cols-[1fr_1.6fr] lg:gap-16">
-          <div>
-            <Heading>{c.questions.heading}</Heading>
-            <BlurFade delay={0.1} inView>
-              <div className="mt-8 rounded-2xl border border-border bg-card p-6">
-                <p className="text-lg font-semibold text-foreground">{c.questions.asideHeading}</p>
-                <p className="mt-2 text-base leading-relaxed text-muted-foreground">{c.questions.asideBody}</p>
-                <BookCallDialog label={c.cta} variant="default" size="default" className="mt-5" track="faq" />
-              </div>
-            </BlurFade>
-          </div>
-          <div className="grid gap-3 sm:grid-cols-2">
-            {c.questions.items.map((it, i) => (
-              <BlurFade key={it.q} delay={0.04 * i} inView>
-                <div className="h-full rounded-2xl border border-border bg-card p-5 sm:p-6">
-                  <h3 className="text-base font-semibold text-foreground">{it.q}</h3>
-                  <p className="mt-2 text-base leading-relaxed text-muted-foreground">{it.a}</p>
-                </div>
-              </BlurFade>
-            ))}
-          </div>
-        </div>
-      </Section>
-
-      {/* ── Closing ask ────────────────────────────────────────────────────────────────────────────── */}
-      <Section tint>
-        <BlurFade inView>
-          <div className="flex flex-col gap-8 lg:flex-row lg:items-end lg:justify-between">
-            <div>
-              <h2 className="max-w-3xl text-3xl font-semibold leading-tight tracking-tight text-foreground sm:text-4xl">
-                {c.footer.ctaHeading}
-              </h2>
-              <p className="mt-4 max-w-2xl text-base leading-relaxed text-muted-foreground sm:text-lg">
-                {c.footer.ctaBody}
-              </p>
+            <div className="o-card p-2 lg:col-span-7">
+              <p className="o-read o-muted px-4 pb-2 pt-3">{FLAT_PRICE.compare.heading}</p>
+              <ul className="grid gap-2">
+                {ours ? (
+                  <li className="o-inset grid gap-1 px-4 py-4 sm:grid-cols-[160px_1fr] sm:gap-4">
+                    <span className="o-body font-medium">{ours.tool}</span>
+                    <span className="o-read font-medium">{ours.pays}</span>
+                  </li>
+                ) : null}
+                {rivals.map((r) => (
+                  <li
+                    key={r.tool}
+                    className="grid gap-1 px-4 py-3 sm:grid-cols-[160px_1fr] sm:gap-4"
+                  >
+                    <span className="o-body">{r.tool}</span>
+                    <span className="o-read o-muted">{r.pays}</span>
+                  </li>
+                ))}
+              </ul>
+              <Link
+                href={FLAT_PRICE_PATH}
+                className="o-read o-muted inline-flex min-h-11 items-center px-4 underline underline-offset-4 hover:text-[var(--o-text)]"
+              >
+                {c.footerLinks.find((l) => l.href === FLAT_PRICE_PATH)?.label}
+              </Link>
             </div>
-            <BookCallDialog label={c.cta} variant="default" size="lg" className="w-full sm:w-auto" track="footer" />
           </div>
-        </BlurFade>
-      </Section>
+        </Section>
+
+        <Questions heading={c.questions.heading} items={c.questions.items} />
+        <ClosingAsk heading={c.footer.ctaHeading} />
+      </main>
 
       <SiteFooter links={c.footerLinks} />
-    </PublicPage>
+    </OwnerPage>
   );
 }

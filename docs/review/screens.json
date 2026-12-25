@@ -1,454 +1,581 @@
 [
-  {
-    "id": "hero-1440",
-    "name": "First screen, desktop",
-    "group": "Home page",
-    "what": "What an owner sees first at 1440 wide",
-    "file": "screens/hero-1440.jpg",
-    "versions": [
-      {
-        "v": 1,
-        "label": "Before: main",
-        "at": "2026-12-25T06:40:00Z",
-        "file": "screens/v/hero-1440-1.jpg",
-        "what": "Live today: an enterprise headline about operating with the intelligence of the entire enterprise, for banks and insurers."
-      },
-      {
-        "v": 2,
-        "label": "In the owner's words",
-        "at": "2026-12-25T07:10:00Z",
-        "file": "screens/v/hero-1440-2.jpg",
-        "what": "Who it's for, the settled headline, the line under it, Book a call with the 14-day offer beside it, and five pieces of busywork said the way an owner would say them."
-      },
-      {
-        "v": 3,
-        "label": "Voice pass",
-        "at": "2026-12-25T08:05:00Z",
-        "file": "screens/v/hero-1440-3.jpg",
-        "what": "Every line put through 3x so-what, BLUF, WIIFY, aspirational and the delete test. The pain quotes are gone, and the page reads at grade 2."
-      }
-    ]
-  },
-  {
-    "id": "hero-375",
-    "name": "First screen, phone",
-    "group": "Home page",
-    "what": "What an owner sees first at 375 wide",
-    "file": "screens/hero-375.jpg",
-    "versions": [
-      {
-        "v": 1,
-        "label": "Before: main",
-        "at": "2026-12-25T06:40:00Z",
-        "file": "screens/v/hero-375-1.jpg",
-        "what": "Live today: the enterprise headline fills the phone screen."
-      },
-      {
-        "v": 2,
-        "label": "In the owner's words",
-        "at": "2026-12-25T07:10:00Z",
-        "file": "screens/v/hero-375-2.jpg",
-        "what": "The headline, the line under it, a full-width Book a call and the offer, all in the first screen."
-      },
-      {
-        "v": 3,
-        "label": "Voice pass",
-        "at": "2026-12-25T08:05:00Z",
-        "file": "screens/v/hero-375-3.jpg",
-        "what": "Every line put through 3x so-what, BLUF, WIIFY, aspirational and the delete test. The pain quotes are gone, and the page reads at grade 2."
-      }
-    ]
-  },
-  {
-    "id": "page-1440",
-    "name": "Whole page, desktop",
-    "group": "Home page",
-    "what": "Top to bottom at 1440 wide",
-    "file": "screens/page-1440.jpg",
-    "versions": [
-      {
-        "v": 1,
-        "label": "Before: main",
-        "at": "2026-12-25T06:40:00Z",
-        "file": "screens/v/page-1440-1.jpg",
-        "what": "Live today: control plane animation, product tour on banking data, four layers, numbers, outcomes, trust, three plans and an enterprise FAQ."
-      },
-      {
-        "v": 2,
-        "label": "In the owner's words",
-        "at": "2026-12-25T07:10:00Z",
-        "file": "screens/v/page-1440-2.jpg",
-        "what": "Hero, who it's for with their own words, the four reasons, the 14-day offer as the main ask, one flat price, the objections answered, and a closing Book a call."
-      },
-      {
-        "v": 3,
-        "label": "Voice pass",
-        "at": "2026-12-25T08:05:00Z",
-        "file": "screens/v/page-1440-3.jpg",
-        "what": "Every line put through 3x so-what, BLUF, WIIFY, aspirational and the delete test. The pain quotes are gone, and the page reads at grade 2."
-      }
-    ]
-  },
-  {
-    "id": "page-375",
-    "name": "Whole page, phone",
-    "group": "Home page",
-    "what": "Top to bottom at 375 wide",
-    "file": "screens/page-375.jpg",
-    "versions": [
-      {
-        "v": 1,
-        "label": "Before: main",
-        "at": "2026-12-25T06:40:00Z",
-        "file": "screens/v/page-375-1.jpg"
-      },
-      {
-        "v": 2,
-        "label": "In the owner's words",
-        "at": "2026-12-25T07:10:00Z",
-        "file": "screens/v/page-375-2.jpg",
-        "what": "The same sections stacked for a phone; every button is Book a call."
-      },
-      {
-        "v": 3,
-        "label": "Voice pass",
-        "at": "2026-12-25T08:05:00Z",
-        "file": "screens/v/page-375-3.jpg",
-        "what": "Every line put through 3x so-what, BLUF, WIIFY, aspirational and the delete test. The pain quotes are gone, and the page reads at grade 2."
-      }
-    ]
-  },
-  {
-    "id": "offer-flow",
-    "name": "The 14-day offer, then Book a call",
-    "group": "Home page",
-    "what": "Scroll to the offer and book: offer_viewed fires as it scrolls in, book_call_clicked on the click",
-    "file": "screens/offer-flow.jpg",
-    "clip": "screens/offer-flow.mp4",
-    "versions": [
-      {
-        "v": 2,
-        "label": "In the owner's words",
-        "at": "2026-12-25T07:15:00Z",
-        "file": "screens/v/offer-flow-2.jpg",
-        "clip": "screens/v/offer-flow-2.mp4"
-      },
-      {
-        "v": 3,
-        "label": "Voice pass",
-        "at": "2026-12-25T08:10:00Z",
-        "file": "screens/v/offer-flow-3.jpg",
-        "clip": "screens/v/offer-flow-3.mp4"
-      }
-    ]
-  },
-  {
-    "id": "flat-hero-1440",
-    "name": "First screen, desktop",
-    "group": "Flat price, no credits",
-    "what": "The answer first at 1440: the flat $149.50, no credits, Book a call with the 14-day offer, and what the price covers.",
-    "file": "screens/flat-hero-1440.jpg",
-    "versions": [
-      {
-        "v": 1,
-        "label": "Before: 404",
-        "at": "2026-12-25T09:00:00Z",
-        "file": "screens/v/flat-hero-1440-1.jpg",
-        "what": "Live today: this address is a 404 page, so a search for flat-price AI automation finds nothing of ours."
-      },
-      {
-        "v": 2,
-        "label": "The article",
-        "at": "2026-12-25T10:30:00Z",
-        "file": "screens/v/flat-hero-1440-2.jpg",
-        "what": "The answer first at 1440: the flat $149.50, no credits, Book a call with the 14-day offer, and what the price covers."
-      },
-      {
-        "v": 3,
-        "label": "Live",
-        "at": "2026-12-25T11:30:00Z",
-        "file": "screens/v/flat-hero-1440-3.jpg",
-        "what": "Live on console.getoffgridai.co/ai-automation-flat-price after the deploy, with the voice-pass copy."
-      }
-    ]
-  },
-  {
-    "id": "flat-hero-375",
-    "name": "First screen, phone",
-    "group": "Flat price, no credits",
-    "what": "The same answer at 375: headline, answer, a full-width Book a call, then the price card.",
-    "file": "screens/flat-hero-375.jpg",
-    "versions": [
-      {
-        "v": 1,
-        "label": "Before: 404",
-        "at": "2026-12-25T09:00:00Z",
-        "file": "screens/v/flat-hero-375-1.jpg",
-        "what": "Live today: this address is a 404 page, so a search for flat-price AI automation finds nothing of ours."
-      },
-      {
-        "v": 2,
-        "label": "The article",
-        "at": "2026-12-25T10:30:00Z",
-        "file": "screens/v/flat-hero-375-2.jpg",
-        "what": "The same answer at 375: headline, answer, a full-width Book a call, then the price card."
-      },
-      {
-        "v": 3,
-        "label": "Live",
-        "at": "2026-12-25T11:30:00Z",
-        "file": "screens/v/flat-hero-375-3.jpg",
-        "what": "Live on console.getoffgridai.co/ai-automation-flat-price after the deploy, with the voice-pass copy."
-      }
-    ]
-  },
-  {
-    "id": "flat-page-1440",
-    "name": "Whole article, desktop",
-    "group": "Flat price, no credits",
-    "what": "Answer, why flat beats credits, the cost table with each rival linked to its own pricing page, what happens when you book, the FAQ, the closing ask.",
-    "file": "screens/flat-page-1440.jpg",
-    "versions": [
-      {
-        "v": 1,
-        "label": "Before: 404",
-        "at": "2026-12-25T09:00:00Z",
-        "file": "screens/v/flat-page-1440-1.jpg",
-        "what": "Live today: this address is a 404 page, so a search for flat-price AI automation finds nothing of ours."
-      },
-      {
-        "v": 2,
-        "label": "The article",
-        "at": "2026-12-25T10:30:00Z",
-        "file": "screens/v/flat-page-1440-2.jpg",
-        "what": "Answer, why flat beats credits, the cost table with each rival linked to its own pricing page, what happens when you book, the FAQ, the closing ask."
-      },
-      {
-        "v": 3,
-        "label": "Live",
-        "at": "2026-12-25T11:30:00Z",
-        "file": "screens/v/flat-page-1440-3.jpg",
-        "what": "Live on console.getoffgridai.co/ai-automation-flat-price after the deploy, with the voice-pass copy."
-      }
-    ]
-  },
-  {
-    "id": "flat-page-375",
-    "name": "Whole article, phone",
-    "group": "Flat price, no credits",
-    "what": "The cost table turns into cards on a phone, ours first; every section stacks with one Book a call each.",
-    "file": "screens/flat-page-375.jpg",
-    "versions": [
-      {
-        "v": 1,
-        "label": "Before: 404",
-        "at": "2026-12-25T09:00:00Z",
-        "file": "screens/v/flat-page-375-1.jpg",
-        "what": "Live today: this address is a 404 page, so a search for flat-price AI automation finds nothing of ours."
-      },
-      {
-        "v": 2,
-        "label": "The article",
-        "at": "2026-12-25T10:30:00Z",
-        "file": "screens/v/flat-page-375-2.jpg",
-        "what": "The cost table turns into cards on a phone, ours first; every section stacks with one Book a call each."
-      },
-      {
-        "v": 3,
-        "label": "Live",
-        "at": "2026-12-25T11:30:00Z",
-        "file": "screens/v/flat-page-375-3.jpg",
-        "what": "Live on console.getoffgridai.co/ai-automation-flat-price after the deploy, with the voice-pass copy."
-      }
-    ]
-  },
-  {
-    "id": "flat-flow",
-    "name": "From the price table to a booked call",
-    "group": "Flat price, no credits",
-    "what": "Scroll to the cost comparison, click Book a call, and the booking calendar opens right there. book_call_clicked fires with button: pricing.",
-    "file": "screens/flat-flow.jpg",
-    "clip": "screens/flat-flow.mp4",
-    "versions": [
-      {
-        "v": 1,
-        "label": "The flow",
-        "at": "2026-12-25T10:30:00Z",
-        "file": "screens/v/flat-flow-1.jpg",
-        "clip": "screens/v/flat-flow-1.mp4"
-      }
-    ]
-  },
-  {
-    "id": "five-hero-1440",
-    "name": "First screen, desktop",
-    "group": "Pick your first five",
-    "what": "What an owner sees first at 1440 wide",
-    "file": "screens/five-hero-1440.jpg",
-    "versions": [
-      {
-        "v": 1,
-        "label": "Before: live (404)",
-        "at": "2026-12-25T08:15:00Z",
-        "file": "screens/v/five-hero-1440-1.jpg",
-        "what": "The page does not exist yet."
-      },
-      {
-        "v": 2,
-        "label": "Pick your first five",
-        "at": "2026-12-25T08:40:00Z",
-        "file": "screens/v/five-hero-1440-2.jpg",
-        "what": "Answer first, a good-first-pick checklist, 31 real chores in six groups by kind of business, what happens when you book, six FAQs and Book a call. No forms."
-      }
-    ]
-  },
-  {
-    "id": "five-hero-375",
-    "name": "First screen, phone",
-    "group": "Pick your first five",
-    "what": "What an owner sees first at 375 wide",
-    "file": "screens/five-hero-375.jpg",
-    "versions": [
-      {
-        "v": 1,
-        "label": "Before: live (404)",
-        "at": "2026-12-25T08:15:00Z",
-        "file": "screens/v/five-hero-375-1.jpg",
-        "what": "The page does not exist yet."
-      },
-      {
-        "v": 2,
-        "label": "Pick your first five",
-        "at": "2026-12-25T08:40:00Z",
-        "file": "screens/v/five-hero-375-2.jpg",
-        "what": "Answer first, a good-first-pick checklist, 31 real chores in six groups by kind of business, what happens when you book, six FAQs and Book a call. No forms."
-      }
-    ]
-  },
-  {
-    "id": "five-page-1440",
-    "name": "Whole page, desktop",
-    "group": "Pick your first five",
-    "what": "The full page at 1440 wide",
-    "file": "screens/five-page-1440.jpg",
-    "versions": [
-      {
-        "v": 1,
-        "label": "Before: live (404)",
-        "at": "2026-12-25T08:15:00Z",
-        "file": "screens/v/five-page-1440-1.jpg",
-        "what": "The page does not exist yet."
-      },
-      {
-        "v": 2,
-        "label": "Pick your first five",
-        "at": "2026-12-25T08:40:00Z",
-        "file": "screens/v/five-page-1440-2.jpg",
-        "what": "Answer first, a good-first-pick checklist, 31 real chores in six groups by kind of business, what happens when you book, six FAQs and Book a call. No forms."
-      }
-    ]
-  },
-  {
-    "id": "five-page-375",
-    "name": "Whole page, phone",
-    "group": "Pick your first five",
-    "what": "The full page at 375 wide",
-    "file": "screens/five-page-375.jpg",
-    "versions": [
-      {
-        "v": 1,
-        "label": "Before: live (404)",
-        "at": "2026-12-25T08:15:00Z",
-        "file": "screens/v/five-page-375-1.jpg",
-        "what": "The page does not exist yet."
-      },
-      {
-        "v": 2,
-        "label": "Pick your first five",
-        "at": "2026-12-25T08:40:00Z",
-        "file": "screens/v/five-page-375-2.jpg",
-        "what": "Answer first, a good-first-pick checklist, 31 real chores in six groups by kind of business, what happens when you book, six FAQs and Book a call. No forms."
-      }
-    ]
-  },
-  {
-    "id": "five-home-offer-1440",
-    "name": "Home page offer, desktop",
-    "group": "Pick your first five",
-    "what": "The home page 14-day offer with its new link to the page",
-    "file": "screens/five-home-offer-1440.jpg",
-    "versions": [
-      {
-        "v": 1,
-        "label": "Link from the offer",
-        "at": "2026-12-25T08:40:00Z",
-        "file": "screens/v/five-home-offer-1440-1.jpg",
-        "what": "Under Book a call: 'Not sure which five? Pick from real chores, by kind of business'."
-      }
-    ]
-  },
-  {
-    "id": "lindy-hero-1440",
-    "name": "First screen, desktop",
-    "group": "OGAC vs Lindy",
-    "what": "The answer first, with what a five-person team pays on each beside it, at 1440 wide",
-    "file": "screens/lindy-hero-1440.jpg",
-    "versions": [
-      {
-        "v": 1,
-        "label": "New page",
-        "at": "2026-12-25T10:00:00Z",
-        "file": "screens/lindy-hero-1440.jpg",
-        "what": "The answer first, with what a five-person team pays on each beside it, at 1440 wide"
-      }
-    ]
-  },
-  {
-    "id": "lindy-hero-375",
-    "name": "First screen, phone",
-    "group": "OGAC vs Lindy",
-    "what": "The answer first at 375 wide",
-    "file": "screens/lindy-hero-375.jpg",
-    "versions": [
-      {
-        "v": 1,
-        "label": "New page",
-        "at": "2026-12-25T10:00:00Z",
-        "file": "screens/lindy-hero-375.jpg",
-        "what": "The answer first at 375 wide"
-      }
-    ]
-  },
-  {
-    "id": "lindy-page-1440",
-    "name": "Whole page, desktop",
-    "group": "OGAC vs Lindy",
-    "what": "Answer, side-by-side table sourced to Lindy pricing, what the difference means, when Lindy is the better pick, what happens when you book, FAQ, closing ask",
-    "file": "screens/lindy-page-1440.jpg",
-    "versions": [
-      {
-        "v": 1,
-        "label": "New page",
-        "at": "2026-12-25T10:00:00Z",
-        "file": "screens/lindy-page-1440.jpg",
-        "what": "Answer, side-by-side table sourced to Lindy pricing, what the difference means, when Lindy is the better pick, what happens when you book, FAQ, closing ask"
-      }
-    ]
-  },
-  {
-    "id": "lindy-page-375",
-    "name": "Whole page, phone",
-    "group": "OGAC vs Lindy",
-    "what": "The same page at 375 wide, with the table as one card per topic",
-    "file": "screens/lindy-page-375.jpg",
-    "versions": [
-      {
-        "v": 1,
-        "label": "New page",
-        "at": "2026-12-25T10:00:00Z",
-        "file": "screens/lindy-page-375.jpg",
-        "what": "The same page at 375 wide, with the table as one card per topic"
-      }
-    ]
-  }
+ {
+  "id": "checks",
+  "name": "Phone and desktop checks",
+  "group": "Checks",
+  "what": "No sideways scroll at 320 or 375, one Book a call on every first screen, no tap target under 44px, no reading text under 16px on phones, every answer folded.",
+  "file": "screens/checks.jpg",
+  "versions": [
+   {
+    "v": 1,
+    "label": "Overhaul checks",
+    "at": "2026-12-25T03:22:37Z",
+    "file": "screens/checks.jpg"
+   }
+  ]
+ },
+ {
+  "id": "hero-1440",
+  "name": "First screen, desktop",
+  "group": "Home page",
+  "what": "What an owner sees first at 1440 wide",
+  "file": "screens/v/hero-1440-4.jpg",
+  "versions": [
+   {
+    "v": 1,
+    "label": "Before: main",
+    "at": "2026-12-25T06:40:00Z",
+    "file": "screens/v/hero-1440-1.jpg",
+    "what": "Live today: an enterprise headline about operating with the intelligence of the entire enterprise, for banks and insurers."
+   },
+   {
+    "v": 2,
+    "label": "In the owner's words",
+    "at": "2026-12-25T07:10:00Z",
+    "file": "screens/v/hero-1440-2.jpg",
+    "what": "Who it's for, the settled headline, the line under it, Book a call with the 14-day offer beside it, and five pieces of busywork said the way an owner would say them."
+   },
+   {
+    "v": 3,
+    "label": "Voice pass",
+    "at": "2026-12-25T08:05:00Z",
+    "file": "screens/v/hero-1440-3.jpg",
+    "what": "Every line put through 3x so-what, BLUF, WIIFY, aspirational and the delete test. The pain quotes are gone, and the page reads at grade 2."
+   },
+   {
+    "v": 4,
+    "label": "Overhaul: light, rival pattern, drawings",
+    "at": "2026-12-25T03:22:37Z",
+    "file": "screens/v/hero-1440-4.jpg",
+    "what": "Light ground, the promise at 64px, one Book a call with the four reasons to say yes under it, and a box that types a chore and plays its run to done."
+   }
+  ]
+ },
+ {
+  "id": "hero-375",
+  "name": "First screen, phone",
+  "group": "Home page",
+  "what": "What an owner sees first at 375 wide",
+  "file": "screens/v/hero-375-4.jpg",
+  "versions": [
+   {
+    "v": 1,
+    "label": "Before: main",
+    "at": "2026-12-25T06:40:00Z",
+    "file": "screens/v/hero-375-1.jpg",
+    "what": "Live today: the enterprise headline fills the phone screen."
+   },
+   {
+    "v": 2,
+    "label": "In the owner's words",
+    "at": "2026-12-25T07:10:00Z",
+    "file": "screens/v/hero-375-2.jpg",
+    "what": "The headline, the line under it, a full-width Book a call and the offer, all in the first screen."
+   },
+   {
+    "v": 3,
+    "label": "Voice pass",
+    "at": "2026-12-25T08:05:00Z",
+    "file": "screens/v/hero-375-3.jpg",
+    "what": "Every line put through 3x so-what, BLUF, WIIFY, aspirational and the delete test. The pain quotes are gone, and the page reads at grade 2."
+   },
+   {
+    "v": 4,
+    "label": "Overhaul: light, rival pattern, drawings",
+    "at": "2026-12-25T03:22:37Z",
+    "file": "screens/v/hero-375-4.jpg",
+    "what": "Light ground, the promise at 64px, one Book a call with the four reasons to say yes under it, and a box that types a chore and plays its run to done."
+   }
+  ]
+ },
+ {
+  "id": "page-1440",
+  "name": "Whole page, desktop",
+  "group": "Home page",
+  "what": "Top to bottom at 1440 wide",
+  "file": "screens/v/page-1440-4.jpg",
+  "versions": [
+   {
+    "v": 1,
+    "label": "Before: main",
+    "at": "2026-12-25T06:40:00Z",
+    "file": "screens/v/page-1440-1.jpg",
+    "what": "Live today: control plane animation, product tour on banking data, four layers, numbers, outcomes, trust, three plans and an enterprise FAQ."
+   },
+   {
+    "v": 2,
+    "label": "In the owner's words",
+    "at": "2026-12-25T07:10:00Z",
+    "file": "screens/v/page-1440-2.jpg",
+    "what": "Hero, who it's for with their own words, the four reasons, the 14-day offer as the main ask, one flat price, the objections answered, and a closing Book a call."
+   },
+   {
+    "v": 3,
+    "label": "Voice pass",
+    "at": "2026-12-25T08:05:00Z",
+    "file": "screens/v/page-1440-3.jpg",
+    "what": "Every line put through 3x so-what, BLUF, WIIFY, aspirational and the delete test. The pain quotes are gone, and the page reads at grade 2."
+   },
+   {
+    "v": 4,
+    "label": "Overhaul: light, rival pattern, drawings",
+    "at": "2026-12-25T03:22:37Z",
+    "file": "screens/v/page-1440-4.jpg",
+    "what": "Rebuilt on the pattern the automation rivals share: hero run, before and after, three steps with drawings, chores by kind of business, reasons as a bento, price beside the credit tools, folded questions, dark closing ask."
+   }
+  ]
+ },
+ {
+  "id": "page-375",
+  "name": "Whole page, phone",
+  "group": "Home page",
+  "what": "Top to bottom at 375 wide",
+  "file": "screens/v/page-375-4.jpg",
+  "versions": [
+   {
+    "v": 1,
+    "label": "Before: main",
+    "at": "2026-12-25T06:40:00Z",
+    "file": "screens/v/page-375-1.jpg"
+   },
+   {
+    "v": 2,
+    "label": "In the owner's words",
+    "at": "2026-12-25T07:10:00Z",
+    "file": "screens/v/page-375-2.jpg",
+    "what": "The same sections stacked for a phone; every button is Book a call."
+   },
+   {
+    "v": 3,
+    "label": "Voice pass",
+    "at": "2026-12-25T08:05:00Z",
+    "file": "screens/v/page-375-3.jpg",
+    "what": "Every line put through 3x so-what, BLUF, WIIFY, aspirational and the delete test. The pain quotes are gone, and the page reads at grade 2."
+   },
+   {
+    "v": 4,
+    "label": "Overhaul: light, rival pattern, drawings",
+    "at": "2026-12-25T03:22:37Z",
+    "file": "screens/v/page-375-4.jpg",
+    "what": "Rebuilt on the pattern the automation rivals share: hero run, before and after, three steps with drawings, chores by kind of business, reasons as a bento, price beside the credit tools, folded questions, dark closing ask."
+   }
+  ]
+ },
+ {
+  "id": "offer-flow",
+  "name": "The 14-day offer, then Book a call",
+  "group": "Home page",
+  "what": "Scroll to the offer and book: offer_viewed fires as it scrolls in, book_call_clicked on the click",
+  "file": "screens/offer-flow.jpg",
+  "clip": "screens/offer-flow.mp4",
+  "versions": [
+   {
+    "v": 2,
+    "label": "In the owner's words",
+    "at": "2026-12-25T07:15:00Z",
+    "file": "screens/v/offer-flow-2.jpg",
+    "clip": "screens/v/offer-flow-2.mp4"
+   },
+   {
+    "v": 3,
+    "label": "Voice pass",
+    "at": "2026-12-25T08:10:00Z",
+    "file": "screens/v/offer-flow-3.jpg",
+    "clip": "screens/v/offer-flow-3.mp4"
+   }
+  ]
+ },
+ {
+  "id": "flat-hero-1440",
+  "name": "First screen, desktop",
+  "group": "Flat price, no credits",
+  "what": "The answer first at 1440: the flat $149.50, no credits, Book a call with the 14-day offer, and what the price covers.",
+  "file": "screens/v/flat-hero-1440-4.jpg",
+  "versions": [
+   {
+    "v": 1,
+    "label": "Before: 404",
+    "at": "2026-12-25T09:00:00Z",
+    "file": "screens/v/flat-hero-1440-1.jpg",
+    "what": "Live today: this address is a 404 page, so a search for flat-price AI automation finds nothing of ours."
+   },
+   {
+    "v": 2,
+    "label": "The article",
+    "at": "2026-12-25T10:30:00Z",
+    "file": "screens/v/flat-hero-1440-2.jpg",
+    "what": "The answer first at 1440: the flat $149.50, no credits, Book a call with the 14-day offer, and what the price covers."
+   },
+   {
+    "v": 3,
+    "label": "Live",
+    "at": "2026-12-25T11:30:00Z",
+    "file": "screens/v/flat-hero-1440-3.jpg",
+    "what": "Live on console.getoffgridai.co/ai-automation-flat-price after the deploy, with the voice-pass copy."
+   },
+   {
+    "v": 4,
+    "label": "Overhaul: light, rival pattern, drawings",
+    "at": "2026-12-25T03:22:37Z",
+    "file": "screens/v/flat-hero-1440-4.jpg",
+    "what": "Owner layer: one ground, one type scale, the price card with its drawing, the comparison as one table, steps with drawings, questions folded."
+   }
+  ]
+ },
+ {
+  "id": "flat-hero-375",
+  "name": "First screen, phone",
+  "group": "Flat price, no credits",
+  "what": "The same answer at 375: headline, answer, a full-width Book a call, then the price card.",
+  "file": "screens/v/flat-hero-375-4.jpg",
+  "versions": [
+   {
+    "v": 1,
+    "label": "Before: 404",
+    "at": "2026-12-25T09:00:00Z",
+    "file": "screens/v/flat-hero-375-1.jpg",
+    "what": "Live today: this address is a 404 page, so a search for flat-price AI automation finds nothing of ours."
+   },
+   {
+    "v": 2,
+    "label": "The article",
+    "at": "2026-12-25T10:30:00Z",
+    "file": "screens/v/flat-hero-375-2.jpg",
+    "what": "The same answer at 375: headline, answer, a full-width Book a call, then the price card."
+   },
+   {
+    "v": 3,
+    "label": "Live",
+    "at": "2026-12-25T11:30:00Z",
+    "file": "screens/v/flat-hero-375-3.jpg",
+    "what": "Live on console.getoffgridai.co/ai-automation-flat-price after the deploy, with the voice-pass copy."
+   },
+   {
+    "v": 4,
+    "label": "Overhaul: light, rival pattern, drawings",
+    "at": "2026-12-25T03:22:37Z",
+    "file": "screens/v/flat-hero-375-4.jpg",
+    "what": "Owner layer: one ground, one type scale, the price card with its drawing, the comparison as one table, steps with drawings, questions folded."
+   }
+  ]
+ },
+ {
+  "id": "flat-page-1440",
+  "name": "Whole article, desktop",
+  "group": "Flat price, no credits",
+  "what": "Answer, why flat beats credits, the cost table with each rival linked to its own pricing page, what happens when you book, the FAQ, the closing ask.",
+  "file": "screens/v/flat-page-1440-4.jpg",
+  "versions": [
+   {
+    "v": 1,
+    "label": "Before: 404",
+    "at": "2026-12-25T09:00:00Z",
+    "file": "screens/v/flat-page-1440-1.jpg",
+    "what": "Live today: this address is a 404 page, so a search for flat-price AI automation finds nothing of ours."
+   },
+   {
+    "v": 2,
+    "label": "The article",
+    "at": "2026-12-25T10:30:00Z",
+    "file": "screens/v/flat-page-1440-2.jpg",
+    "what": "Answer, why flat beats credits, the cost table with each rival linked to its own pricing page, what happens when you book, the FAQ, the closing ask."
+   },
+   {
+    "v": 3,
+    "label": "Live",
+    "at": "2026-12-25T11:30:00Z",
+    "file": "screens/v/flat-page-1440-3.jpg",
+    "what": "Live on console.getoffgridai.co/ai-automation-flat-price after the deploy, with the voice-pass copy."
+   },
+   {
+    "v": 4,
+    "label": "Overhaul: light, rival pattern, drawings",
+    "at": "2026-12-25T03:22:37Z",
+    "file": "screens/v/flat-page-1440-4.jpg",
+    "what": "Owner layer: one ground, one type scale, the price card with its drawing, the comparison as one table, steps with drawings, questions folded."
+   }
+  ]
+ },
+ {
+  "id": "flat-page-375",
+  "name": "Whole article, phone",
+  "group": "Flat price, no credits",
+  "what": "The cost table turns into cards on a phone, ours first; every section stacks with one Book a call each.",
+  "file": "screens/v/flat-page-375-4.jpg",
+  "versions": [
+   {
+    "v": 1,
+    "label": "Before: 404",
+    "at": "2026-12-25T09:00:00Z",
+    "file": "screens/v/flat-page-375-1.jpg",
+    "what": "Live today: this address is a 404 page, so a search for flat-price AI automation finds nothing of ours."
+   },
+   {
+    "v": 2,
+    "label": "The article",
+    "at": "2026-12-25T10:30:00Z",
+    "file": "screens/v/flat-page-375-2.jpg",
+    "what": "The cost table turns into cards on a phone, ours first; every section stacks with one Book a call each."
+   },
+   {
+    "v": 3,
+    "label": "Live",
+    "at": "2026-12-25T11:30:00Z",
+    "file": "screens/v/flat-page-375-3.jpg",
+    "what": "Live on console.getoffgridai.co/ai-automation-flat-price after the deploy, with the voice-pass copy."
+   },
+   {
+    "v": 4,
+    "label": "Overhaul: light, rival pattern, drawings",
+    "at": "2026-12-25T03:22:37Z",
+    "file": "screens/v/flat-page-375-4.jpg",
+    "what": "Owner layer: one ground, one type scale, the price card with its drawing, the comparison as one table, steps with drawings, questions folded."
+   }
+  ]
+ },
+ {
+  "id": "flat-flow",
+  "name": "From the price table to a booked call",
+  "group": "Flat price, no credits",
+  "what": "Scroll to the cost comparison, click Book a call, and the booking calendar opens right there. book_call_clicked fires with button: pricing.",
+  "file": "screens/flat-flow.jpg",
+  "clip": "screens/flat-flow.mp4",
+  "versions": [
+   {
+    "v": 1,
+    "label": "The flow",
+    "at": "2026-12-25T10:30:00Z",
+    "file": "screens/v/flat-flow-1.jpg",
+    "clip": "screens/v/flat-flow-1.mp4"
+   }
+  ]
+ },
+ {
+  "id": "five-hero-1440",
+  "name": "First screen, desktop",
+  "group": "Pick your first five",
+  "what": "What an owner sees first at 1440 wide",
+  "file": "screens/v/five-hero-1440-3.jpg",
+  "versions": [
+   {
+    "v": 1,
+    "label": "Before: live (404)",
+    "at": "2026-12-25T08:15:00Z",
+    "file": "screens/v/five-hero-1440-1.jpg",
+    "what": "The page does not exist yet."
+   },
+   {
+    "v": 2,
+    "label": "Pick your first five",
+    "at": "2026-12-25T08:40:00Z",
+    "file": "screens/v/five-hero-1440-2.jpg",
+    "what": "Answer first, a good-first-pick checklist, 31 real chores in six groups by kind of business, what happens when you book, six FAQs and Book a call. No forms."
+   },
+   {
+    "v": 3,
+    "label": "Overhaul: light, rival pattern, drawings",
+    "at": "2026-12-25T03:22:37Z",
+    "file": "screens/v/five-hero-1440-3.jpg",
+    "what": "Owner layer: the menu of chores as one card per kind of business, a sideways jump list on phones, steps with drawings, questions folded."
+   }
+  ]
+ },
+ {
+  "id": "five-hero-375",
+  "name": "First screen, phone",
+  "group": "Pick your first five",
+  "what": "What an owner sees first at 375 wide",
+  "file": "screens/v/five-hero-375-3.jpg",
+  "versions": [
+   {
+    "v": 1,
+    "label": "Before: live (404)",
+    "at": "2026-12-25T08:15:00Z",
+    "file": "screens/v/five-hero-375-1.jpg",
+    "what": "The page does not exist yet."
+   },
+   {
+    "v": 2,
+    "label": "Pick your first five",
+    "at": "2026-12-25T08:40:00Z",
+    "file": "screens/v/five-hero-375-2.jpg",
+    "what": "Answer first, a good-first-pick checklist, 31 real chores in six groups by kind of business, what happens when you book, six FAQs and Book a call. No forms."
+   },
+   {
+    "v": 3,
+    "label": "Overhaul: light, rival pattern, drawings",
+    "at": "2026-12-25T03:22:37Z",
+    "file": "screens/v/five-hero-375-3.jpg",
+    "what": "Owner layer: the menu of chores as one card per kind of business, a sideways jump list on phones, steps with drawings, questions folded."
+   }
+  ]
+ },
+ {
+  "id": "five-page-1440",
+  "name": "Whole page, desktop",
+  "group": "Pick your first five",
+  "what": "The full page at 1440 wide",
+  "file": "screens/v/five-page-1440-3.jpg",
+  "versions": [
+   {
+    "v": 1,
+    "label": "Before: live (404)",
+    "at": "2026-12-25T08:15:00Z",
+    "file": "screens/v/five-page-1440-1.jpg",
+    "what": "The page does not exist yet."
+   },
+   {
+    "v": 2,
+    "label": "Pick your first five",
+    "at": "2026-12-25T08:40:00Z",
+    "file": "screens/v/five-page-1440-2.jpg",
+    "what": "Answer first, a good-first-pick checklist, 31 real chores in six groups by kind of business, what happens when you book, six FAQs and Book a call. No forms."
+   },
+   {
+    "v": 3,
+    "label": "Overhaul: light, rival pattern, drawings",
+    "at": "2026-12-25T03:22:37Z",
+    "file": "screens/v/five-page-1440-3.jpg",
+    "what": "Owner layer: the menu of chores as one card per kind of business, a sideways jump list on phones, steps with drawings, questions folded."
+   }
+  ]
+ },
+ {
+  "id": "five-page-375",
+  "name": "Whole page, phone",
+  "group": "Pick your first five",
+  "what": "The full page at 375 wide",
+  "file": "screens/v/five-page-375-3.jpg",
+  "versions": [
+   {
+    "v": 1,
+    "label": "Before: live (404)",
+    "at": "2026-12-25T08:15:00Z",
+    "file": "screens/v/five-page-375-1.jpg",
+    "what": "The page does not exist yet."
+   },
+   {
+    "v": 2,
+    "label": "Pick your first five",
+    "at": "2026-12-25T08:40:00Z",
+    "file": "screens/v/five-page-375-2.jpg",
+    "what": "Answer first, a good-first-pick checklist, 31 real chores in six groups by kind of business, what happens when you book, six FAQs and Book a call. No forms."
+   },
+   {
+    "v": 3,
+    "label": "Overhaul: light, rival pattern, drawings",
+    "at": "2026-12-25T03:22:37Z",
+    "file": "screens/v/five-page-375-3.jpg",
+    "what": "Owner layer: the menu of chores as one card per kind of business, a sideways jump list on phones, steps with drawings, questions folded."
+   }
+  ]
+ },
+ {
+  "id": "five-home-offer-1440",
+  "name": "Home page offer, desktop",
+  "group": "Pick your first five",
+  "what": "The home page 14-day offer with its new link to the page",
+  "file": "screens/five-home-offer-1440.jpg",
+  "versions": [
+   {
+    "v": 1,
+    "label": "Link from the offer",
+    "at": "2026-12-25T08:40:00Z",
+    "file": "screens/v/five-home-offer-1440-1.jpg",
+    "what": "Under Book a call: 'Not sure which five? Pick from real chores, by kind of business'."
+   }
+  ]
+ },
+ {
+  "id": "lindy-hero-1440",
+  "name": "First screen, desktop",
+  "group": "OGAC vs Lindy",
+  "what": "The answer first, with what a five-person team pays on each beside it, at 1440 wide",
+  "file": "screens/v/lindy-hero-1440-2.jpg",
+  "versions": [
+   {
+    "v": 1,
+    "label": "New page",
+    "at": "2026-12-25T10:00:00Z",
+    "file": "screens/v/lindy-hero-1440-1.jpg",
+    "what": "The answer first, with what a five-person team pays on each beside it, at 1440 wide"
+   },
+   {
+    "v": 2,
+    "label": "Overhaul: owner layer",
+    "at": "2026-12-25T03:31:06Z",
+    "file": "screens/v/lindy-hero-1440-2.jpg",
+    "what": "Owner layer: month cards beside the answer, the table on one raised surface with ours in the inset tone, the three differences beside their drawings, when Lindy fits on one card, questions folded."
+   }
+  ]
+ },
+ {
+  "id": "lindy-hero-375",
+  "name": "First screen, phone",
+  "group": "OGAC vs Lindy",
+  "what": "The answer first at 375 wide",
+  "file": "screens/v/lindy-hero-375-2.jpg",
+  "versions": [
+   {
+    "v": 1,
+    "label": "New page",
+    "at": "2026-12-25T10:00:00Z",
+    "file": "screens/v/lindy-hero-375-1.jpg",
+    "what": "The answer first at 375 wide"
+   },
+   {
+    "v": 2,
+    "label": "Overhaul: owner layer",
+    "at": "2026-12-25T03:31:06Z",
+    "file": "screens/v/lindy-hero-375-2.jpg",
+    "what": "Owner layer: month cards beside the answer, the table on one raised surface with ours in the inset tone, the three differences beside their drawings, when Lindy fits on one card, questions folded."
+   }
+  ]
+ },
+ {
+  "id": "lindy-page-1440",
+  "name": "Whole page, desktop",
+  "group": "OGAC vs Lindy",
+  "what": "Answer, side-by-side table sourced to Lindy pricing, what the difference means, when Lindy is the better pick, what happens when you book, FAQ, closing ask",
+  "file": "screens/v/lindy-page-1440-2.jpg",
+  "versions": [
+   {
+    "v": 1,
+    "label": "New page",
+    "at": "2026-12-25T10:00:00Z",
+    "file": "screens/v/lindy-page-1440-1.jpg",
+    "what": "Answer, side-by-side table sourced to Lindy pricing, what the difference means, when Lindy is the better pick, what happens when you book, FAQ, closing ask"
+   },
+   {
+    "v": 2,
+    "label": "Overhaul: owner layer",
+    "at": "2026-12-25T03:31:06Z",
+    "file": "screens/v/lindy-page-1440-2.jpg",
+    "what": "Owner layer: month cards beside the answer, the table on one raised surface with ours in the inset tone, the three differences beside their drawings, when Lindy fits on one card, questions folded."
+   }
+  ]
+ },
+ {
+  "id": "lindy-page-375",
+  "name": "Whole page, phone",
+  "group": "OGAC vs Lindy",
+  "what": "The same page at 375 wide, with the table as one card per topic",
+  "file": "screens/v/lindy-page-375-2.jpg",
+  "versions": [
+   {
+    "v": 1,
+    "label": "New page",
+    "at": "2026-12-25T10:00:00Z",
+    "file": "screens/v/lindy-page-375-1.jpg",
+    "what": "The same page at 375 wide, with the table as one card per topic"
+   },
+   {
+    "v": 2,
+    "label": "Overhaul: owner layer",
+    "at": "2026-12-25T03:31:06Z",
+    "file": "screens/v/lindy-page-375-2.jpg",
+    "what": "Owner layer: month cards beside the answer, the table on one raised surface with ours in the inset tone, the three differences beside their drawings, when Lindy fits on one card, questions folded."
+   }
+  ]
+ }
 ]

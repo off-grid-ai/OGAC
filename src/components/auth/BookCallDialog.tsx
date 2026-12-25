@@ -34,7 +34,7 @@ export function BookCallDialog({
   track,
 }: {
   label?: string;
-  variant?: 'outline' | 'default';
+  variant?: 'outline' | 'default' | 'secondary';
   size?: 'sm' | 'default' | 'lg';
   className?: string;
   // When set, the dialog auto-opens if that URL query param is present (e.g. autoOpenParam="book"

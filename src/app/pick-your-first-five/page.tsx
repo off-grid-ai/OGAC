@@ -10,7 +10,7 @@ import {
 } from '@/app/_landing/article-parts';
 import { LandingThemeDefault } from '@/app/_landing/landing-theme';
 import { Heading, Section, SiteFooter, SiteNav } from '@/app/_landing/site-shell';
-import { PublicPage } from '@/components/PublicPage';
+import { OwnerPage } from '@/components/OwnerPage';
 import { FIRST_FIVE } from '@/lib/first-five-copy';
 
 // "Pick your first five": the 14-day offer's menu. Real busywork, grouped by the kinds of business we
@@ -31,7 +31,7 @@ const NAV = [
 
 export default function FirstFivePage() {
   return (
-    <PublicPage>
+    <OwnerPage>
       <LandingThemeDefault />
       <ArticleJsonLd c={c} />
       <SiteNav links={NAV} />
@@ -41,58 +41,54 @@ export default function FirstFivePage() {
         <AnswerHero
           c={c}
           aside={
-            <div className="rounded-2xl border border-primary/50 bg-card p-6 sm:p-8">
-              <p className="text-base font-semibold text-foreground">{c.goodPick.heading}</p>
-              <ul className="mt-5 grid gap-3">
+            <div className="o-card p-6 sm:p-8">
+              <p className="o-lead font-medium">{c.goodPick.heading}</p>
+              <ul className="mt-6 grid gap-3">
                 {c.goodPick.items.map((f) => (
-                  <li key={f} className="flex gap-2 text-base text-foreground">
-                    <Check className="mt-1 size-4 shrink-0 text-primary" weight="bold" />
+                  <li key={f} className="o-body flex gap-2">
+                    <Check className="mt-1 size-4 shrink-0 text-[var(--o-muted)]" weight="bold" />
                     {f}
                   </li>
                 ))}
               </ul>
-              <p className="mt-6 border-t border-border pt-4 text-sm text-muted-foreground">
-                {c.goodPick.note}
-              </p>
+              <p className="o-read o-muted mt-6">{c.goodPick.note}</p>
             </div>
           }
         />
 
-        {/* ── The menu: one row per kind of business, its chores beside it ───────────────────────── */}
-        <Section id="chores" tint>
-          <Heading intro={c.menu.intro}>{c.menu.heading}</Heading>
+        {/* ── The menu: one card per kind of business, its chores as short rows. The kinds jump list
+            scrolls sideways on phones, so the menu starts on the first scroll, not after a wall of links. */}
+        <Section id="chores">
+          <Heading>{c.menu.heading}</Heading>
           <nav
             aria-label="Kinds of business"
-            className="mt-6 flex flex-wrap gap-x-5 gap-y-2 text-sm"
+            className="-mx-4 mt-6 flex min-w-0 gap-2 overflow-x-auto px-4 pb-2 [scrollbar-width:none] sm:mx-0 sm:flex-wrap sm:overflow-visible sm:px-0"
           >
             {c.menu.groups.map((g) => (
               <a
                 key={g.id}
                 href={`#${g.id}`}
-                className="text-muted-foreground underline underline-offset-4 hover:text-foreground"
+                className="o-inset o-read inline-flex min-h-11 shrink-0 items-center px-4 hover:text-[var(--o-text)]"
               >
                 {g.name}
               </a>
             ))}
           </nav>
 
-          <div className="mt-10 rounded-2xl border border-border bg-background">
+          <div className="mt-8 grid gap-4">
             {c.menu.groups.map((g) => (
               <div
                 key={g.id}
                 id={g.id}
-                className="grid scroll-mt-20 gap-4 border-b border-border p-5 last:border-0 sm:p-8 lg:grid-cols-[1fr_2.2fr] lg:gap-12"
+                className="o-card grid scroll-mt-20 gap-6 p-4 sm:p-6 lg:grid-cols-12 lg:gap-8 lg:p-8"
               >
-                <div>
-                  <h3 className="text-xl font-semibold text-foreground">{g.name}</h3>
-                  <p className="mt-1 text-base leading-relaxed text-muted-foreground">{g.who}</p>
+                <div className="lg:col-span-4">
+                  <h3 className="o-lead font-medium">{g.name}</h3>
+                  <p className="o-read o-muted mt-2">{g.who}</p>
                 </div>
-                <ul className="grid gap-x-10 gap-y-3 md:grid-cols-2">
+                <ul className="grid gap-2 md:grid-cols-2 lg:col-span-8">
                   {g.chores.map((chore) => (
-                    <li
-                      key={chore}
-                      className="border-l-2 border-primary/60 pl-3 text-base leading-relaxed text-foreground"
-                    >
+                    <li key={chore} className="o-inset o-read px-4 py-3">
                       {chore}
                     </li>
                   ))}
@@ -101,7 +97,7 @@ export default function FirstFivePage() {
             ))}
           </div>
 
-          <p className="mt-8 max-w-3xl text-lg leading-relaxed text-foreground">{c.menu.own}</p>
+          <p className="o-lead mt-8 max-w-[56ch]">{c.menu.own}</p>
         </Section>
 
         <BookingSteps c={c} />
@@ -110,6 +106,6 @@ export default function FirstFivePage() {
       </main>
 
       <SiteFooter />
-    </PublicPage>
+    </OwnerPage>
   );
 }
