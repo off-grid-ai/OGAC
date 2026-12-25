@@ -80,6 +80,13 @@ export function HubView({
   const topic = isTopic(state.topic) ? state.topic : null;
   const filtered = useMemo(() => filterArticles(ARTICLES, { query, topic, sort }), [query, topic, sort]);
   const browsing = !query.trim() && !topic;
+  // On phones the chips scroll in their own row: bring the chosen one into view so you can see it's on.
+  const chipRow = useRef<HTMLDivElement>(null);
+  useEffect(() => {
+    const row = chipRow.current;
+    const on = row?.querySelector<HTMLElement>('[aria-pressed="true"]');
+    if (row && on) row.scrollLeft = Math.max(0, on.offsetLeft - row.clientWidth / 2 + on.offsetWidth / 2);
+  }, [topic]);
   const featured = filterArticles(
     ARTICLES.filter((a) => a.featured),
     { sort },
@@ -133,7 +140,7 @@ export function HubView({
       </div>
 
       {/* Topic chips: their own scrolling row on phones, wrapping on wider screens. */}
-      <div className="-mx-4 mt-5 min-w-0 overflow-x-auto px-4 sm:mx-0 sm:overflow-visible sm:px-0">
+      <div ref={chipRow} className="relative -mx-4 mt-5 min-w-0 overflow-x-auto px-4 sm:mx-0 sm:overflow-visible sm:px-0">
         <div className="flex gap-2 pb-1 sm:flex-wrap">
           <button type="button" aria-pressed={!topic} onClick={() => go({ query, sort })} className={chip(!topic)}>
             All topics <span className="opacity-70">{COUNTS.all}</span>
