@@ -12,6 +12,7 @@ import {
   trackCallBooked,
   trackOfferViewed,
   utmSourceOf,
+  withUtm,
 } from '../src/lib/landing-events.ts';
 
 // A real recorder standing in for PostHog's capture(): it keeps what was sent so we assert the payload.
@@ -99,4 +100,24 @@ test('a booking counts only on the embed\'s success message', () => {
   assert.equal(isBookingConfirmed({ originator: 'CAL', type: 7 }), false);
   assert.equal(isBookingConfirmed('bookingSuccessful'), false);
   assert.equal(isBookingConfirmed(null), false);
+});
+
+test('the /start page has its own button name', () => {
+  assert.ok((BOOK_CALL_BUTTONS as readonly string[]).includes('start'));
+  const ph = recorder();
+  assert.equal(trackBookCallClicked(ph, '/start?utm_source=x', 'start'), true);
+  assert.deepEqual(ph.sent, [{ event: 'book_call_clicked', props: { page: '/start', button: 'start' } }]);
+});
+
+test('withUtm passes the visit utm_* parameters to the calendar, and nothing else', () => {
+  const cal = 'https://cal.com/a/b?embed=true&theme=auto';
+  const out = new URL(withUtm(cal, '?utm_source=getoffgridai&utm_campaign=start&book=1&email=x@y.z'));
+  assert.equal(out.searchParams.get('utm_source'), 'getoffgridai');
+  assert.equal(out.searchParams.get('utm_campaign'), 'start');
+  assert.equal(out.searchParams.get('embed'), 'true');
+  assert.equal(out.searchParams.get('book'), null);
+  assert.equal(out.searchParams.get('email'), null);
+  assert.equal(withUtm(cal, ''), new URL(cal).toString());
+  assert.equal(withUtm(cal, null), new URL(cal).toString());
+  assert.equal(withUtm('not a url', '?utm_source=x'), 'not a url');
 });

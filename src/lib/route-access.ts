@@ -25,6 +25,7 @@ export const PUBLIC_EXACT = [
   // Owner-facing article pages (src/lib/site-meta.ts INDEXED_PATHS).
   '/ai-automation-flat-price',
   '/pick-your-first-five',
+  '/start',
   '/ogac-vs-lindy',
   // The articles hub, its old /guides address (redirects to /articles) and every guide.
   '/articles',

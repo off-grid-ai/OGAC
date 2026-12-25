@@ -26,6 +26,8 @@ export const INDEXED_PATHS = [
   '/',
   '/articles',
   '/pick-your-first-five',
+  // The one-screen booking page for the 14 days.
+  '/start',
   '/ai-automation-flat-price',
   '/ogac-vs-lindy',
   // The guides (src/lib/guides/index.ts); test/guides.test.ts fails if one is missing here.
