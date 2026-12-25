@@ -1,7 +1,7 @@
 // ─── Home page tracking — the two site events from the tracking plan (Alfred Maxxed, 24 Dec 2026) ───
 //
 // offer_viewed      the 14-day offer scrolls into view.   props: page, position (hero | lower)
-// book_call_clicked someone clicks Book a call.            props: page, button (hero | offer | pricing | faq | footer | nav)
+// book_call_clicked someone clicks Book a call.            props: page, button (hero | offer | pricing | faq | footer | nav | start)
 // call_booked       the booking calendar confirms a booking. props: page, utm_source, button
 //
 // Pure: no window, no React. The client components pass in whatever PostHog object the page has, so the
@@ -16,7 +16,7 @@ export const LANDING_EVENTS = {
 export const OFFER_POSITIONS = ['hero', 'lower'] as const;
 export type OfferPosition = (typeof OFFER_POSITIONS)[number];
 
-export const BOOK_CALL_BUTTONS = ['hero', 'offer', 'pricing', 'faq', 'footer', 'nav'] as const;
+export const BOOK_CALL_BUTTONS = ['hero', 'offer', 'pricing', 'faq', 'footer', 'nav', 'start'] as const;
 export type BookCallButton = (typeof BOOK_CALL_BUTTONS)[number];
 
 /** The bit of PostHog we use. `window.posthog` matches it once the snippet has loaded. */
@@ -79,4 +79,21 @@ export function trackCallBooked(
   button: BookCallButton | 'unknown',
 ): boolean {
   return sendEvent(ph, LANDING_EVENTS.callBooked, { page: pageOf(page), utm_source: utmSourceOf(search), button });
+}
+
+/**
+ * The booking calendar's URL with the visit's utm_* parameters added, so the booking records where the
+ * owner came from. Only utm_* keys pass; a parameter the calendar URL already sets is kept as it is.
+ * A bad search string leaves the URL unchanged.
+ */
+export function withUtm(calUrl: string, search: string | undefined | null): string {
+  try {
+    const url = new URL(calUrl);
+    for (const [k, v] of new URLSearchParams(search ?? '')) {
+      if (/^utm_[a-z]+$/i.test(k) && v.trim().length > 0 && !url.searchParams.has(k)) url.searchParams.set(k, v.trim());
+    }
+    return url.toString();
+  } catch {
+    return calUrl;
+  }
 }

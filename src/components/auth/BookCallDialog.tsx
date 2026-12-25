@@ -1,6 +1,6 @@
 'use client';
 
-import { useEffect, useRef, useState } from 'react';
+import { useCallback, useEffect, useRef, useState } from 'react';
 import { Button } from '@/components/ui/button';
 import { Dialog, DialogContent, DialogHeader, DialogTitle } from '@/components/ui/dialog';
 import {
@@ -10,6 +10,7 @@ import {
   isCalOrigin,
   trackBookCallClicked,
   trackCallBooked,
+  withUtm,
 } from '@/lib/landing-events';
 
 // "Book a call" → opens the cal.com booking widget inline in a modal. Uses cal.com's iframe embed
@@ -41,12 +42,18 @@ export function BookCallDialog({
   // opens on `/?book=1`). Lets an external link (the marketing site's "Book a demo") deep-link
   // straight into the booking modal instead of a dead waitlist page.
   autoOpenParam?: string;
-  // Which button this is on the page (hero, offer, pricing, faq, footer, nav). When set, a click sends
+  // Which button this is on the page (hero, offer, pricing, faq, footer, nav, start). When set, a click sends
   // book_call_clicked to PostHog with it, so we can see which button starts bookings.
   track?: BookCallButton;
 } = {}) {
   const [open, setOpen] = useState(false);
+  // The calendar URL carries the visit's utm_* parameters (set on open, since the server has no window).
+  const [calSrc, setCalSrc] = useState(CAL_EMBED);
   const booked = useRef(false);
+  const openCalendar = useCallback(() => {
+    setCalSrc(withUtm(CAL_EMBED, window.location.search));
+    setOpen(true);
+  }, []);
 
   // call_booked: while the calendar is open, the cal.com embed posts a message when a booking goes
   // through. Count it once per booking (the embed sends both bookingSuccessful and bookingSuccessfulV2).
@@ -66,11 +73,11 @@ export function BookCallDialog({
   useEffect(() => {
     if (!autoOpenParam) return;
     try {
-      if (new URLSearchParams(window.location.search).get(autoOpenParam) !== null) setOpen(true);
+      if (new URLSearchParams(window.location.search).get(autoOpenParam) !== null) openCalendar();
     } catch {
       /* SSR / no window — ignore */
     }
-  }, [autoOpenParam]);
+  }, [autoOpenParam, openCalendar]);
 
   return (
     <Dialog open={open} onOpenChange={setOpen}>
@@ -84,7 +91,7 @@ export function BookCallDialog({
         aria-haspopup="dialog"
         aria-expanded={open}
         onClick={() => {
-          setOpen(true);
+          openCalendar();
           if (track) {
             const ph = (window as unknown as { posthog?: Capturer }).posthog;
             trackBookCallClicked(ph, window.location.pathname, track);
@@ -100,7 +107,7 @@ export function BookCallDialog({
         {open ? (
           <iframe
             title="Book a call"
-            src={CAL_EMBED}
+            src={calSrc}
             className="h-[70vh] w-full rounded-b-lg"
             loading="lazy"
           />
