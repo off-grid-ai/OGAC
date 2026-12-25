@@ -2,12 +2,16 @@ import assert from 'node:assert/strict';
 import test from 'node:test';
 import {
   BOOK_CALL_BUTTONS,
+  isBookingConfirmed,
+  isCalOrigin,
   LANDING_EVENTS,
   OFFER_POSITIONS,
   pageOf,
   sendEvent,
   trackBookCallClicked,
+  trackCallBooked,
   trackOfferViewed,
+  utmSourceOf,
 } from '../src/lib/landing-events.ts';
 
 // A real recorder standing in for PostHog's capture(): it keeps what was sent so we assert the payload.
@@ -53,4 +57,46 @@ test('analytics never breaks the page: no PostHog, a stub without capture, or a 
   assert.equal(sendEvent({} as never, 'offer_viewed', {}), false);
   const throwing = { capture: () => { throw new Error('blocked by an ad blocker'); } };
   assert.equal(trackBookCallClicked(throwing, '/', 'hero'), false);
+});
+
+test('call_booked carries page, utm_source and the button that opened the calendar', () => {
+  const ph = recorder();
+  assert.equal(LANDING_EVENTS.callBooked, 'call_booked');
+  trackCallBooked(ph, '/', '?utm_source=x&utm_campaign=launch', 'hero');
+  trackCallBooked(ph, '/', '', 'unknown');
+  assert.deepEqual(ph.sent, [
+    { event: 'call_booked', props: { page: '/', utm_source: 'x', button: 'hero' } },
+    { event: 'call_booked', props: { page: '/', utm_source: '(none)', button: 'unknown' } },
+  ]);
+});
+
+test('utmSourceOf reads utm_source and says (none) when it is missing or blank', () => {
+  assert.equal(utmSourceOf('?utm_source=newsletter'), 'newsletter');
+  assert.equal(utmSourceOf('utm_source=%20reddit%20'), 'reddit');
+  assert.equal(utmSourceOf('?utm_source='), '(none)');
+  assert.equal(utmSourceOf(''), '(none)');
+  assert.equal(utmSourceOf(undefined), '(none)');
+  assert.equal(utmSourceOf(null), '(none)');
+});
+
+test('only the cal.com embed may confirm a booking', () => {
+  assert.equal(isCalOrigin('https://cal.com'), true);
+  assert.equal(isCalOrigin('https://app.cal.com'), true);
+  assert.equal(isCalOrigin('http://cal.com'), false);
+  assert.equal(isCalOrigin('https://evilcal.com'), false);
+  assert.equal(isCalOrigin('https://cal.com.evil.io'), false);
+  assert.equal(isCalOrigin(undefined), false);
+  assert.equal(isCalOrigin(null), false);
+});
+
+test('a booking counts only on the embed\'s success message', () => {
+  assert.equal(isBookingConfirmed({ originator: 'CAL', type: 'CAL::bookingSuccessful' }), true);
+  assert.equal(isBookingConfirmed({ originator: 'CAL', type: 'CAL:default:bookingSuccessfulV2' }), true);
+  assert.equal(isBookingConfirmed({ originator: 'CAL', type: 'bookingSuccessful' }), true);
+  assert.equal(isBookingConfirmed({ originator: 'CAL', type: 'CAL::linkReady' }), false);
+  assert.equal(isBookingConfirmed({ originator: 'CAL', type: 'CAL::bookingSuccessfulish' }), false);
+  assert.equal(isBookingConfirmed({ originator: 'OTHER', type: 'CAL::bookingSuccessful' }), false);
+  assert.equal(isBookingConfirmed({ originator: 'CAL', type: 7 }), false);
+  assert.equal(isBookingConfirmed('bookingSuccessful'), false);
+  assert.equal(isBookingConfirmed(null), false);
 });

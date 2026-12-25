@@ -56,4 +56,5 @@ Never say:
 ## Tracking (site events, PostHog)
 - `offer_viewed`: the 14-day offer scrolls into view. `page`, `position` (hero | lower).
 - `book_call_clicked`: a Book a call click. `page`, `button` (hero | offer | pricing | faq | footer | nav).
+- `call_booked`: the cal.com calendar confirms a booking (its embed's bookingSuccessful message, from cal.com only, once per booking). `page`, `utm_source`, `button`.
 - Rules in `src/lib/landing-events.ts`.
