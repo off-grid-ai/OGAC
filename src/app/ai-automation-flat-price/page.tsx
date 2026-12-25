@@ -17,10 +17,10 @@ import { FLAT_PRICE } from '@/lib/flat-price-copy';
 import { LANDING } from '@/lib/landing-copy';
 import { REASON_SPOTS } from '@/lib/landing-visuals';
 
-// "AI automation for one flat monthly price, no credits": a search page for owners tired of credit and
-// task billing. The answer as a headline beside the price, then the cost comparison (the proof), then
-// what happens when you book, then the FAQ (also FAQPage JSON-LD from the same items), with the case for
-// a flat price folded in as its first question. The shared article parts carry the buttons and tracking:
+// "AI automation built and run for one monthly fee" (the URL keeps its old name): a search page for
+// owners comparing automation prices. The answer as a headline beside the price, then the cost
+// comparison (the proof), then what happens when you book, then the FAQ (also FAQPage JSON-LD from the
+// same items), with the case for one fee folded in as its first question. The shared article parts carry the buttons and tracking:
 // every button is Book a call and sends book_call_clicked with where it sits; the hero and the steps
 // send offer_viewed.
 
@@ -62,6 +62,7 @@ export default function FlatPricePage() {
                     </li>
                   ))}
                 </ul>
+                <p className="o-read o-muted mt-4">{c.covers.ai}</p>
               </div>
               <SpotDrawing
                 spot={REASON_SPOTS[1]}
