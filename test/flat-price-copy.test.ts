@@ -32,7 +32,7 @@ test('search metadata fits the result: title under 60, description 70 to 160 cha
 
 test('it answers the question first: the opening names the product, the flat price and no credits', () => {
   const a = FLAT_PRICE.hero.answer;
-  assert.match(a.split('. ')[0], /Off Grid AI Console/);
+  assert.match(a.split('. ')[0], /\bOGAC\b/);
   assert.match(a.split('. ')[0], /\$149\.50 a month/);
   assert.match(a, /no credits/i);
   assert.match(a, /first five are built for you in 14 days at no cost/);

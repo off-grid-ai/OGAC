@@ -60,8 +60,16 @@ test('the objections the buyer raises are all answered', () => {
   for (const q of [/server/i, /really work/i, /move everything/i, /behind this/i]) assert.match(qs, q);
 });
 
-test('the product is "Off Grid AI Console"; the company is "Off Grid AI", never bare "Off Grid"', () => {
+test('the product is "OGAC", never "Off Grid AI Console" or "Console"; the company is "Off Grid AI", never bare "Off Grid"', () => {
   assert.equal(LANDING.brand, 'Off Grid AI');
-  assert.equal(LANDING.product, 'Off Grid AI Console');
+  assert.equal(LANDING.product, 'OGAC');
   assert.deepEqual(breaks('bareBrand'), []);
+  assert.deepEqual(breaks('consoleName'), []);
+});
+
+test('the README a GitHub visitor sees calls the product OGAC, never "Off Grid AI Console"', async () => {
+  const { readFileSync } = await import('node:fs');
+  const readme = readFileSync(new URL('../README.md', import.meta.url), 'utf8');
+  assert.equal(readme.split('\n')[0], '# OGAC');
+  assert.doesNotMatch(readme, /Off Grid AI Console/);
 });

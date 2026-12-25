@@ -13,9 +13,9 @@ const scalar = ApiReference({
   // Brand the reference as Off Grid AI, not the default "Scalar API Reference" + globe favicon.
   // pageTitle → the browser tab + the in-app document header; favicon → the header icon (self-hosted
   // Off Grid AI mark in public/, air-gap-safe). metaData.title backs the document/OG title.
-  pageTitle: 'Off Grid AI Console API',
+  pageTitle: 'OGAC API',
   favicon: '/logo.png',
-  metaData: { title: 'Off Grid AI Console API' },
+  metaData: { title: 'OGAC API' },
 });
 
 // The vendored bundle still asks for Scalar's WEBFONTS from fonts.scalar.com, which our CSP blocks

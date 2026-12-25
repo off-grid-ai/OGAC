@@ -34,7 +34,7 @@ export const FLAT_PRICE = {
     forWho: 'For owners with a team under 10',
     headline: 'AI automation for one flat monthly price, with no credits',
     answer:
-      'Off Grid AI Console automates your busywork for a flat $149.50 a month. There are no credits, tasks or per-run fees, so your bill stays the same whether your automations run ten times or ten thousand. Your first five are built for you in 14 days at no cost, so you see the hours come back before you pay a thing.',
+      'OGAC automates your busywork for a flat $149.50 a month. There are no credits, tasks or per-run fees, so your bill stays the same whether your automations run ten times or ten thousand. Your first five are built for you in 14 days at no cost, so you see the hours come back before you pay a thing.',
     offer: 'Your first five automations, built in 14 days, at no cost.',
   },
   why: {
@@ -50,7 +50,7 @@ export const FLAT_PRICE = {
     columns: ['Tool', 'What you pay', 'When you use more', 'Built for you'],
     rows: [
       {
-        tool: 'Off Grid AI Console',
+        tool: 'OGAC',
         pays: '$149.50 a month, flat, for your whole team',
         more: 'Nothing changes. Run as much as you like.',
         builtForYou: 'Yes, your first five in 14 days',
@@ -86,7 +86,7 @@ export const FLAT_PRICE = {
       },
     ] satisfies RivalRow[],
     takeaway:
-      "A five-person team on Lindy starts at about $250 a month before a single top-up. On Off Grid AI Console the same team pays $149.50, the building is done for you, and the number never moves.",
+      "A five-person team on Lindy starts at about $250 a month before a single top-up. On OGAC the same team pays $149.50, the building is done for you, and the number never moves.",
   },
   happens: {
     heading: 'What happens when you book a call',
@@ -141,7 +141,7 @@ export const FLAT_PRICE = {
   close: {
     heading: 'Get five automations running in 14 days, then one flat price for good',
     body: 'Book a call and tell us the busywork you want gone. Your first five are built at no cost.',
-    homeLink: 'See how Off Grid AI Console works',
+    homeLink: 'See how OGAC works',
   },
 } as const;
 

@@ -401,7 +401,7 @@ export default function FeaturesPage() {
               your enterprise.
             </h1>
             <p className="mt-4 max-w-2xl text-base text-muted-foreground">
-              OGAC (Off Grid AI Console) is the all-in-one control plane for agentic AI. Every layer
+              OGAC is the all-in-one control plane for agentic AI. Every layer
               of the stack on one source-available console, on your own infrastructure, with
               open-source engines behind stable ports. No per-token markup, no required cloud API
               keys, no lock-in.
@@ -473,8 +473,8 @@ export default function FeaturesPage() {
               Arm a distributed workforce with AI — without losing control of it
             </h2>
             <p className="mt-2 max-w-2xl text-sm text-muted-foreground">
-              Thousands of reps, agents, and edge devices, each running AI on customer data. Off
-              Grid AI Console is how you give them that power and stay accountable for every call.
+              Thousands of reps, agents, and edge devices, each running AI on customer data. OGAC
+              is how you give them that power and stay accountable for every call.
             </p>
           </BlurFade>
           <div className="mt-10 grid grid-cols-1 gap-4 sm:grid-cols-2">

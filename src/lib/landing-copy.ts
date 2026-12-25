@@ -4,13 +4,13 @@
 // a done-for-you automation service for owners of teams under 10. Copy lives HERE, separate from layout
 // (page.tsx renders it), so words change without touching JSX. test/landing-copy.test.ts enforces the
 // rules: the owner's words, no enterprise or builder words, no hype, no em dashes, every button is
-// "Book a call". The company name is "Off Grid AI"; the product is "Off Grid AI Console".
+// "Book a call". The company name is "Off Grid AI"; the product is "OGAC" (never "Off Grid AI Console" or "Console").
 
 const BOOK = 'Book a call';
 
 export const LANDING = {
   brand: 'Off Grid AI',
-  product: 'Off Grid AI Console',
+  product: 'OGAC',
   links: {
     source: 'https://github.com/off-grid-ai/OGAC',
   },

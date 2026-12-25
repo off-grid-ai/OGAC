@@ -174,7 +174,7 @@ export default function JourneyPage() {
             From Shadow AI to a self-serve platform
           </h1>
           <p className="mt-3 max-w-2xl text-base text-muted-foreground">
-            Every enterprise is somewhere on this path. OGAC (Off Grid AI Console) is the platform
+            Every enterprise is somewhere on this path. OGAC is the platform
             that carries you from sanctioned access to an org-wide, auditable AI estate, one stage
             at a time.
           </p>

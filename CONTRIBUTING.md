@@ -1,10 +1,10 @@
-# Contributing to Off Grid AI Console
+# Contributing to OGAC
 
 Thanks for taking the time to contribute. This guide covers how to build, test, and land a change so it clears the bar the first time.
 
 ## What this project is
 
-The Off Grid AI Console is the operator surface for a private, governed AI platform. It is a Next.js 15 app. The AI gateway runs as a separate service. Read `CLAUDE.md` for the project map and `docs/ENGINEERING.md` for the full engineering rules before you write code.
+OGAC is the operator surface for a private, governed AI platform. It is a Next.js 15 app. The AI gateway runs as a separate service. Read `CLAUDE.md` for the project map and `docs/ENGINEERING.md` for the full engineering rules before you write code.
 
 ## Getting set up
 

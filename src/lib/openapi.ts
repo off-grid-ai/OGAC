@@ -20,7 +20,7 @@ const listOf = (ref: string) => ({
 export const openApiSpec = {
   openapi: '3.1.0',
   info: {
-    title: 'Off Grid AI Console API',
+    title: 'OGAC API',
     version: '0.1.0',
     description:
       'The node↔console contract for the common control plane. Nodes enroll, pull policy, ' +
