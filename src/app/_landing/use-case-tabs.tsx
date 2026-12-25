@@ -1,5 +1,6 @@
 'use client';
 
+import { AnimatedBackground } from '@offgrid/ui/operator/motion/animated-background';
 import Link from 'next/link';
 import { useState } from 'react';
 import { FIRST_FIVE } from '@/lib/first-five-copy';
@@ -19,22 +20,29 @@ export function UseCaseTabs() {
         aria-label="Kinds of business"
         className="-mx-4 flex gap-2 overflow-x-auto px-4 pb-1 [scrollbar-width:none] lg:col-span-4 lg:mx-0 lg:flex-col lg:overflow-visible lg:px-0"
       >
-        {groups.map((x, i) => (
-          <button
-            key={x.id}
-            type="button"
-            role="tab"
-            aria-selected={i === picked}
-            onClick={() => setPicked(i)}
-            className={`o-read min-h-11 shrink-0 rounded-lg px-4 text-left transition-colors ${
-              i === picked
-                ? 'o-inset font-medium text-[var(--o-text)]'
-                : 'o-muted hover:text-[var(--o-text)]'
-            }`}
-          >
-            {x.name}
-          </button>
-        ))}
+        <AnimatedBackground
+          defaultValue={String(picked)}
+          onValueChange={(id) => id !== null && setPicked(Number(id))}
+          className="rounded-lg bg-[var(--o-inset)]"
+          transition={{ type: 'spring', bounce: 0.15, duration: 0.35 }}
+        >
+          {groups.map((x, i) => (
+            <button
+              key={x.id}
+              data-id={String(i)}
+              type="button"
+              role="tab"
+              aria-selected={i === picked}
+              className={`o-read min-h-11 shrink-0 items-center rounded-lg px-4 text-left transition-colors ${
+                i === picked
+                  ? 'font-medium text-[var(--o-text)]'
+                  : 'o-muted hover:text-[var(--o-text)]'
+              }`}
+            >
+              {x.name}
+            </button>
+          ))}
+        </AnimatedBackground>
       </div>
       <div role="tabpanel" className="o-card p-4 sm:p-6 lg:col-span-8">
         <p className="o-read o-muted">{g.who}</p>

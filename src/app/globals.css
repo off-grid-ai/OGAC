@@ -15,6 +15,11 @@
 @source '../../node_modules/@offgrid/ui/dist/sourced/alive';
 @source '../../node_modules/@offgrid/ui/dist/sourced/smoothui/packages/smoothui/components/smooth-button';
 @source '../../node_modules/@offgrid/ui/dist/sourced/smoothui/packages/smoothui/components/theme-toggle';
+/* Landing: the hero run's task list, the sliding chip highlight and the folded questions. */
+@source '../../node_modules/@offgrid/ui/dist/sourced/smoothui/packages/smoothui/components/ai-task-list';
+@source '../../node_modules/@offgrid/ui/dist/sourced/motion-primitives/animated-background.js';
+@source '../../node_modules/@offgrid/ui/dist/sourced/animateui/apps/www/registry/components/radix/accordion';
+@source '../../node_modules/@offgrid/ui/dist/sourced/animateui/apps/www/registry/primitives/radix/accordion';
 @source '../../node_modules/@offgrid/ui/dist/sourced/smoothui/packages/shadcn-ui/components/ui';
 @source '../../node_modules/@offgrid/ui/dist/sourced/magicui';
 @source '../../node_modules/@offgrid/ui/dist/sourced/motion-primitives/spotlight.js';
@@ -972,4 +977,18 @@ body:has([data-og-owner]) .og-living-field {
 }
 [data-og-owner] .o-invert .o-muted {
   color: color-mix(in srgb, var(--o-ground) 70%, transparent);
+}
+
+/* Folded answers open smoothly (native details keeps the answer in the HTML for search). */
+@supports (interpolate-size: allow-keywords) {
+  [data-og-owner] { interpolate-size: allow-keywords; }
+  [data-og-owner] details::details-content {
+    block-size: 0;
+    overflow: clip;
+    transition: block-size 0.25s ease, content-visibility 0.25s allow-discrete;
+  }
+  [data-og-owner] details[open]::details-content { block-size: auto; }
+}
+@media (prefers-reduced-motion: reduce) {
+  [data-og-owner] details::details-content { transition: none; }
 }

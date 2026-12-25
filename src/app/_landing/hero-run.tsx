@@ -1,9 +1,17 @@
 'use client';
 
+import AITaskList from '@offgrid/ui/operator/ai-task-list';
+import { AnimatedBackground } from '@offgrid/ui/operator/motion/animated-background';
 import Image from 'next/image';
 import { useEffect, useState } from 'react';
 import { LANDING } from '@/lib/landing-copy';
-import { HERO_RUN_LABELS, heroRunAt, HERO_RUNS } from '@/lib/landing-hero-runs';
+import {
+  HERO_RUN_LABELS,
+  heroRunAt,
+  HERO_RUNS,
+  runIsOver,
+  runStepStatuses,
+} from '@/lib/landing-hero-runs';
 
 // The hero's product artifact, as the promise itself: a sentence is typed into the box, and the run it
 // becomes plays out underneath, step by step, ending in the time it gave back. The chips under the box
@@ -12,7 +20,8 @@ import { HERO_RUN_LABELS, heroRunAt, HERO_RUNS } from '@/lib/landing-hero-runs';
 // effect instead of describing it (landing-page-laws: the real product, from a sentence to done).
 
 const TYPE_MS = 28;
-const HOLD_MS = 5200;
+const STEP_MS = 650;
+const HOLD_MS = 4200;
 
 function usePrefersReducedMotion(): boolean {
   const [reduced, setReduced] = useState(false);
@@ -42,12 +51,29 @@ export function HeroRun() {
     return () => clearInterval(t);
   }, [picked, reduced, run.chore.length]);
 
+  // Once typed, tick the steps off one by one (the library's task list draws each tick).
+  const [reached, setReached] = useState(0);
+  useEffect(() => {
+    setReached(0);
+  }, [picked]);
+  useEffect(() => {
+    if (!done) return;
+    if (reduced) {
+      setReached(run.steps.length);
+      return;
+    }
+    const t = setInterval(() => setReached((n) => (n >= run.steps.length ? n : n + 1)), STEP_MS);
+    return () => clearInterval(t);
+  }, [done, reduced, run.steps.length]);
+  const over = runIsOver(run.steps.length, reached);
+  const statuses = runStepStatuses(run.steps.length, reached);
+
   // Until someone picks a chore, move on to the next one after the run has played.
   useEffect(() => {
-    if (!auto || reduced || !done) return;
+    if (!auto || reduced || !over) return;
     const t = setTimeout(() => setPicked((p) => (p + 1) % HERO_RUNS.length), HOLD_MS);
     return () => clearTimeout(t);
-  }, [auto, reduced, done]);
+  }, [auto, reduced, over]);
 
   const pick = (i: number) => {
     setAuto(false);
@@ -70,74 +96,57 @@ export function HeroRun() {
           </span>
           <span className="o-small o-muted flex items-center gap-2">
             <span aria-hidden className="size-2 rounded-full bg-[var(--og-primary)]" />
-            {done ? run.when : HERO_RUN_LABELS.status}
+            {over ? run.when : HERO_RUN_LABELS.status}
           </span>
         </div>
       </div>
 
       {/* The five chores the copy names: one row that scrolls sideways on phones, wrapped on wider screens. */}
       <p className="o-read o-muted mt-6 text-left sm:text-center">{LANDING.hero.examplesLabel}</p>
-      <ul className="-mx-4 mt-3 flex gap-2 overflow-x-auto px-4 pb-1 [scrollbar-width:none] sm:mx-0 sm:flex-wrap sm:justify-center sm:overflow-visible sm:px-0">
-        {HERO_RUNS.map((r, i) => (
-          <li key={r.chore} className="shrink-0">
+      <div className="-mx-4 mt-3 flex gap-2 overflow-x-auto px-4 pb-1 [scrollbar-width:none] sm:mx-0 sm:flex-wrap sm:justify-center sm:overflow-visible sm:px-0">
+        <AnimatedBackground
+          defaultValue={String(picked)}
+          onValueChange={(id) => id !== null && pick(Number(id))}
+          className="rounded-full bg-[var(--o-text)]"
+          transition={{ type: 'spring', bounce: 0.15, duration: 0.35 }}
+        >
+          {HERO_RUNS.map((r, i) => (
             <button
+              key={r.chore}
+              data-id={String(i)}
               type="button"
-              onClick={() => pick(i)}
               aria-pressed={i === picked}
-              className={`o-read min-h-11 rounded-full px-4 transition-colors ${
+              className={`o-read min-h-11 shrink-0 items-center rounded-full px-4 transition-colors duration-200 ${
                 i === picked
-                  ? 'bg-[var(--o-text)] text-[var(--o-ground)]'
+                  ? 'text-[var(--o-ground)]'
                   : 'o-inset o-muted hover:text-[var(--o-text)]'
               }`}
             >
               {r.chore.replace(/\.$/, '')}
             </button>
-          </li>
-        ))}
-      </ul>
+          ))}
+        </AnimatedBackground>
+      </div>
 
       {/* What it did on its last run, step by step, ending in the time it gave back. */}
       <div className="o-card mt-6 p-4 text-left sm:p-6" aria-live="polite">
         <p className="o-small o-muted">{HERO_RUN_LABELS.lastRun}</p>
-        {done ? (
-          <ol key={picked} className="relative mt-4 grid gap-4">
-            <span
-              aria-hidden
-              className="absolute bottom-3 left-[59px] top-3 w-px bg-[var(--o-muted)] opacity-30"
-            />
-            {run.steps.map((s, i) => (
-              <li
-                key={s.did}
-                className="o-step-in grid grid-cols-[48px_24px_1fr] items-baseline"
-                style={{ animationDelay: `${i * 220}ms` }}
-              >
-                <span className="o-small o-muted tabular-nums">{s.at}</span>
-                <span
-                  aria-hidden
-                  className="relative top-[-1px] size-2 justify-self-center rounded-full bg-[var(--o-muted)]"
-                />
-                <span className="o-read">{s.did}</span>
-              </li>
-            ))}
-            <li
-              className="o-step-in grid grid-cols-[48px_24px_1fr] items-baseline"
-              style={{ animationDelay: `${run.steps.length * 220}ms` }}
-            >
-              <span />
-              <span
-                aria-hidden
-                className="relative top-[-1px] size-2 justify-self-center rounded-full bg-[var(--og-primary)]"
-              />
-              <span className="o-read font-medium">{run.gave}</span>
-            </li>
-          </ol>
-        ) : (
-          <div aria-hidden className="mt-4 grid gap-4">
-            {run.steps.map((s) => (
-              <span key={s.did} className="o-inset h-6 w-full max-w-[420px] opacity-60" />
-            ))}
-          </div>
-        )}
+        <AITaskList
+          key={picked}
+          className="o-read mt-2 [&_*]:!text-[inherit]"
+          tasks={run.steps.map((st, i) => ({
+            id: `${picked}-${i}`,
+            label: st.did,
+            note: st.at,
+            status: done ? statuses[i] : 'pending',
+          }))}
+        />
+        <p
+          className={`o-read mt-4 flex items-center gap-2 font-medium transition-opacity duration-500 ${over ? 'opacity-100' : 'opacity-0'}`}
+        >
+          <span aria-hidden className="size-2 rounded-full bg-[var(--og-primary)]" />
+          {run.gave}
+        </p>
       </div>
     </div>
   );

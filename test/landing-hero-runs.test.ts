@@ -47,3 +47,17 @@ test('before and after rows come from the runs: the time by hand and when it now
   });
   assert.deepEqual(beforeAfterRows([]), []);
 });
+
+test('a run plays step by step: done, then running, then waiting', async () => {
+  const { runStepStatuses, runIsOver } = await import('../src/lib/landing-hero-runs.ts');
+  assert.deepEqual(runStepStatuses(4, 0), ['running', 'pending', 'pending', 'pending']);
+  assert.deepEqual(runStepStatuses(4, 2), ['done', 'done', 'running', 'pending']);
+  assert.deepEqual(runStepStatuses(4, 4), ['done', 'done', 'done', 'done']);
+  assert.deepEqual(runStepStatuses(3, 9), ['done', 'done', 'done']);
+  assert.deepEqual(runStepStatuses(2, Number.NaN), ['running', 'pending']);
+  assert.deepEqual(runStepStatuses(-1, 0), []);
+  assert.equal(runIsOver(4, 3), false);
+  assert.equal(runIsOver(4, 4), true);
+  assert.equal(runIsOver(0, 0), true);
+  assert.equal(runIsOver(4, Number.NaN), false);
+});

@@ -94,3 +94,19 @@ export function timeByHand(gave: string): string {
 export function beforeAfterRows(runs: readonly HeroRun[] = HERO_RUNS): BeforeAfterRow[] {
   return runs.map((r) => ({ chore: r.chore, byHand: timeByHand(r.gave), onItsOwn: r.when }));
 }
+
+// ─── The run playing out: which steps are done, which one is running, which wait ─────────────────
+// `reached` counts how far the run has played (0 = not started). The steps before it are done, the one
+// at it is running, the rest wait; once every step is done the run is over. Pure, so the hero's task
+// list and its "is it over" check can never disagree.
+export type RunStepStatus = 'pending' | 'running' | 'done';
+
+export function runStepStatuses(stepCount: number, reached: number): RunStepStatus[] {
+  const n = Math.max(0, Math.floor(stepCount));
+  const r = Number.isFinite(reached) ? Math.floor(reached) : 0;
+  return Array.from({ length: n }, (_, i) => (i < r ? 'done' : i === r ? 'running' : 'pending'));
+}
+
+export function runIsOver(stepCount: number, reached: number): boolean {
+  return Number.isFinite(reached) && reached >= Math.max(0, Math.floor(stepCount));
+}
