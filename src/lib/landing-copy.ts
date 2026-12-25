@@ -22,6 +22,7 @@ export const LANDING = {
     { label: 'Questions', href: '#questions' },
   ],
   footerLinks: [
+    { label: 'Articles', href: '/articles', group: 'Start' },
     { label: 'Pick your first five', href: '/pick-your-first-five', group: 'Start' },
     {
       label: 'AI automation for a flat monthly price',

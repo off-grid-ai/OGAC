@@ -14,6 +14,15 @@ export type ArticleCopy = {
   hero: { headline: string };
 };
 
+/** Everything the shared article parts (src/app/_landing/article-parts.tsx) render from a page's copy. */
+export type ArticlePageCopy = ArticleCopy & {
+  meta: ArticleCopy['meta'] & { title: string };
+  hero: ArticleCopy['hero'] & { forWho: string; answer: string; offer: string };
+  happens: { heading: string; intro: string; steps: ReadonlyArray<{ name: string; body: string }> };
+  faq: { heading: string; items: ReadonlyArray<{ q: string; a: string }> };
+  close: { heading: string; body: string; homeLink: string };
+};
+
 /** FAQPage structured data, built from the same items the reader sees. */
 export function faqJsonLd(items: ReadonlyArray<{ q: string; a: string }>): JsonLd {
   return {
@@ -47,4 +56,30 @@ export function articleJsonLd(copy: ArticleCopy): JsonLd {
 /** JSON-LD as a string safe to drop into a <script> tag (no "</script>" break-out). */
 export function jsonLdScript(data: JsonLd): string {
   return JSON.stringify(data).replaceAll('<', String.raw`\u003c`);
+}
+
+/** CollectionPage structured data for the articles hub: every article as an item, in the order shown. */
+export function collectionJsonLd(
+  path: string,
+  name: string,
+  description: string,
+  items: ReadonlyArray<{ path: string; title: string }>,
+): JsonLd {
+  const url = absoluteUrl(path);
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'CollectionPage',
+    name,
+    description,
+    url,
+    mainEntity: {
+      '@type': 'ItemList',
+      itemListElement: items.map((it, i) => ({
+        '@type': 'ListItem',
+        position: i + 1,
+        url: absoluteUrl(it.path),
+        name: it.title,
+      })),
+    },
+  };
 }
