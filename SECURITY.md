@@ -1,6 +1,6 @@
 # Security Policy
 
-We take the security of the Off Grid AI Console seriously. This document explains how to report a vulnerability and what to expect after you do.
+We take the security of OGAC seriously. This document explains how to report a vulnerability and what to expect after you do.
 
 ## Reporting a vulnerability
 

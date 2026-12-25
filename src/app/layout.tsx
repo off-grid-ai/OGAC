@@ -8,7 +8,7 @@ import { OG_IMAGE as SITE_OG_IMAGE, SITE_URL } from '@/lib/site-meta';
 import './globals.css';
 
 // Social/link unfurl (title + OG + Twitter) is DERIVED from the one landing-copy source of truth, so
-// the brand rules the copy is tested against (no em dash, no buzzwords, product named "Off Grid AI")
+// the brand rules the copy is tested against (no em dash, no buzzwords, product named "OGAC")
 // carry through to the metadata automatically — no second place to drift.
 const OG_TITLE = `${LANDING.product} · ${LANDING.footer.companyDescription}`;
 const OG_DESCRIPTION = `${LANDING.hero.headline} ${LANDING.hero.offer}`;

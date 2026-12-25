@@ -1,4 +1,4 @@
-# Off Grid AI Console
+# OGAC
 
 <img src="public/logo.png" alt="Off Grid AI" width="104" align="left" />
 

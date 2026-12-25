@@ -19,6 +19,8 @@ export const OWNER_COPY_RULES = {
   otherAsks: /get started|sign up|start (your )?free trial|request a demo|learn more/i,
   // The company is "Off Grid AI", never bare "Off Grid".
   bareBrand: /Off Grid(?! AI)/,
+  // The product is "OGAC". Never "Off Grid AI Console", and never "Console" as its name.
+  consoleName: /Off Grid AI Console|\bConsole\b/,
   // Defensive or dated copy reads unsure (seo-aeo-geo): no "checked on", "as of", "to be fair".
   defensive: /\bwe make\b|\bchecked\b|haven't|to be fair|\bweigh\b|\bas of\b/i,
 } as const;

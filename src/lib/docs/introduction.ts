@@ -6,10 +6,10 @@ export const introductionSection: DocSection = {
   pages: [
     {
       slug: '',
-      title: 'What is Off Grid AI Console',
+      title: 'What is OGAC',
       description:
         'The one interface that makes your enterprise intelligent - models, data, and governance already set up and connected.',
-      body: `Off Grid AI Console is the one interface that makes your enterprise intelligent. Everything you
+      body: `OGAC is the one interface that makes your enterprise intelligent. Everything you
 need to run AI - access to models, evals, guardrails, PII masking, data pipelines, audit, lineage,
 knowledge bases - is already set up and connected. You define your organization's rules, policies,
 and knowledge once, and everyone builds on top of them, inside the rules. It just works.
@@ -19,7 +19,7 @@ you stop assembling AI infrastructure to ship intelligence. No stitching togethe
 vector store there, a PII scanner, an eval harness, and an audit log - and praying they agree. It's
 one platform, wired together, that you configure once.
 
-![The Off Grid AI Console home - health, governance posture, spend, and activity at a glance](/docs-shots/overview.png)
+![The OGAC home - health, governance posture, spend, and activity at a glance](/docs-shots/overview.png)
 
 ## What you get
 
@@ -60,7 +60,7 @@ Ready to try it? Start with the [Quickstart](/docs/quickstart).`,
       slug: 'quickstart',
       title: 'Quickstart',
       description: 'From sign-in to your first grounded answer in a few minutes.',
-      body: `This gets you from sign-in to a working, grounded answer. It assumes an Off Grid AI Console is
+      body: `This gets you from sign-in to a working, grounded answer. It assumes OGAC is
 already deployed for your org (if not, see [Self-hosting](/docs/self-hosting/deployment)).
 
 ## 1. Sign in
@@ -144,7 +144,7 @@ The guides go capability by capability from here.`,
     },
     {
       slug: 'why-off-grid',
-      title: 'Why Off Grid AI Console',
+      title: 'Why OGAC',
       description:
         'Why one already-connected platform beats assembling a pile of AI point tools yourself.',
       body: `The AI-infrastructure market is a pile of point tools: one product to route model calls,
@@ -153,7 +153,7 @@ data. Each is a separate contract, a separate integration, and one more seam whe
 Wiring them into something an enterprise can actually run - and keep running - is a project that never
 ends.
 
-Off Grid AI Console is that whole stack, already assembled and connected, as one platform.
+OGAC is that whole stack, already assembled and connected, as one platform.
 
 ![One control plane - routing, policy, quality, and audit governed from a single room](/docs-shots/control.png)
 
