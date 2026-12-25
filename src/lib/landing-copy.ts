@@ -44,7 +44,7 @@ export const LANDING = {
   cta: BOOK,
   hero: {
     forWho: 'For owners with a team under 10',
-    headline: "Describe your busywork. It's built and running. Your clients' data stays confidential.",
+    headline: "Describe your busywork. It's built and running. Your data stays confidential.",
     supporting:
       'Say what you keep doing by hand, in plain words. From then on it runs on its own, and your evenings are yours again.',
     offer:
