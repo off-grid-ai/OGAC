@@ -1,0 +1,50 @@
+// ─── Structured data for every owner-facing article page ────────────────────────────────────────────
+//
+// FAQPage and Article JSON-LD, built from the same copy the reader sees, so what search engines read and
+// what the page shows can't drift. Every article page (flat price, pick your first five, ...) uses these.
+
+import { absoluteUrl } from './site-meta';
+
+type JsonLd = Record<string, unknown>;
+
+/** The parts of an article's copy its structured data needs. */
+export type ArticleCopy = {
+  path: string;
+  meta: { description: string; published: string; modified: string };
+  hero: { headline: string };
+};
+
+/** FAQPage structured data, built from the same items the reader sees. */
+export function faqJsonLd(items: ReadonlyArray<{ q: string; a: string }>): JsonLd {
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: items.map((it) => ({
+      '@type': 'Question',
+      name: it.q,
+      acceptedAnswer: { '@type': 'Answer', text: it.a },
+    })),
+  };
+}
+
+/** Article structured data for the page: headline, dates, publisher and its canonical URL. */
+export function articleJsonLd(copy: ArticleCopy): JsonLd {
+  const url = absoluteUrl(copy.path);
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'Article',
+    headline: copy.hero.headline,
+    description: copy.meta.description,
+    datePublished: copy.meta.published,
+    dateModified: copy.meta.modified,
+    mainEntityOfPage: url,
+    url,
+    author: { '@type': 'Organization', name: 'Off Grid AI', url: 'https://getoffgridai.co' },
+    publisher: { '@type': 'Organization', name: 'Off Grid AI', url: 'https://getoffgridai.co' },
+  };
+}
+
+/** JSON-LD as a string safe to drop into a <script> tag (no "</script>" break-out). */
+export function jsonLdScript(data: JsonLd): string {
+  return JSON.stringify(data).replace(/</g, '\\u003c');
+}

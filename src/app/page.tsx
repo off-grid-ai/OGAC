@@ -1,4 +1,5 @@
 import { CheckIcon as Check, GithubLogoIcon as GithubLogo } from '@phosphor-icons/react/dist/ssr';
+import Link from 'next/link';
 import { LandingThemeDefault } from '@/app/_landing/landing-theme';
 import { OfferViewed } from '@/app/_landing/offer-viewed';
 import { Heading, Section, SiteFooter, SiteNav, WRAP } from '@/app/_landing/site-shell';
@@ -103,6 +104,12 @@ export default function LandingPage() {
                   {c.offer.heading}
                 </h2>
                 <BookCallDialog label={c.cta} variant="default" size="lg" className="mt-8 w-full sm:w-auto" track="offer" />
+                <Link
+                  href={c.offer.pickLink.href}
+                  className="mt-5 block max-w-sm text-base text-foreground underline underline-offset-4 hover:text-primary"
+                >
+                  {c.offer.pickLink.label}
+                </Link>
               </div>
               <ol className="grid gap-4">
                 {c.offer.steps.map((s, i) => (

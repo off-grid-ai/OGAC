@@ -7,8 +7,6 @@
 // from each rival's own pricing page; the source link sits next to every one.
 // test/flat-price-copy.test.ts holds it to the owner copy rules (src/lib/owner-copy-rules.ts).
 
-import { absoluteUrl } from './site-meta';
-
 export const FLAT_PRICE_PATH = '/ai-automation-flat-price';
 
 export type RivalRow = {
@@ -147,39 +145,5 @@ export const FLAT_PRICE = {
 
 export type FlatPriceCopy = typeof FLAT_PRICE;
 
-type JsonLd = Record<string, unknown>;
-
-/** FAQPage structured data, built from the same items the reader sees. */
-export function faqJsonLd(items: ReadonlyArray<{ q: string; a: string }>): JsonLd {
-  return {
-    '@context': 'https://schema.org',
-    '@type': 'FAQPage',
-    mainEntity: items.map((it) => ({
-      '@type': 'Question',
-      name: it.q,
-      acceptedAnswer: { '@type': 'Answer', text: it.a },
-    })),
-  };
-}
-
-/** Article structured data for the page: headline, dates, publisher and its canonical URL. */
-export function articleJsonLd(copy: Pick<FlatPriceCopy, 'path' | 'meta' | 'hero'>): JsonLd {
-  const url = absoluteUrl(copy.path);
-  return {
-    '@context': 'https://schema.org',
-    '@type': 'Article',
-    headline: copy.hero.headline,
-    description: copy.meta.description,
-    datePublished: copy.meta.published,
-    dateModified: copy.meta.modified,
-    mainEntityOfPage: url,
-    url,
-    author: { '@type': 'Organization', name: 'Off Grid AI', url: 'https://getoffgridai.co' },
-    publisher: { '@type': 'Organization', name: 'Off Grid AI', url: 'https://getoffgridai.co' },
-  };
-}
-
-/** JSON-LD as a string safe to drop into a <script> tag (no "</script>" break-out). */
-export function jsonLdScript(data: JsonLd): string {
-  return JSON.stringify(data).replace(/</g, '\\u003c');
-}
+// The JSON-LD builders are shared by every article page (src/lib/article-jsonld.ts).
+export { articleJsonLd, faqJsonLd, jsonLdScript } from './article-jsonld';
