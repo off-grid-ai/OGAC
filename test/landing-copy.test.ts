@@ -51,7 +51,7 @@ test('one ask: the CTA is "Book a call", with no form or "Get started" anywhere'
 
 test('the settled headline and offer are present verbatim', () => {
   assert.equal(LANDING.hero.headline, "Describe your busywork. It's built and running by tomorrow.");
-  assert.match(LANDING.hero.offer, /first five in 14 days, at no cost/);
+  assert.match(LANDING.hero.offer, /first five .*in 14 days, at no cost/);
   assert.equal(LANDING.hero.forWho, 'For owners with a team under 10');
 });
 
@@ -70,7 +70,7 @@ test('the four reasons are the settled four, in order', () => {
 test('price: Managed is a flat $149.50 a month with no credits; self-install is free for up to 25', () => {
   assert.equal(LANDING.price.managed.price, '$149.50');
   assert.equal(LANDING.price.managed.suffix, 'a month');
-  assert.match(LANDING.price.heading, /No credits/);
+  assert.match(LANDING.price.intro, /No credits/);
   assert.equal(LANDING.price.selfInstall.price, 'Free');
   assert.match(LANDING.price.selfInstall.suffix, /25 people/);
   // Every place that states the Managed price states the same number.

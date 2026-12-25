@@ -24,9 +24,9 @@ export const LANDING = {
     forWho: 'For owners with a team under 10',
     headline: "Describe your busywork. It's built and running by tomorrow.",
     supporting:
-      'Tell Off Grid AI Console what you keep doing by hand, in plain words, and it builds the automation and runs it for you.',
-    offer: 'We build your first five in 14 days, at no cost. After that you add your own, for one flat monthly price.',
-    examplesLabel: 'Say it like this',
+      'Say what you keep doing by hand, in plain words. From then on it runs on its own, and your evenings are yours again.',
+    offer: 'Your first five are built for you in 14 days, at no cost. You see the hours come back before you pay a thing.',
+    examplesLabel: 'Things you could stop doing this week',
     examples: [
       'Chase every unpaid invoice on Monday morning.',
       "Turn a new client's intake form into their file.",
@@ -37,56 +37,48 @@ export const LANDING = {
   },
   who: {
     heading: "For owners who'd rather sell than do admin",
-    body: "You run a consultancy, an agency, a small software firm or a practice like law or financial planning. Your team is under 10. You know AI should be saving you hours, and you've tried a tool or two that didn't stick.",
-    quotesLabel: 'Sound familiar?',
-    quotes: [
-      'I lose hours a week to busywork a tool should do.',
-      'I tried setting up automations. It took a weekend, and they broke the first time something changed.',
-      'Every AI tool bills me per credit or per task, so I never know what the month will cost.',
-      "I can't put my clients' data into yet another cloud.",
-    ],
+    body: 'You run a consultancy, an agency, a small software firm, or a practice like law or financial planning. You know AI should give you hours back every week. This is how you get them.',
   },
   reasons: {
-    heading: 'Why it sticks this time',
+    heading: "Here's why you keep the hours this time",
     items: [
       {
         name: 'Done for you in 14 days',
-        body: 'We build your first five automations at no cost, so you see them working before you pay. Other tools hand you a builder and leave you to it.',
+        body: "You never learn a tool or lose a weekend setting things up. You tell us the chore, and it's handled.",
       },
       {
         name: 'One flat price, no credits',
-        body: 'Managed is $149.50 a month. We host it, run it and keep it working, and you add as many automations as you like. Your bill never moves with how much it runs.',
+        body: '$149.50 a month covers everything, however much it runs. Add as many automations as you like and the bill stays the same.',
       },
       {
         name: 'Private all the way to the AI',
-        body: 'Your workspace is walled off from every other customer. The AI runs on Boost, our private AI with zero data retention, so no model provider keeps or trains on what your clients tell you.',
+        body: "Your clients' data stays yours. Your workspace is walled off from everyone else's. The AI runs on Boost, our private AI with zero data retention, so no AI company keeps it or trains on it.",
       },
       {
         name: "Describe it and it's built",
-        body: "Say what you want done in plain words. There's nothing to wire up and no app for you to look after.",
+        body: "When you want something new, say it in plain words and it's done, with no app for you to look after.",
       },
     ],
   },
   offer: {
-    heading: 'Your first five automations, built in 14 days, at no cost',
-    body: 'Book a call and tell us what eats your week. We build five automations around it and get them running, so you see the hours come back before you pay anything.',
+    heading: 'Five chores off your plate in 14 days, at no cost',
     steps: [
-      { name: 'Book a call', body: "Tell us the busywork you'd hand over first." },
-      { name: 'We build your five', body: "Within 14 days they're built and running on your own work." },
-      { name: 'Keep them running', body: 'Stay on Managed for $149.50 a month and add your own whenever you like.' },
+      { name: 'Book a call', body: "Tell us what you'd hand over first." },
+      { name: 'Your five go live', body: "Within 14 days they're running on your real work." },
+      { name: 'Keep the hours', body: 'Stay on Managed for $149.50 a month and add more whenever you like.' },
     ],
   },
   price: {
-    heading: 'One flat price. No credits, no per-run bill.',
-    intro: 'Most AI tools start cheap and grow with every run. Ours is one number, and it includes the building.',
+    heading: 'One flat price, so you always know what the month costs',
+    intro: 'Building your automations and the private AI are both in it. No credits, no per-run bill.',
     managed: {
       name: 'Managed',
       price: '$149.50',
       suffix: 'a month',
-      description: 'We host it, run it and keep it working.',
+      description: 'Nothing for you to host or fix.',
       features: [
         'Your first five automations built for you',
-        'As many automations as you add yourself',
+        'As many more as you want',
         'Private AI on Boost, with zero data retention',
         'Your own walled-off workspace',
         'Setup and updates included',
@@ -97,10 +89,10 @@ export const LANDING = {
       price: 'Free',
       suffix: 'up to 25 people',
       description: 'Run it on your own server instead.',
-      features: ['The whole product', 'Up to 25 people', 'Public code on GitHub', 'You set it up and keep it running'],
+      features: ['The whole product', 'Public code on GitHub', 'You set it up and keep it running'],
       link: 'See the code on GitHub',
     },
-    note: 'Five automations that each save a few hours a week pay for Managed in the first week.',
+    note: 'Five chores that each take a few hours a week pay for it in the first week.',
   },
   questions: {
     heading: 'Questions owners ask',
@@ -109,33 +101,33 @@ export const LANDING = {
     items: [
       {
         q: 'Do I need a server?',
-        a: "No. We run it for you on Managed, and Boost handles the AI privately with zero data retention. There's no hardware to buy. If you'd rather run it yourself, self-install is free.",
+        a: "No. On Managed there's nothing for you to set up or buy, and the AI stays private on Boost. If you'd rather run it on your own server, that's free.",
       },
       {
         q: 'Will it really work?',
-        a: "That's what the 14 days are for. We build your first five automations at no cost, and you watch them run before you pay.",
+        a: "You'll see it before you pay. Your first five are built at no cost, and you watch them run.",
       },
       {
         q: 'Do I have to move everything over?',
-        a: 'No. Tell us what your current tools do and we rebuild it for you.',
+        a: "No. Tell us what your current tools do and it's rebuilt for you.",
       },
       {
         q: 'What happens after the 14 days?',
-        a: 'You keep your automations running on Managed for $149.50 a month and add your own. If it is not for you, you walk away and pay nothing.',
+        a: 'Keep them running on Managed for $149.50 a month and add as many as you like, or walk away and pay nothing.',
       },
       {
         q: 'Does it work with the tools I already use?',
-        a: 'We connect the ones your five automations need, and add more whenever you ask.',
+        a: 'Yes. Your five are hooked up to the tools you already use, and more get added whenever you ask.',
       },
       {
         q: "Who's behind this?",
-        a: 'Wednesday, the team behind Off Grid AI, which has passed a hundred thousand downloads and is paid for by hundreds of people. The code is public on GitHub, so you can read it before we talk.',
+        a: 'Wednesday, the team behind Off Grid AI. Over a hundred thousand people have downloaded it, and hundreds pay for it. You can read every line of the code on GitHub before we talk.',
       },
     ],
   },
   footer: {
-    ctaHeading: "Tell us your busywork. We'll have five automations running in 14 days.",
-    ctaBody: 'Book a call. Your first five are built at no cost.',
+    ctaHeading: 'Get your evenings back. Your first five are running in 14 days.',
+    ctaBody: 'It costs nothing to see it work.',
     companyDescription: 'Your busywork, built and running for you.',
     legal: ['© Off Grid AI', 'Source-Available License 1.0'],
   },

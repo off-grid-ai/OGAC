@@ -119,21 +119,16 @@ export default function LandingPage() {
         </div>
       </section>
 
-      {/* ── Who it's for, and the problem in their words ───────────────────────────────────────────── */}
+      {/* ── Who it's for ────────────────────────────────────────────────────────────────────────────── */}
       <Section>
-        <div className="grid gap-12 lg:grid-cols-2 lg:gap-16">
-          <Heading intro={c.who.body}>{c.who.heading}</Heading>
-          <BlurFade delay={0.1} inView>
-            <p className="text-sm text-muted-foreground">{c.who.quotesLabel}</p>
-            <ul className="mt-4 grid gap-3 sm:grid-cols-2">
-              {c.who.quotes.map((q) => (
-                <li key={q} className="rounded-2xl border border-border bg-card p-5 text-base leading-relaxed text-foreground">
-                  “{q}”
-                </li>
-              ))}
-            </ul>
-          </BlurFade>
-        </div>
+        <BlurFade inView>
+          <div className="grid gap-6 lg:grid-cols-2 lg:gap-16">
+            <h2 className="max-w-3xl text-3xl font-semibold leading-tight tracking-tight text-foreground sm:text-4xl">
+              {c.who.heading}
+            </h2>
+            <p className="max-w-2xl text-lg leading-relaxed text-muted-foreground">{c.who.body}</p>
+          </div>
+        </BlurFade>
       </Section>
 
       {/* ── The four reasons ───────────────────────────────────────────────────────────────────────── */}
@@ -160,9 +155,6 @@ export default function LandingPage() {
                 <h2 className="text-3xl font-semibold leading-tight tracking-tight text-foreground sm:text-4xl">
                   {c.offer.heading}
                 </h2>
-                <p className="mt-4 max-w-xl text-base leading-relaxed text-muted-foreground sm:text-lg">
-                  {c.offer.body}
-                </p>
                 <BookCallDialog label={c.cta} variant="default" size="lg" className="mt-8 w-full sm:w-auto" track="offer" />
               </div>
               <ol className="grid gap-4">
