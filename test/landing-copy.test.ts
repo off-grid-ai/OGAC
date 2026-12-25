@@ -2,51 +2,27 @@ import assert from 'node:assert/strict';
 import test from 'node:test';
 import { LANDING } from '../src/lib/landing-copy.ts';
 
-// Walk every string value in the copy tree so the rules hold across ALL copy, not a hand-picked sample.
-// The rules come from the settled positioning (docs/POSITIONING.md): the owner's words, one ask.
-function allStrings(v: unknown, out: string[] = []): string[] {
-  if (typeof v === 'string') out.push(v);
-  else if (Array.isArray(v)) for (const x of v) allStrings(x, out);
-  else if (v && typeof v === 'object') for (const x of Object.values(v)) allStrings(x, out);
-  return out;
-}
+import { allStrings, offendersOf, type OwnerCopyRule } from '../src/lib/owner-copy-rules.ts';
+
+// The rules come from the settled positioning (docs/POSITIONING.md): the owner's words, one ask. They
+// live in src/lib/owner-copy-rules.ts so the home page and the article pages share one definition.
 const STRINGS = allStrings(LANDING);
-const offenders = (re: RegExp) => STRINGS.filter((s) => re.test(s));
+const breaks = (rule: OwnerCopyRule) => offendersOf(STRINGS, rule);
 
-test('no em dashes (plain punctuation)', () => {
-  assert.deepEqual(offenders(/—/), []);
-});
-
-test('no enterprise or infrastructure words: the buyer is an owner with a team under 10', () => {
-  const enterprise =
-    /control plane|gateway|governance|govern(ed)?\b|orchestrat|platform|self-hosted|on-prem|\bGPUs?\b|inference|open-weight|intelligent enterprise|compliance-first|enterprise/i;
-  assert.deepEqual(offenders(enterprise), []);
-});
-
-test('no builder words', () => {
-  assert.deepEqual(offenders(/\bnodes?\b|workflows?|triggers?|integrations?|no-code|low-code/i), []);
-});
-
-test('no hype words', () => {
-  assert.deepEqual(
-    offenders(/revolutionary|\bunlock|supercharge|seamless|game-?chang|leverage|empower|robust|cutting-edge|best-in-class/i),
-    [],
-  );
-});
-
-test('the company that runs it in production is never named or hinted at', () => {
-  assert.deepEqual(offenders(/europe/i), []);
-});
-
-test('never names the underlying open-source engines', () => {
-  const oss =
-    /\b(onyx|qdrant|litellm|kestra|openbao|clickhouse|lancedb|airbyte|marquez|superset|fleetdm|unleash|opensearch|langfuse|ragas|evidently|presidio|keycloak|redpanda|temporal|seaweedfs)\b/i;
-  assert.deepEqual(offenders(oss), []);
-});
+const RULES: Array<[string, OwnerCopyRule]> = [
+  ['no em dashes (plain punctuation)', 'emDash'],
+  ['no enterprise or infrastructure words: the buyer is an owner with a team under 10', 'enterprise'],
+  ['no builder words', 'builder'],
+  ['no hype words', 'hype'],
+  ['the company that runs it in production is never named or hinted at', 'namedCustomer'],
+  ['never names the underlying open-source engines', 'ossEngines'],
+  ['no defensive or dated copy', 'defensive'],
+];
+for (const [name, rule] of RULES) test(name, () => assert.deepEqual(breaks(rule), []));
 
 test('one ask: the CTA is "Book a call", with no form or "Get started" anywhere', () => {
   assert.equal(LANDING.cta, 'Book a call');
-  assert.deepEqual(offenders(/get started|sign up|start (your )?free trial|request a demo/i), []);
+  assert.deepEqual(breaks('otherAsks'), []);
 });
 
 test('the settled headline and offer are present verbatim', () => {
@@ -87,5 +63,5 @@ test('the objections the buyer raises are all answered', () => {
 test('the product is "Off Grid AI Console"; the company is "Off Grid AI", never bare "Off Grid"', () => {
   assert.equal(LANDING.brand, 'Off Grid AI');
   assert.equal(LANDING.product, 'Off Grid AI Console');
-  assert.deepEqual(offenders(/Off Grid(?! AI)/), []);
+  assert.deepEqual(breaks('bareBrand'), []);
 });

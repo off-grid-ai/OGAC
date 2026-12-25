@@ -13,7 +13,18 @@ export const NODE_API = /^\/api\/v1\/devices\/(enroll|[^/]+\/(policy|audit|comma
 export const FILE_GET = /^\/api\/v1\/files\/.+$/;
 
 // Marketing, docs, and auth surfaces that never require an SSO session.
-export const PUBLIC_EXACT = ['/', '/docs', '/openapi.json', '/scalar.standalone.js'];
+export const PUBLIC_EXACT = [
+  '/',
+  '/docs',
+  '/openapi.json',
+  '/scalar.standalone.js',
+  // Search: the sitemap, robots and the IndexNow key file (Bing and the other IndexNow engines fetch it).
+  '/robots.txt',
+  '/sitemap.xml',
+  '/446ba21abf63b78c4a7099d61b244daa.txt',
+  // Owner-facing article pages (src/lib/site-meta.ts INDEXED_PATHS).
+  '/ai-automation-flat-price',
+];
 export const PUBLIC_PREFIX = [
   '/architecture',
   '/journey',
