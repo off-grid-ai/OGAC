@@ -22,4 +22,19 @@ export function absoluteUrl(path: string): string {
 }
 
 /** The public pages search engines should find, newest-meaning first. The sitemap is built from this. */
-export const INDEXED_PATHS = ['/', '/pick-your-first-five', '/ai-automation-flat-price', '/ogac-vs-lindy'] as const;
+export const INDEXED_PATHS = [
+  '/',
+  '/articles',
+  '/pick-your-first-five',
+  '/ai-automation-flat-price',
+  '/ogac-vs-lindy',
+  // The guides (src/lib/guides/index.ts); test/guides.test.ts fails if one is missing here.
+  '/best-flat-price-ai-automation-tool',
+  '/zapier-alternative-done-for-you',
+  '/done-for-you-ai-automation-agency',
+  '/private-ai-automation-law-firm',
+  '/n8n-alternative-managed',
+  '/ai-agent-consultancy-admin',
+  '/automate-client-intake-ai',
+  '/ai-automation-financial-planners-brokers',
+] as const;

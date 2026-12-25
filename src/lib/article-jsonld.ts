@@ -48,3 +48,29 @@ export function articleJsonLd(copy: ArticleCopy): JsonLd {
 export function jsonLdScript(data: JsonLd): string {
   return JSON.stringify(data).replaceAll('<', String.raw`\u003c`);
 }
+
+/** CollectionPage structured data for the articles hub: every article as an item, in the order shown. */
+export function collectionJsonLd(
+  path: string,
+  name: string,
+  description: string,
+  items: ReadonlyArray<{ path: string; title: string }>,
+): JsonLd {
+  const url = absoluteUrl(path);
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'CollectionPage',
+    name,
+    description,
+    url,
+    mainEntity: {
+      '@type': 'ItemList',
+      itemListElement: items.map((it, i) => ({
+        '@type': 'ListItem',
+        position: i + 1,
+        url: absoluteUrl(it.path),
+        name: it.title,
+      })),
+    },
+  };
+}

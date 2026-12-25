@@ -117,8 +117,16 @@ export const PUBLIC_SHARE_REDIRECTS = Object.freeze([
   { source: '/artifacts/:id/view', destination: '/shared/artifacts/:id', permanent: true },
 ]);
 
+/**
+ * Public pages that moved. The articles hub lives at /articles (modelled on getoffgridai.co/articles);
+ * /guides was its first name, so links to it land on the hub.
+ */
+export const PUBLIC_PAGE_REDIRECTS = Object.freeze([
+  { source: '/guides', destination: '/articles', permanent: true },
+]);
+
 export function nextRedirects(migrations = IA_ROUTE_MIGRATIONS) {
-  return [...PUBLIC_SHARE_REDIRECTS].concat(migrations.flatMap(({ from, to, children }) => {
+  return [...PUBLIC_SHARE_REDIRECTS, ...PUBLIC_PAGE_REDIRECTS].concat(migrations.flatMap(({ from, to, children }) => {
     const rules = [{ source: from, destination: to, permanent: true }];
     if (children)
       rules.push({ source: `${from}/:path*`, destination: `${to}/:path*`, permanent: true });

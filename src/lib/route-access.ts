@@ -26,6 +26,17 @@ export const PUBLIC_EXACT = [
   '/ai-automation-flat-price',
   '/pick-your-first-five',
   '/ogac-vs-lindy',
+  // The articles hub, its old /guides address (redirects to /articles) and every guide.
+  '/articles',
+  '/guides',
+  '/best-flat-price-ai-automation-tool',
+  '/zapier-alternative-done-for-you',
+  '/done-for-you-ai-automation-agency',
+  '/private-ai-automation-law-firm',
+  '/n8n-alternative-managed',
+  '/ai-agent-consultancy-admin',
+  '/automate-client-intake-ai',
+  '/ai-automation-financial-planners-brokers',
 ];
 export const PUBLIC_PREFIX = [
   '/architecture',

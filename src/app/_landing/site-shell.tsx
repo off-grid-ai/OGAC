@@ -20,6 +20,9 @@ export const WRAP = 'mx-auto w-full max-w-[1280px] px-4 sm:px-6 lg:px-8';
 /** Every Book a call inside the page carries this, so the header's one knows when to step back. */
 export const PAGE_CTA = `${PAGE_CTA_CLASS} w-full sm:w-auto`;
 
+/** The articles hub, linked from the header of every owner page (the footer lists it under Start). */
+export const ARTICLES_LINK = { label: 'Articles', href: '/articles' } as const;
+
 export function SiteNav({
   links,
 }: Readonly<{ links: ReadonlyArray<{ label: string; href: string }> }>) {
@@ -40,6 +43,12 @@ export function SiteNav({
               {n.label}
             </a>
           ))}
+          <Link
+            href={ARTICLES_LINK.href}
+            className="o-small o-muted transition-colors hover:text-[var(--o-text)]"
+          >
+            {ARTICLES_LINK.label}
+          </Link>
         </nav>
         <div className="flex shrink-0 items-center gap-2">
           <ThemeToggle />
