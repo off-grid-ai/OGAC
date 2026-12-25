@@ -128,6 +128,14 @@ export function hubHref(f: ArticleFilter): string {
   return s ? `${ARTICLES_PATH}?${s}` : ARTICLES_PATH;
 }
 
+/** How many cards a topic section shows on the hub at rest, and how many the featured row shows. */
+export const SECTION_SIZE = 3;
+
+/** The cards a topic section shows, and whether it needs a "See all" link: only when some are hidden. */
+export function topicSection<T>(items: readonly T[]): { shown: readonly T[]; seeAll: number | null } {
+  return { shown: items.slice(0, SECTION_SIZE), seeAll: items.length > SECTION_SIZE ? items.length : null };
+}
+
 /** "25 Dec 2026", the way the cards show a date. */
 export function shortDate(iso: string): string {
   const [y, m, d] = iso.split('-').map(Number);

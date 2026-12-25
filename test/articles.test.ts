@@ -8,9 +8,11 @@ import {
   hubHref,
   isTopic,
   readMinutes,
+  SECTION_SIZE,
   shortDate,
   TOPICS,
   topicCounts,
+  topicSection,
 } from '../src/lib/articles.ts';
 import { collectionJsonLd } from '../src/lib/article-jsonld.ts';
 import { copyViolations } from '../src/lib/owner-copy-rules.ts';
@@ -94,4 +96,30 @@ test('the hub structured data lists every article in order at its absolute URL',
   assert.equal(ld.url, 'https://console.getoffgridai.co/articles');
   assert.deepEqual(ld.mainEntity.itemListElement.map((i) => i.position), [1, 2, 3]);
   assert.equal(ld.mainEntity.itemListElement[1].url, 'https://console.getoffgridai.co/a');
+});
+
+test('a topic section shows "See all" only when it hides some articles, never "See all 1"', () => {
+  assert.equal(SECTION_SIZE, 3);
+  for (const n of [1, 2, 3]) {
+    const s = topicSection(Array.from({ length: n }, (_, i) => i));
+    assert.equal(s.seeAll, null, `${n} articles`);
+    assert.equal(s.shown.length, n);
+  }
+  const four = topicSection([1, 2, 3, 4]);
+  assert.equal(four.seeAll, 4);
+  assert.deepEqual(four.shown, [1, 2, 3]);
+  // On the real hub, every link that does show counts more than the section shows.
+  for (const t of TOPICS) {
+    const { seeAll } = topicSection(filterArticles(ARTICLES, { topic: t.id }));
+    if (seeAll !== null) assert.ok(seeAll > SECTION_SIZE, t.name);
+  }
+});
+
+test('the hub draws "See all" from topicSection, behind its check, with no other count', async () => {
+  const { readFileSync } = await import('node:fs');
+  const src = readFileSync(new URL('../src/app/articles/articles-hub.tsx', import.meta.url), 'utf8');
+  assert.match(src, /topicSection\(items\)/);
+  assert.match(src, /\{seeAll \? \(/);
+  assert.match(src, /See all \{seeAll\}/);
+  assert.doesNotMatch(src, /See all \{items\.length\}/);
 });
