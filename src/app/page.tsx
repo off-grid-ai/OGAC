@@ -49,7 +49,7 @@ export default function LandingPage() {
               autoOpenParam="book"
               track="hero"
             />
-            <p className="o-read o-muted mt-4 max-w-[44ch]">{c.hero.offer}</p>
+            <p className="o-read o-muted mt-4 hidden max-w-[44ch] sm:block">{c.hero.offer}</p>
             {/* What makes saying yes safe, in one line under the button. */}
             <p className="o-read o-muted mt-4 inline-flex items-center gap-2 rounded-2xl bg-[var(--o-inset)] px-4 py-2 text-left sm:rounded-full">
               <Check className="size-4 shrink-0" weight="bold" />
@@ -115,7 +115,7 @@ export default function LandingPage() {
                 className={`${PAGE_CTA} mt-8 self-start`}
                 track="pricing"
               />
-              <p className="o-read o-muted mt-4 max-w-[40ch]">{c.price.offer}</p>
+              <p className="o-read o-muted mt-4 hidden max-w-[40ch] md:block">{c.price.offer}</p>
               <a
                 href={c.links.source}
                 target="_blank"
@@ -127,7 +127,7 @@ export default function LandingPage() {
                 {c.price.selfInstall.suffix}
               </a>
             </div>
-            <ul className="grid gap-6 lg:col-span-7 lg:pt-6">
+            <ul className="hidden gap-6 md:grid lg:col-span-7 lg:pt-6">
               {c.price.why.map((w) => (
                 <li key={w.instead}>
                   <p className="o-body font-medium">{w.instead}</p>

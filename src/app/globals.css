@@ -1043,6 +1043,31 @@ body:has([data-og-owner]) .og-living-field {
   --o-mesh-3: oklch(34% 0.07 130 / 0.4);
   --o-mesh-4: oklch(30% 0.08 155 / 0.5);
 }
+/* Phones: a list becomes one swipe row, so the page stays short (3 to 5 screens). The next card
+   peeks about 18% past the edge: that peek is the sign there is more, no dots. Desktop keeps its grid. */
+@media (max-width: 767px) {
+  [data-og-owner] .o-swipe {
+    /* A positioning context, so absolute children (sr-only labels) are clipped by the row instead of
+       stretching the page sideways. */
+    position: relative;
+    display: flex;
+    gap: 12px;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scroll-padding-inline: 16px;
+    margin-inline: -16px;
+    padding: 4px 16px 16px;
+    scrollbar-width: none;
+  }
+  [data-og-owner] .o-swipe::-webkit-scrollbar {
+    display: none;
+  }
+  [data-og-owner] .o-swipe > * {
+    flex: 0 0 82%;
+    scroll-snap-align: start;
+  }
+}
+
 [data-og-owner] .o-band {
   background:
     radial-gradient(40% 320px at 15% 0, var(--o-mesh-2), transparent 75%),
