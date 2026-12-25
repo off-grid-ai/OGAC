@@ -72,30 +72,52 @@ export function Heading({ children, intro }: Readonly<{ children: ReactNode; int
   );
 }
 
-export function SiteFooter({
-  links = [],
-}: Readonly<{ links?: ReadonlyArray<{ label: string; href: string }> }>) {
+export function SiteFooter() {
   const c = LANDING.footer;
   return (
     <footer>
-      <div
-        className={`${WRAP} o-read o-muted flex flex-col gap-4 pb-24 pt-12 sm:flex-row sm:pb-12 sm:items-center sm:justify-between`}
-      >
-        <span>
-          {c.legal[0]} · {c.legal[1]}
-        </span>
-        <div className="flex flex-col gap-4 sm:flex-row sm:items-center sm:gap-8">
-          {links.map((l) => (
-            <Link
-              key={l.href}
-              href={l.href}
-              className="inline-flex min-h-11 items-center underline-offset-4 sm:min-h-0 hover:text-[var(--o-text)] hover:underline"
-            >
-              {l.label}
-            </Link>
-          ))}
-          <span>{c.companyDescription}</span>
+      <div className={`${WRAP} o-read o-muted grid gap-8 pb-24 pt-12 sm:pb-12 md:grid-cols-12`}>
+        <div className="md:col-span-6">
+          <span className="flex items-center gap-2 text-[var(--o-text)]">
+            <Image src="/logo.png" alt="" width={20} height={20} />
+            <span className="font-medium">{LANDING.product}</span>
+          </span>
+          <p className="mt-2 max-w-[36ch]">{c.companyDescription}</p>
+          <p className="mt-6">
+            {c.legal[0]} · {c.legal[1]}
+          </p>
         </div>
+        {LANDING.footerGroups.map((g) => (
+          <nav key={g} aria-label={g} className="md:col-span-3">
+            <p className="font-medium text-[var(--o-text)]">{g}</p>
+            <ul className="mt-2 grid">
+              {LANDING.footerLinks
+                .filter((l) => l.group === g)
+                .map((l) => (
+                  <li key={l.href}>
+                    <Link
+                      href={l.href}
+                      className="inline-flex min-h-11 items-center underline-offset-4 hover:text-[var(--o-text)] hover:underline"
+                    >
+                      {l.label}
+                    </Link>
+                  </li>
+                ))}
+              {g === 'Start' ? (
+                <li>
+                  <a
+                    href={LANDING.links.source}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex min-h-11 items-center underline-offset-4 hover:text-[var(--o-text)] hover:underline"
+                  >
+                    {LANDING.price.selfInstall.name} on GitHub
+                  </a>
+                </li>
+              ) : null}
+            </ul>
+          </nav>
+        ))}
       </div>
     </footer>
   );

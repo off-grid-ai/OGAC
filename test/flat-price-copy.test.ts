@@ -124,3 +124,16 @@ test('the route renders this copy through the shared article parts: one ask, tra
   for (const p of ['hero', 'lower']) assert.match(parts, new RegExp(`OfferViewed\\s+position="${p}"`));
   for (const src of [page, parts]) assert.doesNotMatch(src, /<form|<input|<textarea|<select/);
 });
+
+test('the side-by-side table says the same as the sentences it shortens', () => {
+  for (const r of FLAT_PRICE.compare.rows) {
+    assert.equal(r.short.built, r.builtForYou.startsWith('Yes'), r.tool);
+    if (r.short.month !== 'Ask sales') {
+      const price = r.short.month.replace(/ a user$/, '');
+      assert.ok(r.pays.startsWith(price), `${r.tool}: ${r.pays} vs ${r.short.month}`);
+    } else {
+      assert.match(r.pays, /No public price/);
+    }
+    assert.equal(r.short.metered, !('ours' in r && r.ours), r.tool);
+  }
+});
