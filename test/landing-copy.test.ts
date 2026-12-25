@@ -46,13 +46,20 @@ test('the four reasons are the settled four, in order', () => {
 test('price: Managed is a flat $149.50 a month with no credits; self-install is free for up to 25', () => {
   assert.equal(LANDING.price.managed.price, '$149.50');
   assert.equal(LANDING.price.managed.suffix, 'a month');
-  assert.match(LANDING.price.intro, /No credits/);
   assert.equal(LANDING.price.selfInstall.price, 'Free');
   assert.match(LANDING.price.selfInstall.suffix, /25 people/);
   // Every place that states the Managed price states the same number.
   const prices = STRINGS.flatMap((s) => s.match(/\$\d[\d,.]*/g) ?? []);
   assert.ok(prices.length > 0);
   assert.deepEqual([...new Set(prices)], ['$149.50']);
+});
+
+test('price says why Managed beats doing it yourself, paying per credit and hiring help', () => {
+  const why = LANDING.price.why.map((w) => w.instead).join(' | ');
+  for (const alt of [/yourself/, /per credit/, /hiring/]) assert.match(why, alt);
+  const covers = LANDING.price.managed.features.join(' ');
+  for (const part of [/[Bb]uilt for you/, /running for you/, /Boost/, /zero data retention/]) assert.match(covers, part);
+  assert.match(LANDING.price.offer, /first five/);
 });
 
 test('the objections the buyer raises are all answered', () => {

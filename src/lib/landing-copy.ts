@@ -6,6 +6,8 @@
 // rules: the owner's words, no enterprise or builder words, no hype, no em dashes, every button is
 // "Book a call". The company name is "Off Grid AI"; the product is "OGAC" (never "Off Grid AI Console" or "Console").
 
+import { MANAGED_PER, MANAGED_PRICE, SELF_INSTALL_FREE_UP_TO } from './price';
+
 const BOOK = 'Book a call';
 
 export const LANDING = {
@@ -70,7 +72,7 @@ export const LANDING = {
       },
       {
         name: 'One flat price, no credits',
-        body: '$149.50 a month covers everything, however much it runs. Add as many automations as you like and the bill stays the same.',
+        body: `${MANAGED_PRICE} ${MANAGED_PER} covers everything, however much it runs. Add as many automations as you like and the bill stays the same.`,
       },
       {
         name: 'Private all the way to the AI',
@@ -88,34 +90,48 @@ export const LANDING = {
     steps: [
       { name: 'Book a call', body: "Tell us what you'd hand over first." },
       { name: 'Your five go live', body: "Within 14 days they're running on your real work." },
-      { name: 'Keep the hours', body: 'Stay on Managed for $149.50 a month and add more whenever you like.' },
+      { name: 'Keep the hours', body: `Stay on Managed for ${MANAGED_PRICE} ${MANAGED_PER} and add more whenever you like.` },
     ],
   },
+  // Why pay for Managed: the number, what it covers, and why it beats the other ways an owner could get
+  // the same chores done (Alfred Maxxed move 8qq6p3irmy1ac4f0). The number itself lives in ./price.
   price: {
-    heading: 'One flat price, so you always know what the month costs',
-    intro: 'Building your automations and the private AI are both in it. No credits, no per-run bill.',
+    heading: 'Get your evenings back for one bill that never moves',
     managed: {
       name: 'Managed',
-      price: '$149.50',
-      suffix: 'a month',
-      description: 'Nothing for you to host or fix.',
+      price: MANAGED_PRICE,
+      suffix: MANAGED_PER,
       features: [
-        'Your first five automations built for you',
-        'As many more as you want',
+        'Built for you, starting with your first five',
+        'Hosted and kept running for you',
         'Private AI on Boost, with zero data retention',
         'Your own walled-off workspace',
-        'Setup and updates included',
+        'Add as many as you like for the same bill',
       ],
     },
+    why: [
+      {
+        instead: 'Instead of doing it yourself',
+        body: 'Your weekends stay yours. We set it up, host it and fix whatever breaks.',
+      },
+      {
+        instead: 'Instead of paying per credit',
+        body: 'Your bill is the same whether your automations run ten times or ten thousand.',
+      },
+      {
+        instead: 'Instead of hiring help',
+        body: 'Five chores that each take a few hours a week pay for it in the first week.',
+      },
+    ],
+    offer: 'Your first five cost nothing, so you watch them run before you pay.',
     selfInstall: {
       name: 'Self-install',
       price: 'Free',
-      suffix: 'up to 25 people',
+      suffix: `up to ${SELF_INSTALL_FREE_UP_TO} people`,
       description: 'Run it on your own server instead.',
       features: ['The whole product', 'Public code on GitHub', 'You set it up and keep it running'],
       link: 'See the code on GitHub',
     },
-    note: 'Five chores that each take a few hours a week pay for it in the first week.',
   },
   questions: {
     heading: 'Questions owners ask',
@@ -136,7 +152,7 @@ export const LANDING = {
       },
       {
         q: 'What happens after the 14 days?',
-        a: 'Keep them running on Managed for $149.50 a month and add as many as you like, or walk away and pay nothing.',
+        a: `Keep them running on Managed for ${MANAGED_PRICE} ${MANAGED_PER} and add as many as you like, or walk away and pay nothing.`,
       },
       {
         q: 'Does it work with the tools I already use?',

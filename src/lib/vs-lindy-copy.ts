@@ -8,6 +8,7 @@
 // test/vs-lindy-copy.test.ts holds it to the owner copy rules (src/lib/owner-copy-rules.ts).
 
 import { FLAT_PRICE } from './flat-price-copy';
+import { MANAGED_PRICE } from './price';
 
 export const VS_LINDY_PATH = '/ogac-vs-lindy';
 
@@ -40,13 +41,13 @@ export const VS_LINDY = {
     forWho: 'For owners choosing an AI assistant for their busywork',
     headline: 'OGAC vs Lindy: have it built for you, or build it yourself',
     answer:
-      "Pick OGAC if you want your busywork handed off. Your first five automations are built for you in 14 days at no cost, then your whole team pays a flat $149.50 a month however often they run. Pick Lindy if you'd rather build your own agents today and pay $49.99 a month for each person, in credits that run out.",
+      `Pick OGAC if you want your busywork handed off. Your first five automations are built for you in 14 days at no cost, then your whole team pays a flat ${MANAGED_PRICE} a month however often they run. Pick Lindy if you'd rather build your own agents today and pay $49.99 a month for each person, in credits that run out.`,
     offer: 'Your first five automations, built in 14 days, at no cost.',
   },
   month: {
     heading: 'A five-person team, one month',
     suffix: 'a month',
-    ours: { label: 'OGAC', price: '$149.50', note: 'Flat, with your first five built for you' },
+    ours: { label: 'OGAC', price: MANAGED_PRICE, note: 'Flat, with your first five built for you' },
     lindy: {
       label: 'Lindy Team',
       price: TEAM_OF_FIVE_ON_LINDY,
@@ -65,7 +66,7 @@ export const VS_LINDY = {
       },
       {
         topic: 'What you pay',
-        ours: '$149.50 a month, flat, for your whole team',
+        ours: `${MANAGED_PRICE} a month, flat, for your whole team`,
         lindy: `$${LINDY.perUser} a month for each active user`,
       },
       {
@@ -75,7 +76,7 @@ export const VS_LINDY = {
       },
       {
         topic: 'A team of five',
-        ours: '$149.50 a month',
+        ours: `${MANAGED_PRICE} a month`,
         lindy: `${TEAM_OF_FIVE_ON_LINDY} a month before top-ups`,
       },
       {
@@ -111,7 +112,7 @@ export const VS_LINDY = {
       },
       {
         name: 'Your bill is the same every month',
-        body: 'On Lindy, every person you add costs another $49.99, and a busy month burns credits faster. On OGAC you hand over as much as you like and the bill stays $149.50, so you never hold back on the automations that save you the most time.',
+        body: `On Lindy, every person you add costs another $49.99, and a busy month burns credits faster. On OGAC you hand over as much as you like and the bill stays ${MANAGED_PRICE}, so you never hold back on the automations that save you the most time.`,
       },
       {
         name: "Your clients' data stays private, all the way to the AI",
@@ -124,7 +125,7 @@ export const VS_LINDY = {
     intro: 'Some teams are better off on Lindy. Go with Lindy if:',
     items: [
       'You enjoy building and want to make and tweak your own agents tonight, with $50 of free credits to start.',
-      "You're one or two people with light use. Two Lindy seats cost $99.98 a month, less than $149.50.",
+      `You're one or two people with light use. Two Lindy seats cost $99.98 a month, less than ${MANAGED_PRICE}.`,
       'You want an assistant you can text over iMessage, or one that uses a computer the way a person does. Both come with Lindy Team.',
       'You need HIPAA with a signed BAA, single sign-on and audit logs. Lindy sells those on its top plan, priced by contract.',
     ],
@@ -137,7 +138,7 @@ export const VS_LINDY = {
     items: [
       {
         q: 'Is OGAC cheaper than Lindy?',
-        a: `For a team of three or more, yes. Five people on Lindy Team start at ${TEAM_OF_FIVE_ON_LINDY} a month before any top-ups, while your whole team pays $149.50 on OGAC and the price never moves. One or two people with light use pay less on Lindy.`,
+        a: `For a team of three or more, yes. Five people on Lindy Team start at ${TEAM_OF_FIVE_ON_LINDY} a month before any top-ups, while your whole team pays ${MANAGED_PRICE} on OGAC and the price never moves. One or two people with light use pay less on Lindy.`,
       },
       {
         q: 'What happens when I run out of Lindy credits?',
