@@ -8,7 +8,6 @@ import { OfferViewed } from '@/app/_landing/offer-viewed';
 import { ClosingAsk, OfferSteps, Questions } from '@/app/_landing/owner-parts';
 import { ReasonBento } from '@/app/_landing/reason-bento';
 import { Heading, PAGE_CTA, Section, SiteFooter, SiteNav, WRAP } from '@/app/_landing/site-shell';
-import { UseCaseTabs } from '@/app/_landing/use-case-tabs';
 import { BookCallDialog } from '@/components/auth/BookCallDialog';
 import { OwnerPage } from '@/components/OwnerPage';
 import { FLAT_PRICE, FLAT_PRICE_PATH } from '@/lib/flat-price-copy';
@@ -74,12 +73,6 @@ export default function LandingPage() {
         </Section>
 
         <OfferSteps heading={c.offer.heading} steps={c.offer.steps} link={c.offer.pickLink} />
-
-        {/* ── The chores owners hand over first, by kind of business. */}
-        <Section>
-          <Heading>{c.useCases.heading}</Heading>
-          <UseCaseTabs />
-        </Section>
 
         {/* ── The four reasons, as a bento. */}
         <Section>

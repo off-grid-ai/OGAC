@@ -55,10 +55,6 @@ export const LANDING = {
     onItsOwn: 'On its own',
   },
   howItWorks: { heading: 'How it works' },
-  useCases: {
-    heading: 'Chores owners hand over first',
-    more: 'See every chore, by kind of business',
-  },
   who: {
     heading: "For owners who'd rather sell than do admin",
     body: 'You run a consultancy, an agency, a small software firm, or a practice like law or financial planning. You know AI should give you hours back every week. This is how you get them.',
