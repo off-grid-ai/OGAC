@@ -46,5 +46,5 @@ export function articleJsonLd(copy: ArticleCopy): JsonLd {
 
 /** JSON-LD as a string safe to drop into a <script> tag (no "</script>" break-out). */
 export function jsonLdScript(data: JsonLd): string {
-  return JSON.stringify(data).replace(/</g, '\\u003c');
+  return JSON.stringify(data).replaceAll('<', String.raw`\u003c`);
 }
