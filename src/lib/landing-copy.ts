@@ -1,163 +1,134 @@
-// ─── Landing copy — the single source of truth for the public landing page (onprem-console…) ────────
+// ─── Landing copy — the single source of truth for the public home page ─────────────────────────────
 //
-// Transcribed verbatim from the brand-approved copy (off-grid-ai/ogac-landing-page-copy · copy.json).
-// Copy lives HERE, separate from layout (page.tsx renders it) so a writer can edit words without
-// touching JSX. Brand rules baked into the source: lead with outcomes; never name underlying OSS in
-// sales copy; plain language, no buzzwords, no em dashes; no invented customers/ROI. Product name is
-// always "Off Grid AI" (never bare "Off Grid").
+// Written from the settled positioning (docs/POSITIONING.md, settled in Alfred Maxxed on 24 Dec 2026):
+// a done-for-you automation service for owners of teams under 10. Copy lives HERE, separate from layout
+// (page.tsx renders it), so words change without touching JSX. test/landing-copy.test.ts enforces the
+// rules: the owner's words, no enterprise or builder words, no hype, no em dashes, every button is
+// "Book a call". The company name is "Off Grid AI"; the product is "Off Grid AI Console".
+
+const BOOK = 'Book a call';
 
 export const LANDING = {
   brand: 'Off Grid AI',
+  product: 'Off Grid AI Console',
   links: {
     source: 'https://github.com/off-grid-ai/OGAC',
-    docs: '/docs',
-    email: 'mailto:mac@getoffgridai.co',
   },
   nav: [
-    { label: 'Platform', href: '#capabilities' },
-    { label: 'Use Cases', href: '#outcomes' },
-    { label: 'Trust', href: '#trust' },
-    { label: 'Company', href: '#overview' },
+    { label: 'How it works', href: '#offer' },
+    { label: 'Price', href: '#price' },
+    { label: 'Questions', href: '#questions' },
   ],
+  cta: BOOK,
   hero: {
-    eyebrow: 'Off Grid AI',
-    headline: 'Enable every person to operate with the intelligence and capabilities of the entire enterprise.',
-    supporting: 'More done, better work, new capabilities. With enterprise reliability and control.',
-    offer: 'Five working AI use cases. Live in 14 days. Zero cost. Outcomes guaranteed.',
-    trustItems: ['Bank tenant', 'Insurer tenant', 'Source available'],
-    layers: [
-      { number: '01', name: 'Learn from work', points: ['Understand how work happens on phones and desktops.', 'Raw content stays on-device.', 'Only useful intelligence is shared.'] },
-      { number: '02', name: 'Build organizational memory', points: ['Connect signals with enterprise data and knowledge.', 'Return the right guidance by role and context.', 'Every lesson outlives the person who learned it.'] },
-      { number: '03', name: 'Turn knowledge into action', points: ['Describe the need in plain language.', 'Get an app, agent, or automation.', 'Human review where it matters.'] },
-      { number: '04', name: 'Stay in control', points: ['Your rules apply to every use case.', 'See what happened, why, and what it cost.', 'Trace every result to its sources.'] },
+    forWho: 'For owners with a team under 10',
+    headline: "Describe your busywork. It's built and running by tomorrow.",
+    supporting:
+      'Say what you keep doing by hand, in plain words. From then on it runs on its own, and your evenings are yours again.',
+    offer: 'Your first five are built for you in 14 days, at no cost. You see the hours come back before you pay a thing.',
+    examplesLabel: 'Things you could stop doing this week',
+    examples: [
+      'Chase every unpaid invoice on Monday morning.',
+      "Turn a new client's intake form into their file.",
+      'Draft the follow-up after every sales call.',
+      "Send the team last week's numbers every Friday.",
+      'Sort my inbox and flag what needs me today.',
     ],
   },
-  overview: {
-    number: '01',
-    kicker: 'Overview',
-    heading: 'Your enterprise should get smarter every time it works.',
-    body: 'Off Grid AI turns everyday work into organizational intelligence, ready for anyone to run as a governed app, agent, or automation.',
-    workflowName: 'Field interaction',
-    workflowLabel: 'One example',
+  who: {
+    heading: "For owners who'd rather sell than do admin",
+    body: 'You run a consultancy, an agency, a small software firm, or a practice like law or financial planning. You know AI should give you hours back every week. This is how you get them.',
+  },
+  reasons: {
+    heading: "Here's why you keep the hours this time",
+    items: [
+      {
+        name: 'Done for you in 14 days',
+        body: "You never learn a tool or lose a weekend setting things up. You tell us the chore, and it's handled.",
+      },
+      {
+        name: 'One flat price, no credits',
+        body: '$149.50 a month covers everything, however much it runs. Add as many automations as you like and the bill stays the same.',
+      },
+      {
+        name: 'Private all the way to the AI',
+        body: "Your clients' data stays yours. Your workspace is walled off from everyone else's. The AI runs on Boost, our private AI with zero data retention, so no AI company keeps it or trains on it.",
+      },
+      {
+        name: "Describe it and it's built",
+        body: "When you want something new, say it in plain words and it's done, with no app for you to look after.",
+      },
+    ],
+  },
+  offer: {
+    heading: 'Five chores off your plate in 14 days, at no cost',
     steps: [
-      { number: '01', title: 'Understand work privately', description: 'The raw conversation stays on-device.' },
-      { number: '02', title: 'Capture what matters', description: 'Spot an SOP, risk, opportunity, or lesson.' },
-      { number: '03', title: 'Add enterprise knowledge', description: 'Combine it with approved data and policy.' },
-      { number: '04', title: 'Act while it matters', description: 'Deliver guidance or trigger an app or approval.' },
-    ],
-    pillars: [
-      { label: 'EDGE', name: 'Learn', description: 'Capture intelligence privately where work happens.' },
-      { label: 'BRAIN', name: 'Remember', description: 'Turn scattered knowledge into shared memory.' },
-      { label: 'BUILDER', name: 'Act', description: 'Turn a need into a working app or agent.' },
-      { label: 'PLATFORM', name: 'Control', description: 'Keep every result safe and accountable.' },
+      { name: 'Book a call', body: "Tell us what you'd hand over first." },
+      { name: 'Your five go live', body: "Within 14 days they're running on your real work." },
+      { name: 'Keep the hours', body: 'Stay on Managed for $149.50 a month and add more whenever you like.' },
     ],
   },
-  capabilities: {
-    number: '02',
-    kicker: 'Capabilities',
-    heading: 'Learn from the enterprise. Put that intelligence to work.',
-    intro: 'Connect how work happens to the systems and controls you already have.',
-    items: [
-      { number: '01', name: 'Learn', summary: 'Understand work where it happens. Raw content never leaves the device.', visual: 'Intelligence at the nodes' },
-      { number: '02', name: 'Remember', summary: 'Keep knowledge and share it beyond the original expert.', visual: 'Organizational memory' },
-      { number: '03', name: 'Act', summary: 'The people closest to the work build apps and agents in plain language.', visual: 'Intelligence turned into action' },
-      { number: '04', name: 'Control', summary: 'Apply policy once. Every result stays accountable.', visual: 'Enterprise control' },
-    ],
-  },
-  numbers: {
-    number: '03',
-    kicker: 'Numbers',
-    heading: 'A concrete way to start.',
-    intro: 'Prove outcomes before taking on any risk.',
-    metrics: [
-      { label: 'First deployment', value: '5 use cases', description: 'Built around outcomes agreed with you.' },
-      { label: 'Existing systems', value: '300+', description: 'Systems, files, and databases you already use.' },
-      { label: 'Time to value', value: '14 days', description: 'Signed to first working deployment.' },
-      { label: 'Your cost', value: '$0', description: 'Setup, install, and the first five.' },
-      { label: 'Free self-install', value: '25', description: 'Users on infrastructure you control.' },
-      { label: 'Control mappings', value: '4', description: 'ISO 42001, NIST AI RMF, EU AI Act, DPDP.' },
-    ],
-  },
-  outcomes: {
-    number: '04',
-    kicker: 'Outcomes',
-    heading: 'A company that learns, acts, and stays accountable.',
-    intro: 'A shorter distance between what the enterprise knows and what every person can do.',
-    items: [
-      { number: '001', name: 'Learn how work really gets done', description: 'Spot the methods, risks, and undocumented SOPs where work happens. Raw content stays on-device.', outcome: 'Learn from work that would otherwise disappear.' },
-      { number: '002', name: 'Put the company behind every person', description: "Deliver the right context by role and situation, the moment it's needed.", outcome: 'Expertise spreads without exposing the interaction behind it.' },
-      { number: '003', name: 'Turn expertise into working capability', description: 'Build apps and agents in plain language. Each one inherits your rules, permissions, and evidence.', outcome: 'Startup agility, without giving up enterprise reliability.' },
-    ],
-  },
-  trust: {
-    number: '05',
-    kicker: 'Trust',
-    heading: 'Know what happened. Know why. Stay in control.',
-    intro: 'Control should make AI usable, not slow it down.',
-    attributes: ['Explainable', 'Reviewable', 'Enforceable'],
-    items: [
-      { name: 'Provenance', outcome: 'See where every answer and action came from.' },
-      { name: 'Citations', outcome: 'Check claims against their sources.' },
-      { name: 'Observability', outcome: 'See what each use case did, where it failed, and what it cost.' },
-      { name: 'Guardrails', outcome: 'Stop unsafe behavior before it becomes an action.' },
-      { name: 'Human review', outcome: 'People at the decisions that need judgment, not every step.' },
-      { name: 'Evaluation and drift', outcome: 'Catch declining quality before your users do.' },
-    ],
-  },
-  pricing: {
-    number: '06',
-    kicker: 'Pricing',
-    heading: 'Start with proof, not a platform commitment.',
-    intro: 'First five use cases free, outcomes agreed upfront. See it work, then decide.',
-    plans: [
-      { name: 'Self-installed', price: 'Free', suffix: '', description: 'The platform for business, free for up to 25 users.', cta: { label: 'View the source', href: 'source' as const }, features: ['Up to 25 users', 'Run it yourself', 'Source available', 'Your infrastructure'] },
-      { name: 'Managed', price: '$149.50', suffix: '/month', offer: { badge: 'Early bird, 90% off', regularPrice: '$1,495', setupLabel: 'One-time setup', setupRegular: '$3,000', setupPrice: '$0' }, description: 'Installed and managed for teams up to 50.', cta: { label: 'Book a call', href: 'book' as const }, features: ['Up to 50 users included', '$2.99 per user above 50 (regular $29.99)', 'Installation included', 'Platform updates included'] },
-      { name: 'Enterprise', price: 'Custom', suffix: '', description: 'Five working use cases in 14 days, at no cost.', cta: { label: 'Start with five', href: 'book' as const }, features: ['Five-use-case proof', 'Outcomes agreed upfront', 'Unlimited-user licensing available', 'Enterprise support available'] },
-    ],
-    comparison: {
-      planNames: ['Self-installed', 'Managed', 'Enterprise'],
-      rows: [
-        { capability: 'People included', values: ['Up to 25', 'Up to 50', 'Unlimited'] },
-        { capability: 'First use cases', values: ['Your team', 'Your team', 'First five included'] },
-        { capability: 'Existing data and systems', values: ['Included', 'Included', 'Custom discovery'] },
-        { capability: 'Choice of AI models', values: ['Included', 'Included', 'Included'] },
-        { capability: 'Organizational knowledge', values: ['Included', 'Included', 'Included'] },
-        { capability: 'Plain-language creation', values: ['Included', 'Included', 'Included'] },
-        { capability: 'Governance and evidence', values: ['Included', 'Included', 'Included'] },
-        { capability: 'Installation', values: ['Self-managed', 'Included', 'Included'] },
-        { capability: 'Ongoing management', values: ['Self-managed', 'Included', 'Agreed with you'] },
-        { capability: 'Support and legal terms', values: ['Community', 'Managed', 'Enterprise terms'] },
+  price: {
+    heading: 'One flat price, so you always know what the month costs',
+    intro: 'Building your automations and the private AI are both in it. No credits, no per-run bill.',
+    managed: {
+      name: 'Managed',
+      price: '$149.50',
+      suffix: 'a month',
+      description: 'Nothing for you to host or fix.',
+      features: [
+        'Your first five automations built for you',
+        'As many more as you want',
+        'Private AI on Boost, with zero data retention',
+        'Your own walled-off workspace',
+        'Setup and updates included',
       ],
     },
+    selfInstall: {
+      name: 'Self-install',
+      price: 'Free',
+      suffix: 'up to 25 people',
+      description: 'Run it on your own server instead.',
+      features: ['The whole product', 'Public code on GitHub', 'You set it up and keep it running'],
+      link: 'See the code on GitHub',
+    },
+    note: 'Five chores that each take a few hours a week pay for it in the first week.',
   },
-  faq: {
-    number: '07',
-    kicker: 'FAQ',
-    heading: 'Frequently asked questions.',
-    asideKicker: 'Still have questions?',
-    asideHeading: 'Talk to the team that builds it.',
-    asideBody: 'Bring your use cases. Inspect the source-available repository first.',
+  questions: {
+    heading: 'Questions owners ask',
+    asideHeading: 'Rather talk it through?',
+    asideBody: 'Book a call and bring the busywork you want gone.',
     items: [
-      { q: 'What does Off Grid AI actually do?', a: 'It learns from how work happens, delivers that knowledge by role and context, and turns it into governed apps, agents, and automations.' },
-      { q: 'What is included in the 14-day proof?', a: 'Five agreed use cases, live as apps or agents in 14 days. Setup and those five cost nothing.' },
-      { q: 'Can we run it on our own infrastructure?', a: 'Yes, on infrastructure you control. External models are optional and governed by your policy.' },
-      { q: 'Can non-technical teams create with it?', a: 'Yes. Describe the process in plain language, bind approved data, add review, and run it inside the same controls.' },
-      { q: 'How do we know whether a result can be trusted?', a: 'Every run shows its sources, decisions, approvals, and cost. Verify it, investigate failures, or intervene.' },
-      { q: 'Can we inspect the product before a call?', a: 'Yes. Inspect the source and the docs before speaking to us.' },
+      {
+        q: 'Do I need a server?',
+        a: "No. On Managed there's nothing for you to set up or buy, and the AI stays private on Boost. If you'd rather run it on your own server, that's free.",
+      },
+      {
+        q: 'Will it really work?',
+        a: "You'll see it before you pay. Your first five are built at no cost, and you watch them run.",
+      },
+      {
+        q: 'Do I have to move everything over?',
+        a: "No. Tell us what your current tools do and it's rebuilt for you.",
+      },
+      {
+        q: 'What happens after the 14 days?',
+        a: 'Keep them running on Managed for $149.50 a month and add as many as you like, or walk away and pay nothing.',
+      },
+      {
+        q: 'Does it work with the tools I already use?',
+        a: 'Yes. Your five are hooked up to the tools you already use, and more get added whenever you ask.',
+      },
+      {
+        q: "Who's behind this?",
+        a: 'Wednesday, the team behind Off Grid AI. Over a hundred thousand people have downloaded it, and hundreds pay for it. You can read every line of the code on GitHub before we talk.',
+      },
     ],
   },
   footer: {
-    trustBadges: ['ISO 42001 mapped', 'NIST AI RMF mapped', 'EU AI Act mapped'],
-    ctaKicker: 'Start with five',
-    ctaHeading: 'Follow a use case from enterprise data to an accountable result.',
-    ctaBody: 'Book a call. We agree five use cases and the outcomes upfront.',
-    ctaButton: 'Book a call',
-    companyKicker: 'Off Grid AI',
-    companyDescription: 'Turning organizational intelligence into governed action.',
-    statusValue: 'ACTIVE',
-    demoValue: '2',
-    demoLabel: 'Live seeded enterprise environments',
-    wordmark: 'OFF GRID AI',
+    ctaHeading: 'Get your evenings back. Your first five are running in 14 days.',
+    ctaBody: 'It costs nothing to see it work.',
+    companyDescription: 'Your busywork, built and running for you.',
     legal: ['© Off Grid AI', 'Source-Available License 1.0'],
   },
 } as const;

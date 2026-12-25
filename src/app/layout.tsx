@@ -9,7 +9,7 @@ import './globals.css';
 // Social/link unfurl (title + OG + Twitter) is DERIVED from the one landing-copy source of truth, so
 // the brand rules the copy is tested against (no em dash, no buzzwords, product named "Off Grid AI")
 // carry through to the metadata automatically — no second place to drift.
-const OG_TITLE = `${LANDING.brand} · ${LANDING.footer.companyDescription}`;
+const OG_TITLE = `${LANDING.product} · ${LANDING.footer.companyDescription}`;
 const OG_DESCRIPTION = `${LANDING.hero.headline} ${LANDING.hero.offer}`;
 
 // The link-unfurl cover. Hosted on the PUBLIC marketing origin on purpose: this app also serves
