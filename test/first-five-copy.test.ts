@@ -23,6 +23,13 @@ test('it reads for two minutes: at least 450 words a reader sees', () => {
   assert.ok(n >= 450, `only ${n} words`);
 });
 
+test('the brand is OGAC: named in the answer, the description and the link home, never the old product name', () => {
+  for (const s of STRINGS) assert.doesNotMatch(s, /Off Grid AI Console|\bConsole\b/, s);
+  assert.match(FIRST_FIVE.hero.answer, /\bOGAC\b/);
+  assert.match(FIRST_FIVE.meta.description, /\bOGAC\b/);
+  assert.match(FIRST_FIVE.close.homeLink, /\bOGAC\b/);
+});
+
 test('search metadata fits the result: title under 60, description 70 to 160 characters', () => {
   assert.ok(FIRST_FIVE.meta.title.length < 60, FIRST_FIVE.meta.title);
   const d = FIRST_FIVE.meta.description.length;
@@ -106,6 +113,6 @@ test('the route renders this copy through the shared article parts: one ask, tra
   assert.match(parts, /faqJsonLd\(c\.faq\.items\)/);
   for (const t of ['hero', 'offer', 'faq', 'footer'])
     assert.match(parts, new RegExp(`track="${t}"`));
-  for (const p of ['hero', 'lower']) assert.match(parts, new RegExp(`OfferViewed position="${p}"`));
+  for (const p of ['hero', 'lower']) assert.match(parts, new RegExp(`OfferViewed\\s+position="${p}"`));
   for (const src of [page, parts]) assert.doesNotMatch(src, /<form|<input|<textarea|<select/);
 });

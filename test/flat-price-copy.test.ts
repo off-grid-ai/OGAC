@@ -118,6 +118,6 @@ test('the route renders this copy through the shared article parts: one ask, tra
   assert.match(parts, /alternates: \{ canonical \}/);
   assert.match(parts, /faqJsonLd\(c\.faq\.items\)/);
   for (const t of ['hero', 'offer', 'faq', 'footer']) assert.match(parts, new RegExp(`track="${t}"`));
-  for (const p of ['hero', 'lower']) assert.match(parts, new RegExp(`OfferViewed position="${p}"`));
+  for (const p of ['hero', 'lower']) assert.match(parts, new RegExp(`OfferViewed\\s+position="${p}"`));
   for (const src of [page, parts]) assert.doesNotMatch(src, /<form|<input|<textarea|<select/);
 });

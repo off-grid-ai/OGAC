@@ -23,7 +23,7 @@ export const FIRST_FIVE = {
     // Under 60 characters for the search result title; 70 to 160 for the description.
     title: 'AI Automations for Small Firms: Pick Your First Five',
     description:
-      'Real busywork owners hand to AI first, for consultancies, agencies, lawyers, financial planners and brokers. Pick five and they are built for you in 14 days.',
+      'Real busywork to hand to AI, for consultancies, agencies, lawyers, financial planners and brokers. Pick five and OGAC builds them for you in 14 days.',
     published: '2026-12-25',
     modified: '2026-12-25',
   },
@@ -31,7 +31,7 @@ export const FIRST_FIVE = {
     forWho: 'For owners with a team under 10',
     headline: 'Pick the five chores you never want to do again',
     answer:
-      'Choose five from the lists below, or bring your own. Book a call, and all five are built for you and running on your real work within 14 days, at no cost.',
+      'Choose five from the lists below, or bring your own. Book a call, and OGAC has all five built for you and running on your real work within 14 days, at no cost.',
     offer: 'You see the hours come back before you pay a thing.',
   },
   goodPick: {
@@ -174,7 +174,7 @@ export const FIRST_FIVE = {
   close: {
     heading: 'Got your five? Get them off your plate in 14 days.',
     body: 'It costs nothing to see them run.',
-    homeLink: 'See how Off Grid AI Console works',
+    homeLink: 'See how OGAC works',
   },
 } as const;
 
