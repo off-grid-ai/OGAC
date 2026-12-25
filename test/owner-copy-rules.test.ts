@@ -44,3 +44,21 @@ test('absoluteUrl builds canonical URLs on the public origin', () => {
   assert.equal(absoluteUrl('sitemap.xml'), `${SITE_URL}/sitemap.xml`);
   assert.equal(INDEXED_PATHS[0], '/');
 });
+
+test('creditClaim: the AI runs on Boost credits, so "no credits" and a bill that never moves are banned', () => {
+  for (const bad of [
+    'One flat price, no credits.',
+    'No credits, no tasks, no per-run fees.',
+    'Then one flat price. No credits, no surprises.',
+    'The bill never moves.',
+    'Private AI on Boost included.',
+    'Included, on Boost with zero data retention',
+  ])
+    assert.deepEqual(offendersOf([bad], 'creditClaim'), [bad], bad);
+  for (const ok of [
+    'The AI runs on Boost credits.',
+    'Top up at $10 per 1,000 credits, or your agents pause until next month.',
+    'The monthly fee stays the same, and the AI uses more Boost credits.',
+  ])
+    assert.deepEqual(offendersOf([ok], 'creditClaim'), [], ok);
+});

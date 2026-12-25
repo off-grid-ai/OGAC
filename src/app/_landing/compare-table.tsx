@@ -2,7 +2,7 @@ import { CheckIcon as Check, MinusIcon as Minus } from '@phosphor-icons/react/di
 import { FLAT_PRICE } from '@/lib/flat-price-copy';
 
 // What a month costs on each tool, as a table you read at a glance: tools across the top with ours
-// first and raised, three short facts down the side, ticks and dashes instead of sentences. The values
+// first and raised, three short facts down the side (the price, built for you, kept working for you), ticks and dashes instead of sentences. The values
 // come from FLAT_PRICE.compare (each row's `short`), and a test holds them to the full sentences on the
 // flat-price page. Phones get one short card per tool instead, ours first, so nothing scrolls sideways.
 export function CompareTable() {
@@ -10,8 +10,8 @@ export function CompareTable() {
   const rows = FLAT_PRICE.compare.rows;
   const facts = [
     { key: 'month', label: t.rows.month },
-    { key: 'metered', label: t.rows.metered },
     { key: 'built', label: t.rows.built },
+    { key: 'kept', label: t.rows.kept },
   ] as const;
   const mark = (on: boolean, good: boolean) => (
     <span className="inline-flex items-center gap-2">
@@ -43,7 +43,7 @@ export function CompareTable() {
                   {mark(r.short.built, true)} {t.rows.built}
                 </span>
                 <span className="inline-flex items-center gap-2">
-                  {mark(!r.short.metered, true)} {t.noMeter}
+                  {mark(r.short.kept, true)} {t.rows.kept}
                 </span>
               </span>
             </li>
@@ -88,8 +88,8 @@ export function CompareTable() {
                     <td key={r.tool} className={cell}>
                       {f.key === 'month'
                         ? r.short.month
-                        : f.key === 'metered'
-                          ? mark(r.short.metered, false)
+                        : f.key === 'kept'
+                          ? mark(r.short.kept, true)
                           : mark(r.short.built, true)}
                     </td>
                   );

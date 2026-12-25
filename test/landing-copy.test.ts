@@ -17,6 +17,7 @@ const RULES: Array<[string, OwnerCopyRule]> = [
   ['the company that runs it in production is never named or hinted at', 'namedCustomer'],
   ['never names the underlying open-source engines', 'ossEngines'],
   ['no defensive or dated copy', 'defensive'],
+  ['never promises "no credits" or a bill that never moves: the AI runs on Boost credits', 'creditClaim'],
 ];
 for (const [name, rule] of RULES) test(name, () => assert.deepEqual(breaks(rule), []));
 
@@ -35,15 +36,17 @@ test('the four reasons are the settled four, in order', () => {
   const names = LANDING.reasons.items.map((r) => r.name);
   assert.deepEqual(names, [
     'Done for you in 14 days',
-    'One flat price, no credits',
+    'Nothing to look after',
     'Private all the way to the AI',
     "Describe it and it's built",
   ]);
   assert.match(LANDING.reasons.items[2].body, /Boost/);
   assert.match(LANDING.reasons.items[2].body, /zero data retention/);
+  // The AI runs on Boost credits; the monthly fee covers the building and running (Mac, 25 Dec 2026).
+  assert.match(LANDING.reasons.items[1].body, /Boost credits/);
 });
 
-test('price: Managed is a flat $149.50 a month with no credits; self-install is free for up to 25', () => {
+test('price: Managed is $149.50 a month, the AI on Boost credits; self-install is free for up to 25', () => {
   assert.equal(LANDING.price.managed.price, '$149.50');
   assert.equal(LANDING.price.managed.suffix, 'a month');
   assert.equal(LANDING.price.selfInstall.price, 'Free');
@@ -54,11 +57,11 @@ test('price: Managed is a flat $149.50 a month with no credits; self-install is 
   assert.deepEqual([...new Set(prices)], ['$149.50']);
 });
 
-test('price says why Managed beats doing it yourself, paying per credit and hiring help', () => {
+test('price says why Managed beats doing it yourself, a tool you build and hiring help', () => {
   const why = LANDING.price.why.map((w) => w.instead).join(' | ');
-  for (const alt of [/yourself/, /per credit/, /hiring/]) assert.match(why, alt);
+  for (const alt of [/yourself/, /build/, /hiring/]) assert.match(why, alt);
   const covers = LANDING.price.managed.features.join(' ');
-  for (const part of [/[Bb]uilt for you/, /running for you/, /Boost/, /zero data retention/]) assert.match(covers, part);
+  for (const part of [/[Bb]uilt for you/, /running for you/, /Boost credits/, /zero data retention/]) assert.match(covers, part);
   assert.match(LANDING.price.offer, /first five/);
 });
 

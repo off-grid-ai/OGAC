@@ -25,7 +25,7 @@ export const LANDING = {
     { label: 'Articles', href: '/articles', group: 'Start' },
     { label: 'Pick your first five', href: '/pick-your-first-five', group: 'Start' },
     {
-      label: 'AI automation for a flat monthly price',
+      label: 'AI automation built and run for one monthly fee',
       href: '/ai-automation-flat-price',
       group: 'Compare',
     },
@@ -53,7 +53,7 @@ export const LANDING = {
     ],
   },
   // The strip under the hero: what makes saying yes safe, each in a few words (all promises made below).
-  trustLine: 'Then one flat price. No credits, no surprises.',
+  trustLine: 'Then one monthly fee to keep them running, with the AI kept private.',
   beforeAfter: {
     heading: 'The same week, by hand and on its own',
     byHand: 'By hand',
@@ -72,8 +72,8 @@ export const LANDING = {
         body: "You never learn a tool or lose a weekend setting things up. You tell us the chore, and it's handled.",
       },
       {
-        name: 'One flat price, no credits',
-        body: `${MANAGED_PRICE} ${MANAGED_PER} covers everything, however much it runs. Add as many automations as you like and the bill stays the same.`,
+        name: 'Nothing to look after',
+        body: `${MANAGED_PRICE} ${MANAGED_PER} covers building, hosting, updates and fixing whatever breaks, for as many automations as you add. The AI runs on Boost credits.`,
       },
       {
         name: 'Private all the way to the AI',
@@ -103,7 +103,7 @@ export const LANDING = {
   // Why pay for Managed: the number, what it covers, and why it beats the other ways an owner could get
   // the same chores done (Alfred Maxxed move 8qq6p3irmy1ac4f0). The number itself lives in ./price.
   price: {
-    heading: 'Get your evenings back for one bill that never moves',
+    heading: 'Get your evenings back for one monthly fee',
     managed: {
       name: 'Managed',
       price: MANAGED_PRICE,
@@ -111,19 +111,19 @@ export const LANDING = {
       features: [
         'Built for you, starting with your first five',
         'Hosted and kept running for you',
-        'Private AI on Boost, with zero data retention',
         'Your own walled-off workspace',
-        'Add as many as you like for the same bill',
+        'Add as many as you like for the same fee',
+        'AI on Boost credits, with zero data retention',
       ],
     },
     why: [
       {
         instead: 'Instead of doing it yourself',
-        body: 'Your weekends stay yours. We set it up, host it and fix whatever breaks.',
+        body: 'Your evenings stay yours. The chores run on their own instead of waiting for you after dinner.',
       },
       {
-        instead: 'Instead of paying per credit',
-        body: 'Your bill is the same whether your automations run ten times or ten thousand.',
+        instead: 'Instead of a tool you build and fix',
+        body: 'You never learn a builder or lose a weekend to setup. We build it, host it and fix whatever breaks.',
       },
       {
         instead: 'Instead of hiring help',
@@ -160,6 +160,10 @@ export const LANDING = {
       {
         q: 'What happens after the 14 days?',
         a: `Keep them running on Managed for ${MANAGED_PRICE} ${MANAGED_PER} and add as many as you like, or walk away and pay nothing.`,
+      },
+      {
+        q: 'How is the AI paid for?',
+        a: "The AI runs on Boost, our private AI, and you pay for it in Boost credits as your automations use it. Boost keeps nothing, so no AI company stores what your clients tell you or trains on it.",
       },
       {
         q: 'Does it work with the tools I already use?',
