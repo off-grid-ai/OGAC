@@ -37,4 +37,5 @@ export const INDEXED_PATHS = [
   '/ai-agent-consultancy-admin',
   '/automate-client-intake-ai',
   '/ai-automation-financial-planners-brokers',
+  '/who-builds-private-ai-automations-small-firm',
 ] as const;

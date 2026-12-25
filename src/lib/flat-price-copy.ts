@@ -116,8 +116,8 @@ export const FLAT_PRICE = {
         body: "Within 14 days they're running on your real work, at no cost to you.",
       },
       {
-        name: 'You keep them running for one flat price',
-        body: `Stay on Managed for ${MANAGED_PRICE} a month and add as many automations as you like. The bill stays put.`,
+        name: 'We keep them running for you',
+        body: `Stay on Managed for ${MANAGED_PRICE} a month, flat, and we host them, keep them working and build the new ones you ask for. The AI runs privately on Boost credits.`,
       },
     ],
   },
