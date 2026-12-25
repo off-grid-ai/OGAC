@@ -23,6 +23,8 @@ const RIVAL_SOURCES: Record<string, string> = {
   Make: 'https://www.make.com/en/pricing',
   n8n: 'https://n8n.io/pricing/',
   Lindy: 'https://www.lindy.ai/pricing',
+  Gumloop: 'https://www.gumloop.com/pricing',
+  'Relevance AI': 'https://relevanceai.com/pricing',
 };
 const visible = (g: (typeof GUIDES)[number]) => {
   const { meta: _meta, path: _path, ...rest } = g;
@@ -30,8 +32,8 @@ const visible = (g: (typeof GUIDES)[number]) => {
 };
 const routeFile = (path: string) => new URL(`../src/app${path}/page.tsx`, import.meta.url);
 
-test('there are nine guides, each at its own path', () => {
-  assert.equal(GUIDES.length, 9);
+test('there are ten guides, each at its own path', () => {
+  assert.equal(GUIDES.length, 10);
   assert.equal(new Set(GUIDES.map((g) => g.path)).size, GUIDES.length);
   for (const g of GUIDES) assert.equal(guideAt(g.path), g);
   assert.throws(() => guideAt('/nope'));

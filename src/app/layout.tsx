@@ -18,8 +18,9 @@ const OG_IMAGE = { ...SITE_OG_IMAGE, alt: OG_TITLE };
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
-  title: OG_TITLE,
-  description: OG_DESCRIPTION,
+  // The search result sells the offer (LANDING.seo); the unfurl card keeps the brand line.
+  title: LANDING.seo.title,
+  description: LANDING.seo.description,
   openGraph: {
     title: OG_TITLE,
     description: OG_DESCRIPTION,

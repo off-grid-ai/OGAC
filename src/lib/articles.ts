@@ -77,6 +77,7 @@ const GUIDE_TOPICS: Record<string, TopicId> = {
   '/ai-agent-consultancy-admin': 'by-business',
   '/automate-client-intake-ai': 'automation-ideas',
   '/ai-automation-financial-planners-brokers': 'by-business',
+  '/zapier-lindy-alternatives-client-data': 'compare-tools',
   '/who-builds-private-ai-automations-small-firm': 'by-business',
 };
 

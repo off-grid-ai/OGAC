@@ -41,6 +41,7 @@ export const PUBLIC_EXACT = [
   '/ai-agent-consultancy-admin',
   '/automate-client-intake-ai',
   '/ai-automation-financial-planners-brokers',
+  '/zapier-lindy-alternatives-client-data',
   '/who-builds-private-ai-automations-small-firm',
 ];
 export const PUBLIC_PREFIX = [
