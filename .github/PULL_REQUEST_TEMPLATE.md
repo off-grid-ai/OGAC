@@ -16,7 +16,7 @@ The problem it solves or the reason for the change. Link any related issue
 
 - [ ] `npm run typecheck` is clean
 - [ ] `npm test` passes
-- [ ] `npm run coverage:check` passes (85%+ on branches, statements, lines, functions, conditions)
+- [ ] `npm run coverage:check` passes (80%+ on lines, branches, functions and statements)
 - [ ] `npm run build` succeeds
 - [ ] Added/updated real tests for the change (unit for pure logic, integration for wiring)
 - [ ] For UI changes: screenshots attached (before/after), verified on a wide viewport
