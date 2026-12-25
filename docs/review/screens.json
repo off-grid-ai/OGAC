@@ -278,5 +278,113 @@
         "clip": "screens/v/flat-flow-1.mp4"
       }
     ]
+  },
+  {
+    "id": "five-hero-1440",
+    "name": "First screen, desktop",
+    "group": "Pick your first five",
+    "what": "What an owner sees first at 1440 wide",
+    "file": "screens/five-hero-1440.jpg",
+    "versions": [
+      {
+        "v": 1,
+        "label": "Before: live (404)",
+        "at": "2026-12-25T08:15:00Z",
+        "file": "screens/v/five-hero-1440-1.jpg",
+        "what": "The page does not exist yet."
+      },
+      {
+        "v": 2,
+        "label": "Pick your first five",
+        "at": "2026-12-25T08:40:00Z",
+        "file": "screens/v/five-hero-1440-2.jpg",
+        "what": "Answer first, a good-first-pick checklist, 31 real chores in six groups by kind of business, what happens when you book, six FAQs and Book a call. No forms."
+      }
+    ]
+  },
+  {
+    "id": "five-hero-375",
+    "name": "First screen, phone",
+    "group": "Pick your first five",
+    "what": "What an owner sees first at 375 wide",
+    "file": "screens/five-hero-375.jpg",
+    "versions": [
+      {
+        "v": 1,
+        "label": "Before: live (404)",
+        "at": "2026-12-25T08:15:00Z",
+        "file": "screens/v/five-hero-375-1.jpg",
+        "what": "The page does not exist yet."
+      },
+      {
+        "v": 2,
+        "label": "Pick your first five",
+        "at": "2026-12-25T08:40:00Z",
+        "file": "screens/v/five-hero-375-2.jpg",
+        "what": "Answer first, a good-first-pick checklist, 31 real chores in six groups by kind of business, what happens when you book, six FAQs and Book a call. No forms."
+      }
+    ]
+  },
+  {
+    "id": "five-page-1440",
+    "name": "Whole page, desktop",
+    "group": "Pick your first five",
+    "what": "The full page at 1440 wide",
+    "file": "screens/five-page-1440.jpg",
+    "versions": [
+      {
+        "v": 1,
+        "label": "Before: live (404)",
+        "at": "2026-12-25T08:15:00Z",
+        "file": "screens/v/five-page-1440-1.jpg",
+        "what": "The page does not exist yet."
+      },
+      {
+        "v": 2,
+        "label": "Pick your first five",
+        "at": "2026-12-25T08:40:00Z",
+        "file": "screens/v/five-page-1440-2.jpg",
+        "what": "Answer first, a good-first-pick checklist, 31 real chores in six groups by kind of business, what happens when you book, six FAQs and Book a call. No forms."
+      }
+    ]
+  },
+  {
+    "id": "five-page-375",
+    "name": "Whole page, phone",
+    "group": "Pick your first five",
+    "what": "The full page at 375 wide",
+    "file": "screens/five-page-375.jpg",
+    "versions": [
+      {
+        "v": 1,
+        "label": "Before: live (404)",
+        "at": "2026-12-25T08:15:00Z",
+        "file": "screens/v/five-page-375-1.jpg",
+        "what": "The page does not exist yet."
+      },
+      {
+        "v": 2,
+        "label": "Pick your first five",
+        "at": "2026-12-25T08:40:00Z",
+        "file": "screens/v/five-page-375-2.jpg",
+        "what": "Answer first, a good-first-pick checklist, 31 real chores in six groups by kind of business, what happens when you book, six FAQs and Book a call. No forms."
+      }
+    ]
+  },
+  {
+    "id": "five-home-offer-1440",
+    "name": "Home page offer, desktop",
+    "group": "Pick your first five",
+    "what": "The home page 14-day offer with its new link to the page",
+    "file": "screens/five-home-offer-1440.jpg",
+    "versions": [
+      {
+        "v": 1,
+        "label": "Link from the offer",
+        "at": "2026-12-25T08:40:00Z",
+        "file": "screens/v/five-home-offer-1440-1.jpg",
+        "what": "Under Book a call: 'Not sure which five? Pick from real chores, by kind of business'."
+      }
+    ]
   }
 ]
