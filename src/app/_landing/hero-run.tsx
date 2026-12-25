@@ -133,7 +133,7 @@ export function HeroRun() {
         <p className="o-small o-muted">{HERO_RUN_LABELS.lastRun}</p>
         <AITaskList
           key={picked}
-          className="o-read mt-2 [&_*]:!text-[inherit]"
+          className="o-read mt-2 [&_*]:![font-size:inherit] [&_*]:![line-height:inherit]"
           tasks={run.steps.map((st, i) => ({
             id: `${picked}-${i}`,
             label: st.did,
