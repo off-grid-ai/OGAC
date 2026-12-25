@@ -13,6 +13,11 @@ const BOOK = 'Book a call';
 export const LANDING = {
   brand: 'Off Grid AI',
   product: 'OGAC',
+  // The home page's search result: the title and description Google shows. Under 60 and 155 characters.
+  seo: {
+    title: 'OGAC: Your First Five Automations Built Free in 14 Days',
+    description: `Describe your busywork and OGAC builds it and runs it. Your first five are built free in 14 days, then ${MANAGED_PRICE} a month flat, with private AI.`,
+  },
   links: {
     source: 'https://github.com/off-grid-ai/OGAC',
   },
@@ -30,6 +35,7 @@ export const LANDING = {
       group: 'Compare',
     },
     { label: 'OGAC vs Lindy', href: '/ogac-vs-lindy', group: 'Compare' },
+    { label: 'Zapier and Lindy alternatives', href: '/zapier-lindy-alternatives-client-data', group: 'Compare' },
   ],
   footerGroups: ['Start', 'Compare'],
   cta: BOOK,

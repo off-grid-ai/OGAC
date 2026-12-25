@@ -74,6 +74,7 @@ const GUIDE_TOPICS: Record<string, TopicId> = {
   '/ai-agent-consultancy-admin': 'by-business',
   '/automate-client-intake-ai': 'automation-ideas',
   '/ai-automation-financial-planners-brokers': 'by-business',
+  '/zapier-lindy-alternatives-client-data': 'compare-tools',
 };
 
 const FEATURED = new Set(['/zapier-alternative-done-for-you', '/best-flat-price-ai-automation-tool', '/pick-your-first-five']);

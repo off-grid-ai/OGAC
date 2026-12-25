@@ -1,16 +1,16 @@
 {
   "path": "/zapier-alternative-done-for-you",
-  "question": "Zapier alternative for small business that builds automations for you",
+  "question": "Zapier alternative with a flat monthly price that builds automations for you",
   "meta": {
-    "title": "Zapier Alternative That Builds Automations for You",
-    "description": "OGAC builds your first five automations for you in 14 days at no cost, then runs them for {managedPrice} a month, flat. No Zaps to build, no tasks to count.",
+    "title": "Zapier Alternative With a Flat Price: 5 Built Free",
+    "description": "OGAC builds your first five automations free in 14 days, then runs them for {managedPrice} a month flat. No Zaps to build, no tasks to count, private AI.",
     "published": "2026-12-25",
     "modified": "2026-12-25"
   },
   "hero": {
     "forWho": "For owners with a team under 10",
-    "headline": "The Zapier alternative that builds your automations for you",
-    "answer": "OGAC is a Zapier alternative where the automations are built for you. You name your busywork on a short call, and your first five are running on your real work within 14 days, at no cost. Then it's {managedPrice} a month, flat, for your whole team, with no tasks to count.",
+    "headline": "The Zapier alternative with a flat price that builds it for you",
+    "answer": "OGAC is a Zapier alternative with a flat monthly price, and the automations are built for you. You name your busywork on a short call, and your first five are running on your real work within 14 days, at no cost. Then it's {managedPrice} a month, flat, for your whole team, with no tasks to count.",
     "offer": "Your first five automations, built in 14 days, at no cost."
   },
   "glance": {
@@ -28,8 +28,7 @@
       "heading": "What changes when someone else builds it",
       "paragraphs": [
         "You get the hours back without learning a builder. On Zapier, every Zap is yours to plan, set up and fix when an app changes. Hand that over and your evenings go back to clients, or home.",
-        "With OGAC you describe the chore in plain words. Chase every unpaid invoice at 7, 14 and 30 days. Draft the follow-up email after every call, from your notes. Turn a discovery call into a first-draft proposal. Your first five are built around chores like these and running on your real work within 14 days.",
-        "After the first five, you describe a new one in plain words and it's built and running, with no builder to learn and no app to look after."
+        "With OGAC you describe the chore in plain words. Chase every unpaid invoice at 7, 14 and 30 days. Draft the follow-up email after every call, from your notes. Turn a discovery call into a first-draft proposal. Your first five are built around chores like these and running on your real work within 14 days."
       ]
     },
     {
@@ -87,11 +86,57 @@
       ]
     },
     {
+      "id": "other-alternatives",
+      "heading": "Other Zapier alternatives, and how each one bills",
+      "paragraphs": [
+        "If a bill that moves with every task is why you're leaving, look at what each alternative counts. Only one of them counts nothing."
+      ],
+      "table": {
+        "columns": [
+          "Tool",
+          "How you're billed",
+          "Who builds it",
+          "Pick it if"
+        ],
+        "rows": [
+          [
+            "OGAC",
+            "{managedPrice} a month, flat, for your whole team",
+            "Built for you, first five in 14 days",
+            "You want the hours back without building anything"
+          ],
+          [
+            "Make",
+            "Credits, from $9 a month for 5,000. Unused credits expire at the end of the term",
+            "You build every scenario",
+            "You want the lowest starting price and like setting up each step"
+          ],
+          [
+            "n8n",
+            "Runs, from €20 a month billed yearly for 2.5K, with unlimited users",
+            "You build every automation",
+            "Someone on your team is technical and wants it on your own server"
+          ],
+          [
+            "Lindy",
+            "$49.99 a month for each active user, plus credit top-ups",
+            "You build each agent",
+            "You work alone and want to build your own AI agents"
+          ],
+          [
+            "Gumloop",
+            "Custom price through sales, paid in credits plus a separate fee",
+            "Its team helps build your first agents",
+            "You're a large company with a budget for a sales-led deal"
+          ]
+        ]
+      }
+    },
+    {
       "id": "moving-over",
       "heading": "Moving your Zaps over",
       "paragraphs": [
-        "You don't have to rebuild anything yourself. On the call, tell us what each of your Zaps does. They're rebuilt for you, and they count toward your first five, at no cost.",
-        "Your automations work with the tools you already use. The apps they need get connected for you, and more whenever you ask."
+        "You don't have to rebuild anything yourself. On the call, tell us what each of your Zaps does. They're rebuilt for you, and they count toward your first five, at no cost."
       ]
     },
     {
@@ -111,8 +156,7 @@
       "bullets": [
         "You enjoy building and like tweaking your own Zaps on a Sunday afternoon.",
         "Your use is light. The free plan gives you 100 tasks a month, and Pro starts at $19.99 a month billed yearly.",
-        "You have one or two simple Zaps that already work and never break.",
-        "You have someone on the team whose job is keeping the automations running."
+        "You have one or two simple Zaps that already work and never break."
       ]
     }
   ],
@@ -120,6 +164,22 @@
     {
       "label": "Zapier's pricing page",
       "href": "https://zapier.com/pricing"
+    },
+    {
+      "label": "Make's pricing page",
+      "href": "https://www.make.com/en/pricing"
+    },
+    {
+      "label": "n8n's pricing page",
+      "href": "https://n8n.io/pricing/"
+    },
+    {
+      "label": "Lindy's pricing page",
+      "href": "https://www.lindy.ai/pricing"
+    },
+    {
+      "label": "Gumloop's pricing page",
+      "href": "https://www.gumloop.com/pricing"
     }
   ],
   "related": [
@@ -136,8 +196,8 @@
       "href": "/ai-automation-flat-price"
     },
     {
-      "label": "An n8n alternative that runs it for you",
-      "href": "/n8n-alternative-managed"
+      "label": "Zapier and Lindy alternatives for client work",
+      "href": "/zapier-lindy-alternatives-client-data"
     }
   ],
   "faq": {
@@ -146,6 +206,10 @@
       {
         "q": "Is there a Zapier alternative that builds the automations for me?",
         "a": "Yes, OGAC. You name the chores on a short call and your first five automations are built and running on your real work within 14 days, at no cost. After that you describe new ones in plain words and they're built for you."
+      },
+      {
+        "q": "Which Zapier alternative has a flat monthly price?",
+        "a": "OGAC. It's {managedPrice} a month for your whole team, however often your automations run. Make counts credits, n8n counts runs, Lindy counts people and credits, and Gumloop counts credits plus a separate fee."
       },
       {
         "q": "Is OGAC cheaper than Zapier?",
