@@ -115,7 +115,7 @@
       },
       {
         "name": "You keep the hours",
-        "body": "Stay on Managed for $149.50 a month and add as many more as you like."
+        "body": "Stay on Managed for {managedPrice} a month and add as many more as you like."
       }
     ]
   },
@@ -144,7 +144,7 @@
       },
       {
         "q": "What does it cost after the 14 days?",
-        "a": "Keep your five running on Managed for $149.50 a month, flat, and add as many more as you like. Or walk away and pay nothing."
+        "a": "Keep your five running on Managed for {managedPrice} a month, flat, and add as many more as you like. Or walk away and pay nothing."
       }
     ]
   },

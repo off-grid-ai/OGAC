@@ -87,9 +87,18 @@ export default function LandingPage() {
           <ReasonBento />
         </Section>
 
-        {/* ── Price: the one plan, beside what the credit tools charge a small team. */}
+        {/* ── Price: why Managed beats the other ways to get it done, then the one plan beside what the
+            credit tools charge a small team. */}
         <Section id="price">
           <Heading>{c.price.heading}</Heading>
+          <ul className="mt-8 grid gap-6 md:grid-cols-3 md:gap-8">
+            {c.price.why.map((w) => (
+              <li key={w.instead}>
+                <p className="o-body font-medium">{w.instead}</p>
+                <p className="o-read o-muted mt-1 max-w-[44ch]">{w.body}</p>
+              </li>
+            ))}
+          </ul>
           <div className="mt-8 grid gap-4 lg:grid-cols-12">
             <div className="o-card flex flex-col p-6 sm:p-8 lg:col-span-5">
               <p className="flex items-baseline gap-2">
@@ -111,6 +120,7 @@ export default function LandingPage() {
                 className={`${PAGE_CTA} mt-8 self-start`}
                 track="pricing"
               />
+              <p className="o-read o-muted mt-4 max-w-[40ch]">{c.price.offer}</p>
               <a
                 href={c.links.source}
                 target="_blank"

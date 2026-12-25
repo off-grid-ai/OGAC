@@ -9,7 +9,11 @@
 // data it reads (and gets edited) as copy, not code. Layout is in src/app/pick-your-first-five/page.tsx.
 // test/first-five-copy.test.ts holds every string to the owner copy rules (src/lib/owner-copy-rules.ts).
 
-import copy from './first-five-copy.json' with { type: 'json' };
+import raw from './first-five-copy.json' with { type: 'json' };
+import { fillPrice } from './price';
+
+// The JSON writes the Managed price as {managedPrice}; it is filled from ./price so the number lives in one place.
+const copy = fillPrice(raw);
 
 export const FIRST_FIVE_PATH = '/pick-your-first-five';
 

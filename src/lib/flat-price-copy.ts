@@ -7,6 +7,8 @@
 // from each rival's own pricing page; the source link sits next to every one.
 // test/flat-price-copy.test.ts holds it to the owner copy rules (src/lib/owner-copy-rules.ts).
 
+import { MANAGED_PRICE } from './price';
+
 export const FLAT_PRICE_PATH = '/ai-automation-flat-price';
 
 export type RivalRow = {
@@ -24,7 +26,7 @@ export const FLAT_PRICE = {
     // Under 60 characters for the search result title; 70 to 160 for the description.
     title: 'AI Automation for One Flat Monthly Price, No Credits',
     description:
-      'Get your busywork automated for a flat $149.50 a month, with no credits and no per-run bill. We build your first five automations in 14 days at no cost.',
+      `Get your busywork automated for a flat ${MANAGED_PRICE} a month, with no credits and no per-run bill. We build your first five automations in 14 days at no cost.`,
     published: '2026-12-25',
     modified: '2026-12-25',
   },
@@ -32,14 +34,14 @@ export const FLAT_PRICE = {
     forWho: 'For owners with a team under 10',
     headline: 'AI automation for one flat monthly price, with no credits',
     answer:
-      'OGAC automates your busywork for a flat $149.50 a month. There are no credits, tasks or per-run fees, so your bill stays the same whether your automations run ten times or ten thousand. Your first five are built for you in 14 days at no cost, so you see the hours come back before you pay a thing.',
+      `OGAC automates your busywork for a flat ${MANAGED_PRICE} a month. There are no credits, tasks or per-run fees, so your bill stays the same whether your automations run ten times or ten thousand. Your first five are built for you in 14 days at no cost, so you see the hours come back before you pay a thing.`,
     offer: 'Your first five automations, built in 14 days, at no cost.',
   },
   why: {
     heading: 'A flat price lets you automate everything worth automating',
     paragraphs: [
       "On a credit plan, each invoice you chase and each email it sorts costs you credits. So the more it helps, the more you pay, and you end up holding back on the very thing you bought to get your evenings back.",
-      "One flat price turns that around. You hand over every chore that eats your week, add a new automation on a Tuesday afternoon, and the bill at the end of the month is the same $149.50 it was last month.",
+      `One flat price turns that around. You hand over every chore that eats your week, add a new automation on a Tuesday afternoon, and the bill at the end of the month is the same ${MANAGED_PRICE} it was last month.`,
     ],
   },
   compare: {
@@ -49,7 +51,7 @@ export const FLAT_PRICE = {
     rows: [
       {
         tool: 'OGAC',
-        pays: '$149.50 a month, flat, for your whole team',
+        pays: `${MANAGED_PRICE} a month, flat, for your whole team`,
         more: 'Nothing changes. Run as much as you like.',
         builtForYou: 'Yes, your first five in 14 days',
         ours: true,
@@ -84,7 +86,7 @@ export const FLAT_PRICE = {
       },
     ] satisfies RivalRow[],
     takeaway:
-      "A five-person team on Lindy starts at about $250 a month before a single top-up. On OGAC the same team pays $149.50, the building is done for you, and the number never moves.",
+      `A five-person team on Lindy starts at about $250 a month before a single top-up. On OGAC the same team pays ${MANAGED_PRICE}, the building is done for you, and the number never moves.`,
   },
   happens: {
     heading: 'What happens when you book a call',
@@ -92,11 +94,11 @@ export const FLAT_PRICE = {
     steps: [
       { name: 'You tell us your busywork', body: "On a short call, tell us the chores you'd hand over first, like chasing invoices, client intake or the Friday numbers." },
       { name: 'Your first five go live', body: "Within 14 days they're running on your real work, at no cost to you." },
-      { name: 'You keep them running for one flat price', body: 'Stay on Managed for $149.50 a month and add as many automations as you like. The bill stays put.' },
+      { name: 'You keep them running for one flat price', body: `Stay on Managed for ${MANAGED_PRICE} a month and add as many automations as you like. The bill stays put.` },
     ],
   },
   covers: {
-    heading: 'Everything the $149.50 covers',
+    heading: `Everything the ${MANAGED_PRICE} covers`,
     items: [
       'Your first five automations, built for you',
       'As many automations as you add after that',
@@ -112,15 +114,15 @@ export const FLAT_PRICE = {
     items: [
       {
         q: 'Is there a cap on how much my automations can run?',
-        a: 'Your price stays at $149.50 a month however often your automations run. There are no credits to buy, no task counts and no overage, so you can add a new automation whenever you like and the bill stays the same.',
+        a: `Your price stays at ${MANAGED_PRICE} a month however often your automations run. There are no credits to buy, no task counts and no overage, so you can add a new automation whenever you like and the bill stays the same.`,
       },
       {
         q: 'Why does it cost more than a $37 or $50 plan?',
-        a: "Those are starting prices that grow with every run, and you still do the building yourself. $149.50 includes the building, the hosting, the private AI and the upkeep, and it never moves. Five automations that each save a few hours a week pay for it in the first week.",
+        a: `Those are starting prices that grow with every run, and you still do the building yourself. ${MANAGED_PRICE} includes the building, the hosting, the private AI and the upkeep, and it never moves. Five automations that each save a few hours a week pay for it in the first week.`,
       },
       {
         q: 'Do I pay extra for the AI?',
-        a: "No. The AI runs on Boost, our private AI with zero data retention, and it's included in the $149.50. No AI company keeps what your clients tell you or trains on it.",
+        a: `No. The AI runs on Boost, our private AI with zero data retention, and it's included in the ${MANAGED_PRICE}. No AI company keeps what your clients tell you or trains on it.`,
       },
       {
         q: 'What do I get in the first 14 days?',
