@@ -10,7 +10,7 @@
   "hero": {
     "forWho": "For small law firms where the partners still do the admin",
     "headline": "Private AI automation for a small law firm",
-    "answer": "OGAC builds private AI automations for your firm and runs them in your own walled-off workspace. The AI runs on Boost with zero data retention, so no AI company keeps what your clients tell you. Your first five are built in 14 days at no cost, then it's $149.50 a month, flat.",
+    "answer": "OGAC builds private AI automations for your firm and runs them in your own walled-off workspace. The AI runs on Boost with zero data retention, so no AI company keeps what your clients tell you. Your first five are built in 14 days at no cost, then it's {managedPrice} a month, flat.",
     "offer": "Your first five automations, built in 14 days, at no cost."
   },
   "glance": {
@@ -19,7 +19,7 @@
       "The AI runs on Boost, with zero data retention.",
       "Your own walled-off workspace, separate from every other customer.",
       "Free on your own server for up to 25 people.",
-      "First five built in 14 days at no cost, then $149.50 a month, flat."
+      "First five built in 14 days at no cost, then {managedPrice} a month, flat."
     ]
   },
   "sections": [
@@ -71,7 +71,7 @@
       "id": "cost",
       "heading": "What it costs a small firm",
       "paragraphs": [
-        "Your first five automations cost nothing. After the 14 days, Managed is $149.50 a month, flat, for your whole team. There are no credits, tasks or per-run fees, so the bill stays the same in a quiet month and in the week before a big filing."
+        "Your first five automations cost nothing. After the 14 days, Managed is {managedPrice} a month, flat, for your whole team. There are no credits, tasks or per-run fees, so the bill stays the same in a quiet month and in the week before a big filing."
       ],
       "table": {
         "columns": [
@@ -82,7 +82,7 @@
         "rows": [
           [
             "OGAC Managed",
-            "$149.50 a month, flat, whole team",
+            "{managedPrice} a month, flat, whole team",
             "We build, host and update it for you"
           ],
           [
@@ -155,7 +155,7 @@
       },
       {
         "q": "What does it cost?",
-        "a": "Your first five automations cost nothing. After that it's $149.50 a month, flat, for your whole team, with no credits or per-run fees."
+        "a": "Your first five automations cost nothing. After that it's {managedPrice} a month, flat, for your whole team, with no credits or per-run fees."
       }
     ]
   },

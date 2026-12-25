@@ -10,14 +10,14 @@
   "hero": {
     "forWho": "For agency owners with a team under 10",
     "headline": "Done-for-you AI automation for a small agency",
-    "answer": "OGAC builds your agency's automations for you and keeps them running. You name the busywork on a short call, like monthly client reports or chasing sign-off, and your first five are built and running on your real work in 14 days at no cost. Then it's $149.50 a month, flat, for your whole team.",
+    "answer": "OGAC builds your agency's automations for you and keeps them running. You name the busywork on a short call, like monthly client reports or chasing sign-off, and your first five are built and running on your real work in 14 days at no cost. Then it's {managedPrice} a month, flat, for your whole team.",
     "offer": "Your first five automations, built in 14 days, at no cost."
   },
   "glance": {
     "heading": "At a glance",
     "items": [
       "Your first five automations are built for you in 14 days, at no cost.",
-      "Then $149.50 a month, flat, for your whole team.",
+      "Then {managedPrice} a month, flat, for your whole team.",
       "No credits and no per-run fees, however busy the month gets.",
       "Client data stays in your own walled-off workspace, and the AI keeps none of it."
     ]
@@ -60,7 +60,7 @@
       "id": "cost",
       "heading": "What it costs a small agency",
       "paragraphs": [
-        "Your first five automations cost nothing. After the 14 days, Managed is $149.50 a month, flat, for your whole team. That covers building, hosting, setup, updates and private AI.",
+        "Your first five automations cost nothing. After the 14 days, Managed is {managedPrice} a month, flat, for your whole team. That covers building, hosting, setup, updates and private AI.",
         "There are no credits, no tasks and no per-run fees. Your bill stays the same in the month you onboard three new clients and the month you run reports for twenty. You can add as many automations as you like, so you never hold back on the ones that save you the most time."
       ],
       "table": {
@@ -75,7 +75,7 @@
           ],
           [
             "Monthly price after that",
-            "$149.50, flat, for your whole team"
+            "{managedPrice}, flat, for your whole team"
           ],
           [
             "More automations",
@@ -141,7 +141,7 @@
       },
       {
         "q": "How much does it cost?",
-        "a": "Your first five automations cost nothing. After that it's $149.50 a month, flat, for your whole team, with no credits or per-run fees, however many automations you add."
+        "a": "Your first five automations cost nothing. After that it's {managedPrice} a month, flat, for your whole team, with no credits or per-run fees, however many automations you add."
       },
       {
         "q": "Will it work with the tools my agency already uses?",

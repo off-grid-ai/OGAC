@@ -58,7 +58,7 @@ export default function ArticlesPage() {
           <p className="o-body o-muted mt-4 max-w-[56ch]">{LANDING.questions.asideBody}</p>
         </ClosingAsk>
       </main>
-      <SiteFooter links={LANDING.footerLinks} />
+      <SiteFooter />
     </OwnerPage>
   );
 }

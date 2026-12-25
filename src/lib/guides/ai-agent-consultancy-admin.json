@@ -10,14 +10,14 @@
   "hero": {
     "forWho": "For consultancy owners with a team under 10",
     "headline": "An AI agent that does your consultancy admin for you",
-    "answer": "OGAC gives your consultancy AI agents that write first-draft proposals, send client updates, fill in timesheets and build monthly invoices for you. You name the admin on a short call, and your first five automations are running on your real work within 14 days, at no cost. Then it's $149.50 a month, flat, for your whole team.",
+    "answer": "OGAC gives your consultancy AI agents that write first-draft proposals, send client updates, fill in timesheets and build monthly invoices for you. You name the admin on a short call, and your first five automations are running on your real work within 14 days, at no cost. Then it's {managedPrice} a month, flat, for your whole team.",
     "offer": "Your first five automations, built in 14 days, at no cost."
   },
   "glance": {
     "heading": "What you get",
     "items": [
       "Your first five automations built around your own admin, in 14 days, at no cost",
-      "$149.50 a month after that, flat, for your whole team",
+      "{managedPrice} a month after that, flat, for your whole team",
       "Private AI with zero data retention, so your clients' details stay yours",
       "Nothing to build, host or keep running"
     ]
@@ -71,7 +71,7 @@
       "id": "what-it-costs",
       "heading": "One flat price, however much admin you hand over",
       "paragraphs": [
-        "Managed is $149.50 a month for your whole team. There are no credits, no tasks and no per-run fees, so the bill stays the same in your busiest month. Add as many automations as you like.",
+        "Managed is {managedPrice} a month for your whole team. There are no credits, no tasks and no per-run fees, so the bill stays the same in your busiest month. Add as many automations as you like.",
         "That price covers building, hosting, setup, updates and private AI. Your first five come first, at no cost, and if they don't earn their keep, you walk away and pay nothing."
       ],
       "table": {
@@ -99,7 +99,7 @@
           [
             "What you pay",
             "Your own time",
-            "$149.50 a month, flat, for your whole team"
+            "{managedPrice} a month, flat, for your whole team"
           ]
         ]
       }
@@ -162,7 +162,7 @@
       },
       {
         "q": "How much does it cost for a small consultancy?",
-        "a": "Your first five automations are built in 14 days at no cost. Then Managed is $149.50 a month, flat, for your whole team, however often your automations run."
+        "a": "Your first five automations are built in 14 days at no cost. Then Managed is {managedPrice} a month, flat, for your whole team, however often your automations run."
       }
     ]
   },

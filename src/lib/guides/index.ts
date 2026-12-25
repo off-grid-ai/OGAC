@@ -6,6 +6,7 @@
 // and test/guides.test.ts all read GUIDES, so a guide added here is rendered, listed and tested at once.
 
 import { GUIDE_HAPPENS, type GuideCopy } from '../guide-copy';
+import { fillPrice } from '../price';
 import consultancy from './ai-agent-consultancy-admin.json' with { type: 'json' };
 import planners from './ai-automation-financial-planners-brokers.json' with { type: 'json' };
 import intake from './automate-client-intake-ai.json' with { type: 'json' };
@@ -17,7 +18,8 @@ import zapierAlternative from './zapier-alternative-done-for-you.json' with { ty
 
 type GuideWords = Omit<GuideCopy, 'happens'>;
 
-const withSteps = (g: GuideWords): GuideCopy => ({ ...g, happens: GUIDE_HAPPENS });
+// The JSON says {managedPrice}; the number itself lives only in src/lib/price.ts.
+const withSteps = (g: GuideWords): GuideCopy => ({ ...fillPrice(g), happens: GUIDE_HAPPENS });
 
 /** Every guide, in the order the burst was written. */
 export const GUIDES: readonly GuideCopy[] = [

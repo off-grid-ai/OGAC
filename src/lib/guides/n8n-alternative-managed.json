@@ -3,21 +3,21 @@
   "question": "n8n alternative that runs it for you",
   "meta": {
     "title": "n8n Alternative That Builds and Runs It for You",
-    "description": "Want n8n without the building and the server? OGAC builds your first five automations in 14 days at no cost, then runs them for $149.50 a month flat.",
+    "description": "Want n8n without the building and the server? OGAC builds your first five automations in 14 days at no cost, then runs them for {managedPrice} a month flat.",
     "published": "2026-12-25",
     "modified": "2026-12-25"
   },
   "hero": {
     "forWho": "For owners who tried n8n, or looked at it and closed the tab",
     "headline": "The n8n alternative that builds your automations and runs them",
-    "answer": "OGAC is the n8n alternative for owners who want the automations built and run for them. You name your busywork on a short call, and your first five automations are built and running on your real work within 14 days, at no cost. After that it's $149.50 a month, flat, for your whole team.",
+    "answer": "OGAC is the n8n alternative for owners who want the automations built and run for them. You name your busywork on a short call, and your first five automations are built and running on your real work within 14 days, at no cost. After that it's {managedPrice} a month, flat, for your whole team.",
     "offer": "Your first five automations, built in 14 days, at no cost."
   },
   "glance": {
     "heading": "OGAC at a glance",
     "items": [
       "Your first five automations built for you in 14 days, at no cost",
-      "$149.50 a month after that, flat, for your whole team",
+      "{managedPrice} a month after that, flat, for your whole team",
       "No executions to count and no server to look after",
       "Free on your own server for up to 25 people, if you want it there"
     ]
@@ -58,7 +58,7 @@
           [
             "What you pay",
             "Starter €20 a month billed yearly for 2.5K executions. Pro €50 a month billed yearly for 10K executions.",
-            "$149.50 a month, flat, for your whole team"
+            "{managedPrice} a month, flat, for your whole team"
           ],
           [
             "When you use more",
@@ -153,7 +153,7 @@
       },
       {
         "q": "Is OGAC cheaper than n8n?",
-        "a": "n8n's Starter plan is cheaper on paper at €20 a month billed yearly, but you build and fix everything yourself and you're capped at 2.5K executions. OGAC is $149.50 a month, flat, with the building done for you and no cap on how often your automations run."
+        "a": "n8n's Starter plan is cheaper on paper at €20 a month billed yearly, but you build and fix everything yourself and you're capped at 2.5K executions. OGAC is {managedPrice} a month, flat, with the building done for you and no cap on how often your automations run."
       },
       {
         "q": "Do I need a developer to use OGAC?",
@@ -169,7 +169,7 @@
       },
       {
         "q": "What if the first five automations are not worth it?",
-        "a": "You walk away and pay nothing. You only stay on Managed for $149.50 a month if they're earning their keep."
+        "a": "You walk away and pay nothing. You only stay on Managed for {managedPrice} a month if they're earning their keep."
       }
     ]
   },

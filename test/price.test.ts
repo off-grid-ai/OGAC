@@ -8,10 +8,14 @@ import { fillPrice, MANAGED_PRICE, SELF_INSTALL_FREE_UP_TO } from '../src/lib/pr
 // The price changes later, so it is written out in exactly one file: src/lib/price.ts.
 
 test('no copy file writes the Managed price out by hand', () => {
-  const dir = new URL('../src/lib/', import.meta.url);
-  const writers = readdirSync(dir)
-    .filter((f) => /\.(ts|json)$/.test(f) && f !== 'price.ts')
-    .filter((f) => readFileSync(new URL(f, dir), 'utf8').includes(MANAGED_PRICE));
+  // The copy files in src/lib, and the guides kept as JSON in src/lib/guides.
+  const writers = ['../src/lib/', '../src/lib/guides/'].flatMap((d) => {
+    const dir = new URL(d, import.meta.url);
+    return readdirSync(dir)
+      .filter((f) => /\.(ts|json)$/.test(f) && f !== 'price.ts')
+      .filter((f) => readFileSync(new URL(f, dir), 'utf8').includes(MANAGED_PRICE))
+      .map((f) => `${d}${f}`);
+  });
   assert.deepEqual(writers, []);
 });
 

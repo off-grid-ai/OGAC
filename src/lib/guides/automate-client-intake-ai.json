@@ -10,7 +10,7 @@
   "hero": {
     "forWho": "For owners who take on new clients every week",
     "headline": "The cheapest way to automate client intake with AI",
-    "answer": "In dollars, it's a free Zapier or Make plan you build yourself. In your time, it's OGAC, where your intake automation is built for you and runs on its own. Your first five automations are built in 14 days at no cost, then your whole team pays $149.50 a month, flat.",
+    "answer": "In dollars, it's a free Zapier or Make plan you build yourself. In your time, it's OGAC, where your intake automation is built for you and runs on its own. Your first five automations are built in 14 days at no cost, then your whole team pays {managedPrice} a month, flat.",
     "offer": "Your first five automations, built in 14 days, at no cost."
   },
   "glance": {
@@ -18,7 +18,7 @@
     "items": [
       "Free plans cost nothing in dollars, but you build and fix every step yourself.",
       "Make starts at $9 a month, and Zapier Pro at $29.99 a month billed monthly.",
-      "OGAC builds your first five in 14 days at no cost, then $149.50 a month, flat.",
+      "OGAC builds your first five in 14 days at no cost, then {managedPrice} a month, flat.",
       "On OGAC the AI runs on Boost, with zero data retention."
     ]
   },
@@ -72,7 +72,7 @@
           ],
           [
             "OGAC",
-            "Your first five built in 14 days at no cost, then $149.50 a month, flat, for your whole team.",
+            "Your first five built in 14 days at no cost, then {managedPrice} a month, flat, for your whole team.",
             "Built for you. After the first five, you describe a new one in plain words.",
             "Nothing changes. No credits, no tasks, no per-run fees."
           ]
@@ -83,7 +83,7 @@
       "id": "when-free-wins",
       "heading": "When a free or $9 plan is the better pick",
       "paragraphs": [
-        "If you like building and your intake is simple, a free plan or Make's $9 plan costs less than $149.50 a month, and that's a real saving. Go that way if:"
+        "If you like building and your intake is simple, a free plan or Make's $9 plan costs less than {managedPrice} a month, and that's a real saving. Go that way if:"
       ],
       "bullets": [
         "You get a handful of enquiries a month, so 100 Zapier tasks or 1,000 Make credits cover it.",
@@ -97,7 +97,7 @@
       "paragraphs": [
         "The plan price is the small part. On Zapier or Make you design each step, connect each app, test it, and fix it when a form field changes or a client sends something odd. That's evenings you'd rather spend on clients or at home.",
         "Each step of intake also uses tasks or credits. One enquiry can mean reading the email, making the file, sending the reply and pinging you, so a busy month can push you onto a bigger plan, or stop your Zaps until next cycle.",
-        "On OGAC you name intake on a short call and it's built for you, along with four more chores, running on your real work within 14 days. After that the bill stays $149.50 a month however many clients come in, and your whole team uses it."
+        "On OGAC you name intake on a short call and it's built for you, along with four more chores, running on your real work within 14 days. After that the bill stays {managedPrice} a month however many clients come in, and your whole team uses it."
       ]
     },
     {
@@ -155,7 +155,7 @@
     "items": [
       {
         "q": "What is the cheapest way to automate client intake?",
-        "a": "In dollars, a free Zapier or Make plan you build yourself costs nothing until you outgrow 100 tasks or 1,000 credits a month. In time, having it built for you costs less, and on OGAC your first five automations are built in 14 days at no cost, then $149.50 a month, flat."
+        "a": "In dollars, a free Zapier or Make plan you build yourself costs nothing until you outgrow 100 tasks or 1,000 credits a month. In time, having it built for you costs less, and on OGAC your first five automations are built in 14 days at no cost, then {managedPrice} a month, flat."
       },
       {
         "q": "Can ChatGPT do client intake for me?",
@@ -174,7 +174,7 @@
         "a": "Yes. Tell us what it does and it's rebuilt for you, and it counts toward your first five."
       },
       {
-        "q": "What does the $149.50 a month cover?",
+        "q": "What does the {managedPrice} a month cover?",
         "a": "Building, hosting, setup, updates and private AI on Boost, for your whole team. There are no credits, tasks or per-run fees, so the bill stays the same however many clients come in."
       },
       {

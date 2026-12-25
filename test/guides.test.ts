@@ -134,7 +134,7 @@ test('the hub is in the sitemap, public, in the header and footer, and /guides l
   const shell = readFileSync(new URL('../src/app/_landing/site-shell.tsx', import.meta.url), 'utf8');
   assert.match(shell, /ARTICLES_LINK = \{ label: 'Articles', href: '\/articles' \}/);
   assert.match(shell, /href=\{ARTICLES_LINK\.href\}/);
-  assert.match(shell, /\[ARTICLES_LINK, \.\.\.links/);
+  assert.ok(LANDING.footerLinks.some((l) => l.href === ARTICLES_PATH), 'the footer lists Articles');
   const r = nextRedirects().find((x: { source: string }) => x.source === '/guides');
   assert.deepEqual(r, { source: '/guides', destination: '/articles', permanent: true });
 });
