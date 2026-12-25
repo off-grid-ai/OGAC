@@ -491,14 +491,21 @@
   "name": "First screen, desktop",
   "group": "OGAC vs Lindy",
   "what": "The answer first, with what a five-person team pays on each beside it, at 1440 wide",
-  "file": "screens/lindy-hero-1440.jpg",
+  "file": "screens/v/lindy-hero-1440-2.jpg",
   "versions": [
    {
     "v": 1,
     "label": "New page",
     "at": "2026-12-25T10:00:00Z",
-    "file": "screens/lindy-hero-1440.jpg",
+    "file": "screens/v/lindy-hero-1440-1.jpg",
     "what": "The answer first, with what a five-person team pays on each beside it, at 1440 wide"
+   },
+   {
+    "v": 2,
+    "label": "Overhaul: owner layer",
+    "at": "2026-12-25T03:31:06Z",
+    "file": "screens/v/lindy-hero-1440-2.jpg",
+    "what": "Owner layer: month cards beside the answer, the table on one raised surface with ours in the inset tone, the three differences beside their drawings, when Lindy fits on one card, questions folded."
    }
   ]
  },
@@ -507,14 +514,21 @@
   "name": "First screen, phone",
   "group": "OGAC vs Lindy",
   "what": "The answer first at 375 wide",
-  "file": "screens/lindy-hero-375.jpg",
+  "file": "screens/v/lindy-hero-375-2.jpg",
   "versions": [
    {
     "v": 1,
     "label": "New page",
     "at": "2026-12-25T10:00:00Z",
-    "file": "screens/lindy-hero-375.jpg",
+    "file": "screens/v/lindy-hero-375-1.jpg",
     "what": "The answer first at 375 wide"
+   },
+   {
+    "v": 2,
+    "label": "Overhaul: owner layer",
+    "at": "2026-12-25T03:31:06Z",
+    "file": "screens/v/lindy-hero-375-2.jpg",
+    "what": "Owner layer: month cards beside the answer, the table on one raised surface with ours in the inset tone, the three differences beside their drawings, when Lindy fits on one card, questions folded."
    }
   ]
  },
@@ -523,14 +537,21 @@
   "name": "Whole page, desktop",
   "group": "OGAC vs Lindy",
   "what": "Answer, side-by-side table sourced to Lindy pricing, what the difference means, when Lindy is the better pick, what happens when you book, FAQ, closing ask",
-  "file": "screens/lindy-page-1440.jpg",
+  "file": "screens/v/lindy-page-1440-2.jpg",
   "versions": [
    {
     "v": 1,
     "label": "New page",
     "at": "2026-12-25T10:00:00Z",
-    "file": "screens/lindy-page-1440.jpg",
+    "file": "screens/v/lindy-page-1440-1.jpg",
     "what": "Answer, side-by-side table sourced to Lindy pricing, what the difference means, when Lindy is the better pick, what happens when you book, FAQ, closing ask"
+   },
+   {
+    "v": 2,
+    "label": "Overhaul: owner layer",
+    "at": "2026-12-25T03:31:06Z",
+    "file": "screens/v/lindy-page-1440-2.jpg",
+    "what": "Owner layer: month cards beside the answer, the table on one raised surface with ours in the inset tone, the three differences beside their drawings, when Lindy fits on one card, questions folded."
    }
   ]
  },
@@ -539,14 +560,21 @@
   "name": "Whole page, phone",
   "group": "OGAC vs Lindy",
   "what": "The same page at 375 wide, with the table as one card per topic",
-  "file": "screens/lindy-page-375.jpg",
+  "file": "screens/v/lindy-page-375-2.jpg",
   "versions": [
    {
     "v": 1,
     "label": "New page",
     "at": "2026-12-25T10:00:00Z",
-    "file": "screens/lindy-page-375.jpg",
+    "file": "screens/v/lindy-page-375-1.jpg",
     "what": "The same page at 375 wide, with the table as one card per topic"
+   },
+   {
+    "v": 2,
+    "label": "Overhaul: owner layer",
+    "at": "2026-12-25T03:31:06Z",
+    "file": "screens/v/lindy-page-375-2.jpg",
+    "what": "Owner layer: month cards beside the answer, the table on one raised surface with ours in the inset tone, the three differences beside their drawings, when Lindy fits on one card, questions folded."
    }
   ]
  }
