@@ -81,29 +81,10 @@ export function HeroRun() {
   };
 
   return (
-    <div className="mx-auto w-full max-w-[720px]">
-      {/* The box: what the owner says, in their words. */}
-      <div className="o-card p-2">
-        <p className="o-inset o-lead min-h-[88px] px-4 py-4 text-left sm:px-6">
-          {reduced ? run.chore : run.chore.slice(0, typed)}
-          {!done ? <span aria-hidden className="o-caret" /> : null}
-        </p>
-        <div className="flex items-center justify-between gap-4 px-2 pb-1 pt-3 sm:px-4">
-          <span className="flex items-center gap-2">
-            <Image src="/logo.png" alt="" width={16} height={16} />
-            <span className="o-small font-medium">{LANDING.product}</span>
-            <span className="o-small o-muted">· {HERO_RUN_LABELS.example}</span>
-          </span>
-          <span className="o-small o-muted flex items-center gap-2">
-            <span aria-hidden className="size-2 rounded-full bg-[var(--og-primary)]" />
-            {over ? run.when : HERO_RUN_LABELS.status}
-          </span>
-        </div>
-      </div>
-
+    <div className="o-field mx-auto w-full max-w-[1120px] rounded-3xl p-3 text-left sm:p-6 lg:p-10">
       {/* The five chores the copy names: one row that scrolls sideways on phones, wrapped on wider screens. */}
-      <p className="o-read o-muted mt-6 text-left sm:text-center">{LANDING.hero.examplesLabel}</p>
-      <div className="-mx-4 mt-3 flex gap-2 overflow-x-auto px-4 pb-1 [scrollbar-width:none] sm:mx-0 sm:flex-wrap sm:justify-center sm:overflow-visible sm:px-0">
+      <p className="o-read o-muted px-1 sm:text-center">{LANDING.hero.examplesLabel}</p>
+      <div className="-mx-3 mt-3 flex gap-2 overflow-x-auto px-3 pb-1 [scrollbar-width:none] sm:mx-0 sm:flex-wrap sm:justify-center sm:overflow-visible sm:px-0">
         <AnimatedBackground
           defaultValue={String(picked)}
           onValueChange={(id) => id !== null && pick(Number(id))}
@@ -119,7 +100,7 @@ export function HeroRun() {
               className={`o-read min-h-11 shrink-0 items-center rounded-full px-4 transition-colors duration-200 ${
                 i === picked
                   ? 'text-[var(--o-ground)]'
-                  : 'o-inset o-muted hover:text-[var(--o-text)]'
+                  : 'bg-[var(--o-raised)] o-muted hover:text-[var(--o-text)]'
               }`}
             >
               {r.chore.replace(/\.$/, '')}
@@ -128,25 +109,46 @@ export function HeroRun() {
         </AnimatedBackground>
       </div>
 
-      {/* What it did on its last run, step by step, ending in the time it gave back. */}
-      <div className="o-card mt-6 p-4 text-left sm:p-6" aria-live="polite">
-        <AITaskList
-          key={picked}
-          label={HERO_RUN_LABELS.lastRun}
-          className="o-read [&_*]:![font-size:inherit] [&_*]:![line-height:inherit]"
-          tasks={run.steps.map((st, i) => ({
-            id: `${picked}-${i}`,
-            label: st.did,
-            note: st.at,
-            status: done ? statuses[i] : 'pending',
-          }))}
-        />
-        <p
-          className={`o-read mt-4 flex items-center gap-2 font-medium transition-opacity duration-500 ${over ? 'opacity-100' : 'opacity-0'}`}
-        >
-          <span aria-hidden className="size-2 rounded-full bg-[var(--og-primary)]" />
-          {run.gave}
-        </p>
+      {/* One window: what the owner says on the left, what it did on its last run on the right. */}
+      <div className="mt-4 grid gap-3 sm:mt-6 lg:grid-cols-[5fr_7fr] lg:gap-4">
+        <div className="o-card flex flex-col p-2">
+          <p className="o-inset o-lead min-h-[88px] flex-1 px-4 py-4 sm:px-6 lg:text-[28px] lg:leading-[1.3]">
+            {reduced ? run.chore : run.chore.slice(0, typed)}
+            {!done ? <span aria-hidden className="o-caret" /> : null}
+          </p>
+          <div className="flex items-center justify-between gap-4 px-2 pb-1 pt-3 sm:px-4">
+            <span className="flex items-center gap-2">
+              <Image src="/logo.png" alt="" width={16} height={16} />
+              <span className="o-small font-medium">{LANDING.product}</span>
+              <span className="o-small o-muted hidden sm:inline">· {HERO_RUN_LABELS.example}</span>
+            </span>
+            <span className="o-small o-muted flex items-center gap-2">
+              <span aria-hidden className="size-2 rounded-full bg-[var(--og-primary)]" />
+              {over ? run.when : HERO_RUN_LABELS.status}
+            </span>
+          </div>
+        </div>
+
+        <div className="o-card flex flex-col p-4 sm:p-6" aria-live="polite">
+          <AITaskList
+            key={picked}
+            label={HERO_RUN_LABELS.lastRun}
+            className="o-read [&_*]:![font-size:inherit] [&_*]:![line-height:inherit]"
+            tasks={run.steps.map((st, i) => ({
+              id: `${picked}-${i}`,
+              label: st.did,
+              note: st.at,
+              status: done ? statuses[i] : 'pending',
+            }))}
+          />
+          {/* The payoff, set large: the time it gave back. */}
+          <p
+            className={`o-title mt-auto flex items-center gap-3 pt-6 tabular-nums transition-all duration-500 ${over ? 'translate-y-0 opacity-100' : 'translate-y-1 opacity-0'}`}
+          >
+            <span aria-hidden className="size-3 shrink-0 rounded-full bg-[var(--og-primary)]" />
+            {run.gave}
+          </p>
+        </div>
       </div>
     </div>
   );

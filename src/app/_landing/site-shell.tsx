@@ -63,11 +63,12 @@ export function SiteNav({
 // surface, so sections are separated by space, never by bands or rules.
 export function Section({
   id,
+  tint,
   children,
 }: Readonly<{ id?: string; tint?: boolean; children: ReactNode }>) {
   return (
-    <section id={id} className="scroll-mt-16">
-      <div className={`${WRAP} py-8 lg:py-12`}>{children}</div>
+    <section id={id} className={`scroll-mt-16 ${tint ? 'o-band my-8 lg:my-12' : ''}`}>
+      <div className={`${WRAP} ${tint ? 'py-12 lg:py-24' : 'py-8 lg:py-12'}`}>{children}</div>
     </section>
   );
 }
