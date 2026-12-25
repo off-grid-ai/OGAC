@@ -22,17 +22,23 @@ export const LANDING = {
     { label: 'Questions', href: '#questions' },
   ],
   footerLinks: [
-    { label: 'Pick your first five', href: '/pick-your-first-five' },
-    { label: 'AI automation for a flat monthly price', href: '/ai-automation-flat-price' },
-    { label: 'OGAC vs Lindy', href: '/ogac-vs-lindy' },
+    { label: 'Pick your first five', href: '/pick-your-first-five', group: 'Start' },
+    {
+      label: 'AI automation for a flat monthly price',
+      href: '/ai-automation-flat-price',
+      group: 'Compare',
+    },
+    { label: 'OGAC vs Lindy', href: '/ogac-vs-lindy', group: 'Compare' },
   ],
+  footerGroups: ['Start', 'Compare'],
   cta: BOOK,
   hero: {
     forWho: 'For owners with a team under 10',
     headline: "Describe your busywork. It's built and running by tomorrow.",
     supporting:
       'Say what you keep doing by hand, in plain words. From then on it runs on its own, and your evenings are yours again.',
-    offer: 'Your first five are built for you in 14 days, at no cost. You see the hours come back before you pay a thing.',
+    offer:
+      'Your first five are built for you in 14 days, at no cost. You see the hours come back before you pay a thing.',
     examplesLabel: 'Things you could stop doing this week',
     examples: [
       'Chase every unpaid invoice on Monday morning.',
@@ -43,12 +49,7 @@ export const LANDING = {
     ],
   },
   // The strip under the hero: what makes saying yes safe, each in a few words (all promises made below).
-  trust: [
-    'Your first five free for 14 days',
-    'One flat price, no credits',
-    'Zero data retention on the AI',
-    'Every line of code on GitHub',
-  ],
+  trustLine: 'Then one flat price. No credits, no surprises.',
   beforeAfter: {
     heading: 'The same week, by hand and on its own',
     byHand: 'By hand',
@@ -82,11 +83,17 @@ export const LANDING = {
   },
   offer: {
     heading: 'Five chores off your plate in 14 days, at no cost',
-    pickLink: { label: 'Not sure which five? Pick from real chores, by kind of business', href: '/pick-your-first-five' },
+    pickLink: {
+      label: 'Not sure which five? Pick from real chores, by kind of business',
+      href: '/pick-your-first-five',
+    },
     steps: [
       { name: 'Book a call', body: "Tell us what you'd hand over first." },
       { name: 'Your five go live', body: "Within 14 days they're running on your real work." },
-      { name: 'Keep the hours', body: `Stay on Managed for ${MANAGED_PRICE} ${MANAGED_PER} and add more whenever you like.` },
+      {
+        name: 'Keep the hours',
+        body: `Stay on Managed for ${MANAGED_PRICE} ${MANAGED_PER} and add more whenever you like.`,
+      },
     ],
   },
   // Why pay for Managed: the number, what it covers, and why it beats the other ways an owner could get

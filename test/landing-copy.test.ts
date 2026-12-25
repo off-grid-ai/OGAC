@@ -88,3 +88,9 @@ test('the home page declares its canonical, like the article pages', async () =>
   assert.match(home, /alternates: \{ canonical: absoluteUrl\('\/'\) \}/);
   assert.equal(absoluteUrl('/'), 'https://console.getoffgridai.co/');
 });
+
+test('every footer link sits in a footer group, and every group has a link', () => {
+  const groups = new Set(LANDING.footerGroups);
+  for (const l of LANDING.footerLinks) assert.ok(groups.has(l.group), l.label);
+  for (const g of groups) assert.ok(LANDING.footerLinks.some((l) => l.group === g), g);
+});

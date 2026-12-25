@@ -2,6 +2,7 @@ import { CheckIcon as Check, GithubLogoIcon as GithubLogo } from '@phosphor-icon
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { BeforeAfter } from '@/app/_landing/before-after';
+import { CompareTable } from '@/app/_landing/compare-table';
 import { HeroRun } from '@/app/_landing/hero-run';
 import { LandingThemeDefault } from '@/app/_landing/landing-theme';
 import { OfferViewed } from '@/app/_landing/offer-viewed';
@@ -29,8 +30,6 @@ export const metadata: Metadata = { alternates: { canonical: absoluteUrl('/') } 
 
 export default function LandingPage() {
   const c = LANDING;
-  const ours = FLAT_PRICE.compare.rows.find((r) => 'ours' in r && r.ours);
-  const rivals = FLAT_PRICE.compare.rows.filter((r) => !('ours' in r && r.ours));
   return (
     <OwnerPage>
       <LandingThemeDefault />
@@ -51,15 +50,11 @@ export default function LandingPage() {
               track="hero"
             />
             <p className="o-read o-muted mt-4 max-w-[44ch]">{c.hero.offer}</p>
-            {/* What makes saying yes safe, right under the button. */}
-            <ul className="o-read o-muted mt-6 grid grid-cols-1 justify-items-start gap-2 sm:flex sm:flex-wrap sm:justify-center sm:gap-x-6">
-              {c.trust.map((t) => (
-                <li key={t} className="flex items-center gap-2">
-                  <Check className="size-4 shrink-0" weight="bold" />
-                  {t}
-                </li>
-              ))}
-            </ul>
+            {/* What makes saying yes safe, in one line under the button. */}
+            <p className="o-read o-muted mt-4 inline-flex items-center gap-2 rounded-full bg-[var(--o-inset)] px-4 py-2">
+              <Check className="size-4 shrink-0" weight="bold" />
+              {c.trustLine}
+            </p>
           </OfferViewed>
           <div className="mt-12">
             <HeroRun />
@@ -82,17 +77,24 @@ export default function LandingPage() {
 
         {/* ── Price: why Managed beats the other ways to get it done, then the one plan beside what the
             credit tools charge a small team. */}
+        {/* ── Same chores, a different bill: the tools side by side, at a glance. */}
+        <Section id="compare">
+          <Heading>{FLAT_PRICE.compare.table.heading}</Heading>
+          <div className="mt-8">
+            <CompareTable />
+          </div>
+          <Link
+            href={FLAT_PRICE_PATH}
+            className="o-read o-muted mt-4 inline-flex min-h-11 items-center underline underline-offset-4 hover:text-[var(--o-text)]"
+          >
+            {c.footerLinks.find((l) => l.href === FLAT_PRICE_PATH)?.label}
+          </Link>
+        </Section>
+
+        {/* ── The one plan, beside why it beats the other ways to get it done. */}
         <Section id="price">
           <Heading>{c.price.heading}</Heading>
-          <ul className="mt-8 grid gap-6 md:grid-cols-3 md:gap-8">
-            {c.price.why.map((w) => (
-              <li key={w.instead}>
-                <p className="o-body font-medium">{w.instead}</p>
-                <p className="o-read o-muted mt-1 max-w-[44ch]">{w.body}</p>
-              </li>
-            ))}
-          </ul>
-          <div className="mt-8 grid gap-4 lg:grid-cols-12">
+          <div className="mt-8 grid gap-8 lg:grid-cols-12 lg:items-start">
             <div className="o-card flex flex-col p-6 sm:p-8 lg:col-span-5">
               <p className="flex items-baseline gap-2">
                 <span className="o-display tabular-nums">{c.price.managed.price}</span>
@@ -125,32 +127,14 @@ export default function LandingPage() {
                 {c.price.selfInstall.suffix}
               </a>
             </div>
-            <div className="o-card p-2 lg:col-span-7">
-              <p className="o-read o-muted px-4 pb-2 pt-3">{FLAT_PRICE.compare.heading}</p>
-              <ul className="grid gap-2">
-                {ours ? (
-                  <li className="o-inset grid gap-1 px-4 py-4 sm:grid-cols-[160px_1fr] sm:gap-4">
-                    <span className="o-body font-medium">{ours.tool}</span>
-                    <span className="o-read font-medium">{ours.pays}</span>
-                  </li>
-                ) : null}
-                {rivals.map((r) => (
-                  <li
-                    key={r.tool}
-                    className="grid gap-1 px-4 py-3 sm:grid-cols-[160px_1fr] sm:gap-4"
-                  >
-                    <span className="o-body">{r.tool}</span>
-                    <span className="o-read o-muted">{r.pays}</span>
-                  </li>
-                ))}
-              </ul>
-              <Link
-                href={FLAT_PRICE_PATH}
-                className="o-read o-muted inline-flex min-h-11 items-center px-4 underline underline-offset-4 hover:text-[var(--o-text)]"
-              >
-                {c.footerLinks.find((l) => l.href === FLAT_PRICE_PATH)?.label}
-              </Link>
-            </div>
+            <ul className="grid gap-6 lg:col-span-7 lg:pt-6">
+              {c.price.why.map((w) => (
+                <li key={w.instead}>
+                  <p className="o-body font-medium">{w.instead}</p>
+                  <p className="o-read o-muted mt-1 max-w-[52ch]">{w.body}</p>
+                </li>
+              ))}
+            </ul>
           </div>
         </Section>
 
@@ -158,7 +142,7 @@ export default function LandingPage() {
         <ClosingAsk heading={c.footer.ctaHeading} />
       </main>
 
-      <SiteFooter links={c.footerLinks} />
+      <SiteFooter />
     </OwnerPage>
   );
 }

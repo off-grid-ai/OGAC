@@ -16,6 +16,9 @@ export type RivalRow = {
   pays: string;
   more: string;
   builtForYou: string;
+  /** The same facts, short, for the side-by-side table: the monthly price, whether usage is metered
+   *  (credits or tasks that run out) and whether it is built for you. */
+  short: { month: string; metered: boolean; built: boolean };
   source?: { label: string; href: string };
   ours?: true;
 };
@@ -25,22 +28,20 @@ export const FLAT_PRICE = {
   meta: {
     // Under 60 characters for the search result title; 70 to 160 for the description.
     title: 'AI Automation for One Flat Monthly Price, No Credits',
-    description:
-      `Get your busywork automated for a flat ${MANAGED_PRICE} a month, with no credits and no per-run bill. We build your first five automations in 14 days at no cost.`,
+    description: `Get your busywork automated for a flat ${MANAGED_PRICE} a month, with no credits and no per-run bill. We build your first five automations in 14 days at no cost.`,
     published: '2026-12-25',
     modified: '2026-12-25',
   },
   hero: {
     forWho: 'For owners with a team under 10',
     headline: 'AI automation for one flat monthly price, with no credits',
-    answer:
-      `OGAC automates your busywork for a flat ${MANAGED_PRICE} a month. There are no credits, tasks or per-run fees, so your bill stays the same whether your automations run ten times or ten thousand. Your first five are built for you in 14 days at no cost, so you see the hours come back before you pay a thing.`,
+    answer: `OGAC automates your busywork for a flat ${MANAGED_PRICE} a month. There are no credits, tasks or per-run fees, so your bill stays the same whether your automations run ten times or ten thousand. Your first five are built for you in 14 days at no cost, so you see the hours come back before you pay a thing.`,
     offer: 'Your first five automations, built in 14 days, at no cost.',
   },
   why: {
     heading: 'A flat price lets you automate everything worth automating',
     paragraphs: [
-      "On a credit plan, each invoice you chase and each email it sorts costs you credits. So the more it helps, the more you pay, and you end up holding back on the very thing you bought to get your evenings back.",
+      'On a credit plan, each invoice you chase and each email it sorts costs you credits. So the more it helps, the more you pay, and you end up holding back on the very thing you bought to get your evenings back.',
       `One flat price turns that around. You hand over every chore that eats your week, add a new automation on a Tuesday afternoon, and the bill at the end of the month is the same ${MANAGED_PRICE} it was last month.`,
     ],
   },
@@ -54,6 +55,7 @@ export const FLAT_PRICE = {
         pays: `${MANAGED_PRICE} a month, flat, for your whole team`,
         more: 'Nothing changes. Run as much as you like.',
         builtForYou: 'Yes, your first five in 14 days',
+        short: { month: MANAGED_PRICE, metered: false, built: true },
         ours: true,
       },
       {
@@ -61,6 +63,7 @@ export const FLAT_PRICE = {
         pays: '$49.99 a month for each active user, with 5,000 credits each',
         more: 'Top up at $10 per 1,000 credits, or your agents pause until next month',
         builtForYou: 'No, you build them',
+        short: { month: '$49.99 a user', metered: true, built: false },
         source: { label: "Lindy's pricing", href: 'https://www.lindy.ai/pricing' },
       },
       {
@@ -68,13 +71,18 @@ export const FLAT_PRICE = {
         pays: '$37 a month for 20,000 credits',
         more: '$0.005 for every extra credit, plus an 8% fee on every run',
         builtForYou: 'No, you build them',
-        source: { label: "Gumloop's credits page", href: 'https://docs.gumloop.com/core-concepts/credits' },
+        short: { month: '$37', metered: true, built: false },
+        source: {
+          label: "Gumloop's credits page",
+          href: 'https://docs.gumloop.com/core-concepts/credits',
+        },
       },
       {
         tool: 'Zapier',
         pays: '$103.50 a month on Team, billed monthly, for 2,000 tasks',
         more: 'Extra tasks cost 2.5 times the base rate',
         builtForYou: 'No, you build them',
+        short: { month: '$103.50', metered: true, built: false },
         source: { label: "Zapier's pricing", href: 'https://zapier.com/pricing' },
       },
       {
@@ -82,19 +90,34 @@ export const FLAT_PRICE = {
         pays: 'No public price. You talk to sales.',
         more: 'Custom credits, set by contract',
         builtForYou: 'No, you build them',
+        short: { month: 'Ask sales', metered: true, built: false },
         source: { label: "Relevance AI's pricing", href: 'https://relevanceai.com/pricing' },
       },
     ] satisfies RivalRow[],
-    takeaway:
-      `A five-person team on Lindy starts at about $250 a month before a single top-up. On OGAC the same team pays ${MANAGED_PRICE}, the building is done for you, and the number never moves.`,
+    table: {
+      heading: 'Same chores. A different bill.',
+      rows: { month: 'A month', metered: 'Credits or tasks that run out', built: 'Built for you' },
+      yes: 'Yes',
+      no: 'No',
+    },
+    takeaway: `A five-person team on Lindy starts at about $250 a month before a single top-up. On OGAC the same team pays ${MANAGED_PRICE}, the building is done for you, and the number never moves.`,
   },
   happens: {
     heading: 'What happens when you book a call',
     intro: 'You go from a chat about your week to five automations doing the work, in 14 days.',
     steps: [
-      { name: 'You tell us your busywork', body: "On a short call, tell us the chores you'd hand over first, like chasing invoices, client intake or the Friday numbers." },
-      { name: 'Your first five go live', body: "Within 14 days they're running on your real work, at no cost to you." },
-      { name: 'You keep them running for one flat price', body: `Stay on Managed for ${MANAGED_PRICE} a month and add as many automations as you like. The bill stays put.` },
+      {
+        name: 'You tell us your busywork',
+        body: "On a short call, tell us the chores you'd hand over first, like chasing invoices, client intake or the Friday numbers.",
+      },
+      {
+        name: 'Your first five go live',
+        body: "Within 14 days they're running on your real work, at no cost to you.",
+      },
+      {
+        name: 'You keep them running for one flat price',
+        body: `Stay on Managed for ${MANAGED_PRICE} a month and add as many automations as you like. The bill stays put.`,
+      },
     ],
   },
   covers: {
