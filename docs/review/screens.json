@@ -132,6 +132,13 @@
     "at": "2026-12-25T07:15:00Z",
     "file": "screens/v/offer-flow-2.jpg",
     "clip": "screens/v/offer-flow-2.mp4"
+   },
+   {
+    "v": 3,
+    "label": "Voice pass",
+    "at": "2026-12-25T08:10:00Z",
+    "file": "screens/v/offer-flow-3.jpg",
+    "clip": "screens/v/offer-flow-3.mp4"
    }
   ]
  }
