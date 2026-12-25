@@ -140,6 +140,7 @@ export default function LandingPage() {
                 <span className="text-5xl font-semibold tracking-tight text-foreground">{c.price.managed.price}</span>
                 <span className="text-base text-muted-foreground">{c.price.managed.suffix}</span>
               </p>
+              <p className="mt-2 text-base text-foreground">{c.price.managed.seats}</p>
               <p className="mt-3 text-base text-muted-foreground">{c.price.managed.description}</p>
               <ul className="mt-6 grid flex-1 gap-3 sm:grid-cols-2">
                 {c.price.managed.features.map((f) => (

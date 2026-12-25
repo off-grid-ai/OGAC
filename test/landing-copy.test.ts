@@ -52,7 +52,17 @@ test('price: Managed is a flat $149.50 a month with no credits; self-install is 
   // Every place that states the Managed price states the same number.
   const prices = STRINGS.flatMap((s) => s.match(/\$\d[\d,.]*/g) ?? []);
   assert.ok(prices.length > 0);
-  assert.deepEqual([...new Set(prices)], ['$149.50']);
+  // The only other price is the one for each person above 50.
+  assert.deepEqual([...new Set(prices)].sort(), ['$149.50', '$2.99']);
+});
+
+test('price: Managed says what it costs above 50 people, on the card and in the questions', () => {
+  assert.match(LANDING.price.managed.seats, /50 people/);
+  assert.match(LANDING.price.managed.seats, /\$2\.99 a month/);
+  const faq = LANDING.questions.items.find((i) => /50 people/.test(i.q));
+  assert.ok(faq, 'a question about growing past 50 people');
+  assert.match(faq.a, /\$2\.99/);
+  assert.match(faq.a, /\$149\.50/);
 });
 
 test('the objections the buyer raises are all answered', () => {

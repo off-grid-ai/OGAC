@@ -80,6 +80,7 @@ export const LANDING = {
       name: 'Managed',
       price: '$149.50',
       suffix: 'a month',
+      seats: 'For up to 50 people. Each person after that is $2.99 a month.',
       description: 'Nothing for you to host or fix.',
       features: [
         'Your first five automations built for you',
@@ -119,6 +120,10 @@ export const LANDING = {
       {
         q: 'What happens after the 14 days?',
         a: 'Keep them running on Managed for $149.50 a month and add as many as you like, or walk away and pay nothing.',
+      },
+      {
+        q: 'What if we grow past 50 people?',
+        a: 'Your first 50 people are in the $149.50 a month. Each person after that adds $2.99 a month, and there are still no credits.',
       },
       {
         q: 'Does it work with the tools I already use?',
