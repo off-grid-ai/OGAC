@@ -27,7 +27,7 @@ test('one ask: the CTA is "Book a call", with no form or "Get started" anywhere'
 });
 
 test('the settled headline and offer are present verbatim', () => {
-  assert.equal(LANDING.hero.headline, "Describe your busywork. It's built and running by tomorrow.");
+  assert.equal(LANDING.hero.headline, "Describe your busywork. It's built and running. Your clients' data stays confidential.");
   assert.match(LANDING.hero.offer, /first five .*in 14 days, at no cost/);
   assert.equal(LANDING.hero.forWho, 'For owners with a team under 10');
 });
@@ -96,4 +96,10 @@ test('every footer link sits in a footer group, and every group has a link', () 
   const groups = new Set(LANDING.footerGroups);
   for (const l of LANDING.footerLinks) assert.ok(groups.has(l.group), l.label);
   for (const g of groups) assert.ok(LANDING.footerLinks.some((l) => l.group === g), g);
+});
+
+test('the confidentiality promise in the headline is explained right under the button, in the same words the privacy reason proves', () => {
+  assert.match(LANDING.hero.headline, /confidential/);
+  assert.match(LANDING.trust.privacy, /keeps it or trains on it/);
+  assert.ok(LANDING.reasons.items.some((r) => /keeps it or trains on it/.test(r.body ?? '')));
 });

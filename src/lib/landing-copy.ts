@@ -38,7 +38,7 @@ export const LANDING = {
   cta: BOOK,
   hero: {
     forWho: 'For owners with a team under 10',
-    headline: "Describe your busywork. It's built and running by tomorrow.",
+    headline: "Describe your busywork. It's built and running. Your clients' data stays confidential.",
     supporting:
       'Say what you keep doing by hand, in plain words. From then on it runs on its own, and your evenings are yours again.',
     offer:
@@ -53,7 +53,11 @@ export const LANDING = {
     ],
   },
   // The strip under the hero: what makes saying yes safe, each in a few words (all promises made below).
-  trustLine: 'Then one monthly fee to keep them running, with the AI kept private.',
+  // What makes saying yes safe, under the button: the headline's privacy promise explained, then the price.
+  trust: {
+    privacy: 'No AI company keeps it or trains on it',
+    price: 'Built, hosted and kept running for one monthly fee',
+  },
   beforeAfter: {
     heading: 'The same week, by hand and on its own',
     byHand: 'By hand',
