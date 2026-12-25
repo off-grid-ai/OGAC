@@ -8,7 +8,10 @@ import { FIRST_FIVE } from './first-five-copy';
 import { FLAT_PRICE } from './flat-price-copy';
 import { GUIDES } from './guides';
 import { allStrings, wordCount } from './owner-copy-rules';
+import { VS_GUMLOOP } from './vs-gumloop-copy';
 import { VS_LINDY } from './vs-lindy-copy';
+import { VS_REPLIT_LOVABLE } from './vs-replit-lovable-copy';
+import { VS_ZAPIER_AGENTS } from './vs-zapier-agents-copy';
 
 export const ARTICLES_PATH = '/articles';
 
@@ -16,7 +19,7 @@ export const ARTICLES_META = {
   // Under 60 characters for the search result title; 70 to 160 for the description.
   title: 'Articles: AI Automation Answers for Small Firms',
   description:
-    'Straight answers for owners of small firms: what AI automation costs, how OGAC compares to Zapier, n8n and Lindy, and what to hand over first.',
+    'Straight answers for owners of small firms: what AI automation costs, how OGAC compares to Zapier, n8n, Lindy and Gumloop, and what to hand over first.',
 } as const;
 
 export const TOPICS = [
@@ -85,6 +88,9 @@ export const ARTICLES: readonly ArticleEntry[] = [
   entry(FIRST_FIVE, 'getting-started', true),
   entry(FLAT_PRICE, 'pricing'),
   entry(VS_LINDY, 'compare-tools'),
+  entry(VS_GUMLOOP, 'compare-tools'),
+  entry(VS_ZAPIER_AGENTS, 'compare-tools'),
+  entry(VS_REPLIT_LOVABLE, 'compare-tools'),
   ...GUIDES.map((g) => entry(g, GUIDE_TOPICS[g.path] ?? 'automation-ideas', FEATURED.has(g.path))),
 ];
 
