@@ -162,6 +162,13 @@
         "at": "2026-12-25T10:30:00Z",
         "file": "screens/v/flat-hero-1440-2.jpg",
         "what": "The answer first at 1440: the flat $149.50, no credits, Book a call with the 14-day offer, and what the price covers."
+      },
+      {
+        "v": 3,
+        "label": "Live",
+        "at": "2026-12-25T11:30:00Z",
+        "file": "screens/v/flat-hero-1440-3.jpg",
+        "what": "Live on console.getoffgridai.co/ai-automation-flat-price after the deploy, with the voice-pass copy."
       }
     ]
   },
@@ -185,6 +192,13 @@
         "at": "2026-12-25T10:30:00Z",
         "file": "screens/v/flat-hero-375-2.jpg",
         "what": "The same answer at 375: headline, answer, a full-width Book a call, then the price card."
+      },
+      {
+        "v": 3,
+        "label": "Live",
+        "at": "2026-12-25T11:30:00Z",
+        "file": "screens/v/flat-hero-375-3.jpg",
+        "what": "Live on console.getoffgridai.co/ai-automation-flat-price after the deploy, with the voice-pass copy."
       }
     ]
   },
@@ -208,6 +222,13 @@
         "at": "2026-12-25T10:30:00Z",
         "file": "screens/v/flat-page-1440-2.jpg",
         "what": "Answer, why flat beats credits, the cost table with each rival linked to its own pricing page, what happens when you book, the FAQ, the closing ask."
+      },
+      {
+        "v": 3,
+        "label": "Live",
+        "at": "2026-12-25T11:30:00Z",
+        "file": "screens/v/flat-page-1440-3.jpg",
+        "what": "Live on console.getoffgridai.co/ai-automation-flat-price after the deploy, with the voice-pass copy."
       }
     ]
   },
@@ -231,6 +252,13 @@
         "at": "2026-12-25T10:30:00Z",
         "file": "screens/v/flat-page-375-2.jpg",
         "what": "The cost table turns into cards on a phone, ours first; every section stacks with one Book a call each."
+      },
+      {
+        "v": 3,
+        "label": "Live",
+        "at": "2026-12-25T11:30:00Z",
+        "file": "screens/v/flat-page-375-3.jpg",
+        "what": "Live on console.getoffgridai.co/ai-automation-flat-price after the deploy, with the voice-pass copy."
       }
     ]
   },
