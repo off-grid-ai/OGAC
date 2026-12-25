@@ -51,7 +51,7 @@ export default function LandingPage() {
             />
             <p className="o-read o-muted mt-4 max-w-[44ch]">{c.hero.offer}</p>
             {/* What makes saying yes safe, in one line under the button. */}
-            <p className="o-read o-muted mt-4 inline-flex items-center gap-2 rounded-full bg-[var(--o-inset)] px-4 py-2">
+            <p className="o-read o-muted mt-4 inline-flex items-center gap-2 rounded-2xl bg-[var(--o-inset)] px-4 py-2 text-left sm:rounded-full">
               <Check className="size-4 shrink-0" weight="bold" />
               {c.trustLine}
             </p>
@@ -70,7 +70,7 @@ export default function LandingPage() {
         <OfferSteps heading={c.offer.heading} steps={c.offer.steps} link={c.offer.pickLink} />
 
         {/* ── The four reasons, as a bento. */}
-        <Section>
+        <Section tint>
           <Heading>{c.reasons.heading}</Heading>
           <ReasonBento />
         </Section>
@@ -92,7 +92,7 @@ export default function LandingPage() {
         </Section>
 
         {/* ── The one plan, beside why it beats the other ways to get it done. */}
-        <Section id="price">
+        <Section id="price" tint>
           <Heading>{c.price.heading}</Heading>
           <div className="mt-8 grid gap-8 lg:grid-cols-12 lg:items-start">
             <div className="o-card flex flex-col p-6 sm:p-8 lg:col-span-5">

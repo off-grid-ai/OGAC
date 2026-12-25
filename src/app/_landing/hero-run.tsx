@@ -110,9 +110,9 @@ export function HeroRun() {
       </div>
 
       {/* One window: what the owner says on the left, what it did on its last run on the right. */}
-      <div className="mt-4 grid gap-3 sm:mt-6 lg:grid-cols-2 lg:gap-4">
+      <div className="mt-4 grid gap-3 sm:mt-6 lg:grid-cols-[5fr_7fr] lg:gap-4">
         <div className="o-card flex flex-col p-2">
-          <p className="o-inset o-lead min-h-[88px] flex-1 px-4 py-4 sm:px-6 lg:min-h-[200px] lg:text-[24px] lg:leading-[1.35]">
+          <p className="o-inset o-lead min-h-[88px] flex-1 px-4 py-4 sm:px-6 lg:text-[28px] lg:leading-[1.3]">
             {reduced ? run.chore : run.chore.slice(0, typed)}
             {!done ? <span aria-hidden className="o-caret" /> : null}
           </p>
@@ -120,7 +120,7 @@ export function HeroRun() {
             <span className="flex items-center gap-2">
               <Image src="/logo.png" alt="" width={16} height={16} />
               <span className="o-small font-medium">{LANDING.product}</span>
-              <span className="o-small o-muted">· {HERO_RUN_LABELS.example}</span>
+              <span className="o-small o-muted hidden sm:inline">· {HERO_RUN_LABELS.example}</span>
             </span>
             <span className="o-small o-muted flex items-center gap-2">
               <span aria-hidden className="size-2 rounded-full bg-[var(--og-primary)]" />
