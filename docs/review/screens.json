@@ -386,5 +386,69 @@
         "what": "Under Book a call: 'Not sure which five? Pick from real chores, by kind of business'."
       }
     ]
+  },
+  {
+    "id": "lindy-hero-1440",
+    "name": "First screen, desktop",
+    "group": "OGAC vs Lindy",
+    "what": "The answer first, with what a five-person team pays on each beside it, at 1440 wide",
+    "file": "screens/lindy-hero-1440.jpg",
+    "versions": [
+      {
+        "v": 1,
+        "label": "New page",
+        "at": "2026-12-25T10:00:00Z",
+        "file": "screens/lindy-hero-1440.jpg",
+        "what": "The answer first, with what a five-person team pays on each beside it, at 1440 wide"
+      }
+    ]
+  },
+  {
+    "id": "lindy-hero-375",
+    "name": "First screen, phone",
+    "group": "OGAC vs Lindy",
+    "what": "The answer first at 375 wide",
+    "file": "screens/lindy-hero-375.jpg",
+    "versions": [
+      {
+        "v": 1,
+        "label": "New page",
+        "at": "2026-12-25T10:00:00Z",
+        "file": "screens/lindy-hero-375.jpg",
+        "what": "The answer first at 375 wide"
+      }
+    ]
+  },
+  {
+    "id": "lindy-page-1440",
+    "name": "Whole page, desktop",
+    "group": "OGAC vs Lindy",
+    "what": "Answer, side-by-side table sourced to Lindy pricing, what the difference means, when Lindy is the better pick, what happens when you book, FAQ, closing ask",
+    "file": "screens/lindy-page-1440.jpg",
+    "versions": [
+      {
+        "v": 1,
+        "label": "New page",
+        "at": "2026-12-25T10:00:00Z",
+        "file": "screens/lindy-page-1440.jpg",
+        "what": "Answer, side-by-side table sourced to Lindy pricing, what the difference means, when Lindy is the better pick, what happens when you book, FAQ, closing ask"
+      }
+    ]
+  },
+  {
+    "id": "lindy-page-375",
+    "name": "Whole page, phone",
+    "group": "OGAC vs Lindy",
+    "what": "The same page at 375 wide, with the table as one card per topic",
+    "file": "screens/lindy-page-375.jpg",
+    "versions": [
+      {
+        "v": 1,
+        "label": "New page",
+        "at": "2026-12-25T10:00:00Z",
+        "file": "screens/lindy-page-375.jpg",
+        "what": "The same page at 375 wide, with the table as one card per topic"
+      }
+    ]
   }
 ]
