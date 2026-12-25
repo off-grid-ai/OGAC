@@ -81,11 +81,16 @@ const GUIDE_TOPICS: Record<string, TopicId> = {
   '/who-builds-private-ai-automations-small-firm': 'by-business',
 };
 
-const FEATURED = new Set(['/zapier-alternative-done-for-you', '/best-flat-price-ai-automation-tool', '/pick-your-first-five']);
+// Featured is three real articles. /pick-your-first-five is the offer page, so it lives in Getting started only.
+const FEATURED = new Set([
+  '/who-builds-private-ai-automations-small-firm',
+  '/zapier-alternative-done-for-you',
+  '/best-flat-price-ai-automation-tool',
+]);
 
 /** Every article on the site, in the order written. The hub sorts and filters this. */
 export const ARTICLES: readonly ArticleEntry[] = [
-  entry(FIRST_FIVE, 'getting-started', true),
+  entry(FIRST_FIVE, 'getting-started'),
   entry(FLAT_PRICE, 'pricing'),
   entry(VS_LINDY, 'compare-tools'),
   entry(VS_GUMLOOP, 'compare-tools'),

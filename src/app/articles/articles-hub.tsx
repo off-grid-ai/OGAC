@@ -168,7 +168,11 @@ export function HubView({
             <CardGrid items={featured} />
           </section>
           {TOPICS.map((t) => {
-            const items = filterArticles(ARTICLES, { topic: t.id, sort });
+            // A featured card already sits at the top, so its topic section doesn't show it again.
+            const items = filterArticles(
+              ARTICLES.filter((a) => !a.featured),
+              { topic: t.id, sort },
+            );
             if (items.length === 0) return null;
             // "See all" only when the section hides some: never "See all 1".
             const { shown, seeAll } = topicSection(items);
