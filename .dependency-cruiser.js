@@ -194,12 +194,14 @@ module.exports = {
         'invisible to a static resolver), and `@offgrid/gateway/queue` (a valid ' +
         'subpath export of the @offgrid/gateway file: dep whose ./dist is only ' +
         'present after the shared monorepo is built — as it is in CI + on the ' +
-        'server). Both resolve in a real build; neither is a missing dependency.',
+        'server). Both resolve in a real build; neither is a missing dependency. ' +
+        'Also `@modelcontextprotocol/sdk/*`: declared in package.json, but it publishes its subpaths ' +
+        'only through package "exports", which this resolver config does not read.',
       severity: 'error',
       from: {},
       to: {
         dependencyTypes: ['unknown', 'undetermined', 'npm-no-pkg', 'npm-unknown'],
-        pathNot: ['^server-only$', '^@offgrid/'],
+        pathNot: ['^server-only$', '^@offgrid/', '^@modelcontextprotocol/sdk/'],
       },
     },
     {

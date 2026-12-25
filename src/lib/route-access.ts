@@ -37,6 +37,8 @@ export const PUBLIC_EXACT = [
   '/ai-agent-consultancy-admin',
   '/automate-client-intake-ai',
   '/ai-automation-financial-planners-brokers',
+  // OGAC's public MCP server (src/app/mcp/route.ts): anyone's Claude or Cursor can call it, no sign-in.
+  '/mcp',
 ];
 export const PUBLIC_PREFIX = [
   '/architecture',

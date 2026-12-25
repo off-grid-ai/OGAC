@@ -67,6 +67,18 @@ Five chores that each take a few hours a week pay for Managed in the first week.
 - **[AI automation for a flat monthly price](https://console.getoffgridai.co/ai-automation-flat-price?utm_source=github&utm_medium=readme)**: what $149.50 a month covers, with no credits and no per-run bill.
 - **[OGAC vs Lindy](https://console.getoffgridai.co/ogac-vs-lindy?utm_source=github&utm_medium=readme)**: who builds your automations, what a month costs and where the AI runs.
 
+## Ask from Claude, ChatGPT or Cursor
+
+Tell your AI app what you keep doing by hand, and OGAC says which automations it would build and how many hours
+each gives back. Add it in Claude Code with:
+
+```bash
+claude mcp add --transport http ogac https://console.getoffgridai.co/mcp
+```
+
+In Claude, add a custom connector with `https://console.getoffgridai.co/mcp`. Cursor, VS Code and ChatGPT steps are
+in [docs/mcp.md](docs/mcp.md). It never asks for or keeps your clients' data.
+
 ## Who's behind it
 
 OGAC is made by [Wednesday](https://wednesday.is/?utm_source=github&utm_medium=ogac-readme), the team behind Off Grid AI. Over a hundred thousand people have downloaded it, and hundreds pay for it. Every line of OGAC's code is right here, so you can read it before we talk.
