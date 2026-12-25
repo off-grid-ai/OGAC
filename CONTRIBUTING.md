@@ -1,80 +1,58 @@
 # Contributing to OGAC
 
-Thanks for taking the time to contribute. This guide covers how to build, test, and land a change so it clears the bar the first time.
+Thanks for helping. OGAC builds and runs automations for small teams: an owner describes their busywork, and it runs for them. Every change should make that faster, simpler or more reliable for them.
 
-## What this project is
+This guide gets your pull request through review the first time.
 
-OGAC is the operator surface for a private, governed AI platform. It is a Next.js 15 app. The AI gateway runs as a separate service. Read `CLAUDE.md` for the project map and `docs/ENGINEERING.md` for the full engineering rules before you write code.
+## Set up
 
-## Getting set up
-
-```bash
-npm install
-npm run dev          # start the dev server
-```
-
-Local infra (Postgres, secrets, Redis) lives under `deploy/`. Start what you need:
+You need Node 22+ and Docker. Follow [Run it yourself](README.md#run-it-yourself), then turn on the git hooks:
 
 ```bash
-cd deploy && make up           # full stack
-cd deploy && make data         # Postgres + object store only
-cd deploy && make secrets      # secrets backend only
+npm run hooks:install
 ```
 
-## The gates every change must pass
+`make -C deploy` lists every piece of the local stack, so you can start only what you need (`make -C deploy data` is Postgres and storage).
 
-Run these locally before you open a pull request. The pre-push hook enforces the coverage gate, so a push below the bar is blocked.
+Read [`CLAUDE.md`](CLAUDE.md) for the map of the code and [`docs/ENGINEERING.md`](docs/ENGINEERING.md) for the full engineering rules.
+
+## The checks every change passes
+
+Run these before you open a pull request. The pre-push hook runs the coverage check and blocks a push that falls short.
 
 ```bash
-npm run typecheck        # tsc --noEmit, must be clean
-npm test                 # node --test, all tests pass
-npm run coverage:check   # coverage bar, enforced
-npm run build            # production build, must succeed
+npm run typecheck        # must be clean
+npm test                 # every test passes
+npm run coverage:check   # 80% or more on lines, branches, functions and statements
+npm run build            # the production build succeeds
 ```
 
-Typecheck and tests do not catch build or route errors. Build before you call a change done.
+Typecheck and tests don't catch build or route errors, so build before you call a change done.
 
-## The coverage bar
+Coverage is measured on the logic in `src/lib`. React components and code that only talks to live services are checked by integration tests and the build instead. The bar only goes up, so every change adds real tests.
 
-Coverage is 85% or higher on every dimension: branches, statements, lines, functions, and conditions. It is measured on the unit-testable logic layer (`src/lib` pure logic and the pure paths of `src/lib/adapters`). Pure-I/O glue that needs live services, worker entrypoints, and React `.tsx` files are verified by integration tests and the build instead, not by the coverage threshold.
+## How we write code
 
-Measure it yourself with:
+- **Keep logic apart from I/O.** Business logic lives in `src/lib`, route handlers stay thin, and swappable backends sit behind `src/lib/adapters`. If a file is hard to test, it usually needs a cleaner seam, not more mocks.
+- **Write unit and integration tests.** Tests live in `test/` and run with `node --test`. Unit-test the logic and integration-test the real wiring.
+- **Mock sparingly.** Use real functions and real services where you can, so a test can't hide what the code really does.
+- **Say it once.** A rule lives in one place and gets reused. Two copies that drift apart count as a bug.
 
-```bash
-npm run coverage
-```
+## Pull requests
 
-The bar only goes up. Every change adds real tests.
-
-## The engineering standard
-
-The full rules live in `docs/ENGINEERING.md`. The short version:
-
-- **SOLID with clear layers.** Isolate pure policy and logic from I/O. Business logic goes in `src/lib`, route handlers stay thin, and swappable backends sit behind `src/lib/adapters`. A file that is hard to cover usually needs a cleaner seam, not more mocks.
-- **Write unit AND integration tests.** Tests live in `test/` and run with `node --test`. Unit-test the pure logic. Integration-test the real wiring.
-- **Use mocks sparingly.** Prefer exercising real functions and real services where feasible, so tests do not hide the underlying behavior. Heavy mocking is a sign the code needs a cleaner seam.
-- **Stay DRY.** One rule lives in one place and gets reused. Two surfaces that need the same decision share a pure helper. Duplicated logic that drifts is a defect, and reviewers look for it.
-- **Every module is a full CRUD surface.** The console is how operators run their systems, so each module lets them create, read, update, and delete the entities it covers, and trigger the actions that manage them. A page that only lists data is the bare minimum, not a finished feature.
-
-## Branches and pull requests
-
-- Branch off `main`. Use a short, descriptive branch name.
-- Keep each pull request focused on one change. Smaller diffs get reviewed faster.
-- Write a clear description: what changed, why, and how you verified it. Include screenshots for any UI change.
-- Confirm all four gates above are green before you request review.
+- Branch off `main` with a short, clear name.
+- Keep each pull request to one change. Small diffs get reviewed faster.
+- Say what changed, why, and how you checked it. Add screenshots for anything on screen.
+- Fill in the [pull request template](.github/PULL_REQUEST_TEMPLATE.md).
 
 ## Contributor License Agreement
 
-Off Grid AI is fair-code/source-available under the [Off Grid AI Source-Available License](LICENSE),
-with a [Contributor License Agreement](CLA.md) covering contributions. By opening or updating a pull
-request, you accept the CLA. It lets you retain ownership of your work while giving Off Grid AI the
-rights required to distribute one codebase under both community and commercial licenses. If you
-contribute for an employer, confirm that you have authority to accept the CLA for that organization.
+OGAC is source-available under the [Off Grid AI Source-Available License](LICENSE), and contributions are covered by the [Contributor License Agreement](CLA.md). By opening or updating a pull request, you accept the CLA. You keep ownership of your work, and Off Grid AI gets the rights it needs to ship one codebase under both the community and commercial licenses. If you contribute for an employer, make sure you're allowed to accept the CLA for them.
 
-## Reporting security issues
+## Security issues
 
-Do not open a public issue for a security vulnerability. See `SECURITY.md` for how to report one privately.
+Don't open a public issue for a vulnerability. See [`SECURITY.md`](SECURITY.md) to report it privately.
 
 ## Code of conduct
 
-This project follows the Contributor Covenant. See `CODE_OF_CONDUCT.md`. By taking part, you agree to uphold it.
+We follow the Contributor Covenant. See [`CODE_OF_CONDUCT.md`](CODE_OF_CONDUCT.md). By taking part, you agree to uphold it.

@@ -1,37 +1,30 @@
-# Security Policy
+# Security policy
 
-We take the security of OGAC seriously. This document explains how to report a vulnerability and what to expect after you do.
+OGAC holds your clients' data, so we treat every report as urgent. Here's how to tell us about a vulnerability and what happens next.
 
-## Reporting a vulnerability
+## Report a vulnerability
 
-Do not open a public GitHub issue for a security vulnerability. Public disclosure before a fix is available puts users at risk.
+Please don't open a public GitHub issue. Disclosing before a fix ships puts people at risk.
 
-Report it privately by email to:
+Email it privately to **mac@getoffgridai.co**, with as much of this as you can:
 
-```
-mac@getoffgridai.co
-```
+- What the vulnerability is and the impact you think it has.
+- Steps to reproduce it, or a proof of concept.
+- The version, commit or route it affects.
+- A suggested fix, if you have one.
 
-When you report, include as much of the following as you can:
+## What happens next
 
-- A description of the vulnerability and the impact you believe it has.
-- The steps to reproduce it, or a proof of concept.
-- The affected version, commit, or route.
-- Any suggested remediation, if you have one.
+- We reply within a few business days.
+- We confirm the issue, fix it and keep you posted along the way.
+- We credit you once the fix is public, if you'd like.
 
-## What to expect
-
-- We acknowledge your report within a few business days.
-- We investigate and confirm the issue, then work on a fix.
-- We keep you informed of progress and let you know when a fix ships.
-- We credit you for the report if you would like, once the fix is public.
-
-Please give us reasonable time to release a fix before any public disclosure. We will work with you on a coordinated timeline.
+Please give us reasonable time to ship a fix before you disclose it, and we'll agree a timeline with you.
 
 ## Supported versions
 
-The project is pre-1.0 and moves fast. Security fixes land on the `main` branch, and we recommend running the latest release. Older versions are not patched separately. Once the project reaches a stable release line, this section will list the versions that receive security updates.
+OGAC is pre-1.0 and moves fast. Security fixes land on `main`, so run the latest version. Older versions aren't patched separately.
 
 ## Scope
 
-This policy covers the console application in this repository. Vulnerabilities in third-party dependencies should be reported to their respective projects, though we welcome a heads-up so we can update or patch on our side.
+This policy covers the code in this repository. Report vulnerabilities in third-party dependencies to those projects, and give us a heads-up so we can update on our side.

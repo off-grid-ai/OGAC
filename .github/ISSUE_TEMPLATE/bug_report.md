@@ -28,7 +28,7 @@ A clear description of the bug, and what you expected to happen instead.
 
 ## Environment
 
-- Console version / commit:
+- OGAC version / commit:
 - Node version (`node -v`, must be 22+):
 - Browser + OS (for UI issues):
 - Backing services in play (gateway, Keycloak, Postgres, and any OSS swap-ins):

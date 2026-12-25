@@ -1,8 +1,11 @@
 blank_issues_enabled: false
 contact_links:
   - name: Security vulnerability
-    url: https://github.com/off-grid-ai/console/security/policy
+    url: https://github.com/off-grid-ai/OGAC/security/policy
     about: Do NOT open a public issue for a vulnerability. Report it privately per SECURITY.md.
-  - name: Question or discussion
-    url: https://github.com/off-grid-ai/console/discussions
-    about: For usage questions and open-ended discussion, use Discussions rather than an issue.
+  - name: Question or idea
+    url: https://join.slack.com/t/off-grid-mobile/shared_invite/zt-3q7kj5gr6-rVzx5gl5LKPQh4mUE2CCvA
+    about: Ask questions and talk ideas through with us on Slack.
+  - name: Want your busywork automated?
+    url: https://console.getoffgridai.co/?utm_source=github&utm_medium=issue-template
+    about: Book a call. Your first five automations are built for you in 14 days, at no cost.
