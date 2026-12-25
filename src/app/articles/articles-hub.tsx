@@ -12,14 +12,16 @@ import {
   filterArticles,
   hubHref,
   isTopic,
+  SECTION_SIZE,
   shortDate,
   type SortOrder,
   TOPICS,
   topicCounts,
+  topicSection,
 } from '@/lib/articles';
 
 // The articles hub, modelled on getoffgridai.co/articles: search as you type, Newest / A–Z, topic chips
-// with counts, a featured row and one section per topic with "See all". Every filter lives in the URL
+// with counts, a featured row and one section per topic, with "See all" when it hides some. Every filter lives in the URL
 // (?q=, ?topic=, ?sort=), so Back steps out of a topic and a filtered view can be shared. The list and
 // the filter rules are pure, in src/lib/articles.ts; this file only draws them.
 
@@ -90,7 +92,7 @@ export function HubView({
   const featured = filterArticles(
     ARTICLES.filter((a) => a.featured),
     { sort },
-  ).slice(0, 3);
+  ).slice(0, SECTION_SIZE);
 
   return (
     <div className={`${WRAP} pb-8 pt-12 lg:pb-12 lg:pt-16`}>
@@ -168,6 +170,8 @@ export function HubView({
           {TOPICS.map((t) => {
             const items = filterArticles(ARTICLES, { topic: t.id, sort });
             if (items.length === 0) return null;
+            // "See all" only when the section hides some: never "See all 1".
+            const { shown, seeAll } = topicSection(items);
             return (
               <section key={t.id} id={t.id} className="mt-14 scroll-mt-20">
                 <div className="flex flex-wrap items-end justify-between gap-x-6 gap-y-2">
@@ -175,15 +179,17 @@ export function HubView({
                     <h2 className="o-title">{t.name}</h2>
                     <p className="o-read o-muted mt-1">{t.blurb}</p>
                   </div>
-                  <Link
-                    href={hubHref({ topic: t.id, sort })}
-                    className="o-small inline-flex min-h-11 items-center gap-1 font-medium underline-offset-4 hover:underline"
-                  >
-                    See all {items.length}
-                    <ArrowRight className="size-3.5" weight="bold" aria-hidden />
-                  </Link>
+                  {seeAll ? (
+                    <Link
+                      href={hubHref({ topic: t.id, sort })}
+                      className="o-small inline-flex min-h-11 items-center gap-1 font-medium underline-offset-4 hover:underline"
+                    >
+                      See all {seeAll}
+                      <ArrowRight className="size-3.5" weight="bold" aria-hidden />
+                    </Link>
+                  ) : null}
                 </div>
-                <CardGrid items={items.slice(0, 3)} />
+                <CardGrid items={shown} />
               </section>
             );
           })}
