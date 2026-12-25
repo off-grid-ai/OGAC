@@ -22,4 +22,4 @@ export function absoluteUrl(path: string): string {
 }
 
 /** The public pages search engines should find, newest-meaning first. The sitemap is built from this. */
-export const INDEXED_PATHS = ['/', '/pick-your-first-five', '/ai-automation-flat-price'] as const;
+export const INDEXED_PATHS = ['/', '/pick-your-first-five', '/ai-automation-flat-price', '/ogac-vs-lindy'] as const;

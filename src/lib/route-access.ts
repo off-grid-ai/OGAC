@@ -25,6 +25,7 @@ export const PUBLIC_EXACT = [
   // Owner-facing article pages (src/lib/site-meta.ts INDEXED_PATHS).
   '/ai-automation-flat-price',
   '/pick-your-first-five',
+  '/ogac-vs-lindy',
 ];
 export const PUBLIC_PREFIX = [
   '/architecture',

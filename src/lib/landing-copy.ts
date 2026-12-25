@@ -22,6 +22,7 @@ export const LANDING = {
   footerLinks: [
     { label: 'Pick your first five', href: '/pick-your-first-five' },
     { label: 'AI automation for a flat monthly price', href: '/ai-automation-flat-price' },
+    { label: 'OGAC vs Lindy', href: '/ogac-vs-lindy' },
   ],
   cta: BOOK,
   hero: {
