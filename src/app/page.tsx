@@ -1,4 +1,8 @@
-import { CheckIcon as Check, GithubLogoIcon as GithubLogo } from '@phosphor-icons/react/dist/ssr';
+import {
+  CheckIcon as Check,
+  GithubLogoIcon as GithubLogo,
+  LockSimpleIcon as Lock,
+} from '@phosphor-icons/react/dist/ssr';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { BeforeAfter } from '@/app/_landing/before-after';
@@ -39,7 +43,14 @@ export default function LandingPage() {
         {/* ── Hero: who it's for, the promise, the one button, then the product turning a sentence into a run. */}
         <section id="hero" className={`${WRAP} pb-8 pt-12 text-center lg:pb-12 lg:pt-16`}>
           <p className="o-read o-muted">{c.hero.forWho}</p>
-          <h1 className="o-hero mx-auto mt-4 max-w-[14ch]">{c.hero.headline}</h1>
+          <h1 className="o-hero mx-auto mt-4 max-w-[22ch]">
+            {/* One sentence a line: the job, the promise, the privacy. */}
+            {c.hero.headline.split(/(?<=\.) /).map((line) => (
+              <span key={line} className="block [text-wrap:balance]">
+                {line}
+              </span>
+            ))}
+          </h1>
           <OfferViewed position="hero" className="mt-8 flex flex-col items-center">
             <BookCallDialog
               label={c.cta}
@@ -50,10 +61,16 @@ export default function LandingPage() {
               track="hero"
             />
             <p className="o-read o-muted mt-4 hidden max-w-[44ch] sm:block">{c.hero.offer}</p>
-            {/* What makes saying yes safe, in one line under the button. */}
-            <p className="o-read o-muted mt-4 inline-flex items-center gap-2 rounded-2xl bg-[var(--o-inset)] px-4 py-2 text-left sm:rounded-full">
-              <Check className="size-4 shrink-0" weight="bold" />
-              {c.trustLine}
+            {/* What makes saying yes safe, in one line under the button: the privacy promise explained, then the price. */}
+            <p className="o-read o-muted mt-4 inline-flex flex-col gap-x-4 gap-y-1 rounded-2xl bg-[var(--o-inset)] px-4 py-2 text-left sm:flex-row sm:rounded-full">
+              <span className="inline-flex items-center gap-2">
+                <Lock className="size-4 shrink-0" weight="bold" />
+                {c.trust.privacy}
+              </span>
+              <span className="inline-flex items-center gap-2">
+                <Check className="size-4 shrink-0" weight="bold" />
+                {c.trust.price}
+              </span>
             </p>
           </OfferViewed>
           <div className="mt-12">
