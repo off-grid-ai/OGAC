@@ -1,6 +1,12 @@
 'use client';
 
-import { motion, useMotionValueEvent, useReducedMotion, useScroll, useTransform } from 'motion/react';
+import {
+  motion,
+  useMotionValueEvent,
+  useReducedMotion,
+  useScroll,
+  useTransform,
+} from 'motion/react';
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { ControlPlaneHero } from '@/app/_landing/control-plane-hero';
 
@@ -120,7 +126,7 @@ export function ControlPlaneStage() {
     // How close counts as "close enough to help". Generous on approach (you are heading here) and a
     // little tighter on the far side (you may be leaving on purpose).
     const ASSIST_BEFORE = 0.24;
-    const ASSIST_AFTER = 0.30;
+    const ASSIST_AFTER = 0.3;
     let intent = 0;
     let released = false;
     let timer: number | undefined;
@@ -246,7 +252,10 @@ export function ControlPlaneStage() {
         style={{ top: `${GROW_END * (WRAP_VH - 100)}dvh`, scrollSnapAlign: 'start' }}
       />
       <div className="sticky top-0 flex h-[100dvh] items-center justify-center overflow-hidden">
-        <motion.div style={{ width, height, borderRadius: radius }} className="relative overflow-hidden">
+        <motion.div
+          style={{ width, height, borderRadius: radius }}
+          className="relative overflow-hidden"
+        >
           {/* The border fades out as the stage reaches full bleed — a 1px frame around the whole
               viewport reads as a rendering artifact rather than a frame. */}
           <motion.span

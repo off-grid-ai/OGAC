@@ -108,10 +108,13 @@ test('the route renders this copy through the shared article parts: one ask, tra
   const file = new URL('../src/app/ai-automation-flat-price/page.tsx', import.meta.url);
   assert.ok(existsSync(file));
   const page = readFileSync(file, 'utf8');
-  const parts = readFileSync(new URL('../src/app/_landing/article-parts.tsx', import.meta.url), 'utf8');
+  // The article parts render the home page's owner parts (steps, questions, close), so read both.
+  const parts = ['article-parts', 'owner-parts']
+    .map((f) => readFileSync(new URL(`../src/app/_landing/${f}.tsx`, import.meta.url), 'utf8'))
+    .join('\n');
   assert.match(page, /FLAT_PRICE/);
   assert.match(page, /track="pricing"/); // the comparison has its own Book a call
-  for (const use of ['articleMetadata(c)', '<ArticleJsonLd c={c} />', '<AnswerHero', '<BookingSteps c={c} />', '<ArticleFaq c={c} />', '<ArticleClose c={c} />']) {
+  for (const use of ['articleMetadata(c)', '<ArticleJsonLd c={c} />', '<AnswerHero', '<BookingSteps c={c} />', '<ArticleFaq c={c}', '<ArticleClose c={c} />']) {
     assert.ok(page.includes(use), `page is missing ${use}`);
   }
   // The shared parts carry the canonical, the FAQ JSON-LD, every tracked button and both offer views.

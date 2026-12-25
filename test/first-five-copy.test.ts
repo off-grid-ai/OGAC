@@ -86,24 +86,26 @@ test('it is public, in the sitemap, and the home page offer and footer link to i
   assert.equal(LANDING.offer.pickLink.href, FIRST_FIVE_PATH);
   assert.ok(LANDING.footerLinks.some((l) => l.href === FIRST_FIVE_PATH));
   const home = readFileSync(new URL('../src/app/page.tsx', import.meta.url), 'utf8');
-  assert.match(home, /c\.offer\.pickLink\.href/);
+  assert.match(home, /c\.offer\.pickLink/);
+  const parts = readFileSync(new URL('../src/app/_landing/owner-parts.tsx', import.meta.url), 'utf8');
+  assert.match(parts, /href=\{link\.href\}/);
 });
 
 test('the route renders this copy through the shared article parts: one ask, tracked buttons, no form', () => {
   const file = new URL('../src/app/pick-your-first-five/page.tsx', import.meta.url);
   assert.ok(existsSync(file));
   const page = readFileSync(file, 'utf8');
-  const parts = readFileSync(
-    new URL('../src/app/_landing/article-parts.tsx', import.meta.url),
-    'utf8',
-  );
+  // The article parts render the home page's owner parts (steps, questions, close), so read both.
+  const parts = ['article-parts', 'owner-parts']
+    .map((f) => readFileSync(new URL(`../src/app/_landing/${f}.tsx`, import.meta.url), 'utf8'))
+    .join('\n');
   assert.match(page, /FIRST_FIVE/);
   for (const use of [
     'articleMetadata(c)',
     '<ArticleJsonLd c={c} />',
     '<AnswerHero',
     '<BookingSteps c={c} />',
-    '<ArticleFaq c={c} />',
+    '<ArticleFaq c={c}',
     '<ArticleClose c={c} />',
   ]) {
     assert.ok(page.includes(use), `page is missing ${use}`);

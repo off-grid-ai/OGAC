@@ -9,17 +9,20 @@ import {
   BookingSteps,
 } from '@/app/_landing/article-parts';
 import { LandingThemeDefault } from '@/app/_landing/landing-theme';
-import { Heading, Section, SiteFooter, SiteNav } from '@/app/_landing/site-shell';
+import { Heading, PAGE_CTA, Section, SiteFooter, SiteNav } from '@/app/_landing/site-shell';
+import { SpotDrawing } from '@/app/_landing/spot';
 import { BookCallDialog } from '@/components/auth/BookCallDialog';
-import { PublicPage } from '@/components/PublicPage';
-import { BlurFade } from '@/components/ui/blur-fade';
+import { OwnerPage } from '@/components/OwnerPage';
 import { FLAT_PRICE } from '@/lib/flat-price-copy';
 import { LANDING } from '@/lib/landing-copy';
+import { REASON_SPOTS } from '@/lib/landing-visuals';
 
 // "AI automation for one flat monthly price, no credits": a search page for owners tired of credit and
-// task billing. Answer first, then what happens when you book, then the FAQ (also FAQPage JSON-LD from
-// the same items). The shared article parts carry the buttons and tracking: every button is Book a call
-// and sends book_call_clicked with where it sits; the hero and the steps send offer_viewed.
+// task billing. The answer as a headline beside the price, then the cost comparison (the proof), then
+// what happens when you book, then the FAQ (also FAQPage JSON-LD from the same items), with the case for
+// a flat price folded in as its first question. The shared article parts carry the buttons and tracking:
+// every button is Book a call and sends book_call_clicked with where it sits; the hero and the steps
+// send offer_viewed.
 
 const c = FLAT_PRICE;
 
@@ -35,140 +38,130 @@ export default function FlatPricePage() {
   const ours = c.compare.rows.find((r) => 'ours' in r && r.ours);
   const rivals = c.compare.rows.filter((r) => !('ours' in r && r.ours));
   return (
-    <PublicPage>
+    <OwnerPage>
       <LandingThemeDefault />
       <ArticleJsonLd c={c} />
       <SiteNav links={NAV} />
 
       <main>
-        {/* ── The answer, first. The price card beside it is the whole offer at a glance. */}
+        {/* ── The answer as a headline, the one button, and the price at a glance beside its drawing. */}
         <AnswerHero
           c={c}
           aside={
-            <div className="rounded-2xl border border-primary/50 bg-card p-6 sm:p-8">
-              <p className="text-base font-semibold text-foreground">{c.covers.heading}</p>
-              <p className="mt-3 flex items-baseline gap-2">
-                <span className="text-5xl font-semibold tracking-tight text-foreground">{LANDING.price.managed.price}</span>
-                <span className="text-base text-muted-foreground">{LANDING.price.managed.suffix}</span>
-              </p>
-              <ul className="mt-6 grid gap-3">
-                {c.covers.items.map((f) => (
-                  <li key={f} className="flex gap-2 text-base text-foreground">
-                    <Check className="mt-1 size-4 shrink-0 text-primary" weight="bold" />
-                    {f}
-                  </li>
-                ))}
-              </ul>
-              <p className="mt-6 border-t border-border pt-4 text-sm text-muted-foreground">{c.covers.selfInstall}</p>
+            <div className="o-card grid gap-6 p-6 sm:grid-cols-[1fr_160px] sm:items-center sm:p-8 lg:grid-cols-1 xl:grid-cols-[1fr_160px]">
+              <div>
+                <p className="flex items-baseline gap-2">
+                  <span className="o-display tabular-nums">{LANDING.price.managed.price}</span>
+                  <span className="o-body o-muted">{LANDING.price.managed.suffix}</span>
+                </p>
+                <ul className="mt-6 grid gap-3">
+                  {c.covers.items.map((f) => (
+                    <li key={f} className="o-body flex gap-2">
+                      <Check className="mt-1 size-4 shrink-0 text-[var(--o-muted)]" weight="bold" />
+                      {f}
+                    </li>
+                  ))}
+                </ul>
+              </div>
+              <SpotDrawing
+                spot={REASON_SPOTS[1]}
+                className="mx-auto w-40 sm:w-full"
+                sizes="160px"
+              />
             </div>
           }
         />
 
-        {/* ── Why flat beats credits, in the owner's terms ─────────────────────────────────────────── */}
-        <Section>
-          <div className="grid gap-10 lg:grid-cols-[1fr_1.3fr] lg:gap-16">
-            <Heading>{c.why.heading}</Heading>
-            <BlurFade delay={0.1} inView>
-              <div className="grid gap-5">
-                {c.why.paragraphs.map((p) => (
-                  <p key={p} className="max-w-2xl text-lg leading-relaxed text-muted-foreground">
-                    {p}
-                  </p>
-                ))}
-              </div>
-            </BlurFade>
-          </div>
-        </Section>
+        {/* ── The cost comparison: the proof. Each rival price links to its own pricing page. */}
+        <Section id="compare">
+          <Heading>{c.compare.heading}</Heading>
 
-        {/* ── The cost comparison, each rival price linked to its own pricing page ─────────────────── */}
-        <Section id="compare" tint>
-          <Heading intro={c.compare.intro}>{c.compare.heading}</Heading>
-
-          {/* Wide screens: one table. */}
-          <BlurFade delay={0.08} inView>
-            <div className="mt-10 hidden overflow-x-auto rounded-2xl border border-border bg-background md:block">
-              <table className="w-full text-left text-base">
-                <thead>
-                  <tr className="border-b border-border text-sm text-muted-foreground">
-                    {c.compare.columns.map((col) => (
-                      <th key={col} scope="col" className="px-6 py-4 font-medium">
-                        {col}
+          {/* Wide screens: one table on one raised surface; our row is the inset tone, rows part by space. */}
+          <div className="o-card mt-8 hidden overflow-x-auto p-2 md:block">
+            <table className="o-body w-full border-separate border-spacing-0 text-left">
+              <thead>
+                <tr className="o-small o-muted">
+                  {c.compare.columns.slice(0, 3).map((col) => (
+                    <th key={col} scope="col" className="px-6 py-4 font-normal">
+                      {col}
+                    </th>
+                  ))}
+                </tr>
+              </thead>
+              <tbody>
+                {c.compare.rows.map((r) => {
+                  const isOurs = 'ours' in r && r.ours;
+                  const cell = `px-6 py-4 align-top ${isOurs ? 'bg-[var(--o-inset)] first:rounded-l-lg last:rounded-r-lg' : ''}`;
+                  return (
+                    <tr key={r.tool}>
+                      <th scope="row" className={`${cell} font-medium`}>
+                        {'source' in r && r.source ? (
+                          <a
+                            href={r.source.href}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="underline-offset-4 hover:underline"
+                          >
+                            {r.tool}
+                          </a>
+                        ) : (
+                          r.tool
+                        )}
                       </th>
-                    ))}
-                  </tr>
-                </thead>
-                <tbody>
-                  {c.compare.rows.map((r) => {
-                    const isOurs = 'ours' in r && r.ours;
-                    return (
-                      <tr key={r.tool} className={`border-b border-border last:border-0 ${isOurs ? 'bg-primary/5' : ''}`}>
-                        <th scope="row" className="px-6 py-5 align-top font-semibold text-foreground">
-                          {r.tool}
-                          {'source' in r && r.source ? (
-                            <a
-                              href={r.source.href}
-                              target="_blank"
-                              rel="noopener noreferrer"
-                              className="mt-1 block text-xs font-normal text-muted-foreground underline underline-offset-4 hover:text-foreground"
-                            >
-                              {r.source.label}
-                            </a>
-                          ) : null}
-                        </th>
-                        <td className={`px-6 py-5 align-top ${isOurs ? 'font-semibold text-foreground' : 'text-foreground'}`}>{r.pays}</td>
-                        <td className="px-6 py-5 align-top text-muted-foreground">{r.more}</td>
-                        <td className={`px-6 py-5 align-top ${isOurs ? 'text-primary' : 'text-muted-foreground'}`}>{r.builtForYou}</td>
-                      </tr>
-                    );
-                  })}
-                </tbody>
-              </table>
-            </div>
-          </BlurFade>
+                      <td className={`${cell} ${isOurs ? 'font-medium' : ''}`}>{r.pays}</td>
+                      <td className={`${cell} o-muted`}>{r.more}</td>
+                    </tr>
+                  );
+                })}
+              </tbody>
+            </table>
+          </div>
 
-          {/* Phones: ours first as the anchor, then one compact card per rival. */}
-          <div className="mt-8 grid gap-3 md:hidden">
+          {/* Phones: one line per tool, ours first on the raised surface. */}
+          <ul className="mt-8 grid gap-2 md:hidden">
             {ours ? (
-              <div className="rounded-2xl border border-primary/50 bg-primary/5 p-5">
-                <p className="text-base font-semibold text-foreground">{ours.tool}</p>
-                <p className="mt-1 text-base font-semibold text-foreground">{ours.pays}</p>
-                <p className="mt-2 text-sm text-muted-foreground">{ours.more}</p>
-                <p className="mt-1 text-sm text-primary">{ours.builtForYou}</p>
-              </div>
+              <li className="o-card o-body p-4">
+                <span className="block font-medium">{ours.tool}</span>
+                <span className="block">{ours.pays}</span>
+              </li>
             ) : null}
             {rivals.map((r) => (
-              <div key={r.tool} className="rounded-2xl border border-border bg-background p-5">
-                <p className="text-base font-semibold text-foreground">{r.tool}</p>
-                <p className="mt-1 text-base text-foreground">{r.pays}</p>
-                <p className="mt-2 text-sm text-muted-foreground">{r.more}</p>
+              <li key={r.tool} className="o-inset o-body p-4">
                 {'source' in r && r.source ? (
                   <a
                     href={r.source.href}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="mt-2 inline-block text-xs text-muted-foreground underline underline-offset-4"
+                    className="flex min-h-11 items-center font-medium underline-offset-4 hover:underline"
                   >
-                    {r.source.label}
+                    {r.tool}
                   </a>
-                ) : null}
-              </div>
+                ) : (
+                  <span className="block font-medium">{r.tool}</span>
+                )}
+                <span className="o-muted block">{r.pays}</span>
+              </li>
             ))}
-          </div>
+          </ul>
 
-          <BlurFade delay={0.1} inView>
-            <div className="mt-8 flex flex-col gap-4 lg:flex-row lg:items-center lg:justify-between lg:gap-10">
-              <p className="max-w-3xl text-lg leading-relaxed text-foreground">{c.compare.takeaway}</p>
-              <BookCallDialog label={LANDING.cta} variant="default" size="lg" className="w-full shrink-0 sm:w-auto" track="pricing" />
-            </div>
-          </BlurFade>
+          <div className="mt-8 flex flex-col gap-6 lg:flex-row lg:items-center lg:justify-between lg:gap-8">
+            <p className="o-lead max-w-[56ch]">{c.compare.takeaway}</p>
+            <BookCallDialog
+              label={LANDING.cta}
+              variant="default"
+              size="lg"
+              className={`${PAGE_CTA} shrink-0`}
+              track="pricing"
+            />
+          </div>
         </Section>
 
         <BookingSteps c={c} />
-        <ArticleFaq c={c} />
+        <ArticleFaq c={c} lead={[{ q: c.why.heading, a: c.why.paragraphs.join(' ') }]} />
         <ArticleClose c={c} />
       </main>
 
       <SiteFooter />
-    </PublicPage>
+    </OwnerPage>
   );
 }

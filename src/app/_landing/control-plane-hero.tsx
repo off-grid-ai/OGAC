@@ -109,9 +109,21 @@ function interp(p: number, keyTimes: readonly number[], values: readonly number[
 
 function camOf(p: number, keyTimes: readonly number[], poses: readonly Pose[]): Pose {
   return {
-    s: interp(p, keyTimes, poses.map((q) => q.s)),
-    x: interp(p, keyTimes, poses.map((q) => q.x)),
-    y: interp(p, keyTimes, poses.map((q) => q.y)),
+    s: interp(
+      p,
+      keyTimes,
+      poses.map((q) => q.s),
+    ),
+    x: interp(
+      p,
+      keyTimes,
+      poses.map((q) => q.x),
+    ),
+    y: interp(
+      p,
+      keyTimes,
+      poses.map((q) => q.y),
+    ),
   };
 }
 
@@ -127,13 +139,65 @@ const plateau = (p: number, a: number, b: number, c: number, d: number) =>
 
 // ── packet paths, traced from the diagram's dashed connectors ───────────────────────────────────
 const PATHS: { pts: [number, number][]; off: number }[] = [
-  { pts: [[298, 300], [332, 300], [342.5, 312], [342.5, 448], [342.5, 464], [438, 464]], off: 0 },
-  { pts: [[298, 464], [438, 464]], off: 0 },
-  { pts: [[302, 645], [326.5, 645]], off: 0 },
-  { pts: [[298, 774], [332, 774], [342.5, 763], [342.5, 662]], off: 0 },
-  { pts: [[1120, 464], [1160, 464], [1160, 324], [1200, 324]], off: 0.25 },
-  { pts: [[1120, 464], [1200, 464]], off: 0.25 },
-  { pts: [[1120, 464], [1160, 464], [1160, 614], [1200, 614]], off: 0.25 },
+  {
+    pts: [
+      [298, 300],
+      [332, 300],
+      [342.5, 312],
+      [342.5, 448],
+      [342.5, 464],
+      [438, 464],
+    ],
+    off: 0,
+  },
+  {
+    pts: [
+      [298, 464],
+      [438, 464],
+    ],
+    off: 0,
+  },
+  {
+    pts: [
+      [302, 645],
+      [326.5, 645],
+    ],
+    off: 0,
+  },
+  {
+    pts: [
+      [298, 774],
+      [332, 774],
+      [342.5, 763],
+      [342.5, 662],
+    ],
+    off: 0,
+  },
+  {
+    pts: [
+      [1120, 464],
+      [1160, 464],
+      [1160, 324],
+      [1200, 324],
+    ],
+    off: 0.25,
+  },
+  {
+    pts: [
+      [1120, 464],
+      [1200, 464],
+    ],
+    off: 0.25,
+  },
+  {
+    pts: [
+      [1120, 464],
+      [1160, 464],
+      [1160, 614],
+      [1200, 614],
+    ],
+    off: 0.25,
+  },
 ];
 /** The two privacy gates. Packets fade out crossing them rather than drawing over the padlock. */
 const LOCKS: [number, number][] = [
@@ -222,7 +286,11 @@ const EM0: Emphasis = {
 };
 
 /** The camera + emphasis for a scene index and its 0..1 progress. */
-function frameOf(index: number, progress: number, cameraMoves: boolean): { cam: Pose; em: Emphasis } {
+function frameOf(
+  index: number,
+  progress: number,
+  cameraMoves: boolean,
+): { cam: Pose; em: Emphasis } {
   const still = (poses: readonly Pose[], keys: readonly number[]) =>
     cameraMoves ? camOf(progress, keys, poses) : P.wide;
   switch (SCENES[index].name) {
@@ -233,7 +301,11 @@ function frameOf(index: number, progress: number, cameraMoves: boolean): { cam: 
         cam: still([P.wideB, P.edgeA, P.edgeB], [0, 0.3, 1]),
         em: {
           ...EM0,
-          edge: [bump(progress, 0.42, 0.14), bump(progress, 0.62, 0.14), bump(progress, 0.82, 0.13)],
+          edge: [
+            bump(progress, 0.42, 0.14),
+            bump(progress, 0.62, 0.14),
+            bump(progress, 0.82, 0.13),
+          ],
         },
       };
     case 'Control plane':
@@ -424,8 +496,7 @@ function World({
 }: Readonly<{ stageW: number; cam: Pose; gSec: number; em: Emphasis; pal: Palette; src: string }>) {
   // Clamp only the WIDE end. See MAX_WIDE_CAM: above it the poster is taller than the stage and the
   // overflow is cut half off its title.
-  const cam =
-    rawCam.s <= 1 && rawCam.s > MAX_WIDE_CAM ? { ...rawCam, s: MAX_WIDE_CAM } : rawCam;
+  const cam = rawCam.s <= 1 && rawCam.s > MAX_WIDE_CAM ? { ...rawCam, s: MAX_WIDE_CAM } : rawCam;
   // Centre on the ACTUAL stage width, not the nominal 1600. The stage is as wide as the viewport now, so
   // this is what keeps the artwork centred while the extra width simply becomes room.
   const tx = stageW / 2 - cam.x * cam.s;
@@ -618,9 +689,9 @@ export function ControlPlaneHero({ fill = false }: Readonly<{ fill?: boolean }> 
     // REQUIRES fullscreen first, hence the ordering. iOS Safari does not implement it — there the
     // fullscreen still works and the user rotates the device themselves, so this must not throw.
     try {
-      await (
-        screen.orientation as unknown as { lock?: (o: string) => Promise<void> }
-      )?.lock?.('landscape');
+      await (screen.orientation as unknown as { lock?: (o: string) => Promise<void> })?.lock?.(
+        'landscape',
+      );
     } catch {
       /* unsupported or refused — fullscreen is still correct, just not auto-rotated */
     }
@@ -663,7 +734,11 @@ export function ControlPlaneHero({ fill = false }: Readonly<{ fill?: boolean }> 
     const width = host.offsetWidth;
     const height = host.offsetHeight;
     if (!width || !height) return;
-    setBox((prev) => (Math.abs(prev.w - width) < 0.5 && Math.abs(prev.h - height) < 0.5 ? prev : { w: width, h: height }));
+    setBox((prev) =>
+      Math.abs(prev.w - width) < 0.5 && Math.abs(prev.h - height) < 0.5
+        ? prev
+        : { w: width, h: height },
+    );
     // HEIGHT-DRIVEN ONLY. The stage widens to match the box's aspect (see `stageW`), so there is nothing
     // to fit horizontally. Keeping the old min(width/1600, height/900) here is what left a band on every
     // aspect narrower than 16:9 — it clamped the scale to the width of a stage that no longer exists.
@@ -882,7 +957,9 @@ export function ControlPlaneHero({ fill = false }: Readonly<{ fill?: boolean }> 
                 transformOrigin: '0 0',
               }}
             >
-              {bgReady ? <World stageW={stageW} cam={cam} gSec={gSec} em={em} pal={pal} src={src} /> : null}
+              {bgReady ? (
+                <World stageW={stageW} cam={cam} gSec={gSec} em={em} pal={pal} src={src} />
+              ) : null}
             </div>
           </div>
 
