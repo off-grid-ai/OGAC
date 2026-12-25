@@ -1,0 +1,11 @@
+[
+ {"id":"price-1440","name":"Price, desktop","group":"Price","what":"The Managed and Self-install cards at 1440 wide","file":"screens/v/price-1440-2.png",
+  "versions":[{"v":1,"label":"Live today","at":"2026-12-25T03:20:00Z","file":"screens/v/price-1440-1.png","what":"No price for teams over 50"},
+              {"v":2,"label":"Price above 50 people","at":"2026-12-25T03:40:00Z","file":"screens/v/price-1440-2.png","what":"Managed now says: for up to 50 people, each person after that is $2.99 a month"}]},
+ {"id":"price-375","name":"Price, phone","group":"Price","what":"The same cards at 375 wide","file":"screens/v/price-375-2.png",
+  "versions":[{"v":1,"label":"Live today","at":"2026-12-25T03:20:00Z","file":"screens/v/price-375-1.png"},
+              {"v":2,"label":"Price above 50 people","at":"2026-12-25T03:40:00Z","file":"screens/v/price-375-2.png"}]},
+ {"id":"questions-1440","name":"Questions owners ask","group":"Questions","what":"The common questions at 1440 wide","file":"screens/v/questions-1440-2.png",
+  "versions":[{"v":1,"label":"Live today","at":"2026-12-25T03:20:00Z","file":"screens/v/questions-1440-1.png"},
+              {"v":2,"label":"New question about 50+ people","at":"2026-12-25T03:40:00Z","file":"screens/v/questions-1440-2.png","what":"Adds: What if we grow past 50 people?"}]}
+]
