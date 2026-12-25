@@ -19,7 +19,10 @@ export const LANDING = {
     { label: 'Price', href: '#price' },
     { label: 'Questions', href: '#questions' },
   ],
-  footerLinks: [{ label: 'AI automation for a flat monthly price', href: '/ai-automation-flat-price' }],
+  footerLinks: [
+    { label: 'Pick your first five', href: '/pick-your-first-five' },
+    { label: 'AI automation for a flat monthly price', href: '/ai-automation-flat-price' },
+  ],
   cta: BOOK,
   hero: {
     forWho: 'For owners with a team under 10',
@@ -63,6 +66,7 @@ export const LANDING = {
   },
   offer: {
     heading: 'Five chores off your plate in 14 days, at no cost',
+    pickLink: { label: 'Not sure which five? Pick from real chores, by kind of business', href: '/pick-your-first-five' },
     steps: [
       { name: 'Book a call', body: "Tell us what you'd hand over first." },
       { name: 'Your five go live', body: "Within 14 days they're running on your real work." },

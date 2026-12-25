@@ -104,13 +104,20 @@ test('the page is in the sitemap list and the home page links to it', () => {
   assert.ok(LANDING.footerLinks.some((l) => l.href === FLAT_PRICE_PATH));
 });
 
-test('the route renders this copy with the shared shell, one ask and the tracked buttons', () => {
+test('the route renders this copy through the shared article parts: one ask, tracked buttons, no form', () => {
   const file = new URL('../src/app/ai-automation-flat-price/page.tsx', import.meta.url);
   assert.ok(existsSync(file));
-  const src = readFileSync(file, 'utf8');
-  assert.match(src, /FLAT_PRICE/);
-  assert.match(src, /faqJsonLd\(c\.faq\.items\)/);
-  assert.match(src, /alternates: \{ canonical: CANONICAL \}/);
-  for (const t of ['hero', 'pricing', 'offer', 'faq', 'footer']) assert.match(src, new RegExp(`track="${t}"`));
-  assert.doesNotMatch(src, /<form|<input/);
+  const page = readFileSync(file, 'utf8');
+  const parts = readFileSync(new URL('../src/app/_landing/article-parts.tsx', import.meta.url), 'utf8');
+  assert.match(page, /FLAT_PRICE/);
+  assert.match(page, /track="pricing"/); // the comparison has its own Book a call
+  for (const use of ['articleMetadata(c)', '<ArticleJsonLd c={c} />', '<AnswerHero', '<BookingSteps c={c} />', '<ArticleFaq c={c} />', '<ArticleClose c={c} />']) {
+    assert.ok(page.includes(use), `page is missing ${use}`);
+  }
+  // The shared parts carry the canonical, the FAQ JSON-LD, every tracked button and both offer views.
+  assert.match(parts, /alternates: \{ canonical \}/);
+  assert.match(parts, /faqJsonLd\(c\.faq\.items\)/);
+  for (const t of ['hero', 'offer', 'faq', 'footer']) assert.match(parts, new RegExp(`track="${t}"`));
+  for (const p of ['hero', 'lower']) assert.match(parts, new RegExp(`OfferViewed\\s+position="${p}"`));
+  for (const src of [page, parts]) assert.doesNotMatch(src, /<form|<input|<textarea|<select/);
 });

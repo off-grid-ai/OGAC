@@ -24,6 +24,7 @@ export const PUBLIC_EXACT = [
   '/446ba21abf63b78c4a7099d61b244daa.txt',
   // Owner-facing article pages (src/lib/site-meta.ts INDEXED_PATHS).
   '/ai-automation-flat-price',
+  '/pick-your-first-five',
 ];
 export const PUBLIC_PREFIX = [
   '/architecture',
