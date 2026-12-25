@@ -130,10 +130,10 @@ export function HeroRun() {
 
       {/* What it did on its last run, step by step, ending in the time it gave back. */}
       <div className="o-card mt-6 p-4 text-left sm:p-6" aria-live="polite">
-        <p className="o-small o-muted">{HERO_RUN_LABELS.lastRun}</p>
         <AITaskList
           key={picked}
-          className="o-read mt-2 [&_*]:![font-size:inherit] [&_*]:![line-height:inherit]"
+          label={HERO_RUN_LABELS.lastRun}
+          className="o-read [&_*]:![font-size:inherit] [&_*]:![line-height:inherit]"
           tasks={run.steps.map((st, i) => ({
             id: `${picked}-${i}`,
             label: st.did,
