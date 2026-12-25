@@ -27,7 +27,7 @@ test('one ask: the CTA is "Book a call", with no form or "Get started" anywhere'
 });
 
 test('the settled headline and offer are present verbatim', () => {
-  assert.equal(LANDING.hero.headline, "Describe your busywork. It's built and running. Your clients' data stays confidential.");
+  assert.equal(LANDING.hero.headline, "Describe your busywork. It's built and running. Your data stays confidential.");
   assert.match(LANDING.hero.offer, /first five .*in 14 days, at no cost/);
   assert.equal(LANDING.hero.forWho, 'For owners with a team under 10');
 });
