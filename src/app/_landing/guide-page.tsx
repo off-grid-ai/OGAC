@@ -1,16 +1,19 @@
 import { CheckIcon as Check } from '@phosphor-icons/react/dist/ssr';
+import type { Metadata } from 'next';
 import Link from 'next/link';
 import {
   AnswerHero,
   ArticleClose,
   ArticleFaq,
   ArticleJsonLd,
+  articleMetadata,
   BookingSteps,
 } from '@/app/_landing/article-parts';
 import { LandingThemeDefault } from '@/app/_landing/landing-theme';
 import { Heading, Section, SiteFooter, SiteNav } from '@/app/_landing/site-shell';
 import { OwnerPage } from '@/components/OwnerPage';
 import type { GuideCopy, GuideSection, GuideTable } from '@/lib/guide-copy';
+import { guideAt } from '@/lib/guides';
 
 // One guide page on the owner layer: the headline and Book a call first, with the direct answer and the
 // short version on the card beside it (so the answer search engines quote is on the first screen), then
@@ -207,4 +210,10 @@ export function GuidePage({ c }: Readonly<{ c: GuideCopy }>) {
       <SiteFooter />
     </OwnerPage>
   );
+}
+
+/** What a guide's route exports: its metadata and its page, from the guide at that path. */
+export function guideRoute(path: string): { metadata: Metadata; Page: () => ReturnType<typeof GuidePage> } {
+  const c = guideAt(path);
+  return { metadata: articleMetadata(c), Page: () => <GuidePage c={c} /> };
 }

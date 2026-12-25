@@ -1,11 +1,6 @@
-import type { Metadata } from 'next';
-import { articleMetadata } from '@/app/_landing/article-parts';
-import { GuidePage } from '@/app/_landing/guide-page';
-import { LAW_FIRM_GUIDE } from '@/lib/guides/private-ai-automation-law-firm';
+import { guideRoute } from '@/app/_landing/guide-page';
 
-// A guide: its words live in src/lib/guides/private-ai-automation-law-firm.ts, its layout in src/app/_landing/guide-page.tsx.
-export const metadata: Metadata = articleMetadata(LAW_FIRM_GUIDE);
-
-export default function Page() {
-  return <GuidePage c={LAW_FIRM_GUIDE} />;
-}
+// Words: src/lib/guides/private-ai-automation-law-firm.json. Layout: src/app/_landing/guide-page.tsx.
+const { metadata, Page } = guideRoute('/private-ai-automation-law-firm');
+export { metadata };
+export default Page;

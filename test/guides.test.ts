@@ -103,8 +103,8 @@ for (const g of GUIDES) {
   test(`${g.path}: the route renders this guide through the shared guide page`, () => {
     assert.ok(existsSync(routeFile(g.path)), `no route at ${g.path}`);
     const src = readFileSync(routeFile(g.path), 'utf8');
-    assert.match(src, /articleMetadata\(/);
-    assert.match(src, /<GuidePage c=\{/);
+    assert.match(src, new RegExp(`guideRoute\\('${g.path}'\\)`));
+    assert.match(src, /export \{ metadata \}/);
     assert.doesNotMatch(src, /<form|<input/);
   });
 }
@@ -123,7 +123,7 @@ test('every /articles entry resolves: a route, in the sitemap, public, and carry
     assert.ok((INDEXED_PATHS as readonly string[]).includes(a.path), `${a.path} is not in the sitemap`);
     assert.equal(isPublicPath(a.path), true, `${a.path} is not public`);
     const src = readFileSync(routeFile(a.path), 'utf8');
-    assert.ok(/<ArticleJsonLd c=\{c\} \/>/.test(src) || /<GuidePage c=\{/.test(src), `${a.path} has no FAQ schema`);
+    assert.ok(/<ArticleJsonLd c=\{c\} \/>/.test(src) || /guideRoute\(/.test(src), `${a.path} has no FAQ schema`);
   }
 });
 
