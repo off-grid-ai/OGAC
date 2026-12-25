@@ -1,15 +1,23 @@
-# Off Grid AI
+# Off Grid AI Console
 
 <img src="public/logo.png" alt="Off Grid AI" width="104" align="left" />
 
-Enable every person to operate with the intelligence and capabilities of the entire enterprise. Source available. Five working AI use cases, live in 14 days, at zero cost. Set your rules once; everyone builds governed AI on top.
+### Describe your busywork. It's built and running by tomorrow.
+
+Tell it what you keep doing by hand, in plain words, like chasing unpaid invoices every Monday or writing the follow-up after every sales call. From then on it runs for you, and your evenings are yours again.
+
+<br clear="left" />
+
+**We build your first five automations in 14 days, at no cost.** You see the hours come back before you pay a thing.
+
+**[Book a call →](https://cal.com/mohammed-ali-chherawalla-jlvdhw/discovery-ogac?utm_source=github&utm_medium=readme&utm_campaign=14-day-offer)**
+
+After the 14 days, Managed keeps them running for a flat $149.50 a month. We host it and keep it working, you add as many automations as you like, and the bill never moves. Rather run it on your own server? Install it yourself below, free for up to 25 people.
 
 [![OGAM stars](https://img.shields.io/github/stars/off-grid-ai/OGAM?style=flat&logo=github&label=OGAM&labelColor=000000&color=059669)](https://github.com/off-grid-ai/OGAM/stargazers)
 [![OGAD stars](https://img.shields.io/github/stars/off-grid-ai/OGAD?style=flat&logo=github&label=OGAD&labelColor=000000&color=059669)](https://github.com/off-grid-ai/OGAD/stargazers)
 [![OGAC stars](https://img.shields.io/github/stars/off-grid-ai/OGAC?style=flat&logo=github&label=OGAC&labelColor=000000&color=059669)](https://github.com/off-grid-ai/OGAC/stargazers)
 [![Slack](https://img.shields.io/badge/Slack-Join%20Community-4A154B?logo=slack)](https://join.slack.com/t/off-grid-mobile/shared_invite/zt-3q7kj5gr6-rVzx5gl5LKPQh4mUE2CCvA)
-
-<br clear="left" />
 
 <sub><b>BUILT BY</b> <a href="https://wednesday.is/?utm_source=github&utm_medium=offgrid-console-readme&utm_content=logo">Wednesday Solutions</a></sub> · <sub>Made by <a href="https://github.com/alichherawalla">Mac (@alichherawalla)</a>. Follow me for what ships next.</sub>
 
@@ -21,15 +29,7 @@ Enable every person to operate with the intelligence and capabilities of the ent
 ![License: Off Grid AI Source-Available License 1.0](https://img.shields.io/badge/license-Off_Grid_AI_1.0-blue)
 ![Node 22+](https://img.shields.io/badge/node-%E2%89%A522-brightgreen)
 
-![The flow: your data into one governed gateway, through composable pipelines, out to apps and agents your people build in plain language](docs/assets/diagrams/flow-people.png)
-
-Every piece you need to run AI in a company already exists. A gateway to the models. Evals. Guardrails.
-PII masking. Data pipelines. Audit. Lineage. Knowledge bases. The problem was never the parts. It was
-wiring them into one thing that works, and keeping every team inside the rules.
-
-AWS meant you stopped assembling servers. Off Grid AI means you stop assembling AI infrastructure.
-It is one interface where all of it is already set up and connected. You define your organization's
-rules, policies, guardrails, and knowledge once. Everyone builds on top of them. It just works.
+## Install it yourself
 
 ```bash
 git clone https://github.com/off-grid-ai/OGAC.git && cd console
