@@ -1,7 +1,7 @@
 # Deploying the public site
 
 For maintainers. The public site, [console.getoffgridai.co](https://console.getoffgridai.co), is built from this repo
-and serves the **public pages only**: `/`, `/pick-your-first-five`, `/ai-automation-flat-price`, `/ogac-vs-lindy`,
+and serves the **public pages only**: `/`, `/pick-your-first-five`, `/ai-automation-flat-price`, `/ogac-vs-lindy`, `/ogac-vs-gumloop`, `/ogac-vs-zapier-agents`, `/ogac-vs-replit-and-lovable`,
 `/features`, `/journey`, `/fleet-control`, `/architecture/*`, `/handbook` and `/docs`. The signed-in app, its API
 and sign-in are not deployed there.
 

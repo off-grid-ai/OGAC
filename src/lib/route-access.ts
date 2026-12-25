@@ -26,6 +26,9 @@ export const PUBLIC_EXACT = [
   '/ai-automation-flat-price',
   '/pick-your-first-five',
   '/ogac-vs-lindy',
+  '/ogac-vs-gumloop',
+  '/ogac-vs-zapier-agents',
+  '/ogac-vs-replit-and-lovable',
   // The articles hub, its old /guides address (redirects to /articles) and every guide.
   '/articles',
   '/guides',

@@ -123,7 +123,7 @@ test('every /articles entry resolves: a route, in the sitemap, public, and carry
     assert.ok((INDEXED_PATHS as readonly string[]).includes(a.path), `${a.path} is not in the sitemap`);
     assert.equal(isPublicPath(a.path), true, `${a.path} is not public`);
     const src = readFileSync(routeFile(a.path), 'utf8');
-    assert.ok(/<ArticleJsonLd c=\{c\} \/>/.test(src) || /guideRoute\(/.test(src), `${a.path} has no FAQ schema`);
+    assert.ok(/<ArticleJsonLd c=\{c\} \/>/.test(src) || /guideRoute\(/.test(src) || /<VsPage c=\{/.test(src), `${a.path} has no FAQ schema`);
   }
 });
 
