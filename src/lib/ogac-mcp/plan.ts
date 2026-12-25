@@ -10,12 +10,13 @@
 // types is kept, logged or echoed back. Pasted client details (emails, phone numbers, account numbers)
 // are stripped before matching and the reply says so.
 //
-// Pure: strings in, a plan out. The words obey the owner copy rules (test/ogac-mcp-plan.test.ts).
+// Pure: strings in, a plan out. The words obey the owner copy rules (test/ogac-mcp.test.ts).
 
 import { FIRST_FIVE, FIRST_FIVE_PATH } from '../first-five-copy';
 import { LANDING } from '../landing-copy';
 import { MANAGED_PER, MANAGED_PRICE } from '../price';
 import { SITE_URL } from '../site-meta';
+import busywork from './busywork.json' with { type: 'json' };
 
 export const TOOL_NAME = 'plan_my_automations';
 export const MAX_CHORE_CHARS = 2000;
@@ -45,357 +46,25 @@ type BusyworkKind = {
   chores: readonly { group: GroupId; text: string }[];
 };
 
-export const BUSYWORK_KINDS: readonly BusyworkKind[] = [
-  {
-    id: 'invoices',
-    words: [
-      'invoice',
-      'invoices',
-      'invoicing',
-      'unpaid',
-      'overdue',
-      'payment',
-      'payments',
-      'billing',
-      'bill',
-      'bills',
-      'paid',
-      'receivable',
-      'receivables',
-    ],
-    hours: { low: 1, high: 3 },
-    chores: [
-      { group: 'every-business', text: chore('every-business', 'Chase every unpaid invoice') },
-      { group: 'consultancies', text: chore('consultancies', "Pull each client's hours") },
-    ],
-  },
-  {
-    id: 'inbox',
-    words: ['inbox', 'email', 'emails', 'mail', 'reply', 'replies', 'thread', 'threads'],
-    hours: { low: 2, high: 5 },
-    chores: [
-      { group: 'every-business', text: chore('every-business', 'Sort your inbox') },
-      { group: 'lawyers', text: chore('lawyers', 'Sum up a long email thread') },
-    ],
-  },
-  {
-    id: 'follow-ups',
-    words: [
-      'follow up',
-      'follow-up',
-      'follow-ups',
-      'followup',
-      'notes',
-      'meeting notes',
-      'call notes',
-      'minutes',
-      'write up',
-      'write-up',
-      'action items',
-      'to-do',
-      'todo',
-    ],
-    hours: { low: 1, high: 3 },
-    chores: [
-      { group: 'every-business', text: chore('every-business', 'Draft the follow-up email') },
-      { group: 'every-business', text: chore('every-business', 'Turn meeting notes') },
-      { group: 'financial-planners', text: chore('financial-planners', 'Write up meeting notes') },
-    ],
-  },
-  {
-    id: 'reports',
-    words: [
-      'report',
-      'reports',
-      'reporting',
-      'numbers',
-      'metrics',
-      'kpi',
-      'kpis',
-      'dashboard',
-      'update',
-      'updates',
-      'status',
-      'analytics',
-      'traffic',
-      'ads',
-    ],
-    hours: { low: 1, high: 4 },
-    chores: [
-      {
-        group: 'every-business',
-        text: chore('every-business', "Send the team last week's numbers"),
-      },
-      { group: 'agencies', text: chore('agencies', "Build each client's monthly ads") },
-      { group: 'consultancies', text: chore('consultancies', 'Send each client a weekly update') },
-      { group: 'brokers', text: chore('brokers', 'Send clients an update at every step') },
-      {
-        group: 'financial-planners',
-        text: chore('financial-planners', "Prepare each client's review pack"),
-      },
-    ],
-  },
-  {
-    id: 'intake',
-    words: [
-      'intake',
-      'onboarding',
-      'onboard',
-      'new client',
-      'new clients',
-      'enquiry',
-      'enquiries',
-      'inquiry',
-      'inquiries',
-      'lead',
-      'leads',
-      'conflict',
-      'conflicts',
-    ],
-    hours: { low: 1, high: 3 },
-    chores: [
-      { group: 'lawyers', text: chore('lawyers', 'Turn a new enquiry') },
-      { group: 'lawyers', text: chore('lawyers', 'Draft the engagement letter') },
-      { group: 'brokers', text: chore('brokers', 'Collect the papers for each application') },
-    ],
-  },
-  {
-    id: 'chasing',
-    words: [
-      'chase',
-      'chasing',
-      'documents',
-      'document',
-      'paperwork',
-      'papers',
-      'forms',
-      'statements',
-      'missing',
-      'sign-off',
-      'signoff',
-      'approval',
-      'approvals',
-      'quotes',
-      'nudge',
-    ],
-    hours: { low: 1, high: 3 },
-    chores: [
-      { group: 'lawyers', text: chore('lawyers', 'Chase clients for missing documents') },
-      {
-        group: 'financial-planners',
-        text: chore('financial-planners', 'Chase clients for the forms'),
-      },
-      { group: 'agencies', text: chore('agencies', 'Chase client sign-off') },
-      { group: 'brokers', text: chore('brokers', 'Chase lenders and insurers') },
-      { group: 'agencies', text: chore('agencies', "Collect the week's content") },
-    ],
-  },
-  {
-    id: 'reminders',
-    words: [
-      'remind',
-      'reminder',
-      'reminders',
-      'calendar',
-      'schedule',
-      'scheduling',
-      'meeting',
-      'meetings',
-      'appointment',
-      'appointments',
-      'booking',
-      'bookings',
-      'renewal',
-      'renewals',
-      'deadline',
-      'deadlines',
-      'court',
-      'filing',
-      'review',
-      'reviews',
-      'birthday',
-      'birthdays',
-      'anniversary',
-    ],
-    hours: { low: 1, high: 2 },
-    chores: [
-      { group: 'every-business', text: chore('every-business', 'Remind clients the day before') },
-      { group: 'lawyers', text: chore('lawyers', 'Remind you of every court') },
-      {
-        group: 'financial-planners',
-        text: chore('financial-planners', 'Book every annual review'),
-      },
-      { group: 'brokers', text: chore('brokers', 'Remind clients of renewals') },
-      {
-        group: 'financial-planners',
-        text: chore('financial-planners', "Send a note on each client's birthday"),
-      },
-    ],
-  },
-  {
-    id: 'timesheets',
-    words: [
-      'timesheet',
-      'timesheets',
-      'time sheet',
-      'time sheets',
-      'hours',
-      'time tracking',
-      'billable',
-      'retainer',
-      'retainers',
-    ],
-    hours: { low: 1, high: 2 },
-    chores: [
-      { group: 'consultancies', text: chore('consultancies', 'Fill in timesheets') },
-      { group: 'agencies', text: chore('agencies', 'Tell you when a retainer') },
-      { group: 'consultancies', text: chore('consultancies', "Pull each client's hours") },
-    ],
-  },
-  {
-    id: 'proposals',
-    words: [
-      'proposal',
-      'proposals',
-      'quote',
-      'pitch',
-      'pitches',
-      'contract',
-      'contracts',
-      'engagement letter',
-      'sow',
-      'scope',
-      'discovery',
-    ],
-    hours: { low: 1, high: 3 },
-    chores: [
-      { group: 'consultancies', text: chore('consultancies', 'Turn a discovery call') },
-      { group: 'lawyers', text: chore('lawyers', 'Draft the engagement letter') },
-      { group: 'consultancies', text: chore('consultancies', 'File every signed contract') },
-    ],
-  },
-  {
-    id: 'records',
-    words: [
-      'crm',
-      'log',
-      'logging',
-      'data entry',
-      'copy paste',
-      'copy-paste',
-      'copying',
-      'spreadsheet',
-      'spreadsheets',
-      'records',
-      'file',
-      'filing',
-      'folders',
-      'admin',
-    ],
-    hours: { low: 1, high: 3 },
-    chores: [
-      { group: 'brokers', text: chore('brokers', 'Log every call and email') },
-      { group: 'consultancies', text: chore('consultancies', 'File every signed contract') },
-      { group: 'lawyers', text: chore('lawyers', 'Sum up a long email thread') },
-    ],
-  },
-  {
-    id: 'tasks',
-    words: ['brief', 'briefs', 'tasks', 'task', 'project', 'projects', 'assign', 'team'],
-    hours: { low: 1, high: 2 },
-    chores: [
-      { group: 'agencies', text: chore('agencies', "Turn a client's brief") },
-      { group: 'every-business', text: chore('every-business', 'Turn meeting notes') },
-    ],
-  },
-];
+// The keyword lists live in busywork.json: they are data an owner-facing editor tunes, not logic.
+// Each chore is named by its menu group and the first words of its text, and resolved against the menu here.
+export const BUSYWORK_KINDS: readonly BusyworkKind[] = busywork.kinds.map((k) => ({
+  id: k.id,
+  words: k.words,
+  hours: { low: k.hours[0], high: k.hours[1] },
+  chores: k.chores.map(([group, start]) => ({
+    group: group as GroupId,
+    text: chore(group as GroupId, start),
+  })),
+}));
 
 /** Hours for a chore that came in only as padding (no keyword matched it). */
 const DEFAULT_HOURS: Hours = { low: 1, high: 2 };
 
 // ── Kinds of business → the menu group that is theirs ────────────────────────────────────────────────
 
-const BUSINESS_WORDS: readonly { group: GroupId; words: readonly string[] }[] = [
-  {
-    group: 'lawyers',
-    words: [
-      'law',
-      'lawyer',
-      'lawyers',
-      'legal',
-      'attorney',
-      'attorneys',
-      'solicitor',
-      'solicitors',
-      'firm of solicitors',
-      'paralegal',
-    ],
-  },
-  {
-    group: 'financial-planners',
-    words: [
-      'financial planner',
-      'financial planners',
-      'financial planning',
-      'financial adviser',
-      'financial advisor',
-      'adviser',
-      'advisor',
-      'wealth',
-      'planner',
-      'planners',
-      'ria',
-    ],
-  },
-  {
-    group: 'brokers',
-    words: [
-      'broker',
-      'brokers',
-      'brokerage',
-      'mortgage',
-      'mortgages',
-      'insurance',
-      'insurer',
-      'lender',
-      'lenders',
-    ],
-  },
-  {
-    group: 'agencies',
-    words: [
-      'agency',
-      'agencies',
-      'marketing',
-      'design',
-      'creative',
-      'studio',
-      'ads',
-      'advertising',
-      'social media',
-      'seo',
-    ],
-  },
-  {
-    group: 'consultancies',
-    words: [
-      'consultancy',
-      'consultancies',
-      'consulting',
-      'consultant',
-      'consultants',
-      'software',
-      'dev shop',
-      'development',
-      'freelance',
-      'freelancer',
-      'accountant',
-      'accounting',
-      'bookkeeping',
-      'bookkeeper',
-    ],
-  },
-];
+const BUSINESS_WORDS: readonly { group: GroupId; words: readonly string[] }[] =
+  busywork.businesses.map((b) => ({ group: b.group as GroupId, words: b.words }));
 
 // ── Client data: never asked for, never kept, never used ─────────────────────────────────────────────
 
@@ -555,7 +224,7 @@ export type Plan = {
     builtForYou: number;
     days: number;
     costToStart: string;
-    then: string;
+    afterwards: string;
     priceUsdPerMonth: number;
     credits: string;
   };
@@ -628,7 +297,7 @@ export function planAutomations(input: PlanInput): Plan {
       builtForYou: 5,
       days: 14,
       costToStart: 'no cost',
-      then: `${MANAGED_PRICE} ${MANAGED_PER}, flat`,
+      afterwards: `${MANAGED_PRICE} ${MANAGED_PER}, flat`,
       priceUsdPerMonth: Number(MANAGED_PRICE.replace(/[^0-9.]/g, '')),
       credits: 'none, the price never moves with how much it runs',
     },

@@ -1,0 +1,332 @@
+{
+  "kinds": [
+    {
+      "id": "invoices",
+      "hours": [1, 3],
+      "words": [
+        "invoice",
+        "invoices",
+        "invoicing",
+        "unpaid",
+        "overdue",
+        "payment",
+        "payments",
+        "billing",
+        "bill",
+        "bills",
+        "paid",
+        "receivable",
+        "receivables"
+      ],
+      "chores": [
+        ["every-business", "Chase every unpaid invoice with"],
+        ["consultancies", "Pull each client's hours into"]
+      ]
+    },
+    {
+      "id": "inbox",
+      "hours": [2, 5],
+      "words": ["inbox", "email", "emails", "mail", "reply", "replies", "thread", "threads"],
+      "chores": [
+        ["every-business", "Sort your inbox each morning"],
+        ["lawyers", "Sum up a long email"]
+      ]
+    },
+    {
+      "id": "follow-ups",
+      "hours": [1, 3],
+      "words": [
+        "follow up",
+        "follow-up",
+        "follow-ups",
+        "followup",
+        "notes",
+        "meeting notes",
+        "call notes",
+        "minutes",
+        "write up",
+        "write-up",
+        "action items",
+        "to-do",
+        "todo"
+      ],
+      "chores": [
+        ["every-business", "Draft the follow-up email after"],
+        ["every-business", "Turn meeting notes into a"],
+        ["financial-planners", "Write up meeting notes into"]
+      ]
+    },
+    {
+      "id": "reports",
+      "hours": [1, 4],
+      "words": [
+        "report",
+        "reports",
+        "reporting",
+        "numbers",
+        "metrics",
+        "kpi",
+        "kpis",
+        "dashboard",
+        "update",
+        "updates",
+        "status",
+        "analytics",
+        "traffic",
+        "ads"
+      ],
+      "chores": [
+        ["every-business", "Send the team last week's"],
+        ["agencies", "Build each client's monthly ads"],
+        ["consultancies", "Send each client a weekly"],
+        ["brokers", "Send clients an update at"],
+        ["financial-planners", "Prepare each client's review pack"]
+      ]
+    },
+    {
+      "id": "intake",
+      "hours": [1, 3],
+      "words": [
+        "intake",
+        "onboarding",
+        "onboard",
+        "new client",
+        "new clients",
+        "enquiry",
+        "enquiries",
+        "inquiry",
+        "inquiries",
+        "lead",
+        "leads",
+        "conflict",
+        "conflicts"
+      ],
+      "chores": [
+        ["lawyers", "Turn a new enquiry into"],
+        ["lawyers", "Draft the engagement letter from"],
+        ["brokers", "Collect the papers for each"]
+      ]
+    },
+    {
+      "id": "chasing",
+      "hours": [1, 3],
+      "words": [
+        "chase",
+        "chasing",
+        "documents",
+        "document",
+        "paperwork",
+        "papers",
+        "forms",
+        "statements",
+        "missing",
+        "sign-off",
+        "signoff",
+        "approval",
+        "approvals",
+        "quotes",
+        "nudge"
+      ],
+      "chores": [
+        ["lawyers", "Chase clients for missing documents"],
+        ["financial-planners", "Chase clients for the forms"],
+        ["agencies", "Chase client sign-off on drafts"],
+        ["brokers", "Chase lenders and insurers for"],
+        ["agencies", "Collect the week's content for"]
+      ]
+    },
+    {
+      "id": "reminders",
+      "hours": [1, 2],
+      "words": [
+        "remind",
+        "reminder",
+        "reminders",
+        "calendar",
+        "schedule",
+        "scheduling",
+        "meeting",
+        "meetings",
+        "appointment",
+        "appointments",
+        "booking",
+        "bookings",
+        "renewal",
+        "renewals",
+        "deadline",
+        "deadlines",
+        "court",
+        "filing",
+        "review",
+        "reviews",
+        "birthday",
+        "birthdays",
+        "anniversary"
+      ],
+      "chores": [
+        ["every-business", "Remind clients the day before"],
+        ["lawyers", "Remind you of every court"],
+        ["financial-planners", "Book every annual review before"],
+        ["brokers", "Remind clients of renewals 60"],
+        ["financial-planners", "Send a note on each"]
+      ]
+    },
+    {
+      "id": "timesheets",
+      "hours": [1, 2],
+      "words": [
+        "timesheet",
+        "timesheets",
+        "time sheet",
+        "time sheets",
+        "hours",
+        "time tracking",
+        "billable",
+        "retainer",
+        "retainers"
+      ],
+      "chores": [
+        ["consultancies", "Fill in timesheets from your"],
+        ["agencies", "Tell you when a retainer"],
+        ["consultancies", "Pull each client's hours into"]
+      ]
+    },
+    {
+      "id": "proposals",
+      "hours": [1, 3],
+      "words": [
+        "proposal",
+        "proposals",
+        "quote",
+        "pitch",
+        "pitches",
+        "contract",
+        "contracts",
+        "engagement letter",
+        "sow",
+        "scope",
+        "discovery"
+      ],
+      "chores": [
+        ["consultancies", "Turn a discovery call into"],
+        ["lawyers", "Draft the engagement letter from"],
+        ["consultancies", "File every signed contract in"]
+      ]
+    },
+    {
+      "id": "records",
+      "hours": [1, 3],
+      "words": [
+        "crm",
+        "log",
+        "logging",
+        "data entry",
+        "copy paste",
+        "copy-paste",
+        "copying",
+        "spreadsheet",
+        "spreadsheets",
+        "records",
+        "file",
+        "filing",
+        "folders",
+        "admin"
+      ],
+      "chores": [
+        ["brokers", "Log every call and email"],
+        ["consultancies", "File every signed contract in"],
+        ["lawyers", "Sum up a long email"]
+      ]
+    },
+    {
+      "id": "tasks",
+      "hours": [1, 2],
+      "words": ["brief", "briefs", "tasks", "task", "project", "projects", "assign", "team"],
+      "chores": [
+        ["agencies", "Turn a client's brief into"],
+        ["every-business", "Turn meeting notes into a"]
+      ]
+    }
+  ],
+  "businesses": [
+    {
+      "group": "lawyers",
+      "words": [
+        "law",
+        "lawyer",
+        "lawyers",
+        "legal",
+        "attorney",
+        "attorneys",
+        "solicitor",
+        "solicitors",
+        "firm of solicitors",
+        "paralegal"
+      ]
+    },
+    {
+      "group": "financial-planners",
+      "words": [
+        "financial planner",
+        "financial planners",
+        "financial planning",
+        "financial adviser",
+        "financial advisor",
+        "adviser",
+        "advisor",
+        "wealth",
+        "planner",
+        "planners",
+        "ria"
+      ]
+    },
+    {
+      "group": "brokers",
+      "words": [
+        "broker",
+        "brokers",
+        "brokerage",
+        "mortgage",
+        "mortgages",
+        "insurance",
+        "insurer",
+        "lender",
+        "lenders"
+      ]
+    },
+    {
+      "group": "agencies",
+      "words": [
+        "agency",
+        "agencies",
+        "marketing",
+        "design",
+        "creative",
+        "studio",
+        "ads",
+        "advertising",
+        "social media",
+        "seo"
+      ]
+    },
+    {
+      "group": "consultancies",
+      "words": [
+        "consultancy",
+        "consultancies",
+        "consulting",
+        "consultant",
+        "consultants",
+        "software",
+        "dev shop",
+        "development",
+        "freelance",
+        "freelancer",
+        "accountant",
+        "accounting",
+        "bookkeeping",
+        "bookkeeper"
+      ]
+    }
+  ]
+}

@@ -57,7 +57,7 @@ export const outputShape = {
     builtForYou: z.number(),
     days: z.number(),
     costToStart: z.string(),
-    then: z.string(),
+    afterwards: z.string(),
     priceUsdPerMonth: z.number(),
     credits: z.string(),
   }),
