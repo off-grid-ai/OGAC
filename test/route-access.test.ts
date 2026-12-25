@@ -36,6 +36,19 @@ test('isPublicPath: marketing/docs/auth surfaces are public', () => {
   }
 });
 
+test('isPublicPath: search files and every indexed page are public, so crawlers never hit sign-in', async () => {
+  const { INDEXED_PATHS } = await import('../src/lib/site-meta.ts');
+  for (const p of ['/robots.txt', '/sitemap.xml', ...INDEXED_PATHS]) {
+    assert.equal(isPublicPath(p), true, `${p} should be public`);
+  }
+  // The IndexNow key file at the root is public too (exactly one 32-hex .txt is listed).
+  const { PUBLIC_EXACT } = await import('../src/lib/route-access.ts');
+  const keys = PUBLIC_EXACT.filter((p) => /^\/[0-9a-f]{32}\.txt$/.test(p));
+  assert.equal(keys.length, 1);
+  // A look-alike path is not.
+  assert.equal(isPublicPath('/ai-automation-flat-price-admin'), false);
+});
+
 test('isPublicPath: authed console + admin API are NOT public', () => {
   for (const p of [
     '/gateway/fleet',

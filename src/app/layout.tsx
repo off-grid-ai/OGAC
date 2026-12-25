@@ -4,6 +4,7 @@ import { Alive } from '@/components/Alive';
 import { PostHog } from '@/components/PostHog';
 import { ThemeProvider } from '@/components/ThemeProvider';
 import { LANDING } from '@/lib/landing-copy';
+import { OG_IMAGE as SITE_OG_IMAGE, SITE_URL } from '@/lib/site-meta';
 import './globals.css';
 
 // Social/link unfurl (title + OG + Twitter) is DERIVED from the one landing-copy source of truth, so
@@ -12,19 +13,11 @@ import './globals.css';
 const OG_TITLE = `${LANDING.product} · ${LANDING.footer.companyDescription}`;
 const OG_DESCRIPTION = `${LANDING.hero.headline} ${LANDING.hero.offer}`;
 
-// The link-unfurl cover. Hosted on the PUBLIC marketing origin on purpose: this app also serves
-// onprem-console.getoffgridai.co, which sits behind Cloudflare Access, so an image served from here
-// would 302 to a login page for every crawler and the card would come up blank. An absolute URL on the
-// public origin unfurls the same wherever the link is pasted.
-// `card: 'summary_large_image'` was already set but no image was ever declared, so nothing rendered.
-const OG_IMAGE = {
-  url: 'https://getoffgridai.co/assets/cover.png',
-  width: 2976,
-  height: 1440,
-  alt: OG_TITLE,
-};
+// The link-unfurl cover lives in site-meta (one public origin for every page's metadata).
+const OG_IMAGE = { ...SITE_OG_IMAGE, alt: OG_TITLE };
 
 export const metadata: Metadata = {
+  metadataBase: new URL(SITE_URL),
   title: OG_TITLE,
   description: OG_DESCRIPTION,
   openGraph: {

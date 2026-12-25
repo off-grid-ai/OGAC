@@ -19,6 +19,7 @@ export const LANDING = {
     { label: 'Price', href: '#price' },
     { label: 'Questions', href: '#questions' },
   ],
+  footerLinks: [{ label: 'AI automation for a flat monthly price', href: '/ai-automation-flat-price' }],
   cta: BOOK,
   hero: {
     forWho: 'For owners with a team under 10',
