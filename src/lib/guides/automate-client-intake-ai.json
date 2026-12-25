@@ -97,7 +97,7 @@
       "paragraphs": [
         "The plan price is the small part. On Zapier or Make you design each step, connect each app, test it, and fix it when a form field changes or a client sends something odd. That's evenings you'd rather spend on clients or at home.",
         "Each step of intake also uses tasks or credits. One enquiry can mean reading the email, making the file, sending the reply and pinging you, so a busy month can push you onto a bigger plan, or stop your Zaps until next cycle.",
-        "On OGAC you name intake on a short call and it's built for you, along with four more chores, running on your real work within 14 days. After that it's {managedPrice} a month for your whole team, with the AI on Boost credits."
+        "On OGAC you name intake on a call and it's built for you, with four more chores, within 14 days."
       ]
     },
     {
@@ -185,7 +185,7 @@
   },
   "close": {
     "heading": "Get client intake built for you, then one monthly fee",
-    "body": "Book a call and walk us through how a new client reaches you today. Intake and four more chores are built at no cost, and running on your real work within 14 days.",
+    "body": "Book a call and show us how a new client reaches you. Intake and four more chores are built at no cost within 14 days. After that, one monthly fee covers building, hosting and upkeep, with the AI on Boost credits.",
     "homeLink": "See how OGAC works"
   }
 }

@@ -165,7 +165,7 @@ export const FLAT_PRICE = {
   },
   close: {
     heading: 'Get five automations running in 14 days, then one monthly fee to keep them going',
-    body: 'Book a call and tell us the busywork you want gone. Your first five are built at no cost.',
+    body: 'Book a call and tell us the busywork you want gone. Your first five are built at no cost. After that, one monthly fee covers building, hosting and upkeep, with the AI on Boost credits.',
     homeLink: 'See how OGAC works',
   },
 } as const;

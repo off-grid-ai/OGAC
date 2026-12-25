@@ -164,7 +164,7 @@ export const VS_LINDY = {
   },
   close: {
     heading: 'Get your first five automations built in 14 days, then one monthly fee',
-    body: 'Book a call and tell us the busywork you want gone. Your first five are built at no cost, and you see the hours come back before you pay a thing.',
+    body: 'Book a call and tell us the busywork you want gone. Your first five are built at no cost, and you see the hours come back before you pay a thing. After that, one monthly fee covers building, hosting and upkeep, with the AI on Boost credits.',
     homeLink: 'See how OGAC works',
   },
 } as const;
