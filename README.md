@@ -23,13 +23,12 @@
 
 <p align="center">
   <a href="https://github.com/off-grid-ai/OGAC/stargazers"><img src="https://img.shields.io/github/stars/off-grid-ai/OGAC?style=flat&logo=github&label=stars&labelColor=000000&color=059669" alt="GitHub stars" /></a>
-  <a href="https://github.com/off-grid-ai/OGAC/actions/workflows/ci.yml"><img src="https://github.com/off-grid-ai/OGAC/actions/workflows/ci.yml/badge.svg" alt="CI" /></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-source--available-blue" alt="License: Off Grid AI Source-Available License 1.0" /></a>
   <a href="https://join.slack.com/t/off-grid-mobile/shared_invite/zt-3q7kj5gr6-rVzx5gl5LKPQh4mUE2CCvA"><img src="https://img.shields.io/badge/Slack-join%20us-4A154B?logo=slack" alt="Slack" /></a>
 </p>
 
 <p align="center">
-  <img src="public/tour/apps.jpg" alt="Your automations in OGAC: each one shows what's running and what's waiting for you to approve" width="880" />
+  <img src="docs/readme/hero.png" alt="OGAC turning one sentence, &quot;Chase every unpaid invoice on Monday morning,&quot; into a weekly run: it found 7 late invoices, wrote each client a reminder, sent 6 and held 1 that was disputed, logged all 7, and gave back about 2 hours" width="720" />
 </p>
 
 ## Your first five, built for you in 14 days at no cost
