@@ -77,3 +77,20 @@ export const HERO_RUNS: readonly HeroRun[] = LANDING.hero.examples.map((chore, i
 export function heroRunAt(index: number): HeroRun {
   return HERO_RUNS[Number.isInteger(index) && index >= 0 && index < HERO_RUNS.length ? index : 0];
 }
+
+// ─── Before and after: the same chores, by hand and on their own ────────────────────────────────────
+//
+// The home page's before/after rows come from the runs above, so the time a chore costs you and when it
+// now runs can never disagree with the hero. "About 2 hours back" reads as "About 2 hours" by hand.
+
+export type BeforeAfterRow = { chore: string; byHand: string; onItsOwn: string };
+
+/** What a run gives back, as the time it costs by hand ("About 2 hours back" → "About 2 hours"). */
+export function timeByHand(gave: string): string {
+  return gave.replace(/\s+back\s*$/i, '').trim();
+}
+
+/** One before/after row per hero run, in the copy's order. */
+export function beforeAfterRows(runs: readonly HeroRun[] = HERO_RUNS): BeforeAfterRow[] {
+  return runs.map((r) => ({ chore: r.chore, byHand: timeByHand(r.gave), onItsOwn: r.when }));
+}

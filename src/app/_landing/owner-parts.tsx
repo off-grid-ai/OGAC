@@ -14,7 +14,7 @@ import { stepSpot } from '@/lib/landing-visuals';
 // the closing ask. Each Book a call sends book_call_clicked with where it sits. Home and every article
 // page render these, so they keep one rhythm and one set of events.
 
-type Step = { name: string };
+type Step = { name: string; body?: string };
 type Qa = { q: string; a: string };
 
 export function OfferSteps({
@@ -31,42 +31,51 @@ export function OfferSteps({
   return (
     <Section id={id}>
       <OfferViewed position="lower">
-        <div className="o-card grid gap-8 p-6 sm:p-8 lg:grid-cols-12 lg:items-center lg:p-12">
-          <div className="flex flex-col gap-8 lg:col-span-6">
+        <div className="o-card p-4 sm:p-8 lg:p-12">
+          <div className="flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
             <Heading>{heading}</Heading>
             <BookCallDialog
               label={LANDING.cta}
               variant="default"
               size="lg"
-              className={`${PAGE_CTA} self-start`}
+              className={`${PAGE_CTA} shrink-0`}
               track="offer"
             />
-            {link ? (
-              <Link
-                href={link.href}
-                className="o-read o-muted -mt-6 inline-flex min-h-11 max-w-[40ch] items-center underline underline-offset-4 hover:text-[var(--o-text)]"
-              >
-                {link.label}
-              </Link>
-            ) : null}
           </div>
-          <ol className="grid gap-2 lg:col-span-6">
+          {/* The steps as three columns, each led by its drawing; phones stack them as rows. */}
+          <ol className="mt-8 grid gap-4 md:grid-cols-3">
             {steps.map((s, i) => {
               const spot = stepSpot(i);
               return (
                 <li
                   key={s.name}
-                  className="o-inset o-body flex items-center gap-4 p-2 pr-4 sm:pr-6"
+                  className="o-inset grid grid-cols-[80px_1fr] items-center gap-4 p-2 pr-4 md:grid-cols-1 md:items-start md:p-2 md:pb-6"
                 >
                   {spot ? (
-                    <SpotDrawing spot={spot} className="size-16 shrink-0 sm:size-20" sizes="80px" />
+                    <SpotDrawing
+                      spot={spot}
+                      className="w-full md:mx-auto md:aspect-[4/3] md:max-w-[240px]"
+                      sizes="(min-width: 768px) 240px, 80px"
+                    />
                   ) : null}
-                  <span className="o-muted tabular-nums">{i + 1}</span>
-                  <span className="font-medium">{s.name}</span>
+                  <div className="md:px-4">
+                    <p className="o-body font-medium">
+                      <span className="o-muted tabular-nums">{i + 1}</span> {s.name}
+                    </p>
+                    {s.body ? <p className="o-read o-muted mt-1">{s.body}</p> : null}
+                  </div>
                 </li>
               );
             })}
           </ol>
+          {link ? (
+            <Link
+              href={link.href}
+              className="o-read o-muted mt-4 inline-flex min-h-11 items-center underline underline-offset-4 hover:text-[var(--o-text)]"
+            >
+              {link.label}
+            </Link>
+          ) : null}
         </div>
       </OfferViewed>
     </Section>
@@ -112,7 +121,7 @@ export function ClosingAsk({
 }: Readonly<{ heading: string; children?: ReactNode }>) {
   return (
     <Section>
-      <div className="o-card grid gap-8 p-6 sm:p-8 lg:grid-cols-12 lg:items-center lg:p-12">
+      <div className="o-invert grid gap-8 rounded-2xl p-6 sm:p-8 lg:grid-cols-12 lg:items-center lg:p-12">
         <div className="lg:col-span-8">
           <h2 className="o-title max-w-[28ch]">{heading}</h2>
           {children}

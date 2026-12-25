@@ -73,3 +73,11 @@ test('the README a GitHub visitor sees calls the product OGAC, never "Off Grid A
   assert.equal(readme.split('\n')[0], '# OGAC');
   assert.doesNotMatch(readme, /Off Grid AI Console/);
 });
+
+test('the home page declares its canonical, like the article pages', async () => {
+  const { readFileSync } = await import('node:fs');
+  const { absoluteUrl } = await import('../src/lib/site-meta.ts');
+  const home = readFileSync(new URL('../src/app/page.tsx', import.meta.url), 'utf8');
+  assert.match(home, /alternates: \{ canonical: absoluteUrl\('\/'\) \}/);
+  assert.equal(absoluteUrl('/'), 'https://console.getoffgridai.co/');
+});

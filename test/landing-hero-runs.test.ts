@@ -32,3 +32,18 @@ test('heroRunAt picks by index and falls back to the first for anything out of r
   assert.equal(heroRunAt(2).chore, LANDING.hero.examples[2]);
   for (const bad of [-1, 99, 1.5, Number.NaN]) assert.equal(heroRunAt(bad).chore, LANDING.hero.examples[0]);
 });
+
+test('before and after rows come from the runs: the time by hand and when it now runs', async () => {
+  const { beforeAfterRows, timeByHand, HERO_RUNS } = await import('../src/lib/landing-hero-runs.ts');
+  assert.equal(timeByHand('About 2 hours back'), 'About 2 hours');
+  assert.equal(timeByHand('About 40 minutes Back '), 'About 40 minutes');
+  assert.equal(timeByHand('Ten minutes'), 'Ten minutes');
+  const rows = beforeAfterRows();
+  assert.equal(rows.length, HERO_RUNS.length);
+  rows.forEach((r, i) => {
+    assert.equal(r.chore, HERO_RUNS[i].chore);
+    assert.equal(r.onItsOwn, HERO_RUNS[i].when);
+    assert.doesNotMatch(r.byHand, /back/i);
+  });
+  assert.deepEqual(beforeAfterRows([]), []);
+});

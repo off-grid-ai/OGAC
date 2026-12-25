@@ -937,3 +937,39 @@ body:has([data-og-owner]) .og-living-field {
 [data-og-owner] .o-step-in {
   animation: o-step-in 240ms var(--og-ease-out) both;
 }
+
+/* The hero box's typing caret. */
+@keyframes o-blink {
+  50% {
+    opacity: 0;
+  }
+}
+[data-og-owner] .o-caret {
+  display: inline-block;
+  width: 2px;
+  height: 1em;
+  margin-left: 2px;
+  vertical-align: -0.15em;
+  background: var(--o-text);
+  animation: o-blink 1s steps(1) infinite;
+}
+
+/* The one hero headline per page: 32 on phones, 64 on wide screens (both on the type scale's display
+   steps), tight leading, so the promise is the loudest thing on the first screen. */
+[data-og-owner] .o-hero {
+  font-size: clamp(32px, 20px + 3.3vw, 64px);
+  line-height: 1.05;
+  font-weight: 500;
+  letter-spacing: -0.02em;
+}
+
+/* The closing ask: the one inverted surface on the page (text tone as ground), so the last ask stands
+   apart from every card above it. Its own muted text follows the flip. */
+[data-og-owner] .o-invert {
+  background: var(--o-text);
+  color: var(--o-ground);
+  box-shadow: var(--o-shadow);
+}
+[data-og-owner] .o-invert .o-muted {
+  color: color-mix(in srgb, var(--o-ground) 70%, transparent);
+}

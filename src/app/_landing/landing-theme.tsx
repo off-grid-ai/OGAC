@@ -3,20 +3,22 @@
 import { useTheme } from 'next-themes';
 import { useEffect } from 'react';
 
-// The landing's first impression is the dark terminal look. The console app defaults to
-// light, so on the FIRST visit (no stored preference) we set the landing to dark; a visitor
-// who has already chosen a theme (via the toggle here or the console's settings) keeps it.
-// `next-themes` persists the choice under localStorage["theme"]; we only act when it is unset.
+// The owner pages open light (25 Dec 2026): the line drawings are made on the light ground, and the
+// automation pages buyers compare us with are light. The earlier landing set dark on the first visit and
+// next-themes saved that, so a stored "dark" may be ours rather than the visitor's. LANDING_THEME_MARK
+// records that this version has set its default once; after that, the visitor's own toggle wins.
+export const LANDING_THEME_MARK = 'og-landing-theme-v2';
+
 export function LandingThemeDefault() {
   const { setTheme } = useTheme();
   useEffect(() => {
-    let stored: string | null = null;
     try {
-      stored = window.localStorage.getItem('theme');
+      if (window.localStorage.getItem(LANDING_THEME_MARK)) return;
+      window.localStorage.setItem(LANDING_THEME_MARK, '1');
     } catch {
-      stored = null;
+      return;
     }
-    if (!stored) setTheme('dark');
+    setTheme('light');
   }, [setTheme]);
   return null;
 }
