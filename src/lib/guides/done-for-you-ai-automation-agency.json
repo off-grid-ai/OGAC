@@ -10,15 +10,15 @@
   "hero": {
     "forWho": "For agency owners with a team under 10",
     "headline": "Done-for-you AI automation for a small agency",
-    "answer": "OGAC builds your agency's automations for you and keeps them running. You name the busywork on a short call, like monthly client reports or chasing sign-off, and your first five are built and running on your real work in 14 days at no cost. Then it's {managedPrice} a month, flat, for your whole team.",
+    "answer": "OGAC builds your agency's automations for you and keeps them running. You name the busywork on a short call, like monthly client reports or chasing sign-off, and your first five are built and running on your real work in 14 days at no cost. Then it's {managedPrice} a month for your whole team, with the AI on Boost credits.",
     "offer": "Your first five automations, built in 14 days, at no cost."
   },
   "glance": {
     "heading": "At a glance",
     "items": [
       "Your first five automations are built for you in 14 days, at no cost.",
-      "Then {managedPrice} a month, flat, for your whole team.",
-      "No credits and no per-run fees, however busy the month gets.",
+      "Then {managedPrice} a month for your whole team.",
+      "The AI runs privately on Boost credits, with zero data retention.",
       "Client data stays in your own walled-off workspace, and the AI keeps none of it."
     ]
   },
@@ -60,8 +60,8 @@
       "id": "cost",
       "heading": "What it costs a small agency",
       "paragraphs": [
-        "Your first five automations cost nothing. After the 14 days, Managed is {managedPrice} a month, flat, for your whole team. That covers building, hosting, setup, updates and private AI.",
-        "There are no credits, no tasks and no per-run fees. Your bill stays the same in the month you onboard three new clients and the month you run reports for twenty. You can add as many automations as you like, so you never hold back on the ones that save you the most time."
+        "Your first five automations cost nothing. After the 14 days, Managed is {managedPrice} a month for your whole team. That covers building, hosting, setup, updates and fixing whatever breaks.",
+        "The AI runs on Boost, our private AI, and is paid for in Boost credits as your automations use it. The monthly fee stays the same however many automations you add, so you can hand over every chore that eats your week, from onboarding three new clients to running reports for twenty."
       ],
       "table": {
         "columns": [
@@ -75,15 +75,15 @@
           ],
           [
             "Monthly price after that",
-            "{managedPrice}, flat, for your whole team"
+            "{managedPrice} for your whole team"
           ],
           [
             "More automations",
             "As many as you like, same price"
           ],
           [
-            "A busy month",
-            "The bill stays the same"
+            "The AI",
+            "Private, on Boost credits, with zero data retention"
           ],
           [
             "On your own server",
@@ -110,7 +110,7 @@
         "You enjoy building automations and want to tinker with every step yourself.",
         "You have someone technical on the team with spare hours to set it up and keep it running on your own server, for free."
       ],
-      "outro": "If you'd rather have the building done for you and one flat bill, book a call and start on your first five."
+      "outro": "If you'd rather have the building and upkeep done for you, book a call and start on your first five."
     }
   ],
   "sources": [],
@@ -141,7 +141,7 @@
       },
       {
         "q": "How much does it cost?",
-        "a": "Your first five automations cost nothing. After that it's {managedPrice} a month, flat, for your whole team, with no credits or per-run fees, however many automations you add."
+        "a": "Your first five automations cost nothing. After that it's {managedPrice} a month for your whole team, however many automations you add, with the AI on Boost credits."
       },
       {
         "q": "Will it work with the tools my agency already uses?",

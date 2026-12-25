@@ -10,14 +10,14 @@
   "hero": {
     "forWho": "For financial planners and brokers with a team under 10",
     "headline": "AI automation for financial planners and brokers",
-    "answer": "OGAC builds AI automations that take the admin off your desk, like review packs, renewal reminders and chasing clients for papers. Your first five are built in 14 days at no cost, then {managedPrice} a month, flat, for your whole team, with the AI running privately on Boost.",
+    "answer": "OGAC builds AI automations that take the admin off your desk, like review packs, renewal reminders and chasing clients for papers. Your first five are built in 14 days at no cost, then {managedPrice} a month for your whole team, with the AI running privately on Boost credits.",
     "offer": "Your first five automations, built in 14 days, at no cost."
   },
   "glance": {
     "heading": "At a glance",
     "items": [
       "Your first five automations, built for you in 14 days at no cost",
-      "{managedPrice} a month, flat, for your whole team",
+      "{managedPrice} a month for your whole team, with the AI on Boost credits",
       "Private AI on Boost, with zero data retention",
       "Free self-install on your own server for up to 25 people"
     ]
@@ -56,7 +56,7 @@
       "heading": "How your automations get built",
       "paragraphs": [
         "You name your busywork on a short call and walk us through how you do each chore today. Your first five are built for you and running on your real work within 14 days, at no cost. If they don't earn their keep, you walk away and pay nothing.",
-        "After that you stay on Managed for {managedPrice} a month, flat, for your whole team. You add as many automations as you like by describing each one in plain words, so there's no builder to learn and no app to look after. They work with the tools you already use, and the apps they need get connected for you.",
+        "After that you stay on Managed for {managedPrice} a month for your whole team, with the AI on Boost credits. You add as many automations as you like by describing each one in plain words, so there's no builder to learn and no app to look after. They work with the tools you already use, and the apps they need get connected for you.",
         "If another tool already does part of this for you, tell us what it does and it's rebuilt for you, counting toward your first five."
       ]
     },
@@ -81,7 +81,7 @@
       "heading": "When building it yourself is the better pick",
       "paragraphs": [
         "If you enjoy building and only need one or two simple automations, a free plan costs less than {managedPrice} a month. Zapier's free plan covers 100 tasks a month, Make's covers 1,000 credits, and Make's paid plan starts at $9 a month. You build every Zap or scenario yourself and fix it when something changes.",
-        "If you'd rather spend those evenings with clients, have your first five built for you and keep one flat bill."
+        "If you'd rather spend those evenings with clients, have your first five built for you and kept running."
       ]
     }
   ],
@@ -138,7 +138,7 @@
       },
       {
         "q": "How much does it cost?",
-        "a": "Your first five automations are built in 14 days at no cost. Then it costs {managedPrice} a month, flat, for your whole team, with no credits or per-run fees."
+        "a": "Your first five automations are built in 14 days at no cost. Then it costs {managedPrice} a month for your whole team, for the building, hosting and upkeep. The AI runs on Boost credits."
       },
       {
         "q": "Do I need to change the software I use?",

@@ -47,14 +47,14 @@ test('the five-person Lindy month is derived from the per-user price, everywhere
   assert.ok(VS_LINDY.faq.items[0].a.includes(TEAM_OF_FIVE_ON_LINDY));
 });
 
-test('the table covers done for you, the flat price against credits, and privacy, sourced to Lindy', () => {
+test('the table covers done for you, the monthly fee with the AI on Boost credits, and privacy, sourced to Lindy', () => {
   const topics = VS_LINDY.compare.rows.map((r) => r.topic);
   for (const t of ['Who builds it', 'What you pay', 'When you use more', 'Where the AI runs'])
     assert.ok(topics.includes(t), t);
   const all = allStrings(VS_LINDY.compare.rows).join(' ');
   for (const s of [
     'We build your first five in 14 days',
-    'No credits',
+    'Boost credits',
     'Boost',
     'zero data retention',
     LINDY.creditsPerUser,

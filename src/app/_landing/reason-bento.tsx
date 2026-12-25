@@ -3,7 +3,7 @@ import { LANDING } from '@/lib/landing-copy';
 import { REASON_SPOTS } from '@/lib/landing-visuals';
 
 // The four reasons as a bento: tiles of two widths in a 7/5 then 5/7 rhythm, each a name and the drawing
-// that shows it (the drawing is the proof, so no paragraph). The price tile carries the price itself.
+// that shows it (the drawing is the proof, so no paragraph). The fee tile carries the monthly fee itself.
 const SPANS = ['lg:col-span-7', 'lg:col-span-5', 'lg:col-span-5', 'lg:col-span-7'] as const;
 
 export function ReasonBento() {

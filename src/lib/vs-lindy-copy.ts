@@ -31,7 +31,7 @@ export const VS_LINDY = {
   path: VS_LINDY_PATH,
   meta: {
     // Under 60 characters for the search result title; 70 to 160 for the description.
-    title: 'OGAC vs Lindy: Flat Price vs Credits',
+    title: 'OGAC vs Lindy: Built for You vs Build It Yourself',
     description:
       'OGAC vs Lindy: who builds your automations, what a month costs and where the AI runs. Your first five are built for you in 14 days at no cost.',
     published: '2026-12-25',
@@ -41,13 +41,13 @@ export const VS_LINDY = {
     forWho: 'For owners choosing an AI assistant for their busywork',
     headline: 'OGAC vs Lindy: have it built for you, or build it yourself',
     answer:
-      `Pick OGAC if you want your busywork handed off. Your first five automations are built for you in 14 days at no cost, then your whole team pays a flat ${MANAGED_PRICE} a month however often they run. Pick Lindy if you'd rather build your own agents today and pay $49.99 a month for each person, in credits that run out.`,
+      `Pick OGAC if you want your busywork handed off and kept private. Your first five automations are built for you in 14 days at no cost, then your whole team pays ${MANAGED_PRICE} a month for the building and upkeep, with the AI on Boost credits. Pick Lindy if you'd rather build your own agents today and pay $49.99 a month for each person, with ${LINDY.creditsPerUser} credits each.`,
     offer: 'Your first five automations, built in 14 days, at no cost.',
   },
   month: {
     heading: 'A five-person team, one month',
     suffix: 'a month',
-    ours: { label: 'OGAC', price: MANAGED_PRICE, note: 'Flat, with your first five built for you' },
+    ours: { label: 'OGAC', price: MANAGED_PRICE, note: 'Built and kept running for you, plus the AI on Boost credits' },
     lindy: {
       label: 'Lindy Team',
       price: TEAM_OF_FIVE_ON_LINDY,
@@ -66,17 +66,17 @@ export const VS_LINDY = {
       },
       {
         topic: 'What you pay',
-        ours: `${MANAGED_PRICE} a month, flat, for your whole team`,
+        ours: `${MANAGED_PRICE} a month for your whole team, with the AI on Boost credits`,
         lindy: `$${LINDY.perUser} a month for each active user`,
       },
       {
         topic: 'When you use more',
-        ours: 'Nothing changes. No credits, no tasks, no per-run fees.',
+        ours: 'The monthly fee stays the same, and the AI uses more Boost credits.',
         lindy: `Each user gets ${LINDY.creditsPerUser} credits a month, and one big build can use 1,000 to 2,500. Top up at ${LINDY.topUp}, or actions pause until next month.`,
       },
       {
         topic: 'A team of five',
-        ours: `${MANAGED_PRICE} a month`,
+        ours: `${MANAGED_PRICE} a month, plus the AI on Boost credits`,
         lindy: `${TEAM_OF_FIVE_ON_LINDY} a month before top-ups`,
       },
       {
@@ -111,8 +111,8 @@ export const VS_LINDY = {
         body: 'Lindy gives you a builder, so your evenings go into setting up agents. With OGAC you name the chores on a call, like chasing invoices or client intake. Your first five are running on your real work within 14 days.',
       },
       {
-        name: 'Your bill is the same every month',
-        body: `On Lindy, every person you add costs another $49.99, and a busy month burns credits faster. On OGAC you hand over as much as you like and the bill stays ${MANAGED_PRICE}, so you never hold back on the automations that save you the most time.`,
+        name: 'Nothing for you to look after',
+        body: `On Lindy you build each agent, and when an app changes or an agent stops, fixing it is on you. On OGAC ${MANAGED_PRICE} a month covers the building, the hosting and the fixing, so you hand over a chore and stop thinking about it.`,
       },
       {
         name: "Your clients' data stays private, all the way to the AI",
@@ -130,7 +130,7 @@ export const VS_LINDY = {
       'You need HIPAA with a signed BAA, single sign-on and audit logs. Lindy sells those on its top plan, priced by contract.',
     ],
     outro:
-      "If you'd rather have the building done for you and keep one flat bill, book a call and we'll start on your first five.",
+      "If you'd rather have the building and upkeep done for you, book a call and we'll start on your first five.",
   },
   happens: FLAT_PRICE.happens,
   faq: {
@@ -138,11 +138,11 @@ export const VS_LINDY = {
     items: [
       {
         q: 'Is OGAC cheaper than Lindy?',
-        a: `For a team of three or more, yes. Five people on Lindy Team start at ${TEAM_OF_FIVE_ON_LINDY} a month before any top-ups, while your whole team pays ${MANAGED_PRICE} on OGAC and the price never moves. One or two people with light use pay less on Lindy.`,
+        a: `On the monthly fee, for a team of three or more. Five people on Lindy Team start at ${TEAM_OF_FIVE_ON_LINDY} a month before any top-ups, while your whole team pays ${MANAGED_PRICE} on OGAC, plus the AI on Boost credits. One or two people with light use pay less on Lindy.`,
       },
       {
         q: 'What happens when I run out of Lindy credits?',
-        a: 'Lindy pauses the actions that use credits until your next month starts, unless you top up at $10 per 1,000 credits. OGAC has no credits, so nothing ever pauses for lack of them.',
+        a: 'Lindy pauses the actions that use credits until your next month starts, unless you top up at $10 per 1,000 credits. On OGAC the AI runs on Boost credits, and the monthly fee pays for the building, hosting and upkeep.',
       },
       {
         q: 'Do I have to build the automations myself?',
@@ -163,8 +163,8 @@ export const VS_LINDY = {
     ],
   },
   close: {
-    heading: 'Get your first five automations built in 14 days, then one flat price',
-    body: 'Book a call and tell us the busywork you want gone. Your first five are built at no cost, and you see the hours come back before you pay a thing.',
+    heading: 'Get your first five automations built in 14 days, then one monthly fee',
+    body: 'Book a call and tell us the busywork you want gone. Your first five are built at no cost, and you see the hours come back before you pay a thing. After that, one monthly fee covers building, hosting and upkeep, with the AI on Boost credits.',
     homeLink: 'See how OGAC works',
   },
 } as const;

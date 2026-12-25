@@ -121,7 +121,7 @@
     "label": "Overhaul: light, rival pattern, drawings",
     "at": "2026-12-25T03:22:37Z",
     "file": "screens/v/page-1440-4.jpg",
-    "what": "Rebuilt on the pattern the automation rivals share: hero run, before and after, three steps with drawings, chores by kind of business, reasons as a bento, price beside the credit tools, folded questions, dark closing ask."
+    "what": "Rebuilt on the pattern the automation rivals share: hero run, before and after, three steps with drawings, chores by kind of business, reasons as a bento, price beside the builder tools, folded questions, dark closing ask."
    }
   ]
  },
@@ -157,7 +157,7 @@
     "label": "Overhaul: light, rival pattern, drawings",
     "at": "2026-12-25T03:22:37Z",
     "file": "screens/v/page-375-4.jpg",
-    "what": "Rebuilt on the pattern the automation rivals share: hero run, before and after, three steps with drawings, chores by kind of business, reasons as a bento, price beside the credit tools, folded questions, dark closing ask."
+    "what": "Rebuilt on the pattern the automation rivals share: hero run, before and after, three steps with drawings, chores by kind of business, reasons as a bento, price beside the builder tools, folded questions, dark closing ask."
    }
   ]
  },
@@ -188,8 +188,8 @@
  {
   "id": "flat-hero-1440",
   "name": "First screen, desktop",
-  "group": "Flat price, no credits",
-  "what": "The answer first at 1440: the flat $149.50, no credits, Book a call with the 14-day offer, and what the price covers.",
+  "group": "One monthly fee (AI on Boost credits)",
+  "what": "The answer first at 1440: the $149.50 monthly fee, Book a call with the 14-day offer, and what the price covers.",
   "file": "screens/v/flat-hero-1440-4.jpg",
   "versions": [
    {
@@ -204,7 +204,7 @@
     "label": "The article",
     "at": "2026-12-25T10:30:00Z",
     "file": "screens/v/flat-hero-1440-2.jpg",
-    "what": "The answer first at 1440: the flat $149.50, no credits, Book a call with the 14-day offer, and what the price covers."
+    "what": "The answer first at 1440: the $149.50 monthly fee, Book a call with the 14-day offer, and what the price covers."
    },
    {
     "v": 3,
@@ -225,7 +225,7 @@
  {
   "id": "flat-hero-375",
   "name": "First screen, phone",
-  "group": "Flat price, no credits",
+  "group": "One monthly fee (AI on Boost credits)",
   "what": "The same answer at 375: headline, answer, a full-width Book a call, then the price card.",
   "file": "screens/v/flat-hero-375-4.jpg",
   "versions": [
@@ -262,7 +262,7 @@
  {
   "id": "flat-page-1440",
   "name": "Whole article, desktop",
-  "group": "Flat price, no credits",
+  "group": "One monthly fee (AI on Boost credits)",
   "what": "Answer, why flat beats credits, the cost table with each rival linked to its own pricing page, what happens when you book, the FAQ, the closing ask.",
   "file": "screens/v/flat-page-1440-4.jpg",
   "versions": [
@@ -299,7 +299,7 @@
  {
   "id": "flat-page-375",
   "name": "Whole article, phone",
-  "group": "Flat price, no credits",
+  "group": "One monthly fee (AI on Boost credits)",
   "what": "The cost table turns into cards on a phone, ours first; every section stacks with one Book a call each.",
   "file": "screens/v/flat-page-375-4.jpg",
   "versions": [
@@ -336,7 +336,7 @@
  {
   "id": "flat-flow",
   "name": "From the price table to a booked call",
-  "group": "Flat price, no credits",
+  "group": "One monthly fee (AI on Boost credits)",
   "what": "Scroll to the cost comparison, click Book a call, and the booking calendar opens right there. book_call_clicked fires with button: pricing.",
   "file": "screens/flat-flow.jpg",
   "clip": "screens/flat-flow.mp4",
