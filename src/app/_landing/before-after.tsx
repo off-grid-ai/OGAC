@@ -10,17 +10,17 @@ export function BeforeAfter() {
   const c = LANDING.beforeAfter;
   const rows = beforeAfterRows();
   return (
-    <div className="o-card mt-8 p-2">
+    <div className="o-card mt-8 p-2 max-md:!bg-transparent max-md:!p-0 max-md:!shadow-none">
       <div className="o-small o-muted hidden grid-cols-12 gap-2 px-4 pb-2 pt-2 md:grid">
         <span className="col-span-6" />
         <span className="col-span-3 px-4">{c.byHand}</span>
         <span className="col-span-3 px-4">{c.onItsOwn}</span>
       </div>
-      <ul className="grid gap-2">
+      <ul className="o-swipe grid gap-2">
         {rows.map((r) => (
           <li
             key={r.chore}
-            className="grid gap-2 rounded-lg bg-[var(--o-inset)] px-4 py-3 md:grid-cols-12 md:bg-transparent md:p-0"
+            className="grid content-start rounded-2xl bg-[var(--o-raised)] shadow-[var(--o-shadow)] md:rounded-lg md:shadow-none gap-2 rounded-lg px-4 py-4 md:grid-cols-12 md:bg-transparent md:p-0"
           >
             <span className="o-body font-medium md:col-span-6 md:px-4 md:py-4">{r.chore}</span>
             <span className="o-read flex flex-wrap items-center gap-x-2 gap-y-1 md:col-span-6 md:grid md:grid-cols-2 md:gap-2">

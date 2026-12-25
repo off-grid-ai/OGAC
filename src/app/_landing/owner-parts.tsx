@@ -43,7 +43,7 @@ export function OfferSteps({
             />
           </div>
           {/* The steps as three columns, each led by its drawing; phones stack them as rows. */}
-          <ol className="mt-8 grid gap-4 md:grid-cols-3">
+          <ol className="o-swipe mt-8 grid gap-4 md:grid-cols-3">
             {steps.map((s, i) => {
               const spot = stepSpot(i);
               return (
@@ -88,14 +88,14 @@ export function Questions({
 }: Readonly<{ heading: string; items: ReadonlyArray<Qa> }>) {
   return (
     <Section id="questions">
-      <div className="grid gap-8 lg:grid-cols-12">
+      <div className="grid gap-6 md:gap-8 lg:grid-cols-12">
         <div className="flex flex-col gap-6 lg:col-span-4">
           <Heading>{heading}</Heading>
           <BookCallDialog
             label={LANDING.cta}
             variant="default"
             size="lg"
-            className={`${PAGE_CTA} self-start`}
+            className={`${PAGE_CTA} hidden self-start md:inline-flex`}
             track="faq"
           />
         </div>

@@ -68,7 +68,9 @@ export function Section({
 }: Readonly<{ id?: string; tint?: boolean; children: ReactNode }>) {
   return (
     <section id={id} className={`scroll-mt-16 ${tint ? 'o-band my-8 lg:my-12' : ''}`}>
-      <div className={`${WRAP} ${tint ? 'py-12 lg:py-24' : 'py-8 lg:py-12'}`}>{children}</div>
+      <div className={`${WRAP} ${tint ? 'py-8 md:py-12 lg:py-24' : 'py-8 lg:py-12'}`}>
+        {children}
+      </div>
     </section>
   );
 }

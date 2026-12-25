@@ -87,7 +87,9 @@ function GuideTableView({ t }: Readonly<{ t: GuideTable }>) {
                 key={`${r[0]}-${i}`}
                 className={`o-read mt-2 ${oursCell(r, i + 1) ? 'rounded-lg bg-[var(--o-inset)] p-3' : 'o-muted px-3'}`}
               >
-                {t.columns[i + 1] ? <span className="block font-medium">{t.columns[i + 1]}</span> : null}
+                {t.columns[i + 1] ? (
+                  <span className="block font-medium">{t.columns[i + 1]}</span>
+                ) : null}
                 {cell}
               </p>
             ))}
@@ -213,7 +215,10 @@ export function GuidePage({ c }: Readonly<{ c: GuideCopy }>) {
 }
 
 /** What a guide's route exports: its metadata and its page, from the guide at that path. */
-export function guideRoute(path: string): { metadata: Metadata; Page: () => ReturnType<typeof GuidePage> } {
+export function guideRoute(path: string): {
+  metadata: Metadata;
+  Page: () => ReturnType<typeof GuidePage>;
+} {
   const c = guideAt(path);
   return { metadata: articleMetadata(c), Page: () => <GuidePage c={c} /> };
 }

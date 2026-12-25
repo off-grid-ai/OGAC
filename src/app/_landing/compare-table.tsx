@@ -29,7 +29,7 @@ export function CompareTable() {
   );
   return (
     <>
-      <ul className="grid gap-2 md:hidden">
+      <ul className="o-swipe grid gap-2 md:hidden">
         {rows.map((r) => {
           const ours = 'ours' in r && r.ours;
           return (

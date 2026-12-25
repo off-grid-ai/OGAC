@@ -9,7 +9,7 @@ const SPANS = ['lg:col-span-7', 'lg:col-span-5', 'lg:col-span-5', 'lg:col-span-7
 export function ReasonBento() {
   const c = LANDING.reasons;
   return (
-    <ul className="mt-8 grid gap-4 lg:grid-cols-12">
+    <ul className="o-swipe mt-8 grid gap-4 lg:grid-cols-12">
       {c.items.map((r, i) => (
         <li
           key={r.name}

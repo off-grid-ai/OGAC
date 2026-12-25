@@ -83,8 +83,8 @@ export function HeroRun() {
   return (
     <div className="o-field mx-auto w-full max-w-[1120px] rounded-3xl p-3 text-left sm:p-6 lg:p-10">
       {/* The five chores the copy names: one row that scrolls sideways on phones, wrapped on wider screens. */}
-      <p className="o-read o-muted px-1 sm:text-center">{LANDING.hero.examplesLabel}</p>
-      <div className="-mx-3 mt-3 flex gap-2 overflow-x-auto px-3 pb-1 [scrollbar-width:none] sm:mx-0 sm:flex-wrap sm:justify-center sm:overflow-visible sm:px-0">
+      <p className="o-read o-muted hidden px-1 sm:block sm:text-center">{LANDING.hero.examplesLabel}</p>
+      <div className="-mx-3 flex gap-2 sm:mt-3 overflow-x-auto px-3 pb-1 [scrollbar-width:none] sm:mx-0 sm:flex-wrap sm:justify-center sm:overflow-visible sm:px-0">
         <AnimatedBackground
           defaultValue={String(picked)}
           onValueChange={(id) => id !== null && pick(Number(id))}
@@ -111,7 +111,7 @@ export function HeroRun() {
 
       {/* One window: what the owner says on the left, what it did on its last run on the right. */}
       <div className="mt-4 grid gap-3 sm:mt-6 lg:grid-cols-[5fr_7fr] lg:gap-4">
-        <div className="o-card flex flex-col p-2">
+        <div className="o-card hidden flex-col p-2 sm:flex">
           <p className="o-inset o-lead min-h-[88px] flex-1 px-4 py-4 sm:px-6 lg:text-[28px] lg:leading-[1.3]">
             {reduced ? run.chore : run.chore.slice(0, typed)}
             {!done ? <span aria-hidden className="o-caret" /> : null}
