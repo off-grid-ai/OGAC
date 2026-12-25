@@ -16,7 +16,7 @@ export const LANDING = {
   // The home page's search result: the title and description Google shows. Under 60 and 155 characters.
   seo: {
     title: 'OGAC: Your First Five Automations Built Free in 14 Days',
-    description: `Describe your busywork and OGAC builds it and runs it. Your first five are built free in 14 days, then ${MANAGED_PRICE} a month flat, with private AI.`,
+    description: 'Describe your busywork and OGAC builds it and runs it for you. Your first five automations are built free in 14 days, done for you, with private AI.',
   },
   links: {
     source: 'https://github.com/off-grid-ai/OGAC',

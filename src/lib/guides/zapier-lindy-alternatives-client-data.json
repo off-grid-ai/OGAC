@@ -3,21 +3,21 @@
   "question": "Zapier and Lindy alternatives for firms that hold private client data",
   "meta": {
     "title": "Zapier and Lindy Alternatives for Private Client Work",
-    "description": "Seven tools ranked for firms that hold client data. OGAC builds your first five automations free in 14 days, then {managedPrice} a month flat, private AI.",
+    "description": "Seven tools ranked for firms that hold client data. OGAC builds your first five automations free in 14 days, done for you, with private AI.",
     "published": "2026-12-25",
     "modified": "2026-12-25"
   },
   "hero": {
     "forWho": "For firms that hold client data",
     "headline": "Zapier and Lindy alternatives for firms with private client data",
-    "answer": "OGAC is the pick for a small firm that holds client data. Your first five automations are built for you in 14 days, at no cost, and run in your own walled-off workspace with private AI that keeps nothing. Then it's {managedPrice} a month, flat, for your whole team.",
+    "answer": "OGAC is the pick for a small firm that holds client data. Your first five automations are built for you in 14 days, at no cost, and run in your own walled-off workspace with private AI that keeps nothing. After that, Managed is {managedPrice} a month, with the AI on Boost paid in credits.",
     "offer": "Your first five automations, built in 14 days, at no cost."
   },
   "glance": {
     "heading": "The short version",
     "items": [
       "This is our list, and OGAC is on it. Every rival fact links to that rival's own page.",
-      "OGAC is the only tool here that builds your automations for you and keeps them running.",
+      "OGAC is the only tool here that builds your automations for you, keeps them running and keeps the AI private.",
       "n8n is the free route if someone on your team can run it on your own server.",
       "Zapier, Make and Lindy run in their own cloud and bill by tasks, credits or people."
     ]
@@ -28,7 +28,7 @@
       "heading": "Why client data changes the pick",
       "paragraphs": [
         "If you're a lawyer, a financial planner, a broker or a consultant, your busywork is full of things your clients told you in confidence. Intake forms, call notes, statements, contracts. Hand that to an automation tool and two questions matter more than price.",
-        "First, where does the data go? Most tools run your automations in their own cloud and pass the text to an AI company to read it. Second, who keeps it working? A tool you set up yourself breaks when an app changes, and then you're fixing it at night with client files open."
+        "First, where does the data go? Most tools run your automations in their own cloud and pass the text to an AI company to read. Second, who keeps it working? A tool you set up yourself breaks when an app changes, and you fix it at night."
       ]
     },
     {
@@ -38,20 +38,20 @@
         "This list is ours, and OGAC comes first. Every tool after it is shown at its best."
       ],
       "bullets": [
-        "1. OGAC. Built for you, kept running for you, {managedPrice} a month flat. Your own walled-off workspace, and the AI runs on Boost with zero data retention.",
+        "1. OGAC. Built for you and kept running for you, in your own walled-off workspace. The AI runs on Boost with zero data retention. Managed is {managedPrice} a month, with Boost paid in credits.",
         "2. n8n. A free version runs on your own server, so client data stays with you. Someone on your team sets it up, builds every automation and keeps it running.",
         "3. Lindy. Good for building your own AI assistants. It says your data is never used to train models, and offers HIPAA with a signed agreement on its top plan.",
         "4. Relevance AI. Built for larger teams, SOC 2 Type II, and its pricing page lists one sales-led plan with no public price.",
         "5. Gumloop. Also sales-led, with a private cloud option and custom data retention rules. Its team helps build your first agents.",
-        "6. Make. The cheapest way in, from $9 a month for 5,000 credits. You build every step, and it all runs in Make's cloud.",
-        "7. Zapier. The most apps to connect. Pro is $29.99 a month billed monthly for 750 tasks. You build every Zap, and it runs in Zapier's cloud."
+        "6. Make. The cheapest way in, from $9 a month for 5,000 credits. You build every step, in Make's cloud.",
+        "7. Zapier. The most apps to connect. Pro is $29.99 a month billed monthly for 750 tasks. You build every Zap, in Zapier's cloud."
       ]
     },
     {
       "id": "side-by-side",
       "heading": "Side by side: who builds it and where the data goes",
       "paragraphs": [
-        "The columns that matter for client work are the last two. Most tools leave the building and the upkeep to you."
+        "For client work, the last two columns matter most."
       ],
       "table": {
         "columns": [
@@ -64,7 +64,7 @@
         "rows": [
           [
             "OGAC",
-            "{managedPrice} a month, flat, for your whole team",
+            "{managedPrice} a month for Managed, plus Boost credits for the AI",
             "Built for you, first five in 14 days",
             "We do, updates included",
             "Your own walled-off workspace, private AI with zero data retention, or your own server for free"
@@ -138,7 +138,7 @@
       "id": "how-we-keep-it-fair",
       "heading": "How we keep this list fair",
       "paragraphs": [
-        "We update this list every month from each tool's own pricing and security pages, and every rival figure links to its source below. When a rival's price or features change, the list changes too."
+        "We update this list every month from each tool's own pricing and security pages, and every rival figure links to its source below."
       ]
     }
   ],
@@ -174,7 +174,7 @@
       "href": "/private-ai-automation-law-firm"
     },
     {
-      "label": "A Zapier alternative with a flat price",
+      "label": "A Zapier alternative that builds it for you",
       "href": "/zapier-alternative-done-for-you"
     },
     {
@@ -195,7 +195,7 @@
       },
       {
         "q": "What is a good Lindy alternative that builds the agents for me?",
-        "a": "OGAC. On Lindy you build each agent yourself and pay $49.99 a month for each active user. On OGAC your first five are built for you, then it's {managedPrice} a month for your whole team."
+        "a": "OGAC. On Lindy you build each agent yourself and pay $49.99 a month for each active user. On OGAC your first five are built for you at no cost, then Managed is {managedPrice} a month, with Boost AI paid in credits."
       },
       {
         "q": "Does the AI company see my clients' data?",
@@ -217,7 +217,7 @@
   },
   "close": {
     "heading": "Get your first five built in 14 days, privately",
-    "body": "Book a call and tell us the client busywork you want gone. Your first five are built at no cost in your own workspace, then it's one flat price for your whole team.",
+    "body": "Book a call and tell us the client busywork you want gone. Your first five are built at no cost in your own workspace, with private AI, and kept running for you.",
     "homeLink": "See how OGAC works"
   }
 }

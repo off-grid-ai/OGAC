@@ -27,8 +27,8 @@ export const FLAT_PRICE = {
   path: FLAT_PRICE_PATH,
   meta: {
     // Under 60 characters for the search result title; 70 to 160 for the description.
-    title: 'AI Automation: Flat Monthly Price, No Credits, 5 Free',
-    description: `OGAC builds your first five automations free in 14 days, then it's ${MANAGED_PRICE} a month flat. No credits, no per-run bill, and the AI stays private.`,
+    title: 'AI Automation for One Flat Monthly Price, No Credits',
+    description: `Get your busywork automated for a flat ${MANAGED_PRICE} a month, with no credits and no per-run bill. We build your first five automations in 14 days at no cost.`,
     published: '2026-12-25',
     modified: '2026-12-25',
   },
