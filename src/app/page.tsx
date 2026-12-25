@@ -22,7 +22,7 @@ import { absoluteUrl } from '@/lib/site-meta';
 // Structure (25 Dec 2026, from the automation-product pages that convert and the closest rival's own
 // page): the promise and the product doing it first (a sentence typed into the box becomes a run), what
 // makes saying yes safe, the same week before and after, how it works in three steps, the chores by kind
-// of business, the four reasons as a bento, the price beside what credit tools charge, the questions,
+// of business, the four reasons as a bento, what each tool asks of you beside the one plan, the questions,
 // and the closing ask. One primary action per view (one-primary.ts steps the header's button back).
 
 // Only the canonical is set here; the title, description and cards come from the root layout.
@@ -75,9 +75,7 @@ export default function LandingPage() {
           <ReasonBento />
         </Section>
 
-        {/* ── Price: why Managed beats the other ways to get it done, then the one plan beside what the
-            credit tools charge a small team. */}
-        {/* ── Same chores, a different bill: the tools side by side, at a glance. */}
+        {/* ── The tools side by side, at a glance: what a month costs and who does the building. */}
         <Section id="compare">
           <Heading>{FLAT_PRICE.compare.table.heading}</Heading>
           <div className="mt-8">

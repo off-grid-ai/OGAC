@@ -6,7 +6,7 @@ import { LANDING } from '../src/lib/landing-copy.ts';
 import { allStrings, copyViolations, wordCount } from '../src/lib/owner-copy-rules.ts';
 import { INDEXED_PATHS, SITE_URL } from '../src/lib/site-meta.ts';
 
-// The article page "AI automation for one flat monthly price, no credits". It is held to the same owner
+// The article page "AI automation built and run for one monthly fee" (at the old flat-price URL). It is held to the same owner
 // copy rules as the home page, and its structured data is built from what the reader sees.
 
 const STRINGS = allStrings(FLAT_PRICE);
@@ -26,15 +26,16 @@ test('search metadata fits the result: title under 60, description 70 to 160 cha
   assert.ok(FLAT_PRICE.meta.title.length < 60, FLAT_PRICE.meta.title);
   const d = FLAT_PRICE.meta.description.length;
   assert.ok(d >= 70 && d <= 160, `description is ${d} characters`);
-  assert.match(FLAT_PRICE.meta.title, /flat monthly price/i);
-  assert.match(FLAT_PRICE.meta.title, /no credits/i);
+  assert.match(FLAT_PRICE.meta.title, /one monthly fee/i);
+  assert.match(FLAT_PRICE.meta.description, /Boost credits/);
 });
 
-test('it answers the question first: the opening names the product, the flat price and no credits', () => {
+test('it answers the question first: the opening names the product, the monthly fee and Boost credits', () => {
   const a = FLAT_PRICE.hero.answer;
   assert.match(a.split('. ')[0], /\bOGAC\b/);
   assert.match(a.split('. ')[0], /\$149\.50 a month/);
-  assert.match(a, /no credits/i);
+  assert.match(a, /Boost credits/);
+  assert.match(a, /zero data retention/);
   assert.match(a, /first five are built for you in 14 days at no cost/);
 });
 
@@ -134,6 +135,6 @@ test('the side-by-side table says the same as the sentences it shortens', () => 
     } else {
       assert.match(r.pays, /No public price/);
     }
-    assert.equal(r.short.metered, !('ours' in r && r.ours), r.tool);
+    assert.equal(r.short.kept, Boolean('ours' in r && r.ours), r.tool);
   }
 });

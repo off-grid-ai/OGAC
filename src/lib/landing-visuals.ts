@@ -11,7 +11,7 @@ export type Spot = { src: string; alt: string };
 
 const REASONS: readonly Spot[] = [
   { src: '/owner/done-for-you.webp', alt: 'A person relaxing with a coffee while finished forms ride away on a belt' },
-  { src: '/owner/flat-price.webp', alt: 'A long receipt full of spikes beside a short receipt with one flat line' },
+  { src: '/owner/one-fee.webp', alt: 'One short receipt with a single line and a tick' },
   { src: '/owner/private.webp', alt: 'A laptop and files inside a closed wall with a padlock on its gate' },
   { src: '/owner/describe-it.webp', alt: 'A speech bubble leading to a small machine that is already running' },
 ];

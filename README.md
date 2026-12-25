@@ -40,7 +40,7 @@ You tell us the chores. We build five automations on your real work and get them
 ## What you get
 
 - **It's done for you.** You never learn a tool or lose a weekend setting things up. You tell us the chore, and it's handled.
-- **One flat price, no credits.** $149.50 a month covers everything, however much it runs. Add as many automations as you like and the bill stays the same.
+- **Nothing to look after.** $149.50 a month covers building, hosting, updates and fixing whatever breaks, for as many automations as you add. The AI runs on Boost credits.
 - **Private all the way to the AI.** Your workspace is walled off from everyone else's. The AI runs on Boost, our private AI with zero data retention, so no AI company keeps your clients' data or trains on it.
 - **Ask for more in plain words.** When you want something new, say it and it's built, with no app for you to look after.
 
@@ -57,14 +57,14 @@ You tell us the chores. We build five automations on your real work and get them
 | **Price** | **$149.50 a month** | **Free** for up to 25 people |
 | **Who runs it** | We host it and keep it working | You run it on your own server |
 | **Your first five** | Built for you | You build them |
-| **Private AI** | Boost included, zero data retention | You set it up |
+| **Private AI** | Boost, paid in Boost credits, zero data retention | You set it up |
 
 Five chores that each take a few hours a week pay for Managed in the first week.
 
 ## Not sure where to start?
 
 - **[Pick your first five](https://console.getoffgridai.co/pick-your-first-five?utm_source=github&utm_medium=readme)**: real busywork to hand over, by kind of business, from agencies and consultancies to law firms, financial planners and brokers.
-- **[AI automation for a flat monthly price](https://console.getoffgridai.co/ai-automation-flat-price?utm_source=github&utm_medium=readme)**: what $149.50 a month covers, with no credits and no per-run bill.
+- **[AI automation built and run for one monthly fee](https://console.getoffgridai.co/ai-automation-flat-price?utm_source=github&utm_medium=readme)**: what $149.50 a month covers, and how the AI is paid for in Boost credits.
 - **[OGAC vs Lindy](https://console.getoffgridai.co/ogac-vs-lindy?utm_source=github&utm_medium=readme)**: who builds your automations, what a month costs and where the AI runs.
 
 ## Who's behind it

@@ -23,7 +23,7 @@ export const TOPICS = [
   { id: 'getting-started', name: 'Getting started', blurb: 'Pick the busywork to hand over first.' },
   { id: 'compare-tools', name: 'Compare tools', blurb: 'How OGAC stacks up against the tools you already know.' },
   { id: 'by-business', name: 'By business', blurb: 'Agencies, consultancies, law firms, planners and brokers.' },
-  { id: 'pricing', name: 'Pricing', blurb: 'What a month really costs, with no credits to count.' },
+  { id: 'pricing', name: 'Pricing', blurb: 'What a month really costs, and what the fee covers.' },
   { id: 'private-ai', name: 'Private AI', blurb: "Keep your clients' data yours, all the way to the AI." },
   { id: 'automation-ideas', name: 'Automation ideas', blurb: 'Real chores you can stop doing this month.' },
 ] as const;
