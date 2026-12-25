@@ -34,7 +34,7 @@ export const FLAT_PRICE = {
     forWho: 'For owners with a team under 10',
     headline: 'AI automation for one flat monthly price, with no credits',
     answer:
-      'Off Grid AI Console automates your busywork for a flat $149.50 a month. There are no credits, tasks or per-run fees, so your bill stays the same whether your automations run ten times or ten thousand. We build your first five in 14 days at no cost, and you watch them work before you pay.',
+      'Off Grid AI Console automates your busywork for a flat $149.50 a month. There are no credits, tasks or per-run fees, so your bill stays the same whether your automations run ten times or ten thousand. Your first five are built for you in 14 days at no cost, so you see the hours come back before you pay a thing.',
     offer: 'Your first five automations, built in 14 days, at no cost.',
   },
   why: {
@@ -93,7 +93,7 @@ export const FLAT_PRICE = {
     intro: 'You go from a chat about your week to five automations doing the work, in 14 days.',
     steps: [
       { name: 'You tell us your busywork', body: "On a short call, tell us the chores you'd hand over first, like chasing invoices, client intake or the Friday numbers." },
-      { name: 'We build your first five', body: 'Within 14 days they are built and running on your own work, at no cost to you.' },
+      { name: 'Your first five go live', body: "Within 14 days they're running on your real work, at no cost to you." },
       { name: 'You keep them running for one flat price', body: 'Stay on Managed for $149.50 a month and add as many automations as you like. The bill stays put.' },
     ],
   },
@@ -122,15 +122,15 @@ export const FLAT_PRICE = {
       },
       {
         q: 'Do I pay extra for the AI?',
-        a: "No. The AI runs on Boost, our private AI with zero data retention, and it's included in the $149.50. No model provider keeps or trains on what your clients tell you.",
+        a: "No. The AI runs on Boost, our private AI with zero data retention, and it's included in the $149.50. No AI company keeps what your clients tell you or trains on it.",
       },
       {
         q: 'What do I get in the first 14 days?',
-        a: "We build five automations around the busywork you name on the call and get them running on your own work, at no cost. If they don't earn their keep, you walk away and pay nothing.",
+        a: "Five automations are built around the chores you name on the call, and they go live on your real work at no cost. If they don't earn their keep, you walk away and pay nothing.",
       },
       {
         q: 'Do I have to move my tools over?',
-        a: 'No. Tell us what your current tools do and we rebuild it for you. We connect the apps your automations need and add more whenever you ask.',
+        a: "No. Tell us what your current tools do and it's rebuilt for you. The apps your automations need get connected, and more whenever you ask.",
       },
       {
         q: 'Can I run it on my own server instead?',

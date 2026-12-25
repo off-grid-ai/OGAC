@@ -35,7 +35,7 @@ test('it answers the question first: the opening names the product, the flat pri
   assert.match(a.split('. ')[0], /Off Grid AI Console/);
   assert.match(a.split('. ')[0], /\$149\.50 a month/);
   assert.match(a, /no credits/i);
-  assert.match(a, /first five in 14 days at no cost/);
+  assert.match(a, /first five are built for you in 14 days at no cost/);
 });
 
 test('our price is one number everywhere, and it matches the home page', () => {
