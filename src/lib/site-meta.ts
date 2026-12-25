@@ -38,4 +38,5 @@ export const INDEXED_PATHS = [
   '/automate-client-intake-ai',
   '/ai-automation-financial-planners-brokers',
   '/zapier-lindy-alternatives-client-data',
+  '/who-builds-private-ai-automations-small-firm',
 ] as const;

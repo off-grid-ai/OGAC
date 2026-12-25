@@ -11,7 +11,7 @@ import { isPublicPath } from '../src/lib/route-access.ts';
 import { absoluteUrl, INDEXED_PATHS } from '../src/lib/site-meta.ts';
 import { nextRedirects } from '../src/modules/route-migrations.mjs';
 
-// The guides burst: eight pages, each answering one buyer question first, held to the same owner copy
+// The guides: nine pages, each answering one buyer question first, held to the same owner copy
 // rules as the home page, with our one price, every rival figure from that rival's own pricing page,
 // and FAQ and Article structured data built from what the reader sees.
 

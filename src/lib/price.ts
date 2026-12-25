@@ -4,7 +4,8 @@
 // flat-price-copy.ts, first-five-copy.json via its {managedPrice} token). When the price changes, change
 // it here and nowhere else; test/price.test.ts fails if a copy file writes the number out by hand.
 
-/** Managed: hosted, built and kept running for you, private AI on Boost included. Flat, no credits. */
+/** Managed: one monthly fee for building, hosting and keeping your automations running. The AI runs
+ *  privately on Boost, which is paid for in Boost credits. */
 export const MANAGED_PRICE = '$149.50';
 export const MANAGED_PER = 'a month';
 

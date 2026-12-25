@@ -3,21 +3,21 @@
   "question": "Zapier alternative for small business that builds automations for you",
   "meta": {
     "title": "Zapier Alternative: 5 Automations Built Free for You",
-    "description": "OGAC builds your first five automations free in 14 days and keeps them running for you, with private AI. No Zaps to build or fix yourself.",
+    "description": "OGAC builds your first five automations for you in 14 days at no cost, then runs them for {managedPrice} a month. No Zaps to build or fix.",
     "published": "2026-12-25",
     "modified": "2026-12-25"
   },
   "hero": {
     "forWho": "For owners with a team under 10",
     "headline": "The Zapier alternative that builds your automations for you",
-    "answer": "OGAC is a Zapier alternative where the automations are built for you. You name your busywork on a short call, and your first five are running on your real work within 14 days, at no cost. Then it's {managedPrice} a month, flat, for your whole team, with no tasks to count.",
+    "answer": "OGAC is a Zapier alternative where the automations are built for you. You name your busywork on a short call, and your first five are running on your real work within 14 days, at no cost. Then it's {managedPrice} a month for your whole team, with the AI on Boost credits.",
     "offer": "Your first five automations, built in 14 days, at no cost."
   },
   "glance": {
     "heading": "The short version",
     "items": [
       "On Zapier you build every Zap yourself. On OGAC it is built for you.",
-      "Zapier counts tasks. OGAC is {managedPrice} a month however often your automations run.",
+      "Zapier counts tasks, and you build every Zap. OGAC is {managedPrice} a month, built and kept running for you.",
       "Your Zaps can be rebuilt for you, and they count toward your first five.",
       "The AI runs on Boost, our private AI, with zero data retention."
     ]
@@ -53,7 +53,7 @@
           [
             "What you pay",
             "Pro from $29.99 a month billed monthly ($19.99 billed yearly) for 750 tasks. Team from $103.50 a month billed monthly ($69 billed yearly) for 2,000 tasks",
-            "{managedPrice} a month, flat, for your whole team"
+            "{managedPrice} a month for your whole team, with the AI on Boost credits"
           ],
           [
             "When you use more",
@@ -68,7 +68,7 @@
           [
             "AI agents",
             "Basic access to Zapier Agents on all plans, premium add-ons sold separately",
-            "Included, on Boost with zero data retention"
+            "Private, on Boost credits, with zero data retention"
           ],
           [
             "Upkeep",
@@ -79,11 +79,11 @@
       }
     },
     {
-      "id": "flat-bill",
-      "heading": "A bill that stays the same in a busy month",
+      "id": "no-fixing",
+      "heading": "No Zaps to fix when an app changes",
       "paragraphs": [
-        "You can automate everything worth automating, because nothing is counted. On Zapier each action a Zap takes is a task, so a good month for your firm is a bigger month on your plan. Run out and your Zaps stop until next cycle, unless you pay 2.5 times the base rate for extra tasks on a monthly plan.",
-        "OGAC has no tasks, no credits and no per-run fees. Your bill is {managedPrice} whether your automations run ten times or ten thousand, and it doesn't change when you hire."
+        "On Zapier each action a Zap takes is a task, so a good month for your firm is a bigger month on your plan. Run out and your Zaps stop until next cycle, unless you pay 2.5 times the base rate for extra tasks on a monthly plan. And when an app changes, fixing the Zap is your job.",
+        "On OGAC, {managedPrice} a month pays for the building, hosting and fixing, and it doesn't change when you hire. The AI runs on Boost, our private AI, paid for in Boost credits as your automations use it."
       ]
     },
     {
@@ -124,7 +124,7 @@
   ],
   "related": [
     {
-      "label": "The best tool with a flat monthly price",
+      "label": "The best tool that builds it for you",
       "href": "/best-flat-price-ai-automation-tool"
     },
     {
@@ -149,7 +149,7 @@
       },
       {
         "q": "Is OGAC cheaper than Zapier?",
-        "a": "It depends on how much you run. Zapier Team starts at $103.50 a month billed monthly for 2,000 tasks, and extra tasks cost more. OGAC is {managedPrice} a month, flat, with the building done for you and no task limit."
+        "a": "It depends on how much you run. Zapier Team starts at $103.50 a month billed monthly for 2,000 tasks, and extra tasks cost more. OGAC is {managedPrice} a month with the building and upkeep done for you, and the AI on Boost credits."
       },
       {
         "q": "Can you move my existing Zaps over?",
@@ -171,7 +171,7 @@
   },
   "close": {
     "heading": "Get your first five automations built in 14 days",
-    "body": "Book a call and tell us the busywork you want gone, or the Zaps you're tired of fixing. Your first five are built at no cost, then it's one flat price for your whole team.",
+    "body": "Book a call and tell us the busywork you want gone, or the Zaps you're tired of fixing. Your first five are built at no cost, then one monthly fee covers building, hosting and upkeep for your whole team, with the AI on Boost credits.",
     "homeLink": "See how OGAC works"
   }
 }

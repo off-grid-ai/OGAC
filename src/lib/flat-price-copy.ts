@@ -1,6 +1,8 @@
-// ─── "AI automation for one flat monthly price, no credits" — the article's copy and structured data ─
+// ─── "AI automation built and run for one monthly fee" — the article's copy and structured data ─────
 //
-// A search page for owners who are tired of credit and task billing (Alfred Maxxed move uvr6bh4imy1n43n7).
+// A search page for owners comparing automation prices (Alfred Maxxed move uvr6bh4imy1n43n7). The URL
+// keeps its old name so links survive. Managed is one monthly fee for building, hosting and keeping the
+// automations running; the AI runs privately on Boost, paid for in Boost credits (Mac, 25 Dec 2026).
 // It answers the question first, says what happens when you book, then answers the FAQ, which is also
 // emitted as FAQPage JSON-LD built from the SAME items, so what Google reads and what the reader sees
 // can't drift. Copy lives here, layout in src/app/ai-automation-flat-price/page.tsx. Rival prices come
@@ -16,9 +18,9 @@ export type RivalRow = {
   pays: string;
   more: string;
   builtForYou: string;
-  /** The same facts, short, for the side-by-side table: the monthly price, whether usage is metered
-   *  (credits or tasks that run out) and whether it is built for you. */
-  short: { month: string; metered: boolean; built: boolean };
+  /** The same facts, short, for the side-by-side table: the monthly price, whether it is kept working
+   *  for you (someone else fixes what breaks) and whether it is built for you. */
+  short: { month: string; kept: boolean; built: boolean };
   source?: { label: string; href: string };
   ours?: true;
 };
@@ -27,22 +29,22 @@ export const FLAT_PRICE = {
   path: FLAT_PRICE_PATH,
   meta: {
     // Under 60 characters for the search result title; 70 to 160 for the description.
-    title: 'AI Automation for One Flat Monthly Price, No Credits',
-    description: `Get your busywork automated for a flat ${MANAGED_PRICE} a month, with no credits and no per-run bill. We build your first five automations in 14 days at no cost.`,
+    title: 'AI Automation Built and Run for One Monthly Fee',
+    description: `OGAC builds, hosts and runs your automations for ${MANAGED_PRICE} a month, with private AI on Boost credits. Your first five are built in 14 days at no cost.`,
     published: '2026-12-25',
     modified: '2026-12-25',
   },
   hero: {
     forWho: 'For owners with a team under 10',
-    headline: 'AI automation for one flat monthly price, with no credits',
-    answer: `OGAC automates your busywork for a flat ${MANAGED_PRICE} a month. There are no credits, tasks or per-run fees, so your bill stays the same whether your automations run ten times or ten thousand. Your first five are built for you in 14 days at no cost, so you see the hours come back before you pay a thing.`,
+    headline: 'AI automation built and run for you, for one monthly fee',
+    answer: `OGAC builds your automations, hosts them and keeps them running for ${MANAGED_PRICE} a month. The AI runs privately on Boost and is paid for in Boost credits, with zero data retention, so nothing your clients tell you is kept or trained on. Your first five are built for you in 14 days at no cost, so you see the hours come back before you pay a thing.`,
     offer: 'Your first five automations, built in 14 days, at no cost.',
   },
   why: {
-    heading: 'A flat price lets you automate everything worth automating',
+    heading: 'Why one fee for the building, hosting and upkeep pays off',
     paragraphs: [
-      'On a credit plan, each invoice you chase and each email it sorts costs you credits. So the more it helps, the more you pay, and you end up holding back on the very thing you bought to get your evenings back.',
-      `One flat price turns that around. You hand over every chore that eats your week, add a new automation on a Tuesday afternoon, and the bill at the end of the month is the same ${MANAGED_PRICE} it was last month.`,
+      'On a builder tool, the price is only the start. You learn the tool, build each automation in your evenings, and fix it yourself when an app changes. The hours you meant to save go into keeping it working.',
+      `With OGAC, ${MANAGED_PRICE} a month pays for all of that. You name a chore, it gets built and hosted, and when something breaks it gets fixed. The AI behind it runs on Boost, our private AI, paid for in Boost credits as your automations use it.`,
     ],
   },
   compare: {
@@ -52,10 +54,10 @@ export const FLAT_PRICE = {
     rows: [
       {
         tool: 'OGAC',
-        pays: `${MANAGED_PRICE} a month, flat, for your whole team`,
-        more: 'Nothing changes. Run as much as you like.',
+        pays: `${MANAGED_PRICE} a month for your whole team, with the AI on Boost credits`,
+        more: 'The monthly fee stays the same. The AI uses more Boost credits.',
         builtForYou: 'Yes, your first five in 14 days',
-        short: { month: MANAGED_PRICE, metered: false, built: true },
+        short: { month: MANAGED_PRICE, kept: true, built: true },
         ours: true,
       },
       {
@@ -63,7 +65,7 @@ export const FLAT_PRICE = {
         pays: '$49.99 a month for each active user, with 5,000 credits each',
         more: 'Top up at $10 per 1,000 credits, or your agents pause until next month',
         builtForYou: 'No, you build them',
-        short: { month: '$49.99 a user', metered: true, built: false },
+        short: { month: '$49.99 a user', kept: false, built: false },
         source: { label: "Lindy's pricing", href: 'https://www.lindy.ai/pricing' },
       },
       {
@@ -71,7 +73,7 @@ export const FLAT_PRICE = {
         pays: '$37 a month for 20,000 credits',
         more: '$0.005 for every extra credit, plus an 8% fee on every run',
         builtForYou: 'No, you build them',
-        short: { month: '$37', metered: true, built: false },
+        short: { month: '$37', kept: false, built: false },
         source: {
           label: "Gumloop's credits page",
           href: 'https://docs.gumloop.com/core-concepts/credits',
@@ -82,7 +84,7 @@ export const FLAT_PRICE = {
         pays: '$103.50 a month on Team, billed monthly, for 2,000 tasks',
         more: 'Extra tasks cost 2.5 times the base rate',
         builtForYou: 'No, you build them',
-        short: { month: '$103.50', metered: true, built: false },
+        short: { month: '$103.50', kept: false, built: false },
         source: { label: "Zapier's pricing", href: 'https://zapier.com/pricing' },
       },
       {
@@ -90,18 +92,17 @@ export const FLAT_PRICE = {
         pays: 'No public price. You talk to sales.',
         more: 'Custom credits, set by contract',
         builtForYou: 'No, you build them',
-        short: { month: 'Ask sales', metered: true, built: false },
+        short: { month: 'Ask sales', kept: false, built: false },
         source: { label: "Relevance AI's pricing", href: 'https://relevanceai.com/pricing' },
       },
     ] satisfies RivalRow[],
     table: {
-      heading: 'Same chores. A different bill.',
-      rows: { month: 'A month', metered: 'Credits or tasks that run out', built: 'Built for you' },
-      noMeter: 'No credits to run out',
+      heading: 'Same chores. Who does the work?',
+      rows: { month: 'A month', built: 'Built for you', kept: 'Kept working for you' },
       yes: 'Yes',
       no: 'No',
     },
-    takeaway: `A five-person team on Lindy starts at about $250 a month before a single top-up. On OGAC the same team pays ${MANAGED_PRICE}, the building is done for you, and the number never moves.`,
+    takeaway: `A five-person team on Lindy starts at about $250 a month before a single top-up, and you build every agent. On OGAC the same team pays ${MANAGED_PRICE} a month plus the AI on Boost credits, and the building and upkeep are done for you.`,
   },
   happens: {
     heading: 'What happens when you book a call',
@@ -116,8 +117,8 @@ export const FLAT_PRICE = {
         body: "Within 14 days they're running on your real work, at no cost to you.",
       },
       {
-        name: 'You keep them running for one flat price',
-        body: `Stay on Managed for ${MANAGED_PRICE} a month and add as many automations as you like. The bill stays put.`,
+        name: 'We keep them running for you',
+        body: `Stay on Managed for ${MANAGED_PRICE} a month, flat, and we host them, keep them working and build the new ones you ask for. The AI runs privately on Boost credits.`,
       },
     ],
   },
@@ -126,27 +127,27 @@ export const FLAT_PRICE = {
     items: [
       'Your first five automations, built for you',
       'As many automations as you add after that',
-      'Private AI on Boost, with zero data retention',
       'Your own walled-off workspace',
       'Hosting, setup and updates',
-      'No credits, no tasks, no per-run bill',
+      'Fixing whatever breaks',
     ],
+    ai: 'The AI runs on Boost credits, with zero data retention.',
     selfInstall: 'Rather run it on your own server? Self-install is free for up to 25 people.',
   },
   faq: {
-    heading: 'Questions owners ask about flat pricing',
+    heading: 'Questions owners ask about the monthly fee',
     items: [
       {
-        q: 'Is there a cap on how much my automations can run?',
-        a: `Your price stays at ${MANAGED_PRICE} a month however often your automations run. There are no credits to buy, no task counts and no overage, so you can add a new automation whenever you like and the bill stays the same.`,
+        q: 'What does the monthly fee cover?',
+        a: `Building your automations, hosting them, updates and fixing whatever breaks, for your whole team. Add as many automations as you like and the ${MANAGED_PRICE} stays the same. The AI they use runs on Boost credits.`,
       },
       {
         q: 'Why does it cost more than a $37 or $50 plan?',
-        a: `Those are starting prices that grow with every run, and you still do the building yourself. ${MANAGED_PRICE} includes the building, the hosting, the private AI and the upkeep, and it never moves. Five automations that each save a few hours a week pay for it in the first week.`,
+        a: `Those plans give you a builder, and you do the building and the fixing yourself. ${MANAGED_PRICE} pays for that work to be done for you. Five automations that each save a few hours a week pay for it in the first week.`,
       },
       {
-        q: 'Do I pay extra for the AI?',
-        a: `No. The AI runs on Boost, our private AI with zero data retention, and it's included in the ${MANAGED_PRICE}. No AI company keeps what your clients tell you or trains on it.`,
+        q: 'How is the AI paid for?',
+        a: 'The AI runs on Boost, our private AI, and you pay for it in Boost credits as your automations use it. Boost has zero data retention, so no AI company keeps what your clients tell you or trains on it.',
       },
       {
         q: 'What do I get in the first 14 days?',
@@ -163,8 +164,8 @@ export const FLAT_PRICE = {
     ],
   },
   close: {
-    heading: 'Get five automations running in 14 days, then one flat price for good',
-    body: 'Book a call and tell us the busywork you want gone. Your first five are built at no cost.',
+    heading: 'Get five automations running in 14 days, then one monthly fee to keep them going',
+    body: 'Book a call and tell us the busywork you want gone. Your first five are built at no cost. After that, one monthly fee covers building, hosting and upkeep, with the AI on Boost credits.',
     homeLink: 'See how OGAC works',
   },
 } as const;

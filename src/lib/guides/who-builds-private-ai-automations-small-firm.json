@@ -1,0 +1,183 @@
+{
+  "path": "/who-builds-private-ai-automations-small-firm",
+  "question": "who will build private AI automations for my small firm",
+  "meta": {
+    "title": "Who Builds Private AI Automations for a Small Firm?",
+    "description": "OGAC builds private AI automations for small firms: your first five in 14 days at no cost, then a flat monthly fee, with AI that keeps no client data.",
+    "published": "2026-12-25",
+    "modified": "2026-12-25"
+  },
+  "hero": {
+    "forWho": "For small firms that hold client data",
+    "headline": "Who will build private AI automations for my small firm?",
+    "answer": "OGAC builds them for you. Your first five automations are built in 14 days at no cost, then it's {managedPrice} a month, flat, to host them and keep them running. The AI runs privately on Boost credits with zero data retention, inside your own walled-off workspace, so no AI company keeps what your clients tell you.",
+    "offer": "Your first five automations, built in 14 days, at no cost."
+  },
+  "glance": {
+    "heading": "At a glance",
+    "items": [
+      "Your first five automations are built for you in 14 days, at no cost.",
+      "Then {managedPrice} a month, flat, to host them and keep them running.",
+      "Client data stays in your own walled-off workspace, and the AI keeps none of it.",
+      "Want it on your own server? Self-install is free for up to 25 people."
+    ]
+  },
+  "sections": [
+    {
+      "id": "four-routes",
+      "heading": "Four ways to get it built",
+      "paragraphs": [
+        "A consultancy, agency, law firm, planner or broker with fewer than ten people has four real choices. Each one answers two questions differently: who does the building, and where your clients' data ends up."
+      ],
+      "table": {
+        "columns": ["", "Who builds it", "What it costs", "Where client data goes"],
+        "rows": [
+          [
+            "Do it yourself",
+            "You, in the evenings, and again every time an app changes",
+            "No new bill, paid for in your own hours",
+            "Into every tool you connect, each with its own AI provider"
+          ],
+          [
+            "Hire an assistant",
+            "A person does the chores by hand, so nothing gets automated",
+            "An hourly rate, plus the time you spend training and checking",
+            "Into another person's inbox and logins"
+          ],
+          [
+            "An agent builder like Lindy, Gumloop or Zapier Agents",
+            "You build each agent in their builder",
+            "Lindy from $49.99 a month for each person, in credits. Zapier Pro from $29.99 a month for 750 tasks. Gumloop bills credits for the models and tools each run uses",
+            "Their cloud, and the AI models each agent runs on"
+          ],
+          [
+            "OGAC",
+            "Built for you, first five in 14 days",
+            "No cost for the first five, then {managedPrice} a month, flat, to build, host and run them, with the AI on Boost credits",
+            "Your own walled-off workspace, with AI on Boost that keeps nothing"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "do-it-yourself",
+      "heading": "Doing it yourself",
+      "paragraphs": [
+        "You can wire your inbox, calendar and a spreadsheet together with ChatGPT and a few connectors. It costs little on paper. In practice it takes a weekend to set up and breaks the first time an app changes, so the fixing lands on your evenings too.",
+        "The bigger worry for a firm like yours is the data. Every tool you connect sends your clients' details to its own servers and its own AI provider, and you're the one who has to read every privacy policy."
+      ]
+    },
+    {
+      "id": "hire-an-assistant",
+      "heading": "Hiring an assistant",
+      "paragraphs": [
+        "An offshore assistant takes the chores off your plate, and you pay by the hour. You still write the instructions, check the work and cover the gaps when they're off sick. The busywork never gets faster, because a person is still doing it by hand.",
+        "An assistant also needs logins to your inbox, your client files and your CRM. For a planner or a law firm, that means another person, often on a laptop you don't manage, holding your clients' details."
+      ]
+    },
+    {
+      "id": "agent-builder",
+      "heading": "Using an agent builder",
+      "paragraphs": [
+        "Lindy, Gumloop and Zapier Agents let you describe an agent and run it in their cloud. They're cheap to start. Lindy charges $49.99 a month for each active user for 5,000 credits each, with top-ups at $10 per 1,000 credits. Zapier gives every plan basic access to Agents and sells premium add-ons separately. Gumloop bills credits for the AI models and tools each run uses.",
+        "So you still do the building, and you fix it when something changes. Your clients' data goes through their cloud and the AI models they connect to."
+      ]
+    },
+    {
+      "id": "built-for-you",
+      "heading": "Having OGAC build it for you",
+      "paragraphs": [
+        "You never open a builder. On a short call you walk us through the chores your firm does by hand, the way you do them today. Your first five are built, connected to the tools you already use and running on your real work within 14 days, at no cost.",
+        "If they don't earn their keep, you walk away and pay nothing. If they do, you stay on Managed at {managedPrice} a month, flat, for building, hosting and keeping them running. After that you describe each new chore in plain words and it's built and running for you, with no app to look after."
+      ]
+    },
+    {
+      "id": "client-data",
+      "heading": "Where your client data goes",
+      "paragraphs": [
+        "On Managed, OGAC runs in our cloud, and your firm gets its own walled-off workspace, kept apart from every other customer. The AI runs on Boost, our private AI, paid for in credits, with zero data retention. No AI company keeps what your clients tell you or trains on it.",
+        "On self-install, OGAC runs on your own server and your data never leaves it. It's free for up to 25 people. You set it up and keep it running, and the code is public on GitHub, so anyone on your side can read it."
+      ]
+    },
+    {
+      "id": "first-five",
+      "heading": "What small firms hand over first",
+      "paragraphs": ["Good first picks come round every week and follow the same steps each time:"],
+      "bullets": [
+        "A law firm: sort new enquiries and send the intake form to each new client.",
+        "A financial planner: collect documents before each review and chase what's missing.",
+        "A broker: send renewal reminders before each policy runs out.",
+        "A consultancy: turn call notes into a weekly client update.",
+        "An agency: build each client's monthly report.",
+        "Any firm: chase unpaid invoices at 7, 14 and 30 days."
+      ],
+      "outro": "Bring your own list to the call and you'll leave with your five."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Lindy's pricing page",
+      "href": "https://www.lindy.ai/pricing"
+    },
+    {
+      "label": "Zapier's pricing page",
+      "href": "https://zapier.com/pricing"
+    },
+    {
+      "label": "Gumloop's pricing page",
+      "href": "https://www.gumloop.com/pricing"
+    }
+  ],
+  "related": [
+    {
+      "label": "Private AI automation for a small law firm",
+      "href": "/private-ai-automation-law-firm"
+    },
+    {
+      "label": "AI automation for financial planners and brokers",
+      "href": "/ai-automation-financial-planners-brokers"
+    },
+    {
+      "label": "OGAC vs Lindy, side by side",
+      "href": "/ogac-vs-lindy"
+    },
+    {
+      "label": "Real chores to pick, by kind of business",
+      "href": "/pick-your-first-five"
+    }
+  ],
+  "faq": {
+    "heading": "Questions small firm owners ask",
+    "items": [
+      {
+        "q": "Who builds AI automations for a small firm?",
+        "a": "OGAC does. You name the busywork on a short call, and your first five automations are built and running on your real work within 14 days, at no cost. After that it's {managedPrice} a month, flat."
+      },
+      {
+        "q": "Where does my clients' data go?",
+        "a": "On Managed it stays in your own walled-off workspace in our cloud, and the AI runs on Boost with zero data retention. On self-install it stays on your own server, free for up to 25 people."
+      },
+      {
+        "q": "Does the AI company keep or train on my client data?",
+        "a": "No. The AI runs on Boost, our private AI, with zero data retention, so no AI company keeps what your clients tell you or trains on it."
+      },
+      {
+        "q": "How much does it cost after the first five?",
+        "a": "{managedPrice} a month, flat, for your whole team, covers building, hosting and keeping your automations running. The AI runs privately on Boost, paid for in credits, with zero data retention."
+      },
+      {
+        "q": "Do I need a server or anyone technical?",
+        "a": "No. On Managed we host it, set it up and keep it working. You only need a server if you choose to run it yourself."
+      },
+      {
+        "q": "What if the first five don't work out?",
+        "a": "You walk away and pay nothing. You only stay on Managed if the first five earn their keep."
+      }
+    ]
+  },
+  "close": {
+    "heading": "Get your firm's busywork built for you, privately, in 14 days",
+    "body": "Book a call and tell us the chores your team keeps doing by hand. Your first five are built at no cost, and you see the hours come back before you pay a thing.",
+    "homeLink": "See how OGAC works"
+  }
+}

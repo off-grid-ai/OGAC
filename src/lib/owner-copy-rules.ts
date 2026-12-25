@@ -23,6 +23,10 @@ export const OWNER_COPY_RULES = {
   consoleName: /Off Grid AI Console|\bConsole\b/,
   // Defensive or dated copy reads unsure (seo-aeo-geo): no "checked on", "as of", "to be fair".
   defensive: /\bwe make\b|\bchecked\b|haven't|to be fair|\bweigh\b|\bas of\b/i,
+  // The AI runs on Boost, and Boost is sold in credits (Mac, 25 Dec 2026). So no page may promise "no
+  // credits", a bill that never moves, or Boost thrown in with the monthly fee.
+  creditClaim:
+    /no credits|never credits|without credits|credits to (count|run out|buy)|no per-run|per-run (fees?|bill)|no surprises|counts nothing|no meter|never moves|boost included|included,? on boost|ai on boost included|run as much as you like|whatever runs|however much it runs/i,
 } as const;
 
 export type OwnerCopyRule = keyof typeof OWNER_COPY_RULES;
