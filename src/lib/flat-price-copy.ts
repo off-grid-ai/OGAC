@@ -97,6 +97,7 @@ export const FLAT_PRICE = {
     table: {
       heading: 'Same chores. A different bill.',
       rows: { month: 'A month', metered: 'Credits or tasks that run out', built: 'Built for you' },
+      noMeter: 'No credits to run out',
       yes: 'Yes',
       no: 'No',
     },
