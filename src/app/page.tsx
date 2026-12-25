@@ -39,7 +39,7 @@ export default function LandingPage() {
         {/* ── Hero: who it's for, the promise, the one button, then the product turning a sentence into a run. */}
         <section id="hero" className={`${WRAP} pb-8 pt-12 text-center lg:pb-12 lg:pt-16`}>
           <p className="o-read o-muted">{c.hero.forWho}</p>
-          <h1 className="o-hero mx-auto mt-4 max-w-[18ch]">{c.hero.headline}</h1>
+          <h1 className="o-hero mx-auto mt-4 max-w-[14ch]">{c.hero.headline}</h1>
           <OfferViewed position="hero" className="mt-8 flex flex-col items-center">
             <BookCallDialog
               label={c.cta}

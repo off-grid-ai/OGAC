@@ -789,27 +789,41 @@ body {
 
 /* ── Owner pages: the marketing site for owners (home, flat price, comparisons) ──────────────────
    Scoped to [data-og-owner] (components/OwnerPage.tsx). Built to Mac's ui-balance and ui-no-slop
-   rules (25 Dec 2026): one continuous flat ground, depth from one tonal step plus one soft shadow
-   (never borders, glass, glow or a dot field), one type scale (12 14 16 20 28 40), the 4px spacing
-   scale, and emerald only on Book a call. */
+   rules (25 Dec 2026): one continuous flat ground, depth from one tonal step plus light from above
+   (a top highlight, a hairline edge and tinted layered shadows; never thick borders, glass, glow or a
+   dot field), one type scale, the 4px spacing scale, emerald only on actions and done states, and one
+   mint field behind the hero product. */
 [data-og-owner] {
-  --o-ground: #0a0a0a;
-  --o-raised: #161616;
-  --o-inset: #202020;
-  --o-text: #f5f5f5;
-  --o-muted: #a3a3a3;
-  --o-shadow: 0 1px 2px rgb(0 0 0 / 0.5), 0 24px 48px -24px rgb(0 0 0 / 0.7);
+  /* Neutrals carry a trace of the emerald (hue 165 in OKLCH) so they read warm-alive, not sterile. */
+  --o-ground: oklch(15.5% 0.006 165);
+  --o-raised: oklch(20.5% 0.008 165);
+  --o-inset: oklch(24.5% 0.009 165);
+  --o-text: oklch(97% 0.004 165);
+  --o-muted: oklch(72% 0.01 165);
+  /* Light from above: a 1px top highlight, a hairline edge, a tight contact shadow and a wide soft one,
+     tinted with the ground's hue (never pure black). */
+  --o-shadow:
+    inset 0 1px 0 rgb(255 255 255 / 0.06), 0 0 0 1px rgb(255 255 255 / 0.05),
+    0 1px 2px oklch(5% 0.01 165 / 0.6), 0 24px 48px -24px oklch(5% 0.02 165 / 0.8);
+  --o-shadow-lift:
+    inset 0 1px 0 rgb(255 255 255 / 0.08), 0 0 0 1px rgb(255 255 255 / 0.07),
+    0 2px 4px oklch(5% 0.01 165 / 0.6), 0 32px 56px -24px oklch(5% 0.02 165 / 0.9);
   --color-border: transparent;
   background-color: var(--o-ground);
   color: var(--o-text);
 }
 [data-theme='light'] [data-og-owner] {
-  --o-ground: #f5f5f4;
+  --o-ground: oklch(97.2% 0.005 165);
   --o-raised: #ffffff;
-  --o-inset: #f0f0ef;
-  --o-text: #0a0a0a;
-  --o-muted: #525252;
-  --o-shadow: 0 1px 2px rgb(0 0 0 / 0.05), 0 24px 48px -24px rgb(0 0 0 / 0.16);
+  --o-inset: oklch(95.4% 0.007 165);
+  --o-text: oklch(17% 0.01 165);
+  --o-muted: oklch(44% 0.012 165);
+  --o-shadow:
+    inset 0 1px 0 rgb(255 255 255 / 0.9), 0 0 0 1px oklch(30% 0.03 165 / 0.07),
+    0 1px 2px oklch(30% 0.03 165 / 0.08), 0 24px 48px -24px oklch(35% 0.05 165 / 0.22);
+  --o-shadow-lift:
+    inset 0 1px 0 rgb(255 255 255 / 0.9), 0 0 0 1px oklch(30% 0.03 165 / 0.09),
+    0 2px 4px oklch(30% 0.03 165 / 0.1), 0 32px 56px -24px oklch(35% 0.05 165 / 0.3);
 }
 /* One continuous ground: the page paints it, so the living field and the root colour never show. */
 html:has([data-og-owner]) {
@@ -871,6 +885,39 @@ body:has([data-og-owner]) .og-living-field {
   background-color: var(--o-raised);
   border-radius: 16px;
   box-shadow: var(--o-shadow);
+}
+
+/* Feel: cards that can be acted on lift 2px on hover; every button and chip presses to 0.97. Springy
+   ease-out, transform and shadow only, and none of it under reduced motion. */
+[data-og-owner] .o-lift {
+  transition:
+    transform 220ms cubic-bezier(0.34, 1.4, 0.64, 1),
+    box-shadow 220ms ease-out;
+}
+@media (hover: hover) {
+  [data-og-owner] .o-lift:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--o-shadow-lift);
+  }
+}
+[data-og-owner] :is(button, [data-slot='button'], a.o-press) {
+  transition:
+    transform 120ms ease-out,
+    background-color 150ms ease-out,
+    color 150ms ease-out;
+}
+[data-og-owner] :is(button, [data-slot='button'], a.o-press):active {
+  transform: scale(0.97);
+}
+@media (prefers-reduced-motion: reduce) {
+  [data-og-owner] .o-lift,
+  [data-og-owner] :is(button, [data-slot='button'], a.o-press) {
+    transition: none;
+  }
+  [data-og-owner] .o-lift:hover,
+  [data-og-owner] :is(button, [data-slot='button'], a.o-press):active {
+    transform: none;
+  }
 }
 [data-og-owner] .o-inset {
   background-color: var(--o-inset);
@@ -962,11 +1009,16 @@ body:has([data-og-owner]) .og-living-field {
 /* The one hero headline per page: 32 on phones, 64 on wide screens (both on the type scale's display
    steps), tight leading, so the promise is the loudest thing on the first screen. */
 [data-og-owner] .o-hero {
-  font-size: clamp(32px, 20px + 3.3vw, 64px);
-  line-height: 1.05;
-  font-weight: 500;
-  letter-spacing: -0.02em;
+  font-size: clamp(40px, 24px + 4.2vw, 80px);
+  line-height: 1;
+  font-weight: 600;
+  letter-spacing: -0.035em;
 }
+
+/* The mint field: the drawings' own colour as one flat ground, used once, behind the product. */
+[data-og-owner] { --o-field: #e3f4ec; }
+[data-theme='dark'] [data-og-owner] { --o-field: #10261d; }
+[data-og-owner] .o-field { background: var(--o-field); }
 
 /* The closing ask: the one inverted surface on the page (text tone as ground), so the last ask stands
    apart from every card above it. Its own muted text follows the flip. */

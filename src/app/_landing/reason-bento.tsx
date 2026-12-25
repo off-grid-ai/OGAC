@@ -13,7 +13,7 @@ export function ReasonBento() {
       {c.items.map((r, i) => (
         <li
           key={r.name}
-          className={`o-card grid grid-cols-[1fr_96px] items-center gap-4 p-4 sm:grid-cols-[1fr_160px] sm:gap-6 sm:p-6 ${SPANS[i]}`}
+          className={`o-card o-lift grid grid-cols-[1fr_120px] items-center gap-4 p-4 sm:grid-cols-[1fr_220px] sm:gap-6 sm:p-6 lg:min-h-[260px] ${SPANS[i]}`}
         >
           <div>
             {i === 1 ? (
@@ -22,9 +22,9 @@ export function ReasonBento() {
                 <span className="o-body o-muted">{LANDING.price.managed.suffix}</span>
               </p>
             ) : null}
-            <h3 className={`o-lead font-medium ${i === 1 ? 'mt-2' : ''}`}>{r.name}</h3>
+            <h3 className={`o-title ${i === 1 ? 'mt-2' : ''}`}>{r.name}</h3>
           </div>
-          <SpotDrawing spot={REASON_SPOTS[i]} className="w-full" sizes="160px" />
+          <SpotDrawing spot={REASON_SPOTS[i]} className="w-full" sizes="220px" />
         </li>
       ))}
     </ul>
