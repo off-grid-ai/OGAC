@@ -30,6 +30,9 @@ export const INDEXED_PATHS = [
   '/start',
   '/ai-automation-flat-price',
   '/ogac-vs-lindy',
+  '/ogac-vs-gumloop',
+  '/ogac-vs-zapier-agents',
+  '/ogac-vs-replit-and-lovable',
   // The guides (src/lib/guides/index.ts); test/guides.test.ts fails if one is missing here.
   '/best-flat-price-ai-automation-tool',
   '/zapier-alternative-done-for-you',
