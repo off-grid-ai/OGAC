@@ -1099,3 +1099,30 @@ body:has([data-og-owner]) .og-living-field {
 @media (prefers-reduced-motion: reduce) {
   [data-og-owner] details::details-content { transition: none; }
 }
+
+/* Smooth moves on owner pages (Mac, 27 Dec 2026: header clicks felt snappy). In-page links (How it works,
+   Price, Questions) glide to their section and stop below the sticky 64px header. Moving to another page
+   fades and lifts the new content in: client navigations replay this entrance on the fresh <main>, and full
+   page loads cross-fade where the browser supports view transitions. The reduced-motion block above turns
+   all of it off. */
+html:has([data-og-owner]) {
+  scroll-behavior: smooth;
+  scroll-padding-top: 80px;
+}
+@view-transition {
+  navigation: auto;
+}
+@keyframes og-page-in {
+  /* 0.01, not 0, so the hero still counts for Largest Contentful Paint from the first frame. */
+  from {
+    opacity: 0.01;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+[data-og-owner] main {
+  animation: og-page-in 320ms var(--og-ease, cubic-bezier(0.2, 0, 0, 1)) both;
+}
