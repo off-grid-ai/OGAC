@@ -147,6 +147,7 @@ const GUIDE_TOPICS: Record<string, TopicId> = {
   '/ai-consultants-for-small-business': 'by-business',
   '/ai-automation-consultant': 'by-business',
   '/ai-automation-agency-for-small-business': 'by-business',
+  '/features': 'getting-started',
 };
 
 // Featured is three real articles. /pick-your-first-five is the offer page, so it lives in Getting started only.

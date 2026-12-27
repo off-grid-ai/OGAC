@@ -27,7 +27,9 @@ export const LANDING = {
     { label: 'Questions', href: '#questions' },
   ],
   footerLinks: [
+    { label: 'What OGAC does', href: '/features', group: 'Start' },
     { label: 'Articles', href: '/articles', group: 'Start' },
+    { label: 'Self-install guide', href: '/handbook', group: 'Start' },
     { label: 'Pick your first five', href: '/pick-your-first-five', group: 'Start' },
     {
       label: 'AI automation built and run for one monthly fee',

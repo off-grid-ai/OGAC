@@ -1,0 +1,113 @@
+{
+  "path": "/features",
+  "question": "What does OGAC do?",
+  "meta": {
+    "title": "What OGAC Does: Your Busywork, Built and Run for You",
+    "description": "What OGAC does for a small firm: it builds your automations from plain words, runs them for you and keeps client data private. First five free in 14 days.",
+    "published": "2026-12-27",
+    "modified": "2026-12-27"
+  },
+  "hero": {
+    "forWho": "For owners with a team under 10",
+    "headline": "What does OGAC do?",
+    "answer": "OGAC takes the busywork you describe and turns it into automations that run on their own. We build your first five in 14 days at no cost, then host them, watch them and fix them for {managedPrice} a month. The AI runs privately on Boost credits, so your clients' data stays yours.",
+    "offer": "Your first five automations, built in 14 days, at no cost."
+  },
+  "glance": {
+    "heading": "At a glance",
+    "items": [
+      "You describe a chore in plain words, and it gets built for you.",
+      "Your automations run on their own, and we keep them running.",
+      "Your own walled-off workspace, with the AI on Boost and zero data retention.",
+      "{managedPrice} a month on Managed, or free on your own server for up to 25 people."
+    ]
+  },
+  "sections": [
+    {
+      "id": "what-it-does",
+      "heading": "What OGAC does, in one paragraph",
+      "paragraphs": [
+        "Every small firm has the same pile of jobs that eat the week: chasing clients for documents, copying details from emails into a spreadsheet, writing the same three replies, sending reminders, building the Monday report. OGAC turns those jobs into automations that run without you. You tell us what the chore is, we build it, and from then on it happens by itself.",
+        "You never open a builder, learn a tool or wire one app to another. When you want something new, you say it in plain words and it gets added. That is the whole product: your busywork, built and running for you."
+      ]
+    },
+    {
+      "id": "built-for-you",
+      "heading": "It builds automations from plain words",
+      "paragraphs": [
+        "Most automation tools hand you a blank canvas and expect you to draw the steps. OGAC starts from a sentence. For example, you might say: when a new client emails us, save their details, send our welcome pack and remind me to call them in two days. That becomes an automation that runs every time a new client writes in.",
+        "Your first five are built for you on a call and go live on your real work within 14 days, at no cost. After that you can keep asking for more, and they are added for the same monthly fee."
+      ],
+      "bullets": [
+        "Client intake: details saved, welcome pack sent, follow-up booked.",
+        "Chasing: reminders for missing documents or unpaid invoices, sent on a schedule you set.",
+        "Inbox sorting: emails filed against the right client, with routine replies drafted.",
+        "Reports: the numbers you pull together by hand each week, sent to you ready to read."
+      ]
+    },
+    {
+      "id": "runs-for-you",
+      "heading": "It runs them and keeps them working",
+      "paragraphs": [
+        "An automation you have to babysit is just a new chore. On Managed, we host every automation, watch it run, apply updates and fix whatever breaks. When one of your apps changes or a step stops working, that is our problem, not yours.",
+        "{managedPrice} a month covers building, hosting and keeping your automations running for your whole team, however many automations you add. The AI the automations use runs on Boost, paid for in Boost credits as your automations use it."
+      ]
+    },
+    {
+      "id": "private",
+      "heading": "It keeps your clients' data private",
+      "paragraphs": [
+        "If you hold client data, the worry with AI is where that data goes. With OGAC your workspace is walled off from everyone else's. The AI runs on Boost, our private AI with zero data retention, so no AI company keeps what your clients tell you or trains on it.",
+        "If you would rather keep everything on a machine you control, you can run OGAC on your own server for free, for up to 25 people. Our self-install guide shows how."
+      ]
+    },
+    {
+      "id": "compare",
+      "heading": "How it compares with doing it yourself",
+      "table": {
+        "columns": ["", "Doing it yourself", "OGAC Managed"],
+        "rows": [
+          ["Who builds it", "You, in a tool you have to learn", "We do, from your plain description"],
+          ["Who keeps it running", "You, when it breaks", "We do"],
+          ["Where client data goes", "Wherever each tool sends it", "Your own workspace, AI on Boost with zero data retention"],
+          ["What you pay", "Your time, plus each tool's plan", "{managedPrice} a month, with the AI on Boost credits"],
+          ["How you start", "A blank page", "Five automations built in 14 days at no cost"]
+        ]
+      },
+      "outro": "If you enjoy building and have the time, a tool you set up yourself can be the cheaper route. If you would rather get the hours back, OGAC does the building and the looking after."
+    },
+    {
+      "id": "who",
+      "heading": "Who it is for",
+      "paragraphs": [
+        "OGAC is for owners with a team under ten: consultancies, agencies, small software firms and practices like law, financial planning and insurance broking. Most have tried an automation tool and given up, or never had the time to start. If you know AI should save you hours and you hold client data you cannot leak, it is built for you.",
+        "It is made by Wednesday, the team behind Off Grid AI. Over a hundred thousand people have downloaded Off Grid AI, and hundreds pay for it. You can read every line of OGAC's code on GitHub before we talk."
+      ]
+    }
+  ],
+  "sources": [
+    { "label": "OGAC's code on GitHub", "href": "https://github.com/off-grid-ai/OGAC" }
+  ],
+  "related": [
+    { "label": "Pick the five chores to hand over first", "href": "/pick-your-first-five" },
+    { "label": "AI automation built and run for one monthly fee", "href": "/ai-automation-flat-price" },
+    { "label": "Is it safe to put client data into AI tools?", "href": "/client-data-ai-tools-checklist" },
+    { "label": "All articles", "href": "/articles" }
+  ],
+  "faq": {
+    "heading": "Questions owners ask about OGAC",
+    "items": [
+      { "q": "Do I need to know how to build automations?", "a": "No. You describe the chore in plain words and it is built for you. You never open a builder or learn a tool." },
+      { "q": "Do I need a server?", "a": "No. On Managed there is nothing for you to set up or buy. If you would rather run it on your own server, that is free for up to 25 people." },
+      { "q": "Does it work with the tools I already use?", "a": "Yes. Your automations are hooked up to the tools you already use, and more get added whenever you ask." },
+      { "q": "What does it cost?", "a": "Your first five are built in 14 days at no cost. After that Managed is {managedPrice} a month for building, hosting and keeping them running, and the AI runs on Boost credits." },
+      { "q": "Where does my clients' data go?", "a": "Into your own walled-off workspace. The AI runs on Boost with zero data retention, so no AI company keeps it or trains on it." },
+      { "q": "What if it does not work for us?", "a": "You see your first five running on your real work before you pay anything. If they do not earn their keep, you walk away and pay nothing." }
+    ]
+  },
+  "close": {
+    "heading": "See it run on your own busywork",
+    "body": "Book a call and tell us the chores your team keeps doing by hand. Your first five are built at no cost, and you see the hours come back before you decide.",
+    "homeLink": "See how OGAC works"
+  }
+}

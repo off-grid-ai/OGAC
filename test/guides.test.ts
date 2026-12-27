@@ -32,8 +32,8 @@ const visible = (g: (typeof GUIDES)[number]) => {
 };
 const routeFile = (path: string) => new URL(`../src/app${path}/page.tsx`, import.meta.url);
 
-test('there are 78 guides, each at its own path', () => {
-  assert.equal(GUIDES.length, 78);
+test('there are 79 guides, each at its own path', () => {
+  assert.equal(GUIDES.length, 79);
   assert.equal(new Set(GUIDES.map((g) => g.path)).size, GUIDES.length);
   for (const g of GUIDES) assert.equal(guideAt(g.path), g);
   assert.throws(() => guideAt('/nope'));

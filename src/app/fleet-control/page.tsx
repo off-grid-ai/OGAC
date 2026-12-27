@@ -20,8 +20,11 @@ import {
   Sparkle,
   UsersThree,
 } from '@phosphor-icons/react/dist/ssr';
+import { headers } from 'next/headers';
 import Link from 'next/link';
+import { permanentRedirect } from 'next/navigation';
 import { PublicPage } from '@/components/PublicPage';
+import { isMarketingHost } from '@/lib/site-meta';
 import { Badge } from '@/components/ui/badge';
 import { BlurFade } from '@/components/ui/blur-fade';
 import { BorderBeam } from '@/components/ui/border-beam';
@@ -148,7 +151,9 @@ function Cards({ items, cols }: Readonly<{ items: Item[]; cols: string }>) {
   );
 }
 
-export default function FleetControlPage() {
+export default async function FleetControlPage() {
+  // Written for the on-prem host's buyers; owners on the marketing host get /features.
+  if (isMarketingHost((await headers()).get('host'))) permanentRedirect('/features');
   return (
     <PublicPage>
       <header className="sticky top-0 z-10 border-b border-border bg-background/80 backdrop-blur">
