@@ -1,0 +1,162 @@
+{
+  "path": "/ai-automation-cost-small-business",
+  "question": "how much does AI automation cost for a small business",
+  "meta": {
+    "title": "How Much Does AI Automation Cost a Small Business?",
+    "description": "What AI automation costs a small team, tool by tool, and the hours nobody prices in. OGAC is one monthly fee, and your first five are built at no cost.",
+    "published": "2026-12-27",
+    "modified": "2026-12-27"
+  },
+  "hero": {
+    "forWho": "For owners with a team under 10",
+    "headline": "How much does AI automation cost for a small business?",
+    "answer": "For a team under ten, the tools run from a free tier to a few hundred dollars a month, and the bigger cost is the hours you spend building and fixing. OGAC is {managedPrice} a month, flat, to build, host and keep your automations running, with the AI on Boost credits. Your first five are built in 14 days at no cost.",
+    "offer": "Your first five automations, built in 14 days, at no cost."
+  },
+  "glance": {
+    "heading": "At a glance",
+    "items": [
+      "Most tools start cheap and charge more for every extra run, seat or task.",
+      "The price on the page leaves out your hours: building, testing and fixing.",
+      "OGAC is {managedPrice} a month, flat, for the building, hosting and upkeep.",
+      "Your first five are built for you in 14 days, at no cost."
+    ]
+  },
+  "sections": [
+    {
+      "id": "three-costs",
+      "heading": "The three things you actually pay for",
+      "paragraphs": [
+        "Every AI automation bill is made of three parts, and most pricing pages only show you the first one.",
+        "First, the tool itself: a monthly plan, often per person. Second, the usage: every run uses tasks, credits or AI calls, and heavy months cost more. Third, the building and upkeep: someone has to set each automation up, test it on real work and fix it when an app changes. On most tools, that someone is you."
+      ]
+    },
+    {
+      "id": "price-by-tool",
+      "heading": "What a month costs on the tools owners try",
+      "paragraphs": [
+        "Here is what each tool charges a small team to start, straight from its own pricing page, and what happens when you use more."
+      ],
+      "table": {
+        "columns": ["", "Starts at", "When you use more", "Who builds it"],
+        "rows": [
+          [
+            "Zapier",
+            "$29.99 a month on Pro for 750 tasks, or $103.50 a month on Team for 2,000 tasks, billed monthly",
+            "You move up to a bigger task tier",
+            "You do"
+          ],
+          [
+            "Make",
+            "$9 a month for its paid plan",
+            "Extra credits at $1.80 per 1,000",
+            "You do"
+          ],
+          [
+            "n8n",
+            "€20 a month on Starter for 2,500 runs, or €50 a month on Pro for 10,000, billed yearly",
+            "You move up a plan",
+            "You do"
+          ],
+          [
+            "Lindy",
+            "$49.99 a month for each active user, with 5,000 credits each",
+            "Top-ups at $10 per 1,000 credits",
+            "You do"
+          ],
+          [
+            "OGAC",
+            "{managedPrice} a month, flat, for your whole team, with the AI on Boost credits",
+            "The monthly fee stays the same. The AI uses more Boost credits",
+            "Built for you, first five in 14 days"
+          ]
+        ]
+      },
+      "outro": "A five-person team on Lindy pays $249.95 a month before a single top-up, and still builds every agent itself."
+    },
+    {
+      "id": "your-hours",
+      "heading": "The cost nobody puts on the pricing page",
+      "paragraphs": [
+        "The cheapest plan is cheap because you do the work. You learn the tool, map out each chore, connect your inbox, calendar and spreadsheets, and test it until it runs. For a first automation, that's often a weekend.",
+        "Then an app changes a field, a login expires or a client sends a form in a new format, and it stops. You find out when a client asks why they never heard back. The fixing lands on your evenings, which were the hours you set out to save.",
+        "So when you compare prices, add the hours. Count the evenings you'll spend building and the ones you'll spend fixing, and value them at what your own time is worth."
+      ]
+    },
+    {
+      "id": "what-pushes-it-up",
+      "heading": "What makes the bill go up",
+      "paragraphs": ["Watch for these on any pricing page before you pay:"],
+      "bullets": [
+        "A price for each person, so every new hire adds to the bill.",
+        "Tasks or credits that run out, so a busy month costs more or your automations pause.",
+        "Premium apps or AI models that cost extra on top of the plan.",
+        "A cheap price that only holds if you pay for the whole year up front.",
+        "A freelancer to build it for you, paid by the hour, and again every time it breaks."
+      ]
+    },
+    {
+      "id": "does-it-pay",
+      "heading": "How to tell if it pays for itself",
+      "paragraphs": [
+        "Take the chores you'd hand over first and write down how long each takes a week. For example, chasing unpaid invoices, sorting new enquiries, sending the weekly client update, collecting documents before a review and building the monthly report. If each one takes an hour a week, that's about 20 hours a month back.",
+        "Now value those hours at what your time is worth, or what you'd pay someone to do them. If the number is bigger than the monthly fee plus the hours you'd spend building and fixing, it pays. Done-for-you wins this sum for most small firms, because the building and fixing hours drop to zero."
+      ]
+    },
+    {
+      "id": "ogac-cost",
+      "heading": "What OGAC costs, all of it",
+      "paragraphs": [
+        "Managed is {managedPrice} a month for your whole team. That pays for building your automations, hosting them and keeping them running when your apps change. The AI behind them runs privately on Boost and is paid for in Boost credits as your automations use it, with zero data retention.",
+        "Your first five are built for you in 14 days at no cost. If they don't earn their keep, you walk away and pay nothing. If they do, you stay on Managed and describe each new chore in plain words to get it built.",
+        "Want it on your own server instead? Self-install is free for up to 25 people. You set it up and keep it running yourself."
+      ]
+    }
+  ],
+  "sources": [
+    { "label": "Zapier's pricing page", "href": "https://zapier.com/pricing" },
+    { "label": "Make's pricing page", "href": "https://www.make.com/en/pricing" },
+    { "label": "n8n's pricing page", "href": "https://n8n.io/pricing/" },
+    { "label": "Lindy's pricing page", "href": "https://www.lindy.ai/pricing" }
+  ],
+  "related": [
+    { "label": "AI automation built and run for one monthly fee", "href": "/ai-automation-flat-price" },
+    { "label": "The best flat-price AI automation tool", "href": "/best-flat-price-ai-automation-tool" },
+    { "label": "OGAC vs Lindy, side by side", "href": "/ogac-vs-lindy" },
+    { "label": "Pick the five chores to hand over first", "href": "/pick-your-first-five" }
+  ],
+  "faq": {
+    "heading": "Questions owners ask about the cost",
+    "items": [
+      {
+        "q": "How much does AI automation cost for a small business?",
+        "a": "The tools start anywhere from a free tier to a few hundred dollars a month for a small team, plus usage, plus the hours you spend building and fixing. OGAC is {managedPrice} a month, flat, with the building and upkeep done for you and the AI on Boost credits."
+      },
+      {
+        "q": "Is there a free way to start?",
+        "a": "Yes. With OGAC your first five automations are built in 14 days at no cost, and you only stay on Managed if they earn their keep. Self-install is also free for up to 25 people if you'd rather run it on your own server."
+      },
+      {
+        "q": "Why does OGAC cost more than a $9 or $29.99 plan?",
+        "a": "Those plans sell you the tool, and you do the building and the fixing. {managedPrice} a month pays for the building, the hosting and the upkeep for your whole team, so the hours you meant to save stay saved."
+      },
+      {
+        "q": "What are Boost credits?",
+        "a": "Boost is our private AI. Your automations use Boost credits when the AI does work for them, and Boost keeps none of your data, so nothing your clients tell you is kept or trained on."
+      },
+      {
+        "q": "Do I pay more as my team grows?",
+        "a": "No. Managed is one monthly fee for your whole team. The AI uses more Boost credits as your automations do more work."
+      },
+      {
+        "q": "What if the first five don't work out?",
+        "a": "You walk away and pay nothing. You only go on Managed once you've seen the five running on your real work."
+      }
+    ]
+  },
+  "close": {
+    "heading": "See what it saves you before you pay a thing",
+    "body": "Book a call and tell us the chores your team keeps doing by hand. Your first five are built at no cost, and you see the hours come back before you decide.",
+    "homeLink": "See how OGAC works"
+  }
+}
