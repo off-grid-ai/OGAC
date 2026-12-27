@@ -28,8 +28,7 @@
       "heading": "What invoice processing is, and which parts AI can take",
       "paragraphs": [
         "Invoice processing is everything that happens between a supplier's invoice landing in your inbox and the payment going out. In most small firms it looks the same: someone opens the email, downloads the PDF, types the details into the accounting app, works out which client or project it belongs to, asks the owner if it's fine to pay, and files the PDF somewhere they'll never find it again.",
-        "AI is now good at the reading part. It can open a PDF or a photo of a receipt, find the supplier name, invoice number, date, amount, tax and line items, and put them in the right fields. That was the step that used to need a person, because every supplier lays out their invoice differently.",
-        "The parts that should stay with a person are the decisions: is this a real invoice, is the amount right, and should we pay it now. A good setup does the typing and the filing, then hands you a short list to approve."
+        "AI is now good at the reading part. It can open a PDF or a photo of a receipt, find the supplier name, invoice number, date, amount, tax and line items, and put them in the right fields. That was the step that used to need a person, because every supplier lays out their invoice differently."
       ],
       "bullets": [
         "Spot invoices in the shared inbox and save each attachment.",
@@ -160,10 +159,6 @@
       {
         "q": "Is it safe to let AI read invoices with client names on them?",
         "a": "It depends where the AI runs. On OGAC the AI runs on Boost with zero data retention, in your own walled-off workspace, so no AI company keeps or trains on what it reads."
-      },
-      {
-        "q": "What does it cost?",
-        "a": "Your first five automations are built in 14 days at no cost. Then it's {managedPrice} a month for your whole team, for the building, hosting and upkeep, with the AI on Boost credits."
       }
     ]
   },
