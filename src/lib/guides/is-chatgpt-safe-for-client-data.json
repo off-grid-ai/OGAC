@@ -1,0 +1,169 @@
+{
+  "path": "/is-chatgpt-safe-for-client-data",
+  "question": "Is ChatGPT safe for client data?",
+  "meta": {
+    "title": "Is ChatGPT Safe for Client Data?",
+    "description": "Whether ChatGPT is safe for client data depends on the plan: what OpenAI trains on and keeps, the settings to change, and how OGAC keeps client data private.",
+    "published": "2026-12-27",
+    "modified": "2026-12-27"
+  },
+  "hero": {
+    "forWho": "For small firms whose staff already use ChatGPT on client work",
+    "headline": "Is ChatGPT safe for client data?",
+    "answer": "ChatGPT is safe for client data only on a business plan: on a free or personal plan with default settings, OpenAI may train on what you type. OGAC goes further for your automations, with the AI on Boost keeping nothing. Your first five automations are built in 14 days at no cost, then it's {managedPrice} a month.",
+    "offer": "Your first five automations, built in 14 days, at no cost."
+  },
+  "glance": {
+    "heading": "At a glance",
+    "items": [
+      "Free, Plus and Pro may train on your chats unless you turn it off.",
+      "ChatGPT Business and OpenAI's other business plans don't train on your data by default.",
+      "On business plans, admins can set how long data is kept.",
+      "The plan your staff sign in to matters more than the plan you pay for."
+    ]
+  },
+  "sections": [
+    {
+      "id": "by-plan",
+      "heading": "What OpenAI does with your chats, by plan",
+      "paragraphs": [
+        "The same ChatGPT can be fine or not for client work, depending on the account. Here is what OpenAI's own pages say."
+      ],
+      "table": {
+        "columns": [
+          "Plan",
+          "Trains on your chats?",
+          "How long chats are kept"
+        ],
+        "rows": [
+          [
+            "Free, Plus and Pro",
+            "May, by default. You can turn it off.",
+            "Until you delete them"
+          ],
+          [
+            "Business",
+            "No, by default",
+            "Your organization can set how long data is kept"
+          ],
+          [
+            "Larger business plans and Edu",
+            "No, by default",
+            "Your organization can set how long data is kept"
+          ],
+          [
+            "Developer access",
+            "No, by default",
+            "Zero data retention is an option you can choose"
+          ]
+        ]
+      },
+      "outro": "Read OpenAI's retention policy for your plan before client data goes in."
+    },
+    {
+      "id": "settings",
+      "heading": "If your team uses a personal plan, change these settings",
+      "bullets": [
+        "Turn off Improve the model for everyone, under Settings, then Data controls.",
+        "Use a temporary chat for anything sensitive. OpenAI says temporary chats aren't used to improve models.",
+        "Skip the thumbs up and thumbs down buttons on client chats. OpenAI says feedback can still lead to the whole chat being used for training, even after you opt out."
+      ],
+      "outro": "Better still, move client work to a business account so it doesn't rely on each person's settings."
+    },
+    {
+      "id": "confidentiality",
+      "heading": "Client confidentiality is more than training",
+      "paragraphs": [
+        "Even on a business plan, client data leaves your firm and sits with OpenAI for a time. For lawyers, planners and brokers who owe clients a duty of confidence, that may need saying in your engagement letters. Your professional body, regulator or insurer may also have guidance on AI tools.",
+        "The safe pattern is simple: as few companies as possible holding client data, nobody training on it, and a clear answer when a client asks where their file went."
+      ]
+    },
+    {
+      "id": "example",
+      "heading": "An example from a small firm",
+      "paragraphs": [
+        "For example, say a six-person brokerage finds that three staff paste client emails into ChatGPT to draft replies, each on a personal Plus account. The fix this week is to put everyone on a business account and ban client work on personal ones.",
+        "The bigger fix is to stop pasting at all. Replies, chasers and summaries that come round every week can run as automations, in a private space the team never has to copy client data out of."
+      ]
+    },
+    {
+      "id": "when-chatgpt-is-fine",
+      "heading": "When ChatGPT is fine for client work",
+      "bullets": [
+        "Everyone is on the firm's Business account, or a larger business plan.",
+        "Your clients and your rules allow an outside AI company to handle their data.",
+        "You use it for one-off drafting, not chores that repeat every week."
+      ]
+    },
+    {
+      "id": "why-ogac",
+      "heading": "Why OGAC fits a small firm with client data",
+      "paragraphs": [
+        "OGAC builds your automations and runs them in your own walled-off workspace. The AI runs on Boost, our private AI, with zero data retention, so no AI company keeps what your clients tell you or trains on it.",
+        "Managed is {managedPrice} a month for building, hosting and upkeep, with the AI paid for in Boost credits. If a client wants everything on your own server, self-install is free for up to 25 people."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "OpenAI: how your data is used to improve model performance",
+      "href": "https://help.openai.com/en/articles/5722486-how-your-data-is-used-to-improve-model-performance"
+    },
+    {
+      "label": "OpenAI: business data privacy",
+      "href": "https://openai.com/business-data/"
+    }
+  ],
+  "related": [
+    {
+      "label": "Is it safe to put client data into AI tools?",
+      "href": "/client-data-ai-tools-checklist"
+    },
+    {
+      "label": "How a small company can use AI privately",
+      "href": "/private-ai-for-companies"
+    },
+    {
+      "label": "Private AI automation for a law firm",
+      "href": "/private-ai-automation-law-firm"
+    },
+    {
+      "label": "AI automation for financial planners and brokers",
+      "href": "/ai-automation-financial-planners-brokers"
+    }
+  ],
+  "faq": {
+    "heading": "Questions firms ask about ChatGPT and client data",
+    "items": [
+      {
+        "q": "Does ChatGPT train on my client data?",
+        "a": "On Free, Plus and Pro it may, unless you turn off Improve the model for everyone. On ChatGPT Business and its other business plans, OpenAI says it doesn't train on your data by default."
+      },
+      {
+        "q": "Is ChatGPT Business safe for confidential information?",
+        "a": "It doesn't train on your data by default, and your organization can set how long data is kept. The data still sits with OpenAI for a time, so check what your clients and your rules allow."
+      },
+      {
+        "q": "Are temporary chats private?",
+        "a": "OpenAI says temporary chats aren't used to improve its models. If you save one, it becomes a normal chat and follows your account's settings."
+      },
+      {
+        "q": "Is ChatGPT safe for lawyers?",
+        "a": "Only on a business account, and only within your professional rules and engagement letters. Never on a personal plan with default settings."
+      },
+      {
+        "q": "How does OGAC handle client data?",
+        "a": "Your automations run in your own walled-off workspace, and the AI runs on Boost with zero data retention. No AI company keeps what your clients tell you or trains on it."
+      },
+      {
+        "q": "What does OGAC cost?",
+        "a": "Your first five automations are built in 14 days at no cost. Then Managed is {managedPrice} a month for your whole team, with the AI on Boost credits."
+      }
+    ]
+  },
+  "close": {
+    "heading": "Stop pasting client data into chat",
+    "body": "Book a call and tell us the chores your team uses ChatGPT for. Your first five automations will be running in your own private workspace within 14 days, at no cost.",
+    "homeLink": "See how OGAC works"
+  }
+}

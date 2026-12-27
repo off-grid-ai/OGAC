@@ -1,0 +1,131 @@
+{
+  "path": "/best-ai-tools-for-consultants",
+  "question": "What are the best AI tools for consultants?",
+  "meta": {
+    "title": "Best AI Tools for Consultants, Picked by the Job",
+    "description": "The best AI tools for consultants depend on the job: drafting, building automations or handing admin off. OGAC builds your first five in 14 days at no cost.",
+    "published": "2026-12-27",
+    "modified": "2026-12-27"
+  },
+  "hero": {
+    "forWho": "For consultancy owners with a team under 10",
+    "headline": "What are the best AI tools for consultants?",
+    "answer": "The best AI tool depends on the job: a chat assistant for drafting, an automation tool if you like building, and OGAC if you want the admin done for you. OGAC builds your first five automations in 14 days at no cost, then it's {managedPrice} a month for your whole team, with private AI on Boost credits.",
+    "offer": "Your first five automations, built in 14 days, at no cost."
+  },
+  "glance": {
+    "heading": "Pick by the job",
+    "items": [
+      "Drafting and thinking: a chat assistant like ChatGPT or Claude",
+      "Simple automations you build yourself: Zapier or Make",
+      "Admin built and run for you, with client data kept private: OGAC",
+      "Start from the chore, then pick the tool"
+    ]
+  },
+  "sections": [
+    {
+      "id": "start-with-the-job",
+      "heading": "Start with the job, not the tool",
+      "paragraphs": [
+        "Lists of AI tools for consultants run to dozens of names, and most of them do one of three jobs. They help you write, they let you build automations, or they do the repeat work for you. Before you compare names, write down the three chores that ate the most of your last week. The right tool is the one that makes those chores go away.",
+        "For most small consultancies, those chores are admin: proposals, client updates, timesheets, invoices and chasing payment. Keep that list in front of you as you read the rest."
+      ]
+    },
+    {
+      "id": "chat-assistants",
+      "heading": "1. Chat assistants, for drafting and thinking",
+      "paragraphs": [
+        "ChatGPT and Claude are where most consultants begin. You paste in call notes and ask for a summary, a first-draft proposal or a plainer version of a dense paragraph. They're good thinking partners and quick to try.",
+        "The catch is that every task starts with you. Someone opens the window, pastes the notes in and copies the answer out, every single time. Nothing happens while you're with a client. And whatever you paste goes to that company, so read its terms on keeping and training on your data before client details go in."
+      ]
+    },
+    {
+      "id": "automation-tools",
+      "heading": "2. Automation tools, if you like building",
+      "paragraphs": [
+        "Zapier and Make connect your apps so a chore runs on its own: a new form fills a client folder, a signed contract sends a welcome email. Both let you add AI steps.",
+        "Zapier's free plan covers 100 tasks a month, and Pro starts at $29.99 a month billed monthly for 750 tasks. Every plan includes basic access to Zapier Agents, with premium add-ons sold separately. Make's free plan covers 1,000 credits a month, and its paid plan starts at $9 a month.",
+        "Either is a fine pick if you enjoy building. You learn the tool, build every automation and fix it when an app changes. That time comes out of your evenings, and your clients' data passes through their cloud and the AI providers they connect to."
+      ]
+    },
+    {
+      "id": "done-for-you",
+      "heading": "3. OGAC, if you want the admin done for you",
+      "paragraphs": [
+        "OGAC is for owners who tried a builder and gave up, or never started. On a short call you walk us through the chores your consultancy does by hand. Your first five automations are built and running on your real work within 14 days, at no cost. If they don't earn their keep, you walk away and pay nothing.",
+        "After that it's {managedPrice} a month for your whole team, covering building, hosting, updates and fixing whatever breaks, for as many automations as you add. You describe new ones in plain words. The AI runs privately on Boost, paid for in Boost credits, with zero data retention, inside your own walled-off workspace."
+      ]
+    },
+    {
+      "id": "compare",
+      "heading": "The three side by side",
+      "table": {
+        "columns": ["", "Chat assistant", "Automation tool", "OGAC"],
+        "rows": [
+          ["Who does the work", "You, one prompt at a time", "Your automations, once you build them", "Your automations, built for you"],
+          ["Your time", "Every task", "Learning, building and fixing", "A short call, then plain-words requests"],
+          ["Where client data goes", "That company's servers", "Their cloud and the AI each step uses", "Your own walled-off workspace, AI that keeps nothing"],
+          ["Best for", "Drafts and thinking", "Simple chores, if you enjoy building", "Repeat admin in a team under 10"]
+        ]
+      },
+      "outro": "Many consultancies use two of these: a chat assistant for drafting, and automations for the admin."
+    },
+    {
+      "id": "for-example",
+      "heading": "Picking tools, for example",
+      "paragraphs": [
+        "Say, for example, you run a three-person operations consultancy. Your list says proposals, Friday client updates and month-end invoices. A chat assistant helps with the proposal wording, so keep it. The updates and invoices repeat every week and month in the same way, so they belong in automations.",
+        "If one of you likes building, a Zapier or Make plan and a few weekends can cover the invoices. If nobody does, or client contracts say their data can't go through a chain of outside tools, have the automations built for you and kept private."
+      ]
+    },
+    {
+      "id": "when-not",
+      "heading": "When OGAC isn't the pick",
+      "bullets": [
+        "You only need help writing. A chat assistant does that.",
+        "You enjoy building and need one or two simple automations. A free plan costs less than {managedPrice} a month.",
+        "You need a custom app for a client. Hire an agency for that project."
+      ]
+    }
+  ],
+  "sources": [
+    { "label": "Zapier's pricing page", "href": "https://zapier.com/pricing" },
+    { "label": "Make's pricing page", "href": "https://www.make.com/en/pricing" }
+  ],
+  "related": [
+    { "label": "How a small consultancy can use AI", "href": "/ai-for-consultants" },
+    { "label": "AI automation tools for a small business", "href": "/ai-automation-tools-small-business" },
+    { "label": "Is ChatGPT safe for client data?", "href": "/is-chatgpt-safe-for-client-data" },
+    { "label": "What a month costs on each automation tool", "href": "/ai-automation-flat-price" }
+  ],
+  "faq": {
+    "heading": "Questions consultants ask about AI tools",
+    "items": [
+      {
+        "q": "What is the best AI for consultants?",
+        "a": "For drafting, a chat assistant like ChatGPT or Claude. For repeat admin you'd rather not build yourself, OGAC, where your first five automations are built in 14 days at no cost."
+      },
+      {
+        "q": "Is ChatGPT enough for a consultancy?",
+        "a": "For writing and thinking, often yes. It won't do a chore on its own while you're with a client, and someone has to paste the work in every time."
+      },
+      {
+        "q": "Should I use Zapier or Make?",
+        "a": "Either works if you enjoy building. Zapier's free plan covers 100 tasks a month and Make's covers 1,000 credits. You build and fix every automation yourself."
+      },
+      {
+        "q": "Which AI tools keep client data private?",
+        "a": "Read each tool's terms on keeping and training on your data. On OGAC your automations run in your own walled-off workspace and the AI runs on Boost with zero data retention."
+      },
+      {
+        "q": "How much does OGAC cost?",
+        "a": "Your first five automations are built in 14 days at no cost. Then it's {managedPrice} a month for your whole team, with the AI on Boost credits. Self-install on your own server is free for up to 25 people."
+      }
+    ]
+  },
+  "close": {
+    "heading": "Pick the chores first, then the tool",
+    "body": "Book a call, bring the three chores that ate your last week, and your first five automations will be running on your real work within 14 days, at no cost.",
+    "homeLink": "See how OGAC works"
+  }
+}

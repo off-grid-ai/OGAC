@@ -1,0 +1,133 @@
+{
+  "path": "/ai-for-health-insurance-brokers",
+  "question": "What can AI automate for a health insurance broker?",
+  "meta": {
+    "title": "AI for Health Insurance Brokers: What to Automate",
+    "description": "What a small health and benefits broker can hand to AI, from census collection to enrollment reminders, and how OGAC keeps health data private.",
+    "published": "2026-12-27",
+    "modified": "2026-12-27"
+  },
+  "hero": {
+    "forWho": "For health and benefits brokers with a team under 10",
+    "headline": "What can AI automate for a health insurance broker?",
+    "answer": "AI can take the admin around health and benefits: collecting employee census data, comparing renewal offers, sending enrollment reminders, answering routine plan questions and chasing missing forms. OGAC builds those automations for you and runs them privately, which matters with health data. Your first five are built in 14 days at no cost, then it's {managedPrice} a month.",
+    "offer": "Your first five automations, built in 14 days, at no cost."
+  },
+  "glance": {
+    "heading": "At a glance",
+    "items": [
+      "AI does the census, reminders and comparisons",
+      "Plan advice stays with your licensed people",
+      "Health data needs the tightest care of all",
+      "{managedPrice} a month on OGAC, with the AI on Boost credits"
+    ]
+  },
+  "sections": [
+    {
+      "id": "what-to-automate",
+      "heading": "What to hand to AI first",
+      "paragraphs": [
+        "Health and benefits broking has a season. For weeks before renewals and open enrollment, a small team does little but collect spreadsheets, compare offers and answer the same questions from employees. Most of it follows the same steps every year."
+      ],
+      "bullets": [
+        "Request the employee census from each group client and chase until it's complete and in the right format.",
+        "Read the renewal offers from carriers and lay out premiums, deductibles and networks side by side.",
+        "Send employees enrollment reminders before the window closes, with a list of who still needs to choose.",
+        "Draft answers to routine plan questions from your own plan summaries, for a person to approve.",
+        "Chase individual clients for missing applications and documents.",
+        "Remind individual clients of their renewal and anything they need to send.",
+        "Send the HR contact at each group a weekly status during enrollment."
+      ],
+      "outro": "Pick the five that take your team the most hours in season. That list is your first five."
+    },
+    {
+      "id": "options",
+      "heading": "Your options, and what each costs",
+      "table": {
+        "columns": ["Option", "What it costs you", "When it's the better pick"],
+        "rows": [
+          ["AI chat by hand", "Time on every task, and health data in a chat tool", "Drafting with no personal details"],
+          ["Your benefits system's own tools", "Often part of your plan", "Enrollment runs entirely inside it"],
+          ["Build it yourself in an automation tool", "Evenings to build, and you fix it when it breaks", "Someone on the team enjoys building"],
+          ["Seasonal temp or assistant", "An hourly rate, and training each year", "The work needs a person on every item"],
+          ["OGAC", "{managedPrice} a month, with the AI on Boost credits", "You want it built, run and kept working, privately"]
+        ]
+      },
+      "outro": "If your benefits system already handles enrollment reminders well, keep it. Automations earn their keep on the work between systems: inboxes, spreadsheets and carrier offers."
+    },
+    {
+      "id": "example",
+      "heading": "An example: a group renewal",
+      "paragraphs": [
+        "For example, a three-person benefits brokerage looks after forty small employer groups. Each renewal used to start with emailing the HR contact for an updated census, getting back a spreadsheet in a new layout, fixing it by hand and sending it to carriers.",
+        "With automations in place, the census request goes out on schedule with last year's file attached. When the reply comes in, AI reads it, maps it to the layout carriers expect and lists any missing birth dates or coverage tiers for the HR contact to fill in. When renewal offers arrive, a side-by-side comparison is waiting for the broker. During enrollment, employees who still need to choose get reminders, and the HR contact gets a weekly status. The broker spends their time on the recommendation and the meeting."
+      ]
+    },
+    {
+      "id": "health-data",
+      "heading": "Health data needs the tightest care",
+      "paragraphs": [
+        "Census files, applications and claims questions can carry protected health information. Under HIPAA, a business associate is someone who creates, receives, maintains or transmits protected health information on behalf of a covered entity, such as a health plan, and the definition reaches subcontractors who do that work for a business associate. If your firm handles health information in that way, every tool that touches it is part of the chain.",
+        "So the fewer companies that hold your clients' health data, the better. Ask any AI tool where the data goes, who keeps it and whether it trains on it, and talk to your compliance adviser about what your contracts require."
+      ]
+    },
+    {
+      "id": "judgment",
+      "heading": "What stays with your licensed people",
+      "paragraphs": [
+        "AI shouldn't recommend a plan, tell an employee what's covered or answer a claims question on its own. Those answers carry your licence and affect people's health care. Keep every client-facing answer behind a person's review. The automation drafts, you decide."
+      ]
+    },
+    {
+      "id": "why-ogac",
+      "heading": "Why OGAC fits a small health and benefits brokerage",
+      "paragraphs": [
+        "On OGAC your automations run in your own walled-off workspace, and the AI runs on Boost, our private AI, with zero data retention. No AI company keeps what your clients send or trains on it. If you'd rather keep everything on your own server, self-install is free for up to 25 people, and the code is public on GitHub.",
+        "You describe the chores on a short call, and your first five are running on your real work within 14 days, at no cost. Then it's {managedPrice} a month for your whole team, covering the building, hosting and upkeep, with the AI on Boost credits."
+      ]
+    }
+  ],
+  "sources": [
+    { "label": "45 CFR 160.103: HIPAA definitions, via Cornell Law School", "href": "https://www.law.cornell.edu/cfr/text/45/160.103" }
+  ],
+  "related": [
+    { "label": "What AI can do for a small insurance brokerage", "href": "/ai-for-insurance-brokers" },
+    { "label": "Can insurance brokers use Claude with client data?", "href": "/claude-ai-for-insurance-brokers" },
+    { "label": "Is it safe to put client data into AI tools?", "href": "/client-data-ai-tools-checklist" },
+    { "label": "Private AI for companies", "href": "/private-ai-for-companies" }
+  ],
+  "faq": {
+    "heading": "Questions health insurance brokers ask about AI",
+    "items": [
+      {
+        "q": "What can AI automate for a health insurance broker?",
+        "a": "Census collection, renewal comparisons, enrollment reminders, draft answers to routine plan questions and chasing missing forms."
+      },
+      {
+        "q": "Can AI clean up employee census spreadsheets?",
+        "a": "Yes. It reads spreadsheets in different layouts, maps them to the format carriers expect and lists what's missing for the HR contact to fill in."
+      },
+      {
+        "q": "Can AI answer employees' plan questions?",
+        "a": "It can draft answers from your own plan summaries, but a person should approve them before they go out."
+      },
+      {
+        "q": "Is it safe to put health data into AI?",
+        "a": "Only where you know where the data goes and that nobody keeps or trains on it. On OGAC the AI runs on Boost with zero data retention, in your own walled-off workspace."
+      },
+      {
+        "q": "Does OGAC handle HIPAA for me?",
+        "a": "No. It takes admin off your desk and keeps data private. You keep following your rules and contracts the way you do today."
+      },
+      {
+        "q": "What does it cost?",
+        "a": "Your first five automations are built in 14 days at no cost. Then it's {managedPrice} a month for your whole team, with the AI on Boost credits."
+      }
+    ]
+  },
+  "close": {
+    "heading": "Get through renewal season with hours to spare",
+    "body": "Book a call and tell us the chores that fill your enrollment season. Your first five automations are built at no cost and running on your real work within 14 days.",
+    "homeLink": "See how OGAC works"
+  }
+}

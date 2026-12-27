@@ -1,0 +1,138 @@
+{
+  "path": "/ai-for-consultants",
+  "question": "How can a small consultancy use AI?",
+  "meta": {
+    "title": "AI for Consultants: How a Small Consultancy Uses It",
+    "description": "How a small consultancy can use AI for drafts and the admin that repeats. OGAC builds your first five automations in 14 days at no cost.",
+    "published": "2026-12-27",
+    "modified": "2026-12-27"
+  },
+  "hero": {
+    "forWho": "For consultancy owners with a team under 10",
+    "headline": "How can a small consultancy use AI?",
+    "answer": "Use AI in two ways: as a writing partner you open by hand, and as automations that do your repeat admin on their own. OGAC builds the second kind for you. Your first five automations are built in 14 days at no cost, then it's {managedPrice} a month for your whole team, with the AI running privately on Boost credits.",
+    "offer": "Your first five automations, built in 14 days, at no cost."
+  },
+  "glance": {
+    "heading": "The short version",
+    "items": [
+      "Chat tools help you think and draft, one prompt at a time",
+      "Automations do the repeat admin with nobody at the keyboard",
+      "Most of the hours come back from the admin, not the drafting",
+      "OGAC builds your first five in 14 days at no cost, then {managedPrice} a month"
+    ]
+  },
+  "sections": [
+    {
+      "id": "two-kinds",
+      "heading": "The two ways consultants use AI",
+      "paragraphs": [
+        "Most consultants start with a chat tool like ChatGPT or Claude. You paste in notes, ask for a summary or a first draft, and edit what comes back. It's quick to try, and it helps with thinking work: shaping a proposal, testing an argument, rewriting a slide in plainer words.",
+        "The second way is automation. Instead of you asking each time, the AI does a chore on a schedule or when something arrives: a new call transcript, a signed contract, the end of the month. Nobody opens a chat window. The work is done when you look.",
+        "When people say generative AI for consultants, they usually mean the first kind. The hours you get back usually come from the second, because admin repeats every week and good advice rarely gets written the same way twice."
+      ]
+    },
+    {
+      "id": "what-to-hand-over",
+      "heading": "What a small consultancy can hand to AI first",
+      "paragraphs": [
+        "Start with chores that come round every week and get done the same way each time. These are good first picks:"
+      ],
+      "bullets": [
+        "Turn discovery call notes into a first-draft proposal for you to polish.",
+        "Send each client a short weekly update on where their project stands.",
+        "Fill in timesheets from your calendar and build each month's invoice.",
+        "Chase unpaid invoices with a polite nudge at 7, 14 and 30 days.",
+        "Sort your inbox each morning and flag what needs you today.",
+        "File signed contracts and meeting notes in the right client folder."
+      ],
+      "outro": "Keep the judgment calls for yourself: the advice, the pricing, the hard conversations. That's what clients pay you for."
+    },
+    {
+      "id": "options",
+      "heading": "Four ways to get it done, and what each costs you",
+      "paragraphs": [
+        "Once you know the chores, someone has to set them up and keep them running. You have four real choices, and each one costs a different mix of money and your own time."
+      ],
+      "table": {
+        "columns": ["", "What you do", "What it costs", "Best when"],
+        "rows": [
+          ["Chat tools by hand", "Paste notes in and copy answers out, every time", "A monthly seat for each person, plus your hours at the keyboard", "The task is one-off thinking or writing"],
+          ["Build it yourself", "Learn an automation tool, build each automation, fix it when an app changes", "A monthly plan plus your evenings", "You enjoy building and the chores are simple"],
+          ["Hire an AI consultant or agency", "Explain the work, review a plan, pay for the build", "A project fee, often with a support retainer after", "You need custom software or a large one-off project"],
+          ["OGAC", "Describe the chores on a short call", "First five at no cost, then {managedPrice} a month, with the AI on Boost credits", "You want the admin gone and client data kept private"]
+        ]
+      }
+    },
+    {
+      "id": "example",
+      "heading": "What it looks like, for example",
+      "paragraphs": [
+        "Take, for example, a four-person strategy consultancy. After every discovery call, someone spends an evening turning notes into a proposal. Every Friday, someone writes client updates. At month end, someone pulls hours into invoices and chases last month's late payers.",
+        "That's four chores, and each one repeats. Handed to automations, the proposal draft is waiting the morning after the call. Updates are drafted on Friday afternoon for a partner to approve. Invoices and reminders go out on their own. The partners still read every proposal before it's sent. They just stop typing the first draft."
+      ]
+    },
+    {
+      "id": "client-data",
+      "heading": "Keep client work private when you use AI",
+      "paragraphs": [
+        "Clients trust you with their numbers, plans and problems. Before you paste any of that into a chat tool, read what its terms say about keeping and training on your data, and make sure everyone on your team uses the same account settings.",
+        "On OGAC your automations run in your own walled-off workspace, separate from every other customer. The AI runs on Boost, our private AI, with zero data retention, so no AI company keeps what your clients tell you or trains on it. If a client insists on your own server, self-install is free for up to 25 people, with the code public on GitHub."
+      ]
+    },
+    {
+      "id": "when-not",
+      "heading": "When another route is the better pick",
+      "paragraphs": [
+        "OGAC isn't the right answer for every consultancy. Pick something else if:"
+      ],
+      "bullets": [
+        "You work alone and the admin takes you minutes a week. A chat tool by hand is enough.",
+        "You like building and your chores are simple. An automation tool's free plan costs less.",
+        "You need a custom app built for a client. That's a software project, and an agency fits it better.",
+        "No two pieces of your work are done the same way, so there's nothing to repeat."
+      ]
+    }
+  ],
+  "sources": [],
+  "related": [
+    { "label": "AI agents that do consultancy admin for you", "href": "/ai-agent-consultancy-admin" },
+    { "label": "The best AI tools for consultants, by job", "href": "/best-ai-tools-for-consultants" },
+    { "label": "What AI can automate for a management consultant", "href": "/ai-for-management-consultants" },
+    { "label": "Is ChatGPT safe for client data?", "href": "/is-chatgpt-safe-for-client-data" }
+  ],
+  "faq": {
+    "heading": "Questions consultancy owners ask about AI",
+    "items": [
+      {
+        "q": "What is generative AI good for in consulting?",
+        "a": "Drafting and thinking work: first-draft proposals, summaries of call notes, plainer rewrites of slides and reports. You still read every word, because the advice is yours."
+      },
+      {
+        "q": "Can AI replace a junior consultant?",
+        "a": "No. It can take the repeat admin off a junior's plate, like timesheets, updates and filing, so they spend more of the week on client work."
+      },
+      {
+        "q": "Do I need to learn to build automations?",
+        "a": "Not with OGAC. Your first five are built for you from the chores you name on a call. After that you describe new ones in plain words and they're built and running."
+      },
+      {
+        "q": "Is it safe to use AI with client data?",
+        "a": "It depends on the tool. On OGAC your automations run in your own walled-off workspace and the AI runs on Boost with zero data retention, so no AI company keeps your clients' details or trains on them."
+      },
+      {
+        "q": "How much does AI cost a small consultancy?",
+        "a": "A chat tool is a monthly seat for each person. On OGAC your first five automations are built in 14 days at no cost, then it's {managedPrice} a month for your whole team, with the AI on Boost credits."
+      },
+      {
+        "q": "Will it work with the tools we already use?",
+        "a": "Yes. Your automations work with the tools you already use, and the apps they need get connected for you, with more whenever you ask."
+      }
+    ]
+  },
+  "close": {
+    "heading": "Hand the admin to AI and keep the advice",
+    "body": "Book a call, bring the chores that eat your week, and your first five automations will be running on your real work within 14 days, at no cost.",
+    "homeLink": "See how OGAC works"
+  }
+}

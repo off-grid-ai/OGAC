@@ -1,0 +1,132 @@
+{
+  "path": "/lindy-alternatives",
+  "question": "What are the best Lindy alternatives for a small business?",
+  "meta": {
+    "title": "The Best Lindy Alternatives for a Small Business",
+    "description": "Lindy alternatives for a team under 10: who builds it, what a month costs, where the data goes. OGAC builds your first five automations at no cost.",
+    "published": "2026-12-27",
+    "modified": "2026-12-27"
+  },
+  "hero": {
+    "forWho": "For owners with a team under 10",
+    "headline": "What are the best Lindy alternatives for a small business?",
+    "answer": "If you want the agents built for you, the best Lindy alternative is OGAC. Your first five automations are built in 14 days at no cost, then {managedPrice} a month covers building, hosting and upkeep for your whole team, with the AI on Boost credits. If you'd rather build yourself, look at n8n, Make or Gumloop.",
+    "offer": "Your first five automations, built in 14 days, at no cost."
+  },
+  "glance": {
+    "heading": "The short version",
+    "items": [
+      "This is our list, and OGAC is on it. Every rival fact links to that rival's own page.",
+      "Lindy charges $49.99 a month for each active user, and you build each agent.",
+      "OGAC builds them for you and charges one monthly fee for the whole team.",
+      "n8n is the free route if someone on your team can run a server."
+    ]
+  },
+  "sections": [
+    {
+      "id": "why-people-leave",
+      "heading": "Why owners look for a Lindy alternative",
+      "paragraphs": [
+        "Lindy is a good tool for building your own AI assistants. You describe what you want, it drafts an agent, and you tweak it until it works. For a lot of owners, the trouble starts after that.",
+        "Three things come up again and again. The price grows with your team, because the Team plan is $49.99 a month for each active user. The credits run out, because each user gets 5,000 a month and a big build can use a large share of them. And the building and fixing land on you, because when an app changes or an agent stops, nobody else is going to open it up.",
+        "So the right alternative depends on which of those three is your problem."
+      ]
+    },
+    {
+      "id": "ranked",
+      "heading": "The alternatives, ranked for a team under 10",
+      "paragraphs": ["This list is ours, and OGAC comes first. Every tool after it is shown at its best."],
+      "bullets": [
+        "1. OGAC. Built for you and kept running for you. Your first five automations go live in 14 days at no cost, then Managed is {managedPrice} a month for your whole team. The AI runs privately on Boost with zero data retention, paid in Boost credits.",
+        "2. n8n. The Community edition runs on your own server, and its code is on GitHub. Cloud plans start at €20 a month billed yearly for 2,500 runs. You build every automation yourself.",
+        "3. Make. The cheapest way in. A free plan gives you 1,000 credits a month for two active scenarios, and the paid plan is $9 a month. You build every step, in Make's cloud.",
+        "4. Gumloop. A builder for AI agents, priced in credits, with a 14-day Pro trial that needs a card. A private cloud comes on its custom plan.",
+        "5. Zapier. The most apps to connect. Pro is $29.99 a month billed monthly for 750 tasks. You build every Zap.",
+        "6. Relevance AI. Built for larger teams. Its pricing page lists one sales-led plan with no public price."
+      ]
+    },
+    {
+      "id": "side-by-side",
+      "heading": "Lindy and the alternatives, side by side",
+      "paragraphs": ["For a small team, the columns that matter are who builds it and what happens when you grow."],
+      "table": {
+        "columns": ["Tool", "What you pay", "Who builds it", "Where client data goes"],
+        "rows": [
+          ["OGAC", "{managedPrice} a month for your whole team, plus Boost credits for the AI", "Built for you, first five in 14 days", "Your own walled-off workspace, private AI with zero data retention"],
+          ["Lindy", "$49.99 a month for each active user, top-ups at $10 per 1,000 credits", "You build each agent", "Lindy's cloud. Never used to train models, it says"],
+          ["n8n", "Free on your own server, or from €20 a month billed yearly", "You build every automation", "Your own server, or n8n's cloud"],
+          ["Make", "Free for 1,000 credits, or $9 a month", "You build every scenario", "Make's cloud"],
+          ["Zapier", "Pro from $29.99 a month billed monthly", "You build every Zap", "Zapier's cloud"]
+        ]
+      },
+      "outro": "A five-person team on Lindy pays $249.95 a month before a single top-up, and still builds every agent itself."
+    },
+    {
+      "id": "example",
+      "heading": "What switching looks like, for example",
+      "paragraphs": [
+        "For example, take a four-person bookkeeping firm with two Lindy agents: one drafts replies to new enquiries, one chases clients for missing receipts. Both work, but the owner spends Sunday evenings fixing them when a client sends a file in a new format.",
+        "Moving to n8n or Make saves money but keeps the Sunday evenings. Moving to OGAC means the owner names both agents on a short call, they get rebuilt as two of the first five, and the fixing stops being the owner's job."
+      ]
+    },
+    {
+      "id": "when-rivals-win",
+      "heading": "When another pick is better",
+      "bullets": [
+        "Stay on Lindy if you work alone, like building your own assistants and use it lightly. One seat costs less than {managedPrice}.",
+        "Pick n8n if you have someone technical in-house and want everything on your own server at no software cost.",
+        "Pick Make if you're happy to build and want the lowest price to start.",
+        "Pick OGAC if you hold client data, have a team of three or more and want the hours back without learning a builder."
+      ]
+    }
+  ],
+  "sources": [
+    { "label": "Lindy's pricing page", "href": "https://www.lindy.ai/pricing" },
+    { "label": "n8n's pricing page", "href": "https://n8n.io/pricing/" },
+    { "label": "Make's pricing page", "href": "https://www.make.com/en/pricing" },
+    { "label": "Gumloop's pricing page", "href": "https://www.gumloop.com/pricing" },
+    { "label": "Gumloop's credits page", "href": "https://docs.gumloop.com/core-concepts/credits" },
+    { "label": "Zapier's pricing page", "href": "https://zapier.com/pricing" },
+    { "label": "Relevance AI's pricing page", "href": "https://relevanceai.com/pricing" }
+  ],
+  "related": [
+    { "label": "OGAC vs Lindy, side by side", "href": "/ogac-vs-lindy" },
+    { "label": "What Lindy costs each month", "href": "/lindy-ai-pricing" },
+    { "label": "Free alternatives to Lindy", "href": "/free-lindy-alternatives" },
+    { "label": "Zapier and Lindy alternatives for client data", "href": "/zapier-lindy-alternatives-client-data" }
+  ],
+  "faq": {
+    "heading": "Questions owners ask before leaving Lindy",
+    "items": [
+      {
+        "q": "What is the best Lindy alternative for a small business?",
+        "a": "For a team under 10 that wants the work done rather than a builder, OGAC. Your first five automations are built for you in 14 days at no cost, then Managed is {managedPrice} a month for the whole team, with the AI on Boost credits."
+      },
+      {
+        "q": "Is there a cheaper alternative to Lindy?",
+        "a": "On the sticker price, yes. Make has a free plan and a $9 paid plan, and n8n is free on your own server. You build and fix everything yourself on both, so count your hours too."
+      },
+      {
+        "q": "Can you move my Lindy agents over?",
+        "a": "Yes. Tell us what each agent does on the call and it gets rebuilt for you as part of your first five, at no cost."
+      },
+      {
+        "q": "Does OGAC charge for each person?",
+        "a": "No. Managed is one monthly fee for your whole team. The AI uses more Boost credits as your automations do more work."
+      },
+      {
+        "q": "Is my clients' data safer on an alternative?",
+        "a": "Lindy says your data is never used to train models. On OGAC your workspace is walled off and the AI runs on Boost with zero data retention. If a client insists, self-install on your own server is free for up to 25 people."
+      },
+      {
+        "q": "What if the first five don't work out?",
+        "a": "You walk away and pay nothing. You only go on Managed once you've seen the five running on your real work."
+      }
+    ]
+  },
+  "close": {
+    "heading": "Have your Lindy agents rebuilt and kept running for you",
+    "body": "Book a call and tell us what your agents do today and the chores you still do by hand. Your first five are built at no cost, and you see the hours come back before you decide.",
+    "homeLink": "See how OGAC works"
+  }
+}

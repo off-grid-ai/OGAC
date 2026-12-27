@@ -1,0 +1,134 @@
+{
+  "path": "/ai-automation-vs-labor-costs",
+  "question": "Is AI automation cheaper than hiring?",
+  "meta": {
+    "title": "AI Automation vs Labor Costs: Is It Cheaper Than Hiring?",
+    "description": "AI automation against hiring an assistant: what each costs, what each is good at, and when to hire. OGAC builds your first five in 14 days at no cost.",
+    "published": "2026-12-27",
+    "modified": "2026-12-27"
+  },
+  "hero": {
+    "forWho": "For owners with a team under 10",
+    "headline": "Is AI automation cheaper than hiring?",
+    "answer": "For routine admin, usually yes: an automation runs every week for a fraction of a salary, and it never needs training twice. OGAC builds and runs your automations for {managedPrice} a month, with the AI on Boost credits, and your first five are built in 14 days at no cost. For judgment, client care and the phone, hire a person.",
+    "offer": "Your first five automations, built in 14 days, at no cost."
+  },
+  "glance": {
+    "heading": "At a glance",
+    "items": [
+      "A US admin assistant's median pay is just over forty-eight thousand dollars a year.",
+      "Add taxes, benefits, training and your time managing them.",
+      "Automation wins on repeat chores. People win on judgment.",
+      "OGAC: first five built in 14 days at no cost, then {managedPrice} a month."
+    ]
+  },
+  "sections": [
+    {
+      "id": "what-a-hire-costs",
+      "heading": "What a hire really costs",
+      "paragraphs": [
+        "The US Bureau of Labor Statistics puts the median pay for secretaries and administrative assistants at just over forty-eight thousand dollars a year in May 2025, or a little over twenty-three dollars an hour. Half earn more than that, half less.",
+        "The wage is only part of it. An employer also pays payroll taxes and often benefits, plus the equipment and software the person uses. Then there's your time: hiring, training, checking the work and covering when they're off.",
+        "An offshore virtual assistant usually costs less per hour. You still write the instructions, check the work and give them logins to your inbox and client files. The chores still get done by hand, one at a time."
+      ]
+    },
+    {
+      "id": "what-automation-costs",
+      "heading": "What automation costs",
+      "paragraphs": [
+        "Automation has three costs: the tool or service, the AI it uses, and the hours to build and keep it running. On a build-it-yourself tool the monthly price is low and the hours are yours. On a done-for-you service the monthly fee is higher and the hours are someone else's.",
+        "With OGAC, Managed is {managedPrice} a month for your whole team. That covers building, hosting and keeping every automation running. The AI runs on Boost and is paid for in Boost credits as your automations use it. Your first five are built in 14 days at no cost, so you see the result before you pay."
+      ]
+    },
+    {
+      "id": "side-by-side",
+      "heading": "Side by side",
+      "paragraphs": ["The two are good at different things. Here's how they compare on the work a small firm needs done:"],
+      "table": {
+        "columns": ["", "Hire an assistant", "AI automation"],
+        "rows": [
+          ["Routine chores that repeat", "Done by hand, at the pace of one person", "Runs on its own, every time, day or night"],
+          ["Judgment and client care", "Strong, with training", "Drafts and sorts. A person decides"],
+          ["Phone calls and in-person work", "Yes", "No"],
+          ["Sick days and holidays", "You cover the gaps", "Keeps running"],
+          ["Getting started", "Hiring and weeks of training", "With OGAC, first five running in 14 days"],
+          ["Access to client data", "Another person holds your logins", "With OGAC, a walled-off workspace and AI that keeps nothing"]
+        ]
+      }
+    },
+    {
+      "id": "for-example",
+      "heading": "For example: twenty hours of admin a month",
+      "paragraphs": [
+        "For example, a small accounting practice spends about an hour a week on each of five chores: chasing unpaid invoices, sorting new enquiries, sending the weekly client update, collecting documents before each review and building the monthly report. That's roughly 20 hours a month.",
+        "Hiring part-time to cover it means paying for those hours every month, plus training and checking. Automating it means the five chores run on their own, and the hours go back to the team for client work. Value those hours at what your own time is worth, then compare that with the monthly fee."
+      ]
+    },
+    {
+      "id": "when-to-hire",
+      "heading": "When hiring is the better choice",
+      "paragraphs": ["Hire a person, not an automation, when the work is mostly:"],
+      "bullets": [
+        "Answering the phone and greeting people.",
+        "Judgment calls that change every time, like handling an upset client.",
+        "Building relationships, selling or giving advice.",
+        "Physical work, like post, filing paper or running errands."
+      ],
+      "outro": "You can do both: automate the routine admin so the person you hire spends their time on the work only a person can do."
+    },
+    {
+      "id": "why-ogac",
+      "heading": "Why OGAC fits a firm deciding whether to hire",
+      "paragraphs": [
+        "OGAC is for owners with a team under 10 who hold client data they can't leak. Before you hire for admin, hand us the chores. Your first five are built, connected to the tools you already use and running on your real work within 14 days, at no cost.",
+        "If they take enough off your plate, Managed is {managedPrice} a month for your whole team. Your clients' details stay in your own walled-off workspace, and the AI runs privately on Boost with zero data retention."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "US Bureau of Labor Statistics: secretaries and administrative assistants, pay",
+      "href": "https://www.bls.gov/ooh/office-and-administrative-support/secretaries-and-administrative-assistants.htm"
+    }
+  ],
+  "related": [
+    { "label": "A virtual assistant or AI for admin", "href": "/virtual-assistant-vs-ai-admin" },
+    { "label": "An AI assistant for admin work", "href": "/ai-assistant-for-admin-work" },
+    { "label": "What AI automation costs a small business", "href": "/ai-automation-cost-small-business" },
+    { "label": "Pick the five chores to hand over first", "href": "/pick-your-first-five" }
+  ],
+  "faq": {
+    "heading": "Questions owners ask about automation and hiring",
+    "items": [
+      {
+        "q": "Is AI automation cheaper than hiring?",
+        "a": "For routine admin that repeats every week, usually yes. OGAC is {managedPrice} a month for your whole team, with the AI on Boost credits, and your first five are built at no cost. For judgment, the phone and client care, a person is still the right choice."
+      },
+      {
+        "q": "Will automation replace my assistant?",
+        "a": "It replaces chores, not people. You can use it to take routine admin off your assistant's plate so they spend their time on clients."
+      },
+      {
+        "q": "What about an offshore virtual assistant?",
+        "a": "It costs less per hour than a local hire, but the chores are still done by hand, and another person holds your logins and client details. Automation runs on its own and keeps your data in your own workspace."
+      },
+      {
+        "q": "How do I know if it pays for itself?",
+        "a": "List the chores you'd hand over and the hours each takes a week. Value those hours at what your time is worth. If that's more than the monthly fee, it pays."
+      },
+      {
+        "q": "How fast does it start saving time?",
+        "a": "With OGAC, your first five automations are running on your real work within 14 days of the call."
+      },
+      {
+        "q": "What if the first five don't work out?",
+        "a": "You walk away and pay nothing, and you can still hire if that suits you better."
+      }
+    ]
+  },
+  "close": {
+    "heading": "Try automation before you hire",
+    "body": "Book a call and tell us the admin you were about to hire for. Your first five are built at no cost, and you see the hours come back before you pay a thing.",
+    "homeLink": "See how OGAC works"
+  }
+}

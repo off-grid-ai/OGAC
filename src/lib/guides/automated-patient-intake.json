@@ -1,0 +1,128 @@
+{
+  "path": "/automated-patient-intake",
+  "question": "How can a small clinic automate patient intake with AI?",
+  "meta": {
+    "title": "Automated Patient Intake for a Small Clinic",
+    "description": "How a small clinic can automate patient intake, the privacy rule to check first, and what OGAC does and does not do for clinic admin.",
+    "published": "2026-12-27",
+    "modified": "2026-12-27"
+  },
+  "hero": {
+    "forWho": "For owners of small clinics and practices",
+    "headline": "How can a small clinic automate patient intake with AI?",
+    "answer": "For forms that hold health details, start with the online intake built into your practice software, because it is made for that data. OGAC does not claim HIPAA compliance. It builds and runs the admin around intake that your adviser approves, like reminders and chasing missing forms. Your first five automations are built in 14 days at no cost, then {managedPrice} a month, with the AI on Boost credits.",
+    "offer": "Your first five automations, built in 14 days, at no cost."
+  },
+  "glance": {
+    "heading": "Patient intake, at a glance",
+    "items": [
+      "In the US, a clinic that shares patient health information with a vendor needs a written agreement with that vendor.",
+      "Your practice software's own intake forms are usually the first place to look.",
+      "OGAC does not claim HIPAA compliance and does not answer calls.",
+      "OGAC builds and runs admin chores around intake, with the AI private on Boost."
+    ]
+  },
+  "sections": [
+    {
+      "id": "privacy-first",
+      "heading": "The privacy rule to settle before anything else",
+      "paragraphs": [
+        "Patient intake carries health information, and that changes what tools you can use. Under the US HIPAA Privacy Rule, a covered clinic may share protected health information with a vendor that handles it on the clinic's behalf only with satisfactory assurance that the vendor will safeguard it, and that assurance must be written down in a contract or other written agreement.",
+        "So before any AI tool touches a patient form, ask the vendor whether it will sign that agreement, and ask your compliance adviser whether the setup meets your obligations. If you are outside the US, your own country's health privacy law applies, and the same question is worth asking.",
+        "To be plain about us: OGAC does not claim HIPAA compliance. Treat it like any other vendor and get your adviser's view before patient health details go anywhere near it."
+      ]
+    },
+    {
+      "id": "options",
+      "heading": "Your options for automating intake",
+      "table": {
+        "columns": ["", "What it costs you", "Good for", "Watch out for"],
+        "rows": [
+          ["Paper or PDF forms", "Staff time to type them in", "Very small patient volume", "Typos, lost forms, waiting-room delays"],
+          ["Intake built into your practice software", "Often part of what you already pay", "Forms with health details, straight into the patient record", "Limited to what the software offers"],
+          ["Dedicated patient intake software", "A separate monthly fee", "Clinics that want richer forms and check-in", "Another vendor that needs that written agreement"],
+          ["OGAC for the admin around intake", "First five built in 14 days at no cost, then {managedPrice} a month, with the AI on Boost credits", "Chores your adviser approves, like reminders and chasing missing forms", "Not sold as a HIPAA product"]
+        ]
+      },
+      "outro": "For most small clinics, the honest order is: use your practice software's intake first, then automate the admin around it."
+    },
+    {
+      "id": "what-good-intake-does",
+      "heading": "What good automated intake does, step by step",
+      "bullets": [
+        "A new patient books, and the intake form goes out straight away with the booking confirmation.",
+        "The patient fills it in on their phone before the visit, instead of on a clipboard.",
+        "The answers land in the patient record without anyone typing them in again.",
+        "Patients who still owe the form get a polite reminder a day or two before.",
+        "Staff see a short list of who is ready and who still owes something.",
+        "After the visit, the follow-up and the next booking go out on time."
+      ]
+    },
+    {
+      "id": "where-ogac-fits",
+      "heading": "Where OGAC fits, and where it doesn't",
+      "paragraphs": [
+        "OGAC builds and runs automations from plain-words descriptions, then hosts them and fixes them when they break. For a clinic, that suits the admin chores your adviser is comfortable with, for example sending a reminder the day before every appointment, chasing patients who still owe their forms, sorting the practice inbox and flagging what needs a person today, or sending the team last week's numbers every Friday.",
+        "It does not answer phone calls, it is not a medical record system, and it does not make clinical decisions. If you want the data to stay on your own machine, self-install on your own server is free for up to 25 people, and you set it up and keep it running."
+      ]
+    },
+    {
+      "id": "example",
+      "heading": "For example: a three-room physio practice",
+      "paragraphs": [
+        "For example, a small physio practice uses its booking software's own online intake form for health history, so those answers go straight into the patient record.",
+        "Around that, the owner wants the admin gone: a reminder the day before each appointment, a nudge to patients who still owe the form, a weekly list of patients due a follow-up, and the Friday numbers sent to the team. After checking with their adviser what each chore may include, they name those on a call, and they run within 14 days at no cost."
+      ]
+    },
+    {
+      "id": "why-ogac",
+      "heading": "Why OGAC suits a small practice's admin",
+      "paragraphs": [
+        "You describe the chore and it's built for you. There's no tool to learn, and when something breaks it gets fixed. One monthly fee covers building, hosting and upkeep for as many automations as you add.",
+        "The AI runs on Boost, our private AI, with zero data retention, in a workspace walled off from every other customer. That keeps what passes through private, and it still doesn't replace the written agreement and adviser check above."
+      ]
+    }
+  ],
+  "sources": [
+    { "label": "45 CFR 164.502(e), disclosures to business associates (Cornell Law School)", "href": "https://www.law.cornell.edu/cfr/text/45/164.502" }
+  ],
+  "related": [
+    { "label": "Automate client intake with AI", "href": "/automate-client-intake-ai" },
+    { "label": "Private AI for companies", "href": "/private-ai-for-companies" },
+    { "label": "Is ChatGPT safe for client data?", "href": "/is-chatgpt-safe-for-client-data" }
+  ],
+  "faq": {
+    "heading": "Questions clinic owners ask about automated intake",
+    "items": [
+      {
+        "q": "Is OGAC HIPAA compliant?",
+        "a": "OGAC does not claim HIPAA compliance. Treat it like any vendor: ask your compliance adviser before patient health information goes through it."
+      },
+      {
+        "q": "What is the best way for a small clinic to automate intake?",
+        "a": "Start with the online intake forms in your practice software, so health details go straight into the record. Then automate the admin around it, like reminders and chasing missing forms."
+      },
+      {
+        "q": "Do I need an agreement with my intake software vendor?",
+        "a": "In the US, a covered clinic sharing protected health information with a vendor that handles it on its behalf needs that vendor's assurance in a written agreement. Your adviser can confirm what applies to you."
+      },
+      {
+        "q": "Can OGAC answer patient calls?",
+        "a": "No. OGAC does not answer phone calls. It builds and runs admin chores like reminders, inbox sorting and follow-ups."
+      },
+      {
+        "q": "What does OGAC cost?",
+        "a": "Your first five automations are built in 14 days at no cost. After that, {managedPrice} a month covers building, hosting, updates and fixes for your whole team. The AI runs on Boost, paid for in Boost credits."
+      },
+      {
+        "q": "Can I keep everything on my own server?",
+        "a": "Yes. Self-install is free for up to 25 people. You set it up and keep it running yourself, and the code is public on GitHub."
+      }
+    ]
+  },
+  "close": {
+    "heading": "Hand over the admin around intake",
+    "body": "Book a call and tell us which clinic chores eat your week. Five are built at no cost within 14 days. After that, one monthly fee covers building, hosting and upkeep, with the AI on Boost credits.",
+    "homeLink": "See how OGAC works"
+  }
+}

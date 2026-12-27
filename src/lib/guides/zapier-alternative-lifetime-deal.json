@@ -1,0 +1,126 @@
+{
+  "path": "/zapier-alternative-lifetime-deal",
+  "question": "Is a lifetime deal Zapier alternative worth it?",
+  "meta": {
+    "title": "Is a Lifetime Deal Zapier Alternative Worth It?",
+    "description": "When a lifetime deal on a Zapier alternative pays off, and what to read before you buy. Or OGAC builds your first five automations at no cost.",
+    "published": "2026-12-27",
+    "modified": "2026-12-27"
+  },
+  "hero": {
+    "forWho": "For owners tempted by a one-time price",
+    "headline": "Is a lifetime deal Zapier alternative worth it?",
+    "answer": "Sometimes, if your use is small and the tool is still around in three years, but you still build and fix every automation yourself. OGAC takes the other route: your first five automations are built for you in 14 days at no cost, then it's {managedPrice} a month to host and keep them running, with the AI on Boost credits.",
+    "offer": "Your first five automations, built in 14 days, at no cost."
+  },
+  "glance": {
+    "heading": "The short version",
+    "items": [
+      "A lifetime deal is one payment for a plan with fixed limits.",
+      "It pays off if the tool lasts and your use stays inside the limits.",
+      "You still learn the tool, build every automation and fix it.",
+      "OGAC builds your first five at no cost, so you can test before you pay anything."
+    ]
+  },
+  "sections": [
+    {
+      "id": "what-it-is",
+      "heading": "What a lifetime deal actually buys",
+      "paragraphs": [
+        "A lifetime deal is a one-time payment for a plan you keep, usually sold by a newer tool that wants early users and cash. It's tempting next to a monthly Zapier bill that grows with every task.",
+        "What you buy is a fixed plan: a set number of runs, steps or apps, at the tool as it is today. You don't buy someone to build your automations, and you don't buy a promise the tool will grow, or stay open."
+      ]
+    },
+    {
+      "id": "read-first",
+      "heading": "What to read before you buy",
+      "paragraphs": ["Every deal is different, so read its terms for these:"],
+      "bullets": [
+        "The limits. How many runs, steps and connected apps a month, and what happens when you hit them.",
+        "What \"lifetime\" means. The life of the product, not yours. Read what happens if it's sold or shut down.",
+        "Which features are in. New features are often for monthly customers only.",
+        "Which apps it connects to. A cheap tool that can't reach your accounting app is no saving.",
+        "Where your data goes. Ask where it runs and which AI company reads the text, if any.",
+        "Refunds. Most deals have a short window. Test it on a real chore inside that window."
+      ]
+    },
+    {
+      "id": "the-real-cost",
+      "heading": "The cost a one-time price leaves out",
+      "paragraphs": [
+        "The deal price is small. Your hours aren't. A newer tool usually has fewer guides, fewer ready-made steps and a smaller crowd to ask when you're stuck, so each automation can take longer to build than it would on Zapier.",
+        "Then you keep it running. When an app changes or a login expires, the automation stops and you fix it. A lifetime deal makes the tool cheap. It doesn't make the building and fixing cheap."
+      ]
+    },
+    {
+      "id": "example",
+      "heading": "For example: a bookkeeping practice",
+      "paragraphs": [
+        "For example, say you run a three-person bookkeeping practice and pay for Zapier Pro, which starts at $29.99 a month billed monthly for 750 tasks. A lifetime deal on a newer tool looks like it pays for itself within the year.",
+        "Then you count the rest. Rebuilding your six Zaps in a tool you don't know takes two weekends. One of your apps isn't on its list, so that chore stays manual. And when the tool changes its plans, you find out your tier doesn't get the new AI features.",
+        "On OGAC you'd tell us what the six Zaps do. Five are rebuilt for you within 14 days at no cost, and after that the sixth is one plain-words request on Managed."
+      ]
+    },
+    {
+      "id": "when-worth-it",
+      "heading": "When a lifetime deal is worth it",
+      "paragraphs": ["Buy the deal if:"],
+      "bullets": [
+        "Your use is small and steady, and sits well inside the limits.",
+        "You've tested it on a real chore inside the refund window.",
+        "You enjoy building and don't mind fixing.",
+        "You'd be fine losing the money if the tool closed."
+      ]
+    },
+    {
+      "id": "why-ogac",
+      "heading": "Why OGAC fits a firm that would rather not build",
+      "paragraphs": [
+        "Most owners looking at lifetime deals want the Zapier bill smaller. The bigger saving is usually the hours. OGAC builds your automations, hosts them and keeps them running for {managedPrice} a month for your whole team. The AI runs privately on Boost, paid in Boost credits as your automations use it, with zero data retention.",
+        "Your automations run in your own walled-off workspace, which matters if you hold client data. And if you want a price of zero for the software itself, self-install on your own server is free for up to 25 people, with the code public on GitHub."
+      ]
+    }
+  ],
+  "sources": [
+    { "label": "Zapier's pricing page", "href": "https://zapier.com/pricing" }
+  ],
+  "related": [
+    { "label": "Free Zapier alternatives", "href": "/free-zapier-alternatives" },
+    { "label": "Zapier is too expensive: what to switch to", "href": "/zapier-too-expensive" },
+    { "label": "What AI automation costs a small business", "href": "/ai-automation-cost-small-business" }
+  ],
+  "faq": {
+    "heading": "Questions owners ask about lifetime deals",
+    "items": [
+      {
+        "q": "Is a lifetime deal Zapier alternative worth it?",
+        "a": "It can be if your use is small, the tool connects to your apps and it's still running in a few years. You still build and fix every automation yourself, so count those hours too."
+      },
+      {
+        "q": "Does Zapier offer a lifetime deal?",
+        "a": "Zapier's pricing page lists a free plan and monthly or yearly plans. Pro starts at $19.99 a month billed yearly, or $29.99 billed monthly, for 750 tasks."
+      },
+      {
+        "q": "What happens if a lifetime deal tool shuts down?",
+        "a": "Your automations stop and you rebuild them somewhere else. Read the deal's terms on a sale or shutdown before you buy, and keep a list of what each automation does."
+      },
+      {
+        "q": "Does OGAC have a lifetime deal?",
+        "a": "No. Managed is {managedPrice} a month for building, hosting and keeping your automations running, with the AI on Boost credits. Your first five are built at no cost, and self-install is free for up to 25 people."
+      },
+      {
+        "q": "Can you move automations from a lifetime deal tool?",
+        "a": "Yes. Tell us what each one does on the call and it's rebuilt for you. Those count toward your first five."
+      },
+      {
+        "q": "What if OGAC's first five don't work out?",
+        "a": "You walk away and pay nothing. You only stay on Managed once you've seen them running on your real work."
+      }
+    ]
+  },
+  "close": {
+    "heading": "Try five automations before you pay anything",
+    "body": "Book a call and tell us the chores you want gone. Your first five are built and running within 14 days, at no cost, and you decide after.",
+    "homeLink": "See how OGAC works"
+  }
+}

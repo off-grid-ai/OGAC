@@ -1,0 +1,136 @@
+{
+  "path": "/n8n-hosting-cost",
+  "question": "How much does it cost to host n8n for a small business?",
+  "meta": {
+    "title": "How Much Does It Cost to Host n8n?",
+    "description": "What hosting n8n costs a small business: n8n Cloud plans, a rented server, the free Community edition and your hours, and how OGAC's monthly fee compares.",
+    "published": "2026-12-27",
+    "modified": "2026-12-27"
+  },
+  "hero": {
+    "forWho": "For owners pricing up n8n before they commit",
+    "headline": "How much does it cost to host n8n for a small business?",
+    "answer": "n8n Cloud starts at €20 a month billed yearly, and running it yourself on a rented server costs less in cash but more in hours. OGAC is the other route: we build, host and keep your automations running for {managedPrice} a month, after your first five are built in 14 days at no cost.",
+    "offer": "Your first five automations, built in 14 days, at no cost."
+  },
+  "glance": {
+    "heading": "At a glance",
+    "items": [
+      "n8n Cloud: Starter is €20 and Pro is €50 a month, billed yearly.",
+      "Your own server: the software is free, the server is cheap, the hours are not.",
+      "Hosting is never the whole bill: you still build and fix every automation.",
+      "OGAC: {managedPrice} a month with the building and upkeep done for you."
+    ]
+  },
+  "sections": [
+    {
+      "id": "three-ways",
+      "heading": "The three ways to host n8n, and what each costs",
+      "paragraphs": [
+        "You can pay n8n to host it, rent a server and host it yourself, or run it on a machine you already own. The cash cost falls as you go down that list. The hours go up."
+      ],
+      "table": {
+        "columns": ["Way to host", "What you pay", "What you do yourself"],
+        "rows": [
+          ["n8n Cloud Starter", "€20 a month billed yearly, for 2.5K executions", "Build, test and fix every automation"],
+          ["n8n Cloud Pro", "€50 a month billed yearly, for 10K executions", "Build, test and fix every automation"],
+          ["A rented server with the free Community edition", "A small monthly server fee. Budget plans are often cheap only for the first term.", "Set up the server, database, domain and backups, apply updates, and build and fix every automation"],
+          ["A machine you already own", "Nothing extra in cash", "All of the above, and keep the machine on and reachable"],
+          ["OGAC Managed", "{managedPrice} a month for your whole team, with the AI on Boost credits", "Describe the chores you want gone"]
+        ]
+      },
+      "outro": "n8n's cloud figures come from its own pricing page. Bigger plans exist: Business is €667 a month billed yearly, for 40K executions."
+    },
+    {
+      "id": "free-hosting",
+      "heading": "Can you host n8n for free?",
+      "paragraphs": [
+        "The software can be free. n8n's Community edition costs nothing to run on your own server. But a server isn't free unless it's a machine you already own and are happy to leave running all day, reachable from the internet, with backups you trust.",
+        "Most owners who try free hosting end up renting a small server anyway. Hosting companies sell plans with n8n already installed, and many quote a low monthly price that needs paying upfront for a long term, then renews higher. Read the renewal price before you compare."
+      ]
+    },
+    {
+      "id": "hidden-costs",
+      "heading": "The costs that don't show on the hosting bill",
+      "bullets": [
+        "Setup: a Linux server, Docker, a PostgreSQL database, a domain, a security certificate and a firewall.",
+        "Upkeep: updates, testing that backups restore, and watching for errors.",
+        "Building: learning the tool and building each automation, field by field.",
+        "Fixing: when a connected app changes, an automation can stop quietly until someone notices.",
+        "AI: if your automations use AI, that company bills you separately and may keep what you send."
+      ],
+      "outro": "n8n's own install guide says that if you aren't used to managing servers, it recommends its cloud."
+    },
+    {
+      "id": "example",
+      "heading": "A worked example in hours",
+      "paragraphs": [
+        "For example, say you run a seven-person accounting firm and want five chores automated: chasing documents before deadlines, client onboarding, invoice reminders, a weekly cash summary and sorting the shared inbox.",
+        "On a rented server, the cash is small. The time is not: a weekend or two to set up the server and learn n8n, several evenings to build and test five automations, then a few hours a month for updates and fixes. On n8n Cloud you skip the server, but the building and fixing are still yours.",
+        "On OGAC, you spend an hour on a call naming the five. They're built and running within 14 days, at no cost, and then {managedPrice} a month covers hosting, updates, fixes and every new automation you describe."
+      ]
+    },
+    {
+      "id": "when-n8n-wins",
+      "heading": "When hosting n8n yourself is the cheaper choice",
+      "bullets": [
+        "Someone on your team enjoys servers and building and has spare hours.",
+        "You need one or two simple automations and nothing more.",
+        "You already run other servers and have the backup and update routine in place."
+      ]
+    },
+    {
+      "id": "why-ogac",
+      "heading": "Why a small firm with client data picks OGAC",
+      "paragraphs": [
+        "One monthly fee covers the hosting and the work around it. Your firm gets its own walled-off workspace, and the AI runs on Boost, our private AI, with zero data retention, paid for in Boost credits. No AI company keeps what your clients tell you. If you want it on your own server, self-install is free for up to 25 people."
+      ]
+    }
+  ],
+  "sources": [
+    { "label": "n8n's pricing page", "href": "https://n8n.io/pricing/" },
+    { "label": "n8n's Docker install guide", "href": "https://docs.n8n.io/hosting/installation/docker/" },
+    { "label": "n8n's production requirements", "href": "https://docs.n8n.io/deploy/host-n8n/install-options/production-requirements" },
+    { "label": "Hostinger's n8n hosting plans", "href": "https://www.hostinger.com/vps/n8n-hosting" }
+  ],
+  "related": [
+    { "label": "What you need to host n8n yourself", "href": "/n8n-hosting-requirements" },
+    { "label": "n8n on Hostinger or done for you", "href": "/n8n-hostinger-vs-managed" },
+    { "label": "What AI automation costs a small business", "href": "/ai-automation-cost-small-business" },
+    { "label": "An n8n alternative that runs it for you", "href": "/n8n-alternative-managed" }
+  ],
+  "faq": {
+    "heading": "Questions owners ask about n8n hosting costs",
+    "items": [
+      {
+        "q": "How much does n8n Cloud cost?",
+        "a": "On n8n's pricing page, Starter is €20 a month billed yearly for 2.5K executions, and Pro is €50 a month billed yearly for 10K executions. Business is €667 a month billed yearly."
+      },
+      {
+        "q": "Is n8n free to host?",
+        "a": "The Community edition is free software. You still need a server, which costs money unless you already own one, and the hours to set it up and keep it running."
+      },
+      {
+        "q": "What's the cheapest way to host n8n?",
+        "a": "A small rented server with the free Community edition is the cheapest in cash. It's the most expensive in hours, because the setup, updates, backups and fixes are all yours."
+      },
+      {
+        "q": "Does the hosting price include building the automations?",
+        "a": "No. On any n8n option you build and fix each automation yourself. On OGAC Managed, the building, hosting and fixing are all covered by {managedPrice} a month."
+      },
+      {
+        "q": "How is the AI paid for on OGAC?",
+        "a": "The AI runs on Boost, our private AI, and you pay for it in Boost credits as your automations use it. Boost keeps nothing your clients tell you."
+      },
+      {
+        "q": "What does it cost to try OGAC?",
+        "a": "Nothing. Your first five automations are built in 14 days at no cost. You only pay if you keep them on Managed."
+      }
+    ]
+  },
+  "close": {
+    "heading": "Pay for the work done, not just the server",
+    "body": "Book a call and name the chores you'd hand over first. Your first five automations will be running on your real work within 14 days, at no cost.",
+    "homeLink": "See how OGAC works"
+  }
+}

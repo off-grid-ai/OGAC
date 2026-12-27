@@ -1,0 +1,136 @@
+{
+  "path": "/ai-for-accounting-firms",
+  "question": "What can AI automate for a small accounting firm?",
+  "meta": {
+    "title": "AI for Accounting Firms: What a Small Firm Can Automate",
+    "description": "The admin a small accounting or bookkeeping firm can hand to AI, from chasing documents to onboarding, and how OGAC keeps client financial data private.",
+    "published": "2026-12-27",
+    "modified": "2026-12-27"
+  },
+  "hero": {
+    "forWho": "For accounting and bookkeeping firms with a team under 10",
+    "headline": "What can AI automate for a small accounting firm?",
+    "answer": "AI can take the admin around the accounting: chasing clients for documents, sorting what they send, onboarding new clients, drafting routine emails and reminding everyone of deadlines. OGAC builds those automations for you and runs them, with the AI kept private. Your first five are built in 14 days at no cost, then it's {managedPrice} a month.",
+    "offer": "Your first five automations, built in 14 days, at no cost."
+  },
+  "glance": {
+    "heading": "At a glance",
+    "items": [
+      "AI does the chasing, sorting and drafting",
+      "The judgment and the sign-off stay with your accountants",
+      "Client financial data stays private, all the way to the AI",
+      "{managedPrice} a month on OGAC, with the AI on Boost credits"
+    ]
+  },
+  "sections": [
+    {
+      "id": "what-to-automate",
+      "heading": "What to hand to AI first",
+      "paragraphs": [
+        "In a small firm, the accounting is rarely what keeps people late. It's the work around it: waiting on clients, sorting what they send, and writing the same emails over and over. These are the chores that come round every month and every season."
+      ],
+      "bullets": [
+        "Chase clients for bank statements, receipts and tax documents, with a list of exactly what's missing.",
+        "Sort what clients send into the right folder, by client, year and type.",
+        "Onboard new clients: send the engagement letter, collect their details and set up their folder.",
+        "Remind clients and staff of filing and payment deadlines, well before they fall due.",
+        "Draft answers to routine client questions for an accountant to approve.",
+        "Turn meeting notes into a summary and a task list for the client file.",
+        "Build the monthly status list: which clients are waiting on us, and which on them."
+      ],
+      "outro": "Pick the five that take your team the most hours. That list is your first five."
+    },
+    {
+      "id": "what-stays-human",
+      "heading": "What should stay with your accountants",
+      "paragraphs": [
+        "AI is good at reading, sorting and drafting. It is not the one who signs the return or tells a client what to do. Anything that needs professional judgment, like how to treat an unusual transaction, whether a client can claim something, or what goes in a filing, stays with a qualified person.",
+        "The safe pattern is simple: the automation prepares, a person decides. A drafted client email waits for approval. A list of missing documents goes to the client only after someone has looked at it. That way the hours come back and the responsibility stays where it belongs."
+      ]
+    },
+    {
+      "id": "options",
+      "heading": "Your options, and what each costs",
+      "table": {
+        "columns": ["Option", "What it costs you", "When it's the better pick"],
+        "rows": [
+          ["Staff use an AI chat by hand", "Time on every task, and a risk if they use personal accounts", "Occasional one-off drafting"],
+          ["Features inside your practice software", "Often part of your plan", "The chore lives entirely inside that one app"],
+          ["Build it yourself in an automation tool", "Evenings to build, and you fix it when it breaks", "Someone on your team enjoys building"],
+          ["Hire another admin", "A salary or hourly rate, every month", "The work needs judgment on every item"],
+          ["OGAC", "{managedPrice} a month, with the AI on Boost credits", "You want it built, run and kept working, privately"]
+        ]
+      }
+    },
+    {
+      "id": "example",
+      "heading": "What it looks like in tax season",
+      "paragraphs": [
+        "For example, a four-person bookkeeping firm with a hundred clients spends every spring chasing documents. Before, one person kept a spreadsheet of who had sent what and wrote reminder emails by hand.",
+        "With an automation, each client gets a list of exactly what's still missing, sent on a schedule and in the firm's own words. When a client replies with attachments, AI reads them, files each one in the right folder and ticks it off. Each morning the team gets one list: who is complete, who is close, and who needs a call. Nobody writes a reminder email, and nobody hunts through an inbox for a bank statement."
+      ]
+    },
+    {
+      "id": "client-data",
+      "heading": "Client financial data needs more care, not less",
+      "paragraphs": [
+        "Your clients hand you their income, their bank accounts and their tax IDs. The IRS says Federal Trade Commission rules require professional tax preparers to create and enact a security plan to protect client data, and points to its Publication 4557 for the detail. Any AI tool your staff use becomes part of that picture.",
+        "On OGAC your automations run in your own walled-off workspace, and the AI runs on Boost, our private AI, with zero data retention. No AI company keeps what your clients send you or trains on it. If you'd rather keep everything on your own server, self-install is free for up to 25 people, and the code is public on GitHub. OGAC doesn't write your security plan for you, but it gives you one clear answer about where client data goes."
+      ]
+    },
+    {
+      "id": "why-ogac",
+      "heading": "Why OGAC fits a small firm",
+      "paragraphs": [
+        "You describe the chores on a short call, in plain words. Your first five automations are built for you and running on your real work within 14 days, at no cost. If they don't earn their keep, you walk away.",
+        "After that it's {managedPrice} a month for your whole team, covering the building, hosting and fixing whatever breaks, with the AI on Boost credits. The apps your automations need get connected for you, so you keep the software you already use."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "IRS: Protect your clients, protect yourself",
+      "href": "https://www.irs.gov/tax-professionals/protect-your-clients-protect-yourself"
+    }
+  ],
+  "related": [
+    { "label": "How to automate invoicing for a small firm", "href": "/how-to-automate-invoicing" },
+    { "label": "AI automation for financial planners and brokers", "href": "/ai-automation-financial-planners-brokers" },
+    { "label": "Is it safe to put client data into AI tools?", "href": "/client-data-ai-tools-checklist" },
+    { "label": "Is ChatGPT safe for client data?", "href": "/is-chatgpt-safe-for-client-data" }
+  ],
+  "faq": {
+    "heading": "Questions accounting firms ask about AI",
+    "items": [
+      {
+        "q": "What can AI do for an accounting firm?",
+        "a": "The admin around the accounting: chasing documents, sorting what clients send, onboarding, deadline reminders, drafting routine emails and meeting summaries."
+      },
+      {
+        "q": "Will AI replace my accountants?",
+        "a": "No. It takes the repetitive admin off their desks. Professional judgment and sign-off stay with your qualified people."
+      },
+      {
+        "q": "Is it safe to use AI on client tax and bank data?",
+        "a": "Only where you know where the data goes and that nobody keeps or trains on it. On OGAC the AI runs on Boost with zero data retention, in your own walled-off workspace."
+      },
+      {
+        "q": "Does OGAC make my firm compliant?",
+        "a": "No. You keep your security plan and follow your rules as you do today. OGAC takes admin off your desk and keeps client data private."
+      },
+      {
+        "q": "Do I need to change my practice software?",
+        "a": "No. Your automations work with the tools you already use, and the apps they need get connected for you."
+      },
+      {
+        "q": "What does it cost?",
+        "a": "Your first five automations are built in 14 days at no cost. Then it's {managedPrice} a month for your whole team, with the AI on Boost credits."
+      }
+    ]
+  },
+  "close": {
+    "heading": "Get your team out of the chasing",
+    "body": "Book a call and tell us the chores that eat your season, from chasing documents to onboarding. Your first five are built at no cost and running on your real work within 14 days.",
+    "homeLink": "See how OGAC works"
+  }
+}

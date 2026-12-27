@@ -1,0 +1,134 @@
+{
+  "path": "/ai-for-commercial-insurance-brokers",
+  "question": "What can AI automate for a commercial insurance broker?",
+  "meta": {
+    "title": "AI for Commercial Insurance Brokers: What to Automate",
+    "description": "What a small commercial insurance broker can hand to AI, from submissions to certificates and renewals, and how OGAC builds your first five in 14 days.",
+    "published": "2026-12-27",
+    "modified": "2026-12-27"
+  },
+  "hero": {
+    "forWho": "For commercial lines brokers with a team under 10",
+    "headline": "What can AI automate for a commercial insurance broker?",
+    "answer": "AI can take the paperwork around placing commercial cover: gathering renewal information, building submissions, chasing loss runs, laying quotes side by side and answering certificate requests. OGAC builds those automations for you and runs them privately. Your first five are built in 14 days at no cost, then it's {managedPrice} a month, with the AI on Boost credits.",
+    "offer": "Your first five automations, built in 14 days, at no cost."
+  },
+  "glance": {
+    "heading": "At a glance",
+    "items": [
+      "Commercial lines run on documents, which AI reads well",
+      "AI gathers, sorts and drafts. You advise and place",
+      "Client business data stays private, all the way to the AI",
+      "{managedPrice} a month on OGAC, with the AI on Boost credits"
+    ]
+  },
+  "sections": [
+    {
+      "id": "why-commercial",
+      "heading": "Why commercial lines suit AI so well",
+      "paragraphs": [
+        "Commercial broking runs on documents. Applications, schedules of locations and vehicles, loss runs, carrier quotes, policy wordings and certificates all arrive as PDFs and spreadsheets, each laid out a little differently. A small team spends hours each week reading them, retyping parts of them and moving them from one place to another.",
+        "That reading and retyping is exactly what AI now does well. It can pull the fields you need out of a document, put them where they belong and tell you what's missing. The advice, the market choice and the conversation with the client stay with you."
+      ]
+    },
+    {
+      "id": "what-to-automate",
+      "heading": "What to hand to AI first",
+      "bullets": [
+        "Send each client a renewal questionnaire 90 days out, prefilled with last year's answers, and chase until it's back.",
+        "Request loss runs from prior carriers and file them against the account as they arrive.",
+        "Build a first-draft submission from the client's documents, ready for you to review before it goes to market.",
+        "Read the quotes that come back and lay out limits, deductibles, exclusions and premium side by side.",
+        "Answer routine certificate requests by drafting the certificate for a person to approve and send.",
+        "File every email and attachment against the right account and policy.",
+        "Send a Monday list of renewals due, submissions out and quotes still waiting."
+      ],
+      "outro": "Pick the five that take your team the most hours. That list is your first five."
+    },
+    {
+      "id": "options",
+      "heading": "Your options, and what each costs",
+      "table": {
+        "columns": ["Option", "What it costs you", "When it's the better pick"],
+        "rows": [
+          ["AI chat by hand", "Time on every document, and client data in a chat tool", "Occasional summaries"],
+          ["Your agency management system's features", "Often an add-on to your plan", "The chore lives entirely inside that system"],
+          ["Carrier and market portals' own tools", "Usually part of quoting with them", "You place most business with one market"],
+          ["Build it yourself in an automation tool", "Evenings to build, and you fix it when it breaks", "Someone on the team enjoys building"],
+          ["An account manager or assistant", "A salary or hourly rate, every month", "The work needs a person on every item"],
+          ["OGAC", "{managedPrice} a month, with the AI on Boost credits", "You want it built, run and kept working, privately"]
+        ]
+      }
+    },
+    {
+      "id": "example",
+      "heading": "An example: a renewal from questionnaire to quote comparison",
+      "paragraphs": [
+        "For example, a four-person brokerage looks after small contractors and property owners. A renewal used to mean emailing the client for updated payroll and vehicle lists, chasing twice, requesting loss runs, retyping it all into a submission and then reading five quotes line by line.",
+        "With automations in place, the questionnaire goes out 90 days ahead, prefilled with last year's figures, and replies are read and filed. Loss runs are requested and filed as they arrive. When everything is in, a first-draft submission is waiting for the broker to review. As quotes come back, a side-by-side comparison builds itself. The broker spends their time on the review, the market and the client call."
+      ]
+    },
+    {
+      "id": "judgment",
+      "heading": "What stays with your licensed people",
+      "paragraphs": [
+        "AI should never be the one recommending cover, judging a risk or telling a client they're covered for something. Those calls carry your licence and your errors and omissions exposure. Keep every submission and every client-facing recommendation behind a person's review.",
+        "Regulators are watching AI in insurance too. The NAIC adopted a model bulletin in December 2023 asking insurers to keep a written program for responsible use of AI, including AI from third-party vendors. It's aimed at insurers, but it's a good reason to keep a short note of the AI tools you use and what they touch."
+      ]
+    },
+    {
+      "id": "why-ogac",
+      "heading": "Why OGAC fits a small commercial brokerage",
+      "paragraphs": [
+        "Your clients send you payrolls, revenue figures, claims histories and employee details. On OGAC your automations run in your own walled-off workspace, and the AI runs on Boost, our private AI, with zero data retention. No AI company keeps it or trains on it. Self-install on your own server is free for up to 25 people.",
+        "You describe the chores on a short call, and your first five are running on your real work within 14 days, at no cost. Then it's {managedPrice} a month for your whole team, covering the building, hosting and upkeep, with the AI on Boost credits."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "NAIC model bulletin: use of AI systems by insurers",
+      "href": "https://content.naic.org/sites/default/files/inline-files/2023-12-4%20Model%20Bulletin_Adopted_0.pdf"
+    }
+  ],
+  "related": [
+    { "label": "What AI can do for a small insurance brokerage", "href": "/ai-for-insurance-brokers" },
+    { "label": "The best AI tools for insurance brokers", "href": "/best-ai-tools-insurance-brokers" },
+    { "label": "How to automate invoice processing with AI", "href": "/automate-invoice-processing-ai" },
+    { "label": "Real chores by kind of business", "href": "/pick-your-first-five" }
+  ],
+  "faq": {
+    "heading": "Questions commercial brokers ask about AI",
+    "items": [
+      {
+        "q": "What can AI automate for a commercial insurance broker?",
+        "a": "The document work: renewal questionnaires, loss run requests, first-draft submissions, quote comparisons, certificate drafts and filing everything against the right account."
+      },
+      {
+        "q": "Can AI read loss runs and carrier quotes?",
+        "a": "Yes. It reads PDFs and spreadsheets in different layouts and pulls out the fields you need. Anything unclear gets flagged for a person instead of guessed."
+      },
+      {
+        "q": "Will AI send submissions to market on its own?",
+        "a": "It shouldn't. The safe setup builds a draft and waits for a broker to review it before anything goes to a carrier."
+      },
+      {
+        "q": "Do I need to change my agency management system?",
+        "a": "No. Your automations work with the tools you already use, and the apps they need get connected for you."
+      },
+      {
+        "q": "Is my clients' business data safe?",
+        "a": "On OGAC the AI runs on Boost with zero data retention, in your own walled-off workspace, so no AI company keeps or trains on it."
+      },
+      {
+        "q": "What does it cost?",
+        "a": "Your first five automations are built in 14 days at no cost. Then it's {managedPrice} a month for your whole team, with the AI on Boost credits."
+      }
+    ]
+  },
+  "close": {
+    "heading": "Spend renewal season on clients, not paperwork",
+    "body": "Book a call and walk us through a renewal, from questionnaire to quote. Your first five automations are built at no cost and running on your real work within 14 days.",
+    "homeLink": "See how OGAC works"
+  }
+}

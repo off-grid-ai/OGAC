@@ -1,0 +1,119 @@
+{
+  "path": "/lindy-ai-pricing",
+  "question": "How much does Lindy AI cost per month?",
+  "meta": {
+    "title": "Lindy AI Pricing: What It Costs Per Month",
+    "description": "Lindy AI pricing explained: the free plan, the Team plan per user, credits and top-ups. Plus how OGAC compares at one monthly fee for the whole team.",
+    "published": "2026-12-27",
+    "modified": "2026-12-27"
+  },
+  "hero": {
+    "forWho": "For owners pricing Lindy for a small team",
+    "headline": "How much does Lindy AI cost per month?",
+    "answer": "Lindy's Team plan is $49.99 a month for each active user, with 5,000 credits each, and top-ups cost $10 per 1,000 credits. OGAC prices it differently: {managedPrice} a month for your whole team, with the AI on Boost credits and the building done for you. Your first five are built in 14 days at no cost.",
+    "offer": "Your first five automations, built in 14 days, at no cost."
+  },
+  "glance": {
+    "heading": "Lindy pricing at a glance",
+    "items": [
+      "Free plan: $50 of credits that last 7 days.",
+      "Team plan: $49.99 a month for each active user, 5,000 credits each.",
+      "Extra credits: $10 per 1,000.",
+      "Top plan: priced by contract, with HIPAA, single sign-on and audit logs."
+    ]
+  },
+  "sections": [
+    {
+      "id": "plans",
+      "heading": "Lindy's plans, one by one",
+      "paragraphs": ["All figures come from Lindy's own pricing page, linked below."],
+      "table": {
+        "columns": ["Plan", "Price", "What you get"],
+        "rows": [
+          ["Free", "No charge", "$50 of credits, which last 7 days"],
+          ["Team", "$49.99 a month for each active user", "5,000 credits a month each, shared across the team, with bigger credit tiers for more"],
+          ["Top plan", "Custom, by contract", "Custom credits, plus HIPAA, single sign-on and audit logs"],
+          ["Extra credits", "$10 per 1,000", "Bought when you run low"]
+        ]
+      },
+      "outro": "Eligible new workspace owners can start a 7-day trial on a paid plan, and billing starts after it unless you cancel."
+    },
+    {
+      "id": "credits",
+      "heading": "How Lindy's credits work",
+      "paragraphs": [
+        "Your agents use credits as they work, and building a new agent uses them too. Lindy says one big build can use 1,000 to 2,500 credits on its own. On the Team plan the credits are shared across the team, so one busy person can use up what everyone else was counting on.",
+        "When the pool runs dry, the actions that need credits pause until next month, unless you top up at $10 per 1,000. So a busy month either costs more or stops. For a business, an agent that stops halfway through a client chase is worse than one that never started."
+      ]
+    },
+    {
+      "id": "real-month",
+      "heading": "What a real month costs, for example",
+      "paragraphs": [
+        "For example, a five-person consultancy puts everyone on the Team plan. That's $249.95 a month before a single top-up. If two people build a few new agents in the same month, the credits can go fast, and each 1,000 more is another $10.",
+        "Then add the hours. On Lindy you build each agent, test it on real work and fix it when an app changes. That time doesn't show on the bill, but it comes out of the evenings you meant to get back."
+      ]
+    },
+    {
+      "id": "compare-ogac",
+      "heading": "How OGAC prices the same work",
+      "paragraphs": [
+        "OGAC charges one monthly fee for your whole team: {managedPrice} a month on Managed. That pays for building your automations, hosting them and keeping them running when your apps change. Adding a person doesn't add to the fee.",
+        "The AI runs privately on Boost, with zero data retention, and is paid in Boost credits as your automations use it. So OGAC has credits too. The difference is what the monthly fee buys: the building and the upkeep, done for you.",
+        "Your first five automations are built in 14 days at no cost. If they don't earn their keep, you walk away and pay nothing."
+      ]
+    },
+    {
+      "id": "when-lindy-wins",
+      "heading": "When Lindy costs less",
+      "bullets": [
+        "You work alone or with one other person, and use it lightly. One or two seats cost less than {managedPrice}.",
+        "You enjoy building and want to start tonight with the free credits.",
+        "You need HIPAA with a signed agreement and are ready to talk to Lindy's sales team for the top plan."
+      ]
+    }
+  ],
+  "sources": [
+    { "label": "Lindy's pricing page", "href": "https://www.lindy.ai/pricing" }
+  ],
+  "related": [
+    { "label": "OGAC vs Lindy, side by side", "href": "/ogac-vs-lindy" },
+    { "label": "The best Lindy alternatives", "href": "/lindy-alternatives" },
+    { "label": "What AI automation costs a small business", "href": "/ai-automation-cost-small-business" },
+    { "label": "AI automation for one monthly fee", "href": "/ai-automation-flat-price" }
+  ],
+  "faq": {
+    "heading": "Questions owners ask about Lindy's price",
+    "items": [
+      {
+        "q": "How much is Lindy AI per month?",
+        "a": "The Team plan is $49.99 a month for each active user, with 5,000 credits each. Extra credits cost $10 per 1,000. A free plan gives you $50 of credits for 7 days."
+      },
+      {
+        "q": "Is Lindy charged per user?",
+        "a": "Yes. The Team plan is priced for each active user, so a team of five pays $249.95 a month before any top-ups."
+      },
+      {
+        "q": "What happens when Lindy credits run out?",
+        "a": "The actions that use credits pause until your next month starts, unless you top up at $10 per 1,000 credits."
+      },
+      {
+        "q": "Does Lindy have a free plan?",
+        "a": "Yes, with $50 of credits that last 7 days. After that you move to a paid plan to keep your agents running."
+      },
+      {
+        "q": "How does OGAC's price compare?",
+        "a": "OGAC Managed is {managedPrice} a month for your whole team, and that pays for the building, hosting and upkeep. The AI runs on Boost credits. For a team of three or more, the monthly fee is lower than Lindy's seats."
+      },
+      {
+        "q": "Can I try OGAC before paying?",
+        "a": "Yes. Your first five automations are built on your real work in 14 days at no cost. If they don't earn their keep, you pay nothing."
+      }
+    ]
+  },
+  "close": {
+    "heading": "One fee for the whole team, with the building done for you",
+    "body": "Book a call and tell us the chores you'd hand to Lindy. Your first five are built at no cost, and you see the hours come back before you pay a thing.",
+    "homeLink": "See how OGAC works"
+  }
+}

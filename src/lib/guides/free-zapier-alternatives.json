@@ -1,0 +1,155 @@
+{
+  "path": "/free-zapier-alternatives",
+  "question": "Is there a free Zapier alternative for a small business?",
+  "meta": {
+    "title": "Free Zapier Alternatives for a Small Business",
+    "description": "Is Zapier free, and what are the free alternatives? What each free plan really gives you. OGAC builds your first five automations at no cost.",
+    "published": "2026-12-27",
+    "modified": "2026-12-27"
+  },
+  "hero": {
+    "forWho": "For owners with a team under 10",
+    "headline": "Is there a free Zapier alternative for a small business?",
+    "answer": "Yes, Zapier, Make and n8n all have a free way in, and each one asks you to do the building. OGAC builds your first five automations for you in 14 days at no cost, and self-install is free for up to 25 people. If you stay on Managed after that, it's {managedPrice} a month, with the AI on Boost credits.",
+    "offer": "Your first five automations, built in 14 days, at no cost."
+  },
+  "glance": {
+    "heading": "The short version",
+    "items": [
+      "Zapier is free for 100 tasks a month, with two-step Zaps and one seat.",
+      "Make is free for 1,000 credits a month and two active scenarios.",
+      "n8n is free on your own server, if someone can set it up and keep it running.",
+      "OGAC builds your first five at no cost, and self-install is free for up to 25 people."
+    ]
+  },
+  "sections": [
+    {
+      "id": "is-zapier-free",
+      "heading": "Is Zapier free?",
+      "paragraphs": [
+        "Zapier has a free plan, and for a very light use it can be enough. It gives you 100 tasks a month. Each action a Zap takes, like sending an email or adding a row, is one task.",
+        "The free plan only runs two-step Zaps: one thing happens, and one thing follows. It has no filters or paths, no multi-step Zaps and one seat. So a chore like \"when a new client form comes in, create the folder, add them to the spreadsheet and send the welcome email\" needs a paid plan. Pro starts at $19.99 a month billed yearly, or $29.99 billed monthly, for 750 tasks."
+      ]
+    },
+    {
+      "id": "free-options",
+      "heading": "The free options, side by side",
+      "paragraphs": [
+        "Every free plan here is real. The question is what it covers and who does the work. Rival figures come from each tool's own pricing page."
+      ],
+      "table": {
+        "columns": ["", "What's free", "The catch", "Who builds it"],
+        "rows": [
+          [
+            "Zapier",
+            "100 tasks a month",
+            "Two-step Zaps only, one seat, no filters or paths",
+            "You do"
+          ],
+          [
+            "Make",
+            "1,000 credits a month",
+            "Two active scenarios, and runs at most every 15 minutes",
+            "You do"
+          ],
+          [
+            "n8n",
+            "The Community edition, on your own server",
+            "You set up the server, keep it updated and fix it",
+            "You do"
+          ],
+          [
+            "OGAC",
+            "Your first five automations, built in 14 days at no cost. Self-install free for up to 25 people",
+            "After the 14 days, Managed is {managedPrice} a month with the AI on Boost credits, or you run it yourself",
+            "Built for you"
+          ]
+        ]
+      },
+      "outro": "Free plans keep the price at zero by leaving the building, the testing and the fixing to you."
+    },
+    {
+      "id": "what-free-costs",
+      "heading": "What a free plan costs you in time",
+      "paragraphs": [
+        "A free tool still takes your hours. You learn how it thinks, map out the chore step by step, connect your inbox, calendar and files, and test it on real work until it behaves. For a first automation that's often a weekend.",
+        "Then the limits show up. On Zapier's free plan you hit two steps fast. On Make's you can keep two scenarios running at once. On n8n's free edition you also look after the server: updates, backups and the box it sits on.",
+        "None of that is a reason to avoid them. It's a reason to count your evenings as part of the price."
+      ]
+    },
+    {
+      "id": "example",
+      "heading": "For example: a three-person consultancy",
+      "paragraphs": [
+        "For example, say you run a consultancy with two staff. You want three chores gone: chase unpaid invoices at 7, 14 and 30 days, turn each new enquiry into a client file, and send a weekly update to every active client.",
+        "Each of those takes several steps, so Zapier's free plan won't run them and you'd move to Pro. On Make's free plan you'd have room for two of the three. On n8n you could build all three for free, if someone on your team can run a server and fix it when an app changes.",
+        "With OGAC you'd name the three chores on a call, plus two more, and all five would be built and running on your real work within 14 days, at no cost."
+      ]
+    },
+    {
+      "id": "when-free-wins",
+      "heading": "When a free plan is the right pick",
+      "paragraphs": ["Go with a free plan if:"],
+      "bullets": [
+        "You have one or two simple chores, each one step long.",
+        "You enjoy building and don't mind tweaking it on a Sunday.",
+        "Someone on your team can run n8n on a server and wants to.",
+        "You're testing whether automation is worth it before you spend anything."
+      ]
+    },
+    {
+      "id": "why-ogac",
+      "heading": "Why OGAC fits a small firm that holds client data",
+      "paragraphs": [
+        "If you're a consultancy, an agency or a practice like law or financial planning, the chores worth handing over are full of client details. With OGAC your automations run in your own walled-off workspace, and the AI runs on Boost with zero data retention, so no AI company keeps what your clients tell you or trains on it.",
+        "The first five cost nothing, so you see them working before you pay. If you'd rather keep everything on your own server, self-install is free for up to 25 people and the code is public on GitHub. If you'd rather not look after anything, Managed is {managedPrice} a month for building, hosting and keeping it all running, with the AI paid in Boost credits."
+      ]
+    }
+  ],
+  "sources": [
+    { "label": "Zapier's pricing page", "href": "https://zapier.com/pricing" },
+    { "label": "Make's pricing page", "href": "https://www.make.com/en/pricing" },
+    { "label": "n8n's pricing page", "href": "https://n8n.io/pricing/" },
+    { "label": "n8n's Community edition page", "href": "https://docs.n8n.io/hosting/community-edition-features/" }
+  ],
+  "related": [
+    { "label": "Run a Zapier alternative on your own server", "href": "/zapier-alternative-own-server" },
+    { "label": "Which Zapier plan a small business needs", "href": "/zapier-pricing-plans-small-business" },
+    { "label": "A free n8n alternative", "href": "/free-n8n-alternative" },
+    { "label": "What AI automation costs a small business", "href": "/ai-automation-cost-small-business" }
+  ],
+  "faq": {
+    "heading": "Questions owners ask about free automation tools",
+    "items": [
+      {
+        "q": "Is Zapier free?",
+        "a": "Zapier has a free plan with 100 tasks a month. It runs two-step Zaps only, for one person, with no filters or paths. Anything longer needs Pro, from $19.99 a month billed yearly."
+      },
+      {
+        "q": "What is the best free Zapier alternative?",
+        "a": "If you want to build it yourself on your own server, n8n's Community edition is free. If you want it built for you, OGAC builds your first five automations in 14 days at no cost, and self-install is free for up to 25 people."
+      },
+      {
+        "q": "Is Make free?",
+        "a": "Make has a free plan with 1,000 credits a month and two active scenarios, running at most every 15 minutes. The paid plan starts at $9 a month."
+      },
+      {
+        "q": "Is OGAC free?",
+        "a": "Your first five automations are built at no cost, and self-install on your own server is free for up to 25 people. Managed, where we host it and keep it running, is {managedPrice} a month, with the AI on Boost credits."
+      },
+      {
+        "q": "What happens after OGAC's first five?",
+        "a": "If they earn their keep, you stay on Managed and describe each new chore in plain words to get it built. If not, you walk away and pay nothing."
+      },
+      {
+        "q": "Can you move my free Zaps over?",
+        "a": "Yes. Tell us what each Zap does on the call and it's rebuilt for you. Those count toward your first five."
+      }
+    ]
+  },
+  "close": {
+    "heading": "Get five automations built at no cost",
+    "body": "Book a call and tell us the chores your team keeps doing by hand. Your first five are built and running on your real work within 14 days, and you decide after you've seen them.",
+    "homeLink": "See how OGAC works"
+  }
+}

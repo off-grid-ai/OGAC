@@ -1,0 +1,121 @@
+{
+  "path": "/own-server-vs-hosted-automation",
+  "question": "Should a small business run automations on its own server or have them hosted?",
+  "meta": {
+    "title": "Your Own Server or Hosted: Where Should Automations Run?",
+    "description": "Running automations on your own server vs having them hosted: cost, hours, privacy. OGAC does both, and builds your first five at no cost.",
+    "published": "2026-12-27",
+    "modified": "2026-12-27"
+  },
+  "hero": {
+    "forWho": "For owners with a team under 10 who hold client data",
+    "headline": "Should a small business run automations on its own server or have them hosted?",
+    "answer": "Most teams under 10 are better off hosted, unless a client contract says the data must sit on your own server and someone can look after it. OGAC offers both: Managed is {managedPrice} a month, built, hosted and kept running for you, or self-install free for up to 25 people. Your first five are built in 14 days at no cost.",
+    "offer": "Your first five automations, built in 14 days, at no cost."
+  },
+  "glance": {
+    "heading": "The short version",
+    "items": [
+      "Your own server keeps data with you, and makes the upkeep your job.",
+      "Hosted saves the upkeep, so the question becomes whose cloud and which AI.",
+      "Private hosting with an AI that keeps nothing covers most client-data worries.",
+      "OGAC does both, and the code is public on GitHub."
+    ]
+  },
+  "sections": [
+    {
+      "id": "three-options",
+      "heading": "The three ways to run automations",
+      "paragraphs": ["Every automation tool runs in one of three places. Each one moves the cost and the risk somewhere different."],
+      "table": {
+        "columns": ["Where it runs", "Who looks after it", "Where client data goes", "Examples"],
+        "rows": [
+          ["In the tool's own cloud", "The tool runs the servers. You build and fix the automations", "The tool's cloud, and often an outside AI company", "Zapier, Make, n8n cloud"],
+          ["On your own server", "You do everything: server, updates, backups, building, fixing", "Stays with you, as long as the AI runs there too", "n8n Community edition, Activepieces, OGAC self-install"],
+          ["Hosted and run for you, privately", "Someone else builds, hosts and fixes it", "A walled-off workspace and an AI that keeps nothing", "OGAC Managed"]
+        ]
+      }
+    },
+    {
+      "id": "own-server",
+      "heading": "What running your own server really takes",
+      "paragraphs": [
+        "The software can be free. n8n's Community edition is on GitHub, and Activepieces is open source under the MIT licence. OGAC's self-install is free for up to 25 people. What isn't free is the work around it.",
+        "Someone picks and pays for a server, installs the software, keeps it patched, backs it up, decides who can log in and checks it's still running. Then they build every automation and fix each one when an app changes. On a team under 10 there's rarely an IT person, so that someone is usually the owner.",
+        "There's one more catch. If your automation sends client text to an outside AI company to read, the data has left your server anyway. Running your own server only keeps data private if the AI runs privately too."
+      ]
+    },
+    {
+      "id": "hosted",
+      "heading": "What hosted costs you",
+      "paragraphs": [
+        "Hosted saves you the server. On Zapier, Pro is $29.99 a month billed monthly for 750 tasks. Make's paid plan is $9 a month. n8n's cloud starts at €20 a month billed yearly. You still build and fix every automation, and your client data runs through that company's cloud.",
+        "Managed hosting goes one step further: the building and fixing are done for you too. On OGAC that's {managedPrice} a month for your whole team. Each customer's workspace is walled off from every other, and the AI runs on Boost, our private AI, with zero data retention, paid in Boost credits."
+      ]
+    },
+    {
+      "id": "example",
+      "heading": "How one firm might decide, for example",
+      "paragraphs": [
+        "For example, a three-person wealth planning firm wants client review packs built automatically from statements. One large client's contract says data must stay on systems the firm controls. Nobody on the team has run a server.",
+        "Hosting on a builder tool's cloud breaks the contract. Running n8n themselves meets it, but a planner becomes the IT department. With OGAC, the first five are built at no cost, and the firm can run them on Managed or put them on its own server through self-install, with the code public on GitHub for whoever checks the setup."
+      ]
+    },
+    {
+      "id": "decide",
+      "heading": "How to decide",
+      "bullets": [
+        "Pick your own server if a contract or regulator requires it and you have someone who enjoys looking after servers.",
+        "Pick hosted on a builder tool if the data isn't sensitive and you like building.",
+        "Pick private hosting, run for you, if you hold client data, have no IT person and want the hours back."
+      ]
+    }
+  ],
+  "sources": [
+    { "label": "Zapier's pricing page", "href": "https://zapier.com/pricing" },
+    { "label": "Make's pricing page", "href": "https://www.make.com/en/pricing" },
+    { "label": "n8n's pricing page", "href": "https://n8n.io/pricing/" },
+    { "label": "n8n on GitHub", "href": "https://github.com/n8n-io/n8n" },
+    { "label": "Activepieces on GitHub", "href": "https://github.com/activepieces/activepieces" }
+  ],
+  "related": [
+    { "label": "A Zapier alternative on your own server", "href": "/zapier-alternative-own-server" },
+    { "label": "What n8n hosting really costs", "href": "/n8n-hosting-cost" },
+    { "label": "A private server for AI", "href": "/private-server-for-ai" },
+    { "label": "Is ChatGPT safe for client data?", "href": "/is-chatgpt-safe-for-client-data" }
+  ],
+  "faq": {
+    "heading": "Questions owners ask about where automations run",
+    "items": [
+      {
+        "q": "Is it cheaper to run automations on my own server?",
+        "a": "The software can be free, but you pay for the server and the hours to install, update, back up, build and fix. For most teams under 10, those hours cost more than a monthly fee."
+      },
+      {
+        "q": "Is my own server more private than hosted?",
+        "a": "Only if the AI runs privately too. If your automations send client text to an outside AI company, the data leaves your server anyway. On OGAC Managed the AI runs on Boost with zero data retention."
+      },
+      {
+        "q": "Can OGAC run on my own server?",
+        "a": "Yes. Self-install is free for up to 25 people, and the code is public on GitHub. You set it up and keep it running."
+      },
+      {
+        "q": "What does OGAC Managed include?",
+        "a": "Building your automations, hosting them in your own walled-off workspace, updates and fixing what breaks, for {managedPrice} a month for your whole team. The AI runs on Boost credits."
+      },
+      {
+        "q": "Which is better for a law firm or a financial planner?",
+        "a": "Read your client contracts first. If one says data must stay on systems you control, use your own server and plan who looks after it. If not, private hosting with an AI that keeps nothing gives you the privacy without the upkeep."
+      },
+      {
+        "q": "What if the first five don't work out?",
+        "a": "You walk away and pay nothing. You only go on Managed once you've seen them running on your real work."
+      }
+    ]
+  },
+  "close": {
+    "heading": "Hosted or your own server, built for you either way",
+    "body": "Book a call and tell us the chores you want gone and where your clients need their data kept. Your first five are built at no cost.",
+    "homeLink": "See how OGAC works"
+  }
+}

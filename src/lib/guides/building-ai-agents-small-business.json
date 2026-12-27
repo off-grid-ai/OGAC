@@ -1,0 +1,135 @@
+{
+  "path": "/building-ai-agents-small-business",
+  "question": "Should a small business build its own AI agents or have them built?",
+  "meta": {
+    "title": "Build Your Own AI Agents or Have Them Built?",
+    "description": "What building AI agents yourself costs a small business in time and money, against hiring a builder or having OGAC build and run them for you.",
+    "published": "2026-12-27",
+    "modified": "2026-12-27"
+  },
+  "hero": {
+    "forWho": "For owners deciding whether to learn an agent builder",
+    "headline": "Should a small business build its own AI agents or have them built?",
+    "answer": "Build them yourself if you enjoy it and have spare hours each week. Otherwise have them built and kept running, which is what OGAC does for a team under 10. Your first five are built in 14 days at no cost, then {managedPrice} a month covers building, hosting and fixes, with the AI on Boost credits.",
+    "offer": "Your first five automations, built in 14 days, at no cost."
+  },
+  "glance": {
+    "heading": "Build or buy, at a glance",
+    "items": [
+      "Building it yourself is cheapest in dollars and dearest in evenings.",
+      "A one-off build by a freelancer leaves you to fix it when something changes.",
+      "Built and kept running for you costs a monthly fee and none of your evenings.",
+      "On OGAC the AI runs privately on Boost, with zero data retention."
+    ]
+  },
+  "sections": [
+    {
+      "id": "what-building-takes",
+      "heading": "What building an AI agent yourself really takes",
+      "paragraphs": [
+        "The demo makes it look like ten minutes. The real job has more steps, and you do all of them:"
+      ],
+      "bullets": [
+        "Pick a builder tool and learn how it thinks.",
+        "Connect each app the agent needs, like your inbox, calendar and the place client files live.",
+        "Write the instructions the AI follows, then test them on real, messy examples.",
+        "Decide what happens when the AI is unsure, so it asks instead of guessing.",
+        "Watch it for a few weeks and fix what breaks when a form, an app or a price changes."
+      ],
+      "outro": "The last step never ends. That is where most home-built agents stop running."
+    },
+    {
+      "id": "three-routes",
+      "heading": "Three routes and what each costs you",
+      "table": {
+        "columns": ["", "Money", "Your time", "When something breaks"],
+        "rows": [
+          ["Build it yourself", "A builder plan, like Zapier Pro from $29.99 a month billed monthly or Lindy at $49.99 a month per user", "Evenings to learn, build and test, then upkeep every month", "You fix it"],
+          ["Pay someone for a one-off build", "A project fee", "Explaining your process, then reviewing the result", "You fix it, or pay again"],
+          ["Built and kept running on OGAC", "First five built in 14 days at no cost, then {managedPrice} a month for your whole team, with the AI on Boost credits", "A short call, then a plain-words message for each new one", "It gets fixed for you"]
+        ]
+      }
+    },
+    {
+      "id": "when-diy-wins",
+      "heading": "When building your own is the right call",
+      "paragraphs": [
+        "Building it yourself is a fine choice, and for some owners it's the better one. It tends to be right if:"
+      ],
+      "bullets": [
+        "You enjoy this kind of puzzle, so the hours feel like a hobby rather than a cost.",
+        "Your agents are few and simple, with little AI reading involved.",
+        "Someone on your team has the time and wants the job of keeping them running.",
+        "You want to understand every step yourself before trusting it."
+      ],
+      "outro": "If you'd rather keep your evenings for clients or family, the maths changes. A few hours a week of building and fixing is worth more than a monthly fee for most owners."
+    },
+    {
+      "id": "one-off-builds",
+      "heading": "The catch with a one-off build",
+      "paragraphs": [
+        "Hiring a freelancer to build your agents once can feel like the middle path. It saves the learning, and you get something working.",
+        "The catch comes later. Apps update, forms change, a client sends something odd, and the agent stops. The freelancer has moved on to other work, so you either learn the build yourself or pay for another project. Ask anyone you hire who keeps it running in month six, and what that costs."
+      ]
+    },
+    {
+      "id": "example",
+      "heading": "For example: a three-person law practice",
+      "paragraphs": [
+        "For example, a small law practice wants an agent that reads each new enquiry, pulls out the matter type and deadline, makes the file and sends a reply with the documents needed.",
+        "Built at home, a partner spends a few weekends on it and becomes the person who fixes it, forever. Built by a freelancer, it works until the intake form changes. On OGAC, the partner explains intake on a call, it's built with four other chores, and all five run on real enquiries within 14 days. When the form changes, it gets fixed as part of the monthly fee."
+      ]
+    },
+    {
+      "id": "why-ogac",
+      "heading": "Why OGAC fits a small team that holds client data",
+      "paragraphs": [
+        "OGAC is done for you from the first day. You describe the chore in plain words, it gets built and hosted, and it keeps running because fixing it is part of the fee. One monthly fee covers as many automations as you add.",
+        "The AI runs on Boost, our private AI, with zero data retention, in a workspace walled off from every other customer. If you do want to build and run it yourself, self-install on your own server is free for up to 25 people, and the code is public on GitHub."
+      ]
+    }
+  ],
+  "sources": [
+    { "label": "Zapier's pricing page", "href": "https://zapier.com/pricing" },
+    { "label": "Lindy's pricing page", "href": "https://www.lindy.ai/pricing" }
+  ],
+  "related": [
+    { "label": "Who to hire to automate your business", "href": "/hire-someone-to-automate-business" },
+    { "label": "AI automation without coding", "href": "/ai-automation-without-coding" },
+    { "label": "What an AI automation agency costs", "href": "/ai-automation-agency-cost" }
+  ],
+  "faq": {
+    "heading": "Questions owners ask about building AI agents",
+    "items": [
+      {
+        "q": "Is it hard to build an AI agent?",
+        "a": "A simple one is not hard to start. The work is testing it on real examples and keeping it running when apps and forms change, which never stops."
+      },
+      {
+        "q": "How long does it take to build an AI agent yourself?",
+        "a": "It depends on the chore and the tool. Plan for learning time, a few evenings of building and testing, then upkeep every month."
+      },
+      {
+        "q": "Is it cheaper to build my own?",
+        "a": "In dollars, usually yes. Counting your hours, usually no, unless you enjoy the building or have someone on the team who wants the job."
+      },
+      {
+        "q": "What do I have to do on OGAC?",
+        "a": "Explain the chore on a short call. Your first five are built for you and run on your real work within 14 days. After that, describe a new one in plain words."
+      },
+      {
+        "q": "Can I start building myself and switch later?",
+        "a": "Yes. Tell us what your current agents do and they're rebuilt for you, and they count toward your first five."
+      },
+      {
+        "q": "What does the {managedPrice} a month cover?",
+        "a": "Building, hosting, setup, updates and fixes, for your whole team and as many automations as you add. The AI runs privately on Boost, paid for in Boost credits."
+      }
+    ]
+  },
+  "close": {
+    "heading": "Have your first five agents built for you",
+    "body": "Book a call and walk us through the chores you'd hand over. Five are built at no cost within 14 days. After that, one monthly fee covers building, hosting and upkeep, with the AI on Boost credits.",
+    "homeLink": "See how OGAC works"
+  }
+}

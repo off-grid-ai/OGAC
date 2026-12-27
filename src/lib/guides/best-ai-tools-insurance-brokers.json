@@ -1,0 +1,134 @@
+{
+  "path": "/best-ai-tools-insurance-brokers",
+  "question": "What are the best AI tools for insurance brokers?",
+  "meta": {
+    "title": "The Best AI Tools for Insurance Brokers",
+    "description": "The kinds of AI tools a small insurance brokerage can use, what each costs in time and money, and where OGAC fits for agents that run your admin privately.",
+    "published": "2026-12-27",
+    "modified": "2026-12-27"
+  },
+  "hero": {
+    "forWho": "For insurance brokerages with a team under 10",
+    "headline": "What are the best AI tools for insurance brokers?",
+    "answer": "The best tool depends on the job: an AI chat on a business plan for drafting, your agency management system's own features for work inside it, and an AI agent for the admin that crosses your inbox and carriers. OGAC builds those agents for you and runs them privately. Your first five are built in 14 days at no cost, then it's {managedPrice} a month.",
+    "offer": "Your first five automations, built in 14 days, at no cost."
+  },
+  "glance": {
+    "heading": "At a glance",
+    "items": [
+      "AI chat on a business plan: good for drafting, by hand",
+      "Builder tools: cheap to start, you build and fix them",
+      "AI agents built for you: OGAC, for {managedPrice} a month",
+      "Pick by the job, and by where client data goes"
+    ]
+  },
+  "sections": [
+    {
+      "id": "kinds-of-tools",
+      "heading": "The four kinds of AI tools brokers use",
+      "paragraphs": [
+        "Most lists of AI tools for insurance mix very different things. It's easier to pick once you sort them by what they do and who does the work.",
+        "AI chat, like ChatGPT or Claude, is a writing partner. You paste something in and ask for a draft. It's quick for one-off emails and summaries, but someone has to do it each time, and it only sees what you paste.",
+        "Your agency management system may have its own AI features. They work well on data already inside it, like policy details and renewal dates, and they stop at its edges.",
+        "Automation builders like Zapier and Make connect your apps so a step happens without you. They're cheap to start, but you build each automation yourself and fix it when an app changes.",
+        "AI agents do a whole chore end to end, like reading a carrier's quote email, filing it and laying it next to the others. They can be built by you on a builder tool, or built and run for you."
+      ]
+    },
+    {
+      "id": "compare",
+      "heading": "How they compare for a small brokerage",
+      "table": {
+        "columns": ["Tool", "Who does the work", "What it costs", "Client data"],
+        "rows": [
+          ["AI chat, personal plan", "You, every time", "Free or a monthly plan", "May be used for training by default"],
+          ["AI chat, business plan", "You, every time", "A monthly plan per person", "Not used for training by default"],
+          ["Agency management system AI", "The system, inside itself", "Often an add-on", "Stays in a system you already use"],
+          ["Zapier or Make", "You build and fix it", "Free plans, then from $9 a month on Make", "Each tool and its AI company hold a copy"],
+          ["OGAC", "Built and run for you", "{managedPrice} a month, with the AI on Boost credits", "Your own workspace, AI keeps none of it"]
+        ]
+      },
+      "outro": "Zapier's free plan covers 100 tasks a month and Make's covers 1,000 credits, straight from their pricing pages."
+    },
+    {
+      "id": "chat-plans",
+      "heading": "If you use ChatGPT or Claude, pick the right plan",
+      "paragraphs": [
+        "Which plan your team signs in to changes what happens to client data. OpenAI says it may use content from its Free, Plus and Pro plans to train its models unless you turn that off, and that it doesn't train on its business, education or API plans by default. Anthropic's commercial terms say it may not train models on customer content from its business services.",
+        "So if staff paste client emails into AI chat, put everyone on the firm's business account and keep personal accounts off client work."
+      ]
+    },
+    {
+      "id": "example",
+      "heading": "Matching the tool to the job: an example",
+      "paragraphs": [
+        "For example, a four-person commercial brokerage has three jobs it wants off its plate. Writing a plain-English cover summary for a client is a drafting job, so an AI chat on a business plan does it well, by hand, a few times a week.",
+        "Sending renewal reminders from dates already in the agency management system is best done by that system, if it can.",
+        "Reading quotes from five carriers, filing them and laying them side by side happens every week, across inboxes and portals, with client data in every email. That's an agent job. The brokerage can build it on a builder tool and look after it, or have it built and kept running for them."
+      ]
+    },
+    {
+      "id": "when-not-ogac",
+      "heading": "When OGAC isn't the right pick",
+      "paragraphs": [
+        "If you need one simple connection, like copying new leads from a web form into a spreadsheet, a free builder plan does it and costs less than {managedPrice} a month. If someone on your team enjoys building and has the time, a builder tool is a fine choice. If the chore lives entirely inside your agency management system and its features handle it, use them."
+      ]
+    },
+    {
+      "id": "why-ogac",
+      "heading": "Why OGAC fits a small brokerage",
+      "paragraphs": [
+        "You describe the chores on a short call, in plain words. Your first five agents are built for you and running on your real work within 14 days, at no cost. After that, {managedPrice} a month covers building, hosting and fixing whatever breaks, for your whole team, with the AI on Boost credits.",
+        "Your automations run in your own walled-off workspace, and the AI runs on Boost, our private AI, with zero data retention. Self-install on your own server is free for up to 25 people. The apps your automations need get connected for you."
+      ]
+    }
+  ],
+  "sources": [
+    { "label": "Zapier's pricing page", "href": "https://zapier.com/pricing" },
+    { "label": "Make's pricing page", "href": "https://www.make.com/en/pricing" },
+    {
+      "label": "OpenAI: how your data is used to improve model performance",
+      "href": "https://help.openai.com/en/articles/5722486-how-your-data-is-used-to-improve-model-performance"
+    },
+    { "label": "Anthropic's commercial terms", "href": "https://www.anthropic.com/legal/commercial-terms" }
+  ],
+  "related": [
+    { "label": "What AI can do for a small insurance brokerage", "href": "/ai-for-insurance-brokers" },
+    { "label": "Can insurance brokers use Claude with client data?", "href": "/claude-ai-for-insurance-brokers" },
+    { "label": "The best AI agents for a small business", "href": "/best-ai-agents-small-business" },
+    { "label": "Is it safe to put client data into AI tools?", "href": "/client-data-ai-tools-checklist" }
+  ],
+  "faq": {
+    "heading": "Questions brokers ask about AI tools",
+    "items": [
+      {
+        "q": "What is the best AI tool for an insurance broker?",
+        "a": "It depends on the job. AI chat on a business plan for drafting, your agency management system for work inside it, and an AI agent for admin that crosses your inbox and carriers."
+      },
+      {
+        "q": "Are there AI agents for insurance brokers?",
+        "a": "Yes. An agent does a whole chore, like reading carrier quotes and laying them side by side. You can build one on a builder tool, or have it built and run for you on OGAC."
+      },
+      {
+        "q": "Can I use ChatGPT with client data?",
+        "a": "Not on a personal plan with default settings, which may train on your content. Use a business plan, which doesn't train on your data by default."
+      },
+      {
+        "q": "Is a free builder plan enough?",
+        "a": "For one or two simple connections, yes. Zapier's free plan covers 100 tasks a month. You build every automation and fix it when something changes."
+      },
+      {
+        "q": "Do I need to change my agency management system?",
+        "a": "No. Your automations work with the tools you already use, and the apps they need get connected for you."
+      },
+      {
+        "q": "What does OGAC cost?",
+        "a": "Your first five automations are built in 14 days at no cost. Then it's {managedPrice} a month for your whole team, with the AI on Boost credits."
+      }
+    ]
+  },
+  "close": {
+    "heading": "Get the right agents built for your brokerage",
+    "body": "Book a call and tell us the chores that fill your week. Your first five are built at no cost and running on your real work within 14 days.",
+    "homeLink": "See how OGAC works"
+  }
+}

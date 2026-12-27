@@ -1,7 +1,8 @@
 // ─── "OGAC vs Zapier Agents" — the comparison page's copy ──────────────────────────
 //
 // For owners already shopping Zapier Agents (Alfred Maxxed move tw305823my2ilbwx). Zapier Agents come
-// with every Zapier plan and draw on the same pool of tasks as Zaps, so the price is Zapier's plan price,
+// with every Zapier plan and run on their own monthly allowance of activities, separate from Zap tasks (Zapier's
+// help page, updated 1 Oct 2026), so the price is Zapier's plan price,
 // from Zapier's pricing page, stated as facts. It leads with built for you, private all the way to the
 // AI and nothing to look after. The older Zaps comparison is the guide /zapier-alternative-done-for-you;
 // this page answers the agents search. Layout: src/app/_landing/vs-page.tsx. Rules: test/vs-pages.test.ts.
@@ -11,12 +12,11 @@ import { MANAGED_PRICE } from './price';
 
 const ZAPIER_PRICING = 'https://zapier.com/pricing';
 
-/** Zapier's plans, from its pricing page. Agents use tasks from the same pool as Zaps. */
+/** Zapier's plans, from its pricing page. Agents run on activities, which don't use Zap tasks. */
 export const ZAPIER = {
   freeTasks: 100,
   pro: { annual: '$19.99', monthly: '$29.99', tasks: 750 },
   team: { annual: '$69', monthly: '$103.50', tasks: '2,000', seats: 25 },
-  overage: '2.5 times',
   apps: '10,000',
 } as const;
 
@@ -48,7 +48,7 @@ export const VS_ZAPIER_AGENTS = {
       {
         label: 'Zapier Team',
         price: ZAPIER.team.monthly,
-        note: `Billed monthly, for ${ZAPIER.team.tasks} tasks shared by every Zap and agent, and you build them`,
+        note: `Billed monthly, for ${ZAPIER.team.tasks} Zap tasks, agents on their own allowance, and you build them`,
       },
     ],
   },
@@ -80,7 +80,7 @@ export const VS_ZAPIER_AGENTS = {
       {
         topic: 'What you pay',
         ours: OGAC_PAYS,
-        rival: `Agents come with every Zapier plan. Team is ${ZAPIER.team.monthly} a month billed monthly (${ZAPIER.team.annual} billed yearly) for ${ZAPIER.team.tasks} tasks and up to ${ZAPIER.team.seats} people. Each action an agent takes uses a task from the same pool as your Zaps.`,
+        rival: `Agents come with every Zapier plan. Team is ${ZAPIER.team.monthly} a month billed monthly (${ZAPIER.team.annual} billed yearly) for ${ZAPIER.team.tasks} tasks and up to ${ZAPIER.team.seats} people. Agents run on their own monthly allowance of activities, which doesn't touch your Zap tasks, and they stop when it runs out.`,
       },
       {
         topic: 'Apps it reaches',
@@ -94,7 +94,7 @@ export const VS_ZAPIER_AGENTS = {
       },
     ],
     sourceLead: "Zapier's figures come from",
-    sources: [{ label: "Zapier's pricing page", href: ZAPIER_PRICING }],
+    sources: [{ label: "Zapier's pricing page", href: ZAPIER_PRICING }, { label: "Zapier's help page on Agents usage", href: 'https://help.zapier.com/hc/en-us/articles/26559132765325' }],
     more: {
       label: 'Moving off Zaps too? Read the Zapier alternative guide',
       href: '/zapier-alternative-done-for-you',
@@ -119,7 +119,7 @@ export const VS_ZAPIER_AGENTS = {
     intro: 'Some teams are better off on Zapier. Go with Zapier Agents if:',
     items: [
       `You need to reach an app few others connect to. Zapier links to over ${ZAPIER.apps}.`,
-      'You already run dozens of Zaps and want your agents in the same place, on the same tasks.',
+      'You already run dozens of Zaps and want your agents in the same place, on the same account.',
       `Your use is light and you like to build it yourself. Professional starts at ${ZAPIER.pro.annual} a month billed yearly for ${ZAPIER.pro.tasks} tasks, and the free plan costs nothing.`,
       'You want single sign-on for your team, which Zapier includes on Team.',
     ],
@@ -140,11 +140,11 @@ export const VS_ZAPIER_AGENTS = {
       },
       {
         q: 'What does each one cost?',
-        a: `Zapier Team is ${ZAPIER.team.monthly} a month billed monthly for ${ZAPIER.team.tasks} tasks, shared by your agents and Zaps, and you do the building. OGAC Managed is ${MANAGED_PRICE} a month for building, hosting and keeping your automations running, and the AI runs on Boost credits.`,
+        a: `Zapier Team is ${ZAPIER.team.monthly} a month billed monthly for ${ZAPIER.team.tasks} Zap tasks, with agents on their own allowance, and you do the building. OGAC Managed is ${MANAGED_PRICE} a month for building, hosting and keeping your automations running, and the AI runs on Boost credits.`,
       },
       {
         q: 'Do Zapier Agents use tasks?',
-        a: `Yes. Each action an agent takes in one of your apps, like sending an email or adding a contact, uses a task from the same pool as your Zaps. When the pool runs out they stop until next month, unless you turn on pay-per-task, which charges ${ZAPIER.overage} the normal rate on a monthly plan.`,
+        a: `No. Agents run on their own monthly allowance, which Zapier calls activities, and using them doesn't touch your Zap tasks. Each plan comes with a set number of activities, and agents stop when they run out until next month. Zapier says it is moving Agents into AI by Zapier, so read its help page before you plan around it.`,
       },
       {
         q: 'Can you move my Zapier agents and Zaps over?',

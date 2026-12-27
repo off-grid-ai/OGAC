@@ -1,0 +1,136 @@
+{
+  "path": "/ai-for-insurance-brokers",
+  "question": "What can AI do for a small insurance brokerage?",
+  "meta": {
+    "title": "AI for Insurance Brokers: What a Small Agency Can Automate",
+    "description": "What AI can take off a small insurance brokerage's desk, from renewals to chasing documents, and how OGAC keeps client data private. First five in 14 days.",
+    "published": "2026-12-27",
+    "modified": "2026-12-27"
+  },
+  "hero": {
+    "forWho": "For insurance brokerages with a team under 10",
+    "headline": "What can AI do for a small insurance brokerage?",
+    "answer": "AI can do the admin around placing cover: renewal reminders, chasing clients for documents, summing up quotes side by side, filing emails against the right client and drafting routine replies. OGAC builds those automations for you and runs them privately. Your first five are built in 14 days at no cost, then it's {managedPrice} a month, with the AI on Boost credits.",
+    "offer": "Your first five automations, built in 14 days, at no cost."
+  },
+  "glance": {
+    "heading": "At a glance",
+    "items": [
+      "AI takes the renewals, chasing and filing",
+      "Advice and placement decisions stay with your licensed people",
+      "Client data stays private, all the way to the AI",
+      "{managedPrice} a month on OGAC, with the AI on Boost credits"
+    ]
+  },
+  "sections": [
+    {
+      "id": "what-ai-does",
+      "heading": "What AI can take off a brokerage's desk",
+      "paragraphs": [
+        "A small brokerage spends a surprising share of each week on work that isn't advice or selling. It's renewals coming round, clients who still owe you a form, quotes that need comparing and emails that need filing. Each of these follows the same steps every time, which is what makes them good work for AI."
+      ],
+      "bullets": [
+        "Remind clients of renewals 60 days out, with their current cover and what you need from them.",
+        "Chase clients for the forms, photos and documents a quote needs, and list what's still missing.",
+        "Read the quotes that come back from carriers and lay them out side by side for you.",
+        "File every email and attachment against the right client and policy.",
+        "Draft replies to routine questions, like a certificate request or a change of address, for you to approve.",
+        "Send each client an update when their cover is bound or renewed.",
+        "Build a Monday list of renewals due, quotes waiting and clients who've gone quiet."
+      ]
+    },
+    {
+      "id": "what-stays-human",
+      "heading": "What stays with your licensed people",
+      "paragraphs": [
+        "AI reads, sorts and drafts. It shouldn't recommend cover, pick a carrier or tell a client they're insured for something. Those calls carry your licence and your errors and omissions exposure, so they stay with a person.",
+        "The safe pattern is that the automation prepares and a person decides. The quote comparison lands on your desk, and you make the recommendation. The drafted reply waits for approval. You get the hours back without handing over the judgment."
+      ]
+    },
+    {
+      "id": "options",
+      "heading": "Your options, and what each costs",
+      "table": {
+        "columns": ["Option", "What it costs you", "When it's the better pick"],
+        "rows": [
+          ["Staff use an AI chat by hand", "Time on each task, and client data in a chat tool", "Occasional drafting with no client details"],
+          ["AI features in your agency management system", "Often an add-on to your plan", "The chore lives entirely inside that system"],
+          ["Build it yourself in an automation tool", "Evenings to build, and you fix it when it breaks", "Someone on the team enjoys building"],
+          ["An offshore assistant", "An hourly rate, every month", "The work needs a person on every item"],
+          ["OGAC", "{managedPrice} a month, with the AI on Boost credits", "You want it built, run and kept working, privately"]
+        ]
+      },
+      "outro": "If your agency management system already does a chore well, keep it there. Automations earn their keep on the work that crosses your inbox, your system and your carriers' portals."
+    },
+    {
+      "id": "example",
+      "heading": "An example: renewals at a three-person brokerage",
+      "paragraphs": [
+        "For example, a three-person personal lines brokerage has renewals coming up every week. Before, one person ran a report each Monday, emailed every client by hand and kept a note of who had answered.",
+        "With an automation, each client gets a renewal note 60 days out with their current cover and three questions about what's changed. Replies are read, the answers are filed against the policy, and anything that needs a requote goes on the broker's list. Clients who don't answer get a second note, then a call task. The broker spends their time on the clients who need advice, not on the email."
+      ]
+    },
+    {
+      "id": "regulation",
+      "heading": "Regulators are paying attention to AI in insurance",
+      "paragraphs": [
+        "In December 2023 the NAIC adopted a model bulletin for state regulators on insurers' use of AI. It asks insurers to keep a written program for the responsible use of AI systems that make or support decisions, including systems from third-party vendors. It's written for insurers, not brokers, but it shows where the questions are heading.",
+        "For a small brokerage, the practical step is to keep AI on admin, keep decisions with licensed people, and know where client data goes. Ask your E&O carrier and your state regulator what they expect, and keep a short note of the AI tools you use."
+      ]
+    },
+    {
+      "id": "why-ogac",
+      "heading": "Why OGAC fits a small brokerage",
+      "paragraphs": [
+        "Your clients trust you with their homes, businesses, health and claims history. On OGAC your automations run in your own walled-off workspace, and the AI runs on Boost, our private AI, with zero data retention. No AI company keeps what your clients tell you or trains on it. Self-install on your own server is free for up to 25 people.",
+        "You describe the chores on a short call, and your first five are running on your real work within 14 days, at no cost. Then it's {managedPrice} a month for your whole team, covering the building, hosting and upkeep, with the AI on Boost credits."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "NAIC model bulletin: use of AI systems by insurers",
+      "href": "https://content.naic.org/sites/default/files/inline-files/2023-12-4%20Model%20Bulletin_Adopted_0.pdf"
+    }
+  ],
+  "related": [
+    { "label": "The best AI tools for insurance brokers", "href": "/best-ai-tools-insurance-brokers" },
+    { "label": "AI for commercial insurance brokers", "href": "/ai-for-commercial-insurance-brokers" },
+    { "label": "AI for health insurance brokers", "href": "/ai-for-health-insurance-brokers" },
+    { "label": "Can insurance brokers use Claude with client data?", "href": "/claude-ai-for-insurance-brokers" }
+  ],
+  "faq": {
+    "heading": "Questions brokers ask about AI",
+    "items": [
+      {
+        "q": "What can AI do for an insurance broker?",
+        "a": "The admin around placing cover: renewal reminders, chasing documents, laying quotes side by side, filing emails against the right client and drafting routine replies."
+      },
+      {
+        "q": "Can AI recommend cover to my clients?",
+        "a": "It shouldn't. Recommendations carry your licence and your E&O exposure, so they stay with a licensed person. AI prepares, you decide."
+      },
+      {
+        "q": "Do I have to replace my agency management system?",
+        "a": "No. Your automations work with the tools you already use, and the apps they need get connected for you."
+      },
+      {
+        "q": "Is client data safe with AI?",
+        "a": "It depends where the AI runs. On OGAC it runs on Boost with zero data retention, in your own walled-off workspace, so no AI company keeps or trains on it."
+      },
+      {
+        "q": "Does OGAC handle my compliance?",
+        "a": "No. It takes admin off your desk. You keep your records and follow your regulator's rules the way you do today."
+      },
+      {
+        "q": "What does it cost?",
+        "a": "Your first five automations are built in 14 days at no cost. Then it's {managedPrice} a month for your whole team, with the AI on Boost credits."
+      }
+    ]
+  },
+  "close": {
+    "heading": "Spend your week on clients, not on chasing",
+    "body": "Book a call and tell us the chores that fill your week, from renewals to chasing forms. Your first five are built at no cost and running on your real work within 14 days.",
+    "homeLink": "See how OGAC works"
+  }
+}

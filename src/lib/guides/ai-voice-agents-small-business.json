@@ -1,0 +1,125 @@
+{
+  "path": "/ai-voice-agents-small-business",
+  "question": "Should a small business use an AI voice agent to answer calls?",
+  "meta": {
+    "title": "Should a Small Business Use an AI Voice Agent?",
+    "description": "When an AI voice agent for calls makes sense for a small business, when it doesn't, and the call admin OGAC runs for you instead. OGAC does not answer calls.",
+    "published": "2026-12-27",
+    "modified": "2026-12-27"
+  },
+  "hero": {
+    "forWho": "For owners who miss calls while they're with clients",
+    "headline": "Should a small business use an AI voice agent to answer calls?",
+    "answer": "Only if most of your calls are simple and repeat, like hours, directions or booking a slot. OGAC does not answer phone calls. It runs the admin around them, such as intake, follow-ups and reminders, which is often where the hours go. Your first five automations are built in 14 days at no cost, then {managedPrice} a month, with the AI on Boost credits.",
+    "offer": "Your first five automations, built in 14 days, at no cost."
+  },
+  "glance": {
+    "heading": "AI voice agents, at a glance",
+    "items": [
+      "A voice agent answers the phone, talks to the caller and takes a message or books a slot.",
+      "It fits simple, high-volume calls. It fits poorly when callers are upset, unsure or sharing private details.",
+      "OGAC does not answer calls. It builds and runs the admin before and after them.",
+      "On OGAC the AI runs privately on Boost, with zero data retention."
+    ]
+  },
+  "sections": [
+    {
+      "id": "what-voice-agents-do",
+      "heading": "What an AI voice agent does",
+      "paragraphs": [
+        "An AI voice agent picks up when you can't. It greets the caller, works out what they want, answers common questions from what you've given it, and takes a message or books a time. Afterwards it usually sends you a summary of the call.",
+        "Done well, it means fewer missed calls. Done badly, it means a caller with a real problem stuck talking to a machine that doesn't understand them, and that caller may not call back."
+      ]
+    },
+    {
+      "id": "when-it-fits",
+      "heading": "When a voice agent is worth it, and when it isn't",
+      "paragraphs": [
+        "Look at your last fifty calls before you decide. A voice agent tends to fit if:"
+      ],
+      "bullets": [
+        "Most calls ask the same few things, like opening hours, prices you publish or where to park.",
+        "You get many calls a day and miss a lot of them.",
+        "Booking a slot is simple and your calendar is the source of truth."
+      ],
+      "outro": "It tends to fit poorly if your callers are new clients deciding whether to trust you, people in a hard moment, or anyone reading out money, health or legal details. Those calls are often worth more answered by a person, even a day later, than answered at once by a machine."
+    },
+    {
+      "id": "options",
+      "heading": "Your options for calls you can't take",
+      "table": {
+        "columns": ["", "What it costs you", "Good for", "Watch out for"],
+        "rows": [
+          ["Voicemail and a fast call back", "Your time to listen and call back", "Small call volume, high-value callers", "Callers who won't leave a message"],
+          ["A person answering for you", "An hourly or monthly fee for the service", "Warm first impressions", "Cost grows with call volume"],
+          ["AI voice agent", "A monthly fee plus setup and tuning time", "Simple, repeat calls in volume", "Misheard requests and callers who hang up"],
+          ["OGAC for the admin around calls", "First five built in 14 days at no cost, then {managedPrice} a month, with the AI on Boost credits", "Intake, follow-ups and reminders after you speak", "It does not answer the phone"]
+        ]
+      }
+    },
+    {
+      "id": "where-hours-go",
+      "heading": "Where the hours really go",
+      "paragraphs": [
+        "For many small firms the call itself is not the problem. The problem is everything around it: writing up the new client, sending the follow-up you promised, booking the next meeting, sending the reminder the day before, chasing the papers they said they'd send.",
+        "That admin is what OGAC builds and runs for you. It turns an enquiry form or email into a client file, drafts the follow-up after every call from your notes, reminds clients the day before every meeting and flags the ones that need you. You still take the calls that matter. You just stop doing the paperwork after them by hand."
+      ]
+    },
+    {
+      "id": "example",
+      "heading": "For example: a two-person financial planning practice",
+      "paragraphs": [
+        "For example, a planner and an assistant miss calls during client meetings. They look at a voice agent, but most callers are new prospects talking about their money, and the planner wants those people to reach a human.",
+        "So they keep voicemail and call back the same day. On OGAC they hand over the admin instead: the enquiry form becomes a client file with the details pulled out, the prospect gets a thank you and a link to book, a reminder goes out the day before, and the follow-up after the first meeting is drafted from the planner's notes for approval. The planner's calls stay personal. The paperwork runs on its own."
+      ]
+    },
+    {
+      "id": "why-ogac",
+      "heading": "Why OGAC fits a small team with client data",
+      "paragraphs": [
+        "OGAC is done for you. You describe the chores in plain words on a call, and your first five run on your real work within 14 days, at no cost. After that, one monthly fee covers building, hosting and fixing them, for as many as you add.",
+        "What clients tell you stays private. The AI runs on Boost, our private AI, with zero data retention, in your own walled-off workspace. If you'd rather run it on your own server, self-install is free for up to 25 people."
+      ]
+    }
+  ],
+  "sources": [],
+  "related": [
+    { "label": "What AI agents can do for a small business", "href": "/ai-agents-for-small-business" },
+    { "label": "Automate customer support with AI", "href": "/automate-customer-support-ai" },
+    { "label": "Automate client intake with AI", "href": "/automate-client-intake-ai" }
+  ],
+  "faq": {
+    "heading": "Questions owners ask about AI voice agents",
+    "items": [
+      {
+        "q": "Does OGAC answer phone calls?",
+        "a": "No. OGAC builds and runs the admin around your calls, like intake, follow-ups and reminders. If you want a machine to pick up the phone, you need a separate voice agent service."
+      },
+      {
+        "q": "Is an AI voice agent worth it for a small business?",
+        "a": "It can be when most calls are simple and repeat. When callers are new clients or share private details, a person calling back the same day often does better."
+      },
+      {
+        "q": "What is the downside of an AI receptionist?",
+        "a": "It can mishear or misunderstand a caller, and some people hang up on a machine. It also needs setup and tuning, and someone has to keep its answers up to date."
+      },
+      {
+        "q": "Can OGAC do something with my call notes?",
+        "a": "Yes. It can draft the follow-up email after every call from your notes, book the next step and remind the client the day before."
+      },
+      {
+        "q": "What does OGAC cost?",
+        "a": "Your first five automations are built in 14 days at no cost. After that, {managedPrice} a month covers building, hosting, updates and fixes for your whole team. The AI runs on Boost, paid for in Boost credits."
+      },
+      {
+        "q": "What if the automations don't help?",
+        "a": "If your first five don't earn their keep in the 14 days, you walk away and pay nothing."
+      }
+    ]
+  },
+  "close": {
+    "heading": "Keep your calls personal. Hand over the admin around them.",
+    "body": "Book a call and tell us what happens after the phone goes down. Five chores are built at no cost within 14 days. After that, one monthly fee covers building, hosting and upkeep, with the AI on Boost credits.",
+    "homeLink": "See how OGAC works"
+  }
+}

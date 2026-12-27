@@ -1,0 +1,132 @@
+{
+  "path": "/ai-for-management-consultants",
+  "question": "What can AI automate for a management consultant?",
+  "meta": {
+    "title": "AI for Management Consultants: What to Automate",
+    "description": "What AI can automate for a management consultant, and what to keep. OGAC builds your first five automations in 14 days at no cost, with private AI.",
+    "published": "2026-12-27",
+    "modified": "2026-12-27"
+  },
+  "hero": {
+    "forWho": "For management consultants running a firm under 10",
+    "headline": "What can AI automate for a management consultant?",
+    "answer": "AI can automate the repeat work around an engagement: interview notes, status reports, timesheets, invoices and follow-ups. OGAC builds those automations for you and keeps client material private. Your first five are built in 14 days at no cost, then it's {managedPrice} a month for your whole team, with the AI on Boost credits.",
+    "offer": "Your first five automations, built in 14 days, at no cost."
+  },
+  "glance": {
+    "heading": "At a glance",
+    "items": [
+      "Automate the work that repeats on every engagement",
+      "Keep the diagnosis, the recommendation and the client room for yourself",
+      "Client material stays in your own walled-off workspace",
+      "First five built in 14 days at no cost, then {managedPrice} a month"
+    ]
+  },
+  "sections": [
+    {
+      "id": "what-it-can-do",
+      "heading": "What AI can take off a management consultant's week",
+      "paragraphs": [
+        "An engagement has a core and a shell. The core is the thinking: the diagnosis, the options, the recommendation and how you land it with the client. The shell is everything that repeats on every engagement, and that's where automation pays. These are the chores most worth handing over:"
+      ],
+      "bullets": [
+        "Turn each stakeholder interview into clean notes with themes and quotes tagged.",
+        "Draft the weekly status report from your project tracker and last week's notes.",
+        "Pull research on a client's market into a short brief before the kickoff.",
+        "Draft a first-pass response to a proposal request from your past proposals.",
+        "Fill in timesheets and expenses from your calendar, then build the monthly invoice.",
+        "Send the follow-up and action list after every steering meeting."
+      ],
+      "outro": "Each one comes round on every project, and each one is done the same way each time. That's the test for a good first pick."
+    },
+    {
+      "id": "what-to-keep",
+      "heading": "What to keep for yourself",
+      "paragraphs": [
+        "AI is good at turning raw material into a first draft. It's weak at knowing which finding matters to this client, this quarter, given the politics in the room. Keep the synthesis, the recommendation and every client conversation in human hands.",
+        "Treat every AI draft the way you'd treat an analyst's first pass. Read it, fix it and own it. The point is that you start from a draft instead of a blank page, and the admin stops landing on your evenings."
+      ]
+    },
+    {
+      "id": "for-example",
+      "heading": "One engagement, for example",
+      "paragraphs": [
+        "Take, for example, a two-partner firm running a ten-week operating model review with twelve stakeholder interviews. By hand, each interview means an evening writing up notes. Each Friday means a status report. Month end means timesheets, expenses and an invoice.",
+        "With automations, interview notes arrive tagged by theme the next morning. The status report is drafted on Thursday for a partner to edit. Timesheets fill from the calendar and the invoice is drafted at month end. The partners spend the saved evenings on the synthesis, which is the part the client is paying for."
+      ]
+    },
+    {
+      "id": "options",
+      "heading": "Four ways to get it automated",
+      "table": {
+        "columns": ["", "Your time", "Your money", "Where client material goes"],
+        "rows": [
+          ["Chat tools by hand", "Every task, pasted in and copied out", "A seat for each person", "That company's servers"],
+          ["Build it yourself", "Learning a tool, building and fixing", "A monthly plan", "Each tool you connect and its AI provider"],
+          ["An AI consultant or agency", "Scoping calls and reviews", "A project fee, often plus a retainer", "Wherever they build it"],
+          ["OGAC", "A short call, then plain-words requests", "First five at no cost, then {managedPrice} a month, AI on Boost credits", "Your own walled-off workspace, AI that keeps nothing"]
+        ]
+      },
+      "outro": "A consultant or agency fits when you need a large custom build, like a client-facing tool. For the repeat admin of a small firm, having it built and run for one monthly fee costs less of your time."
+    },
+    {
+      "id": "confidential",
+      "heading": "Client confidentiality comes first",
+      "paragraphs": [
+        "Management consultants sign NDAs and see board papers, headcount plans and numbers nobody outside the room should see. Before any of that goes into an AI tool, you need to know where it ends up.",
+        "On OGAC your automations run in your own walled-off workspace, separate from every other customer. The AI runs on Boost, our private AI, with zero data retention, so no AI company keeps what your clients share or trains on it. If a client requires everything on your own server, self-install is free for up to 25 people, with the code public on GitHub."
+      ]
+    },
+    {
+      "id": "when-not",
+      "heading": "When OGAC isn't the right fit",
+      "bullets": [
+        "You run one engagement a year and the admin is a few hours in total.",
+        "You want AI only to help you write, which a chat tool does well.",
+        "You need a custom analytics tool built for a client. That's a software project for an agency.",
+        "You enjoy building automations yourself and have the evenings for it."
+      ]
+    }
+  ],
+  "sources": [],
+  "related": [
+    { "label": "How a small consultancy can use AI", "href": "/ai-for-consultants" },
+    { "label": "AI agents that do consultancy admin for you", "href": "/ai-agent-consultancy-admin" },
+    { "label": "The best AI tools for consultants, by job", "href": "/best-ai-tools-for-consultants" },
+    { "label": "Private AI for companies", "href": "/private-ai-for-companies" }
+  ],
+  "faq": {
+    "heading": "Questions management consultants ask",
+    "items": [
+      {
+        "q": "Can AI write my status reports?",
+        "a": "Yes, as a first draft. It pulls from your project tracker and last week's notes, and a partner edits it before it goes to the client."
+      },
+      {
+        "q": "Can AI summarise stakeholder interviews?",
+        "a": "Yes. It can turn each interview into clean notes with themes and quotes tagged. The synthesis across interviews is still your job."
+      },
+      {
+        "q": "Will AI replace management consultants?",
+        "a": "It replaces chunks of the admin around an engagement. The diagnosis, the recommendation and the client relationship stay with you."
+      },
+      {
+        "q": "Is it safe to put client material into AI?",
+        "a": "Only if you know where it goes. On OGAC it stays in your own walled-off workspace and the AI runs on Boost with zero data retention."
+      },
+      {
+        "q": "Do I need to build the automations myself?",
+        "a": "No. Your first five are built for you from the chores you name on a call. After that you describe new ones in plain words."
+      },
+      {
+        "q": "What does it cost a small firm?",
+        "a": "Your first five automations are built in 14 days at no cost. Then it's {managedPrice} a month for your whole team, with the AI on Boost credits."
+      }
+    ]
+  },
+  "close": {
+    "heading": "Spend your evenings on the synthesis",
+    "body": "Book a call, bring the chores that repeat on every engagement, and your first five automations will be running on your real work within 14 days, at no cost.",
+    "homeLink": "See how OGAC works"
+  }
+}

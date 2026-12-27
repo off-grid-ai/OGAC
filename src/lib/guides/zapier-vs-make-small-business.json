@@ -1,0 +1,165 @@
+{
+  "path": "/zapier-vs-make-small-business",
+  "question": "Zapier or Make: which is better for a small business?",
+  "meta": {
+    "title": "Zapier or Make: Which Is Better for a Small Business?",
+    "description": "Zapier vs Make for a small team: price, limits and who builds it. Or skip both: OGAC builds your first five automations in 14 days at no cost.",
+    "published": "2026-12-27",
+    "modified": "2026-12-27"
+  },
+  "hero": {
+    "forWho": "For owners choosing their first automation tool",
+    "headline": "Zapier or Make: which is better for a small business?",
+    "answer": "Make is cheaper per step and Zapier is easier and connects to more apps, but on both you build and fix every automation yourself. OGAC is the third choice: your first five automations are built for you in 14 days at no cost, then it's {managedPrice} a month to keep them running, with the AI on Boost credits.",
+    "offer": "Your first five automations, built in 14 days, at no cost."
+  },
+  "glance": {
+    "heading": "The short version",
+    "items": [
+      "Make starts at $9 a month. Zapier Pro starts at $19.99 a month billed yearly.",
+      "Zapier is quicker to learn and reaches over 10,000 apps.",
+      "Make gives you more steps for the money, with a steeper start.",
+      "OGAC builds the automations for you, so there's no tool to learn."
+    ]
+  },
+  "sections": [
+    {
+      "id": "the-difference",
+      "heading": "The real difference between Zapier and Make",
+      "paragraphs": [
+        "Both tools do the same job: when something happens in one app, they do something in another. The difference is how you build it and how you pay.",
+        "Zapier builds in a straight line, one step after another, and is the easier of the two to pick up. Make builds on a canvas where steps branch and loop, which handles more complicated chores but takes longer to learn.",
+        "On price, Zapier counts tasks, one for each action a Zap takes. Make counts credits, usually one for each action, with some AI features using more."
+      ]
+    },
+    {
+      "id": "side-by-side",
+      "heading": "Zapier and Make, side by side",
+      "paragraphs": [
+        "Figures come from each tool's own pricing page."
+      ],
+      "table": {
+        "columns": ["", "Zapier", "Make", "OGAC"],
+        "rows": [
+          [
+            "Free plan",
+            "100 tasks a month, two-step Zaps, one seat",
+            "1,000 credits a month, two active scenarios",
+            "First five built at no cost. Self-install free for up to 25 people"
+          ],
+          [
+            "First paid plan",
+            "Pro, $29.99 a month billed monthly or $19.99 billed yearly, for 750 tasks",
+            "$9 a month for 5,000 credits",
+            "{managedPrice} a month for your whole team, with the AI on Boost credits"
+          ],
+          [
+            "When you use more",
+            "A bigger task tier, or extra tasks at 2.5 times the base rate on monthly plans",
+            "Extra credits at $1.80 per 1,000",
+            "The monthly fee stays the same. The AI uses more Boost credits"
+          ],
+          [
+            "For a team",
+            "Team, $103.50 a month billed monthly for 2,000 tasks, up to 25 people",
+            "Bigger plans with more credits",
+            "Your whole team at the same price"
+          ],
+          [
+            "Who builds it",
+            "You do",
+            "You do",
+            "Built for you, first five in 14 days"
+          ],
+          [
+            "Who fixes it",
+            "You do",
+            "You do",
+            "We do"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "pick-zapier",
+      "heading": "Pick Zapier if",
+      "bullets": [
+        "You want to build your first automation in an afternoon, not a weekend.",
+        "You use an app few others connect to. Zapier reaches over 10,000.",
+        "Your chores are simple: one thing happens, a few things follow.",
+        "Your use is light enough for the free plan or Pro."
+      ]
+    },
+    {
+      "id": "pick-make",
+      "heading": "Pick Make if",
+      "bullets": [
+        "You like building and don't mind a steeper start.",
+        "Your chores branch: different steps for different clients or amounts.",
+        "You run a lot of steps and want the lowest price per step.",
+        "You're happy to spend evenings tweaking scenarios."
+      ]
+    },
+    {
+      "id": "example",
+      "heading": "For example: a small marketing agency",
+      "paragraphs": [
+        "For example, say you run a four-person agency. You want new leads from your site form added to your sheet, a welcome email sent and a task made for whoever's on call. Then a monthly report pulled together for each client.",
+        "On Zapier the lead chore takes an afternoon to build and needs a paid plan, since it has more than two steps. The monthly report, with a branch for each client, gets fiddly. On Make both fit on one canvas for less money, after a weekend learning it.",
+        "Either way, when your form tool changes a field, the automation stops and you fix it. On OGAC you'd describe both chores on a call, and they'd be built, running and kept working for you, within 14 days at no cost."
+      ]
+    },
+    {
+      "id": "why-ogac",
+      "heading": "Why OGAC fits a small firm that holds client data",
+      "paragraphs": [
+        "If you picked between Zapier and Make and never got round to building anything, the tool wasn't the problem. The time was. OGAC builds your automations, hosts them and keeps them running for {managedPrice} a month for your whole team.",
+        "Your automations run in your own walled-off workspace, and the AI runs on Boost, our private AI, with zero data retention, paid in Boost credits as it's used. If you'd rather run it on your own server, self-install is free for up to 25 people."
+      ]
+    }
+  ],
+  "sources": [
+    { "label": "Zapier's pricing page", "href": "https://zapier.com/pricing" },
+    { "label": "Make's pricing page", "href": "https://www.make.com/en/pricing" }
+  ],
+  "related": [
+    { "label": "Zapier or n8n for a small business", "href": "/zapier-vs-n8n-small-business" },
+    { "label": "Make alternatives", "href": "/make-alternatives" },
+    { "label": "A Zapier alternative that builds it for you", "href": "/zapier-alternative-done-for-you" },
+    { "label": "What AI automation costs a small business", "href": "/ai-automation-cost-small-business" }
+  ],
+  "faq": {
+    "heading": "Questions owners ask about Zapier and Make",
+    "items": [
+      {
+        "q": "Is Make cheaper than Zapier?",
+        "a": "Usually, per step. Make's paid plan starts at $9 a month for 5,000 credits, and Zapier Pro starts at $19.99 a month billed yearly for 750 tasks. You build and fix your automations on both."
+      },
+      {
+        "q": "Is Zapier easier than Make?",
+        "a": "Yes, for most owners. Zapier builds in a straight line. Make uses a canvas that handles branching chores better but takes longer to learn."
+      },
+      {
+        "q": "Which has a better free plan?",
+        "a": "Make's free plan gives 1,000 credits a month and two active scenarios. Zapier's gives 100 tasks a month and only runs two-step Zaps. OGAC builds your first five automations at no cost."
+      },
+      {
+        "q": "Is there an option where I don't build anything?",
+        "a": "Yes, OGAC. You name your chores on a short call, and your first five are built and running on your real work within 14 days, at no cost."
+      },
+      {
+        "q": "Can you move my Zaps or Make scenarios over?",
+        "a": "Yes. Tell us what each one does and it's rebuilt for you. Those count toward your first five."
+      },
+      {
+        "q": "What does OGAC cost after the first five?",
+        "a": "{managedPrice} a month for your whole team, for building, hosting and keeping your automations running. The AI runs on Boost credits."
+      }
+    ]
+  },
+  "close": {
+    "heading": "Skip the tool, keep the hours",
+    "body": "Book a call and tell us the chores you'd build in Zapier or Make. Your first five are built and running within 14 days, at no cost.",
+    "homeLink": "See how OGAC works"
+  }
+}

@@ -1,0 +1,124 @@
+{
+  "path": "/free-n8n-alternative",
+  "question": "Is there a free n8n alternative for a small business?",
+  "meta": {
+    "title": "Is There a Free n8n Alternative for a Small Business?",
+    "description": "The free n8n alternatives a small business can use, what each one really costs in time, and how OGAC builds your first five automations at no cost.",
+    "published": "2026-12-27",
+    "modified": "2026-12-27"
+  },
+  "hero": {
+    "forWho": "For owners who want automations without another monthly bill",
+    "headline": "Is there a free n8n alternative for a small business?",
+    "answer": "Yes, but free usually means free software you set up and run yourself. OGAC gives you two free routes: self-install on your own server for up to 25 people, or your first five automations built and running in 14 days at no cost. If you keep them, Managed is {managedPrice} a month, with the AI on Boost credits.",
+    "offer": "Your first five automations, built in 14 days, at no cost."
+  },
+  "glance": {
+    "heading": "At a glance",
+    "items": [
+      "n8n's Community edition is itself free on your own server.",
+      "Free software still needs a server, updates and someone to fix it.",
+      "If you already pay for Google Workspace, Workspace Studio comes with some plans.",
+      "OGAC builds your first five automations in 14 days at no cost."
+    ]
+  },
+  "sections": [
+    {
+      "id": "what-free-means",
+      "heading": "What free really means with automation tools",
+      "paragraphs": [
+        "There are three kinds of free. Free software you run yourself, where the code costs nothing and you supply the server and the hours. A free plan on a hosted tool, which is small on purpose so you move to a paid one. And free work, where someone builds the first automations for you before you pay.",
+        "Each has a hidden cost. With free software, it's your evenings. With a free plan, it's the limit you hit in week three. With free work, it's the monthly fee if you decide to keep going. Knowing which kind you're looking at saves you a lot of wasted setup."
+      ]
+    },
+    {
+      "id": "free-options",
+      "heading": "The free options, and what each one costs you",
+      "table": {
+        "columns": ["Option", "What's free", "What you still pay"],
+        "rows": [
+          ["n8n Community edition", "The software, on your own server", "A server, plus the hours to set it up, update it and build every automation"],
+          ["Activepieces community edition", "The software, under the MIT license", "The same server and hours as n8n"],
+          ["Google Workspace Studio", "Comes with several Google Workspace business plans", "Your Workspace plan, and it works best inside Google's own apps"],
+          ["OGAC self-install", "The whole product, for up to 25 people, on your own server", "A server, and the hours to set it up and keep it running"],
+          ["OGAC's 14-day start", "Your first five automations, built for you on your real work", "Nothing for the first five. {managedPrice} a month if you keep them."]
+        ]
+      },
+      "outro": "Every free option except the last asks you to do the building."
+    },
+    {
+      "id": "the-real-cost",
+      "heading": "The real cost of free is your time",
+      "paragraphs": [
+        "Running n8n or any tool like it on your own server means a Linux machine, Docker, a database, a domain, a security certificate and backups. n8n's own install guide says that if you aren't used to managing servers, it recommends its paid cloud instead.",
+        "After the setup comes the building. You learn the tool, map each field from one app to the next and test it. Then an app you rely on changes, an automation stops without telling anyone, and you find out from a client.",
+        "For example, say you run a four-person agency and want three chores gone: chasing unpaid invoices, sending new clients a welcome pack and posting a Friday numbers summary. On free software, that's a weekend to set up the server, a few evenings to build the three, and an hour or two a month to keep them working. If you like that kind of work, it's a fine deal. If you'd rather bill those hours, it's the most expensive free you'll find."
+      ]
+    },
+    {
+      "id": "when-free-is-right",
+      "heading": "When a free tool is the right choice",
+      "bullets": [
+        "You or someone on your team enjoys building and has the hours.",
+        "You need one or two simple automations, not a dozen.",
+        "You already have a server and someone who looks after it.",
+        "Your files already live in Google Workspace and your chores stay inside it."
+      ]
+    },
+    {
+      "id": "ogac-free-start",
+      "heading": "How OGAC's free start works",
+      "paragraphs": [
+        "On a short call you tell us the chores you'd hand over first. Your first five automations are built for you and running on your real work within 14 days, at no cost. If they don't earn their keep, you walk away and pay nothing.",
+        "If they do, Managed is {managedPrice} a month for your whole team. That covers building, hosting, updates and fixing whatever breaks, for as many automations as you add. The AI runs on Boost, our private AI, paid for in Boost credits, with zero data retention, so no AI company keeps what your clients tell you.",
+        "And if you'd rather run it yourself, self-install stays free for up to 25 people, with the code public on GitHub."
+      ]
+    }
+  ],
+  "sources": [
+    { "label": "n8n's pricing page", "href": "https://n8n.io/pricing/" },
+    { "label": "n8n's Docker install guide", "href": "https://docs.n8n.io/hosting/installation/docker/" },
+    { "label": "Activepieces on GitHub", "href": "https://github.com/activepieces/activepieces" },
+    { "label": "Google: Workspace Studio and the plans that include it", "href": "https://workspaceupdates.googleblog.com/2025/12/workspace-studio.html" }
+  ],
+  "related": [
+    { "label": "Open source n8n alternatives", "href": "/n8n-alternatives-open-source" },
+    { "label": "What it costs to host n8n", "href": "/n8n-hosting-cost" },
+    { "label": "Free Zapier alternatives", "href": "/free-zapier-alternatives" },
+    { "label": "An n8n alternative that runs it for you", "href": "/n8n-alternative-managed" }
+  ],
+  "faq": {
+    "heading": "Questions owners ask about free n8n alternatives",
+    "items": [
+      {
+        "q": "Is n8n free?",
+        "a": "The Community edition is free to run on your own server. You set it up, host it and keep it running. n8n's cloud plans, where they host it for you, are paid."
+      },
+      {
+        "q": "What's the best free n8n alternative?",
+        "a": "For software you run yourself, Activepieces is the closest to n8n. If you'd rather not build at all, OGAC builds your first five automations for you in 14 days at no cost."
+      },
+      {
+        "q": "Is OGAC free?",
+        "a": "Self-install on your own server is free for up to 25 people. On Managed, your first five automations are built at no cost, then it's {managedPrice} a month if you keep them, with the AI on Boost credits."
+      },
+      {
+        "q": "Is free automation software safe for client data?",
+        "a": "It can be, because the data stays on your server. But the AI your automations call is often a separate company. Check whether it keeps or trains on what you send."
+      },
+      {
+        "q": "What happens after the 14 days?",
+        "a": "You decide. Keep the five automations on Managed for {managedPrice} a month and add more, or walk away and pay nothing."
+      },
+      {
+        "q": "Do I need a developer for a free tool?",
+        "a": "Not always, but you need someone comfortable with servers, databases and updates. If nobody on your team wants that job, free software tends to sit half built."
+      }
+    ]
+  },
+  "close": {
+    "heading": "Start free, with the building done for you",
+    "body": "Book a call and name your busywork. Your first five automations will be running on your real work within 14 days, at no cost.",
+    "homeLink": "See how OGAC works"
+  }
+}

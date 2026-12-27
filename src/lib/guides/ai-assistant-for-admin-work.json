@@ -1,0 +1,131 @@
+{
+  "path": "/ai-assistant-for-admin-work",
+  "question": "Is there an AI assistant that does my business admin?",
+  "meta": {
+    "title": "Is There an AI Assistant That Does My Admin?",
+    "description": "Which AI assistants help with business admin and which actually do it, what each costs in time and money, and how OGAC runs your admin for you.",
+    "published": "2026-12-27",
+    "modified": "2026-12-27"
+  },
+  "hero": {
+    "forWho": "For owners who do the admin after dinner",
+    "headline": "Is there an AI assistant that does my business admin?",
+    "answer": "Yes, but most AI assistants only help when you ask, so you still do the copying. OGAC builds your admin into automations that run on their own, like chasing invoices, filing new clients and drafting follow-ups. Your first five are built in 14 days at no cost, then {managedPrice} a month for your whole team, with the AI on Boost credits.",
+    "offer": "Your first five automations, built in 14 days, at no cost."
+  },
+  "glance": {
+    "heading": "AI admin assistants, at a glance",
+    "items": [
+      "Chat assistants like ChatGPT and Claude help when you ask. You still paste things in and copy them out.",
+      "AI built into your email or documents helps inside that one app.",
+      "Automations do the whole chore on their own, on a schedule or when something arrives.",
+      "On OGAC the AI runs privately on Boost, with zero data retention."
+    ]
+  },
+  "sections": [
+    {
+      "id": "two-kinds",
+      "heading": "Two kinds of AI assistant, and why it matters",
+      "paragraphs": [
+        "The first kind waits for you. You open ChatGPT or Claude, paste in an email or a spreadsheet, ask for a draft, then copy the answer back where it belongs. It's fast for one-off writing and thinking. It does nothing while you're busy with clients.",
+        "The second kind runs without you. When an invoice goes overdue or a new enquiry lands, it does the chore from start to finish and only tells you when something needs a decision. That kind is what actually takes admin off your plate, because most of the hours go into the copying."
+      ]
+    },
+    {
+      "id": "admin-it-does",
+      "heading": "Admin an AI assistant can take over",
+      "paragraphs": [
+        "These are the chores owners hand over first, because they repeat every week:"
+      ],
+      "bullets": [
+        "Chase every unpaid invoice on Monday morning, with a polite nudge at 7, 14 and 30 days.",
+        "Turn a new client's intake form into their file.",
+        "Draft the follow-up after every sales call, from your notes.",
+        "Sort your inbox and flag what needs you today.",
+        "Remind clients the day before every meeting.",
+        "Send the team last week's numbers every Friday."
+      ]
+    },
+    {
+      "id": "options",
+      "heading": "Your options, and what each costs you",
+      "table": {
+        "columns": ["", "What you pay", "Does it run on its own?", "Your time"],
+        "rows": [
+          ["ChatGPT or Claude by hand", "Your chat plan", "No", "Paste and copy, every time"],
+          ["AI inside your email or documents", "Often an add-on to what you pay", "Partly, inside that one app", "You still move things between apps"],
+          ["A virtual assistant", "An hourly rate", "A person does it", "Explaining, checking and managing"],
+          ["An agent builder you set up", "A monthly plan, like Zapier Pro from $29.99 a month billed monthly", "Yes, once you build it", "Building, testing and fixing"],
+          ["OGAC", "First five built in 14 days at no cost, then {managedPrice} a month for your whole team, with the AI on Boost credits", "Yes", "A short call, then plain words for each new one"]
+        ]
+      }
+    },
+    {
+      "id": "when-chat-is-enough",
+      "heading": "When a chat assistant is enough",
+      "paragraphs": [
+        "If your admin is mostly one-off writing, like a tricky email or a proposal draft, a chat assistant used by hand is cheap and good at it. Keep using it for that.",
+        "It stops being enough when the same chore comes back every week. That's the point to have it built to run on its own. A fair test: if you've pasted the same kind of thing into ChatGPT more than five times, that chore wants automating."
+      ]
+    },
+    {
+      "id": "example",
+      "heading": "For example: a solo consultant with two part-timers",
+      "paragraphs": [
+        "For example, a consultant spends an hour each morning in the inbox and Sunday evenings on invoices and follow-ups, with ChatGPT open in another tab for drafts.",
+        "On a call they name five chores: sort the inbox and flag what needs them, chase overdue invoices, turn new enquiries into client files, draft call follow-ups from notes, and remind clients the day before meetings. Within 14 days all five run on their real work at no cost. ChatGPT stays for the one-off writing. The repeat admin stops waiting for them."
+      ]
+    },
+    {
+      "id": "why-ogac",
+      "heading": "Why OGAC fits a team under 10 with client data",
+      "paragraphs": [
+        "Admin is where client data lives: names, money, contracts, health and family details. Pasting it into a chat assistant means trusting that company with it. On OGAC the AI runs on Boost, our private AI, with zero data retention, in a workspace walled off from every other customer.",
+        "And it's done for you. You describe the chore, it's built and hosted, and it gets fixed when it breaks, for one monthly fee that stays the same as you add more. Self-install on your own server is free for up to 25 people."
+      ]
+    }
+  ],
+  "sources": [
+    { "label": "Zapier's pricing page", "href": "https://zapier.com/pricing" }
+  ],
+  "related": [
+    { "label": "Virtual assistant or AI for admin work", "href": "/virtual-assistant-vs-ai-admin" },
+    { "label": "AI agents that run a consultancy's admin", "href": "/ai-agent-consultancy-admin" },
+    { "label": "Is ChatGPT safe for client data?", "href": "/is-chatgpt-safe-for-client-data" },
+    { "label": "Real chores by kind of business", "href": "/pick-your-first-five" }
+  ],
+  "faq": {
+    "heading": "Questions owners ask about AI admin assistants",
+    "items": [
+      {
+        "q": "Can ChatGPT do my admin?",
+        "a": "It can draft and summarise when you ask. It won't chase an invoice or file a new client while you're busy, so the copying stays your job."
+      },
+      {
+        "q": "What admin should I hand to AI first?",
+        "a": "A chore you repeat every week, the same way each time. Invoice chasing, client intake, call follow-ups and inbox sorting are common first picks."
+      },
+      {
+        "q": "Do I have to set anything up on OGAC?",
+        "a": "No. You describe the chores on a short call and your first five are built for you, running on your real work within 14 days."
+      },
+      {
+        "q": "Does it work with the tools I already use?",
+        "a": "Yes. Your five are hooked up to the tools you already use, and more get added whenever you ask."
+      },
+      {
+        "q": "What does OGAC cost?",
+        "a": "Your first five automations are built in 14 days at no cost. After that, {managedPrice} a month covers building, hosting, updates and fixes for your whole team. The AI runs on Boost, paid for in Boost credits."
+      },
+      {
+        "q": "What if it doesn't save me time?",
+        "a": "If your first five don't earn their keep in the 14 days, you walk away and pay nothing."
+      }
+    ]
+  },
+  "close": {
+    "heading": "Get your admin running on its own",
+    "body": "Book a call and tell us the admin that waits for you after dinner. Five chores are built at no cost within 14 days. After that, one monthly fee covers building, hosting and upkeep, with the AI on Boost credits.",
+    "homeLink": "See how OGAC works"
+  }
+}

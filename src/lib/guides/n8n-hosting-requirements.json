@@ -1,0 +1,133 @@
+{
+  "path": "/n8n-hosting-requirements",
+  "question": "What do you need to host n8n yourself?",
+  "meta": {
+    "title": "What You Need to Host n8n Yourself",
+    "description": "The n8n hosting requirements from its own docs, in plain words: server, Docker, database, domain, certificate, backups. And when OGAC running it for you fits.",
+    "published": "2026-12-27",
+    "modified": "2026-12-27"
+  },
+  "hero": {
+    "forWho": "For owners deciding whether to run n8n on their own server",
+    "headline": "What do you need to host n8n yourself?",
+    "answer": "You need a 64-bit Linux server with Docker, a PostgreSQL database, a domain with a security certificate, a reverse proxy, backups and someone to keep it all updated. OGAC skips that list: your first five automations are built and running in 14 days at no cost, then we host them for {managedPrice} a month.",
+    "offer": "Your first five automations, built in 14 days, at no cost."
+  },
+  "glance": {
+    "heading": "At a glance",
+    "items": [
+      "n8n recommends a 64-bit Linux server and PostgreSQL for real use.",
+      "From n8n 3.0, you install it with Docker.",
+      "Put a reverse proxy with a security certificate in front of it.",
+      "n8n itself suggests its cloud if you aren't used to running servers."
+    ]
+  },
+  "sections": [
+    {
+      "id": "the-list",
+      "heading": "The requirements, in plain words",
+      "paragraphs": [
+        "This list comes from n8n's own production guide. Each line says what it is and why you need it."
+      ],
+      "table": {
+        "columns": ["You need", "What it means", "Why"],
+        "rows": [
+          ["A 64-bit Linux server", "A computer that stays on, usually rented from a hosting company", "n8n recommends it for production use"],
+          ["Docker", "Software that runs n8n in a sealed box on the server", "From n8n 3.0, installing it any other way is no longer supported"],
+          ["A PostgreSQL database", "Where your automations, logins and history are stored", "n8n recommends it for production. The default, SQLite, isn't recommended for several users."],
+          ["Storage that survives restarts", "A folder on the server that keeps its contents", "It holds your encryption key. Lose it and your saved logins stop working."],
+          ["A domain and a security certificate", "An address like automations.yourfirm.com, with the padlock", "So apps can send data to it safely"],
+          ["A reverse proxy and a firewall", "A gatekeeper in front of n8n that only lets the right traffic through", "n8n says not to put it straight on the internet"],
+          ["A backup plan", "Copies of the database and the data folder, tested", "n8n's checklist asks you to decide one before you go live"]
+        ]
+      },
+      "outro": "If you want many automations running at once, n8n's queue mode adds a Redis server and more machines to the list."
+    },
+    {
+      "id": "the-skills",
+      "heading": "The skills it takes",
+      "paragraphs": [
+        "n8n's Docker guide lists what self-hosting asks of you: setting up servers and containers, managing resources and scaling, security hardening and configuring n8n. It then says plainly that if you aren't used to managing servers, n8n recommends its cloud.",
+        "None of this is rare knowledge. A developer or a technical partner can do it. The question for a small firm is whether anyone wants to, and whether their hours are better spent on clients."
+      ]
+    },
+    {
+      "id": "hostinger",
+      "heading": "What about a Hostinger server with n8n on it?",
+      "paragraphs": [
+        "Hostinger sells small servers with n8n already installed, from a plan with 1 virtual processor and 4 GB of memory up to 4 processors and 10 GB. That saves you the install. It doesn't take the rest of the list off you: the domain, the backups, the updates and fixing automations are still yours. Its plans are paid upfront for a 24-month term, and renew at a higher price."
+      ]
+    },
+    {
+      "id": "example",
+      "heading": "An example week one",
+      "paragraphs": [
+        "For example, say a partner at a small law firm decides to host n8n. Day one is renting the server and installing Docker. Day two is the database, the domain and the certificate. Day three is backups and a firewall. Only then do they start learning n8n and building the first automation, which needs logins to the firm's email and practice software.",
+        "That's possible for a technical partner. For most, it's a month of evenings before the first chore is gone."
+      ]
+    },
+    {
+      "id": "when-diy",
+      "heading": "When hosting it yourself makes sense",
+      "bullets": [
+        "Someone on your team has run Linux servers before and enjoys it.",
+        "A client insists every file stays on a machine you control.",
+        "You plan to build and change the automations yourself anyway."
+      ]
+    },
+    {
+      "id": "ogac",
+      "heading": "Where OGAC fits",
+      "paragraphs": [
+        "On Managed, the whole list above is ours. We build your automations, host them and keep them working for {managedPrice} a month. Your firm gets its own walled-off workspace, and the AI runs on Boost, our private AI, with zero data retention, paid for in Boost credits.",
+        "If you need it on your own server, OGAC self-install is free for up to 25 people, with the code public on GitHub. You'd still run the server, but you skip building the automations by hand."
+      ]
+    }
+  ],
+  "sources": [
+    { "label": "n8n's production requirements", "href": "https://docs.n8n.io/deploy/host-n8n/install-options/production-requirements" },
+    { "label": "n8n's Docker install guide", "href": "https://docs.n8n.io/hosting/installation/docker/" },
+    { "label": "n8n's hosting documentation", "href": "https://docs.n8n.io/hosting/" },
+    { "label": "n8n's pricing page", "href": "https://n8n.io/pricing/" },
+    { "label": "Hostinger's n8n hosting plans", "href": "https://www.hostinger.com/vps/n8n-hosting" }
+  ],
+  "related": [
+    { "label": "How much it costs to host n8n", "href": "/n8n-hosting-cost" },
+    { "label": "n8n on Hostinger or done for you", "href": "/n8n-hostinger-vs-managed" },
+    { "label": "An n8n alternative that runs it for you", "href": "/n8n-alternative-managed" }
+  ],
+  "faq": {
+    "heading": "Questions owners ask about hosting n8n",
+    "items": [
+      {
+        "q": "What are the minimum requirements for n8n?",
+        "a": "n8n's production guide asks for a 64-bit Linux server with Docker, a PostgreSQL database, storage that survives restarts, a domain with a security certificate, a reverse proxy and a backup plan."
+      },
+      {
+        "q": "Can I run n8n without Docker?",
+        "a": "Not from n8n 3.0. Its docs say installing with npm is deprecated from 3.0, so Docker or its one-line setup is the way."
+      },
+      {
+        "q": "Do I need PostgreSQL?",
+        "a": "n8n uses SQLite by default, but recommends PostgreSQL for production and doesn't recommend SQLite for several users."
+      },
+      {
+        "q": "Where is n8n's hosting documentation?",
+        "a": "At docs.n8n.io, under hosting. The production requirements page has the full checklist, linked in the sources on this page."
+      },
+      {
+        "q": "Is Hostinger good for n8n?",
+        "a": "It saves you the install, because n8n comes already set up. The domain, backups, updates and fixing automations are still yours."
+      },
+      {
+        "q": "What does OGAC need from me?",
+        "a": "An hour on a call to name your chores. Your first five automations are built and running within 14 days, at no cost, then Managed is {managedPrice} a month."
+      }
+    ]
+  },
+  "close": {
+    "heading": "Skip the server list",
+    "body": "Book a call and tell us the chores you'd hand over first. Your first five automations will be running on your real work within 14 days, at no cost.",
+    "homeLink": "See how OGAC works"
+  }
+}

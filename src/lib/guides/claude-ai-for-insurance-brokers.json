@@ -1,0 +1,124 @@
+{
+  "path": "/claude-ai-for-insurance-brokers",
+  "question": "Can insurance brokers use Claude with client data?",
+  "meta": {
+    "title": "Can Insurance Brokers Use Claude With Client Data?",
+    "description": "Which Claude plans may train on what you type, which don't, and what a small brokerage should do with client data. Plus how OGAC runs your admin privately.",
+    "published": "2026-12-27",
+    "modified": "2026-12-27"
+  },
+  "hero": {
+    "forWho": "For insurance brokerages with a team under 10",
+    "headline": "Can insurance brokers use Claude with client data?",
+    "answer": "Yes, on the right plan: Claude's business plans and API fall under Anthropic's commercial terms, which bar training on what you send, while Free, Pro and Max chats can be used for training if you allow it. OGAC goes a step further and runs your admin for you, privately. Your first five automations are built in 14 days at no cost, then it's {managedPrice} a month.",
+    "offer": "Your first five automations, built in 14 days, at no cost."
+  },
+  "glance": {
+    "heading": "At a glance",
+    "items": [
+      "Free, Pro and Max: you choose whether chats train Claude",
+      "Team plans and the API: Anthropic may not train on what you send",
+      "Claude by hand still means a person on every task",
+      "OGAC runs the admin for you, with AI that keeps nothing"
+    ]
+  },
+  "sections": [
+    {
+      "id": "plans",
+      "heading": "What happens to client data on each Claude plan",
+      "paragraphs": [
+        "Anthropic changed its consumer terms in 2025. On Claude Free, Pro and Max, each user chooses whether their chats can be used to improve Claude. If they allow it, Anthropic keeps that data for five years. If they don't, the 30-day retention period carries on. The setting sits in Privacy Settings and can be changed at any time, but turning it off later doesn't pull data out of models already trained.",
+        "Business use is different. Anthropic says the change doesn't apply to Claude for Work, including Team plans, or to its API. Those fall under its commercial terms, which say Anthropic may not train models on customer content from its services."
+      ],
+      "table": {
+        "columns": ["Plan", "Used for training?", "How long it's kept"],
+        "rows": [
+          ["Free, Pro, Max with training allowed", "Yes, new and resumed chats", "Five years"],
+          ["Free, Pro, Max with training off", "No", "30 days"],
+          ["Team and other Claude for Work plans", "No, under the commercial terms", "See the commercial terms"],
+          ["The API", "No, under the commercial terms", "See the commercial terms"]
+        ]
+      },
+      "outro": "The bigger risk for a brokerage is the broker who pastes a client's claims history into a personal account on a work laptop."
+    },
+    {
+      "id": "what-to-do",
+      "heading": "What a small brokerage should do",
+      "bullets": [
+        "Ask your team which AI accounts they use for client work, today.",
+        "Put everyone who touches client data on the firm's Team plan, not personal accounts.",
+        "If anyone keeps a personal account, make sure training is off, and keep it off client work.",
+        "Write a short note of which AI tools you use and what goes into them, for your E&O carrier or a client who asks.",
+        "Keep advice and cover decisions with licensed people. Claude drafts, you decide."
+      ]
+    },
+    {
+      "id": "what-claude-is-good-for",
+      "heading": "What Claude is good for in a brokerage, and where it stops",
+      "paragraphs": [
+        "Claude writes well. It can turn a carrier's wording into a plain-English summary for a client, draft a renewal letter, tidy meeting notes or suggest questions for a new commercial client. For one-off writing like that, a business plan and a careful broker is a good setup.",
+        "Where it stops is the repeated admin. Claude in a chat window doesn't watch your inbox, chase a client who still owes you a form, file a carrier's quote against the right policy or send a renewal note 60 days out. Someone has to open it, paste things in and copy the answer out, every time. That's the work that fills a small brokerage's week."
+      ]
+    },
+    {
+      "id": "example",
+      "heading": "An example: the same task, two ways",
+      "paragraphs": [
+        "For example, a broker gets three quotes back for a client's commercial property renewal. With Claude by hand, they download each PDF, paste or upload them into a chat, ask for a side-by-side summary, check it, copy it into an email and file the PDFs. It works, and it takes their time on every renewal.",
+        "With an automation, each quote is read as it lands in the inbox, filed against the client and policy, and the comparison is waiting on the broker's desk when the last one arrives. The broker reviews it and makes the recommendation. The judgment is the same. The copying and pasting is gone."
+      ]
+    },
+    {
+      "id": "why-ogac",
+      "heading": "Why OGAC fits a brokerage that wants AI on client work",
+      "paragraphs": [
+        "On OGAC your automations run in your own walled-off workspace, and the AI runs on Boost, our private AI, with zero data retention. No AI company keeps what your clients tell you or trains on it, and there's no personal-account risk because nobody pastes anything anywhere. Self-install on your own server is free for up to 25 people.",
+        "You describe the chores on a short call, and your first five are running on your real work within 14 days, at no cost. Then it's {managedPrice} a month for your whole team, covering the building, hosting and upkeep, with the AI on Boost credits. Keep Claude for the one-off writing if you like it."
+      ]
+    }
+  ],
+  "sources": [
+    { "label": "Anthropic: updates to consumer terms and privacy policy", "href": "https://www.anthropic.com/news/updates-to-our-consumer-terms" },
+    { "label": "Anthropic's commercial terms", "href": "https://www.anthropic.com/legal/commercial-terms" }
+  ],
+  "related": [
+    { "label": "Is ChatGPT safe for client data?", "href": "/is-chatgpt-safe-for-client-data" },
+    { "label": "The best AI tools for insurance brokers", "href": "/best-ai-tools-insurance-brokers" },
+    { "label": "What AI can do for a small insurance brokerage", "href": "/ai-for-insurance-brokers" },
+    { "label": "Is it safe to put client data into AI tools?", "href": "/client-data-ai-tools-checklist" }
+  ],
+  "faq": {
+    "heading": "Questions brokers ask about Claude",
+    "items": [
+      {
+        "q": "Does Claude train on my chats?",
+        "a": "On Free, Pro and Max, only if you allow it in Privacy Settings, and then Anthropic keeps that data for five years. On Team plans and the API, Anthropic's commercial terms say it may not train on what you send."
+      },
+      {
+        "q": "Is Claude Pro safe for client data?",
+        "a": "Pro is a consumer plan, so training depends on each user's setting. For client work, a business plan under the commercial terms is the safer choice."
+      },
+      {
+        "q": "Can I turn training off after I've allowed it?",
+        "a": "Yes, at any time. New chats stop being used, but Anthropic says data already used in training isn't removed from models already trained."
+      },
+      {
+        "q": "Can Claude handle my renewals for me?",
+        "a": "Not in a chat window. Someone has to paste things in and send the result, each time. An automation can send renewal notes, chase replies and file them for you."
+      },
+      {
+        "q": "Does OGAC keep or train on my client data?",
+        "a": "No. The AI runs on Boost with zero data retention, in your own walled-off workspace, so no AI company keeps or trains on it."
+      },
+      {
+        "q": "What does OGAC cost?",
+        "a": "Your first five automations are built in 14 days at no cost. Then it's {managedPrice} a month for your whole team, with the AI on Boost credits."
+      }
+    ]
+  },
+  "close": {
+    "heading": "Use AI on client work without the copying and pasting",
+    "body": "Book a call and tell us the brokerage chores you'd hand to AI. Your first five are built at no cost, in your own private workspace, and running on your real work within 14 days.",
+    "homeLink": "See how OGAC works"
+  }
+}

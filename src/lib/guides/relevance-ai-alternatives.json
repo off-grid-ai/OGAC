@@ -1,0 +1,128 @@
+{
+  "path": "/relevance-ai-alternatives",
+  "question": "What are the best Relevance AI alternatives?",
+  "meta": {
+    "title": "The Best Relevance AI Alternatives for Small Teams",
+    "description": "Relevance AI alternatives with public prices, free and open source options. OGAC builds your first five automations in 14 days at no cost.",
+    "published": "2026-12-27",
+    "modified": "2026-12-27"
+  },
+  "hero": {
+    "forWho": "For owners with a team under 10",
+    "headline": "What are the best Relevance AI alternatives?",
+    "answer": "For a small team, the best Relevance AI alternative is OGAC: a public price and the agents built for you. Your first five automations are built in 14 days at no cost, then {managedPrice} a month covers building, hosting and upkeep, with the AI on Boost credits. For free or open source, look at n8n and Activepieces.",
+    "offer": "Your first five automations, built in 14 days, at no cost."
+  },
+  "glance": {
+    "heading": "The short version",
+    "items": [
+      "This is our list, and OGAC is on it. Every rival fact links to that rival's own page.",
+      "Relevance AI's pricing page lists one plan, sold through sales, with no public price.",
+      "OGAC has one public monthly fee and builds your automations for you.",
+      "Activepieces is open source, and n8n runs free on your own server."
+    ]
+  },
+  "sections": [
+    {
+      "id": "why-look",
+      "heading": "Why small teams look past Relevance AI",
+      "paragraphs": [
+        "Relevance AI is built for larger teams that want to build their own AI agents. Its pricing page lists a single plan with no price on it, and the way in is to talk to sales. It holds SOC 2 Type II, which matters to bigger buyers.",
+        "For an owner with a team under 10, that's a lot of process before you know what it costs. You also still build and look after the agents yourself. So a useful alternative gives you one of three things instead: a price they can see, a free or open source option, or someone who builds the agents for them."
+      ]
+    },
+    {
+      "id": "ranked",
+      "heading": "The alternatives, ranked for a team under 10",
+      "paragraphs": ["This list is ours, and OGAC comes first. Every tool after it is shown at its best."],
+      "bullets": [
+        "1. OGAC. Built for you and kept running for you. Your first five go live in 14 days at no cost, then Managed is {managedPrice} a month for your whole team. The AI runs privately on Boost with zero data retention, paid in Boost credits.",
+        "2. Lindy. The nearest like-for-like with a public price: build your own AI agents for $49.99 a month for each active user, with 5,000 credits each.",
+        "3. Gumloop. A builder for AI agents, priced in credits, with a 14-day Pro trial that needs a card.",
+        "4. n8n. Free on your own server through its Community edition, or cloud from €20 a month billed yearly. Takes someone technical.",
+        "5. Activepieces. Open source under the MIT licence, run on your own server. Also takes someone technical."
+      ]
+    },
+    {
+      "id": "side-by-side",
+      "heading": "Side by side",
+      "table": {
+        "columns": ["Tool", "Price you can see", "Who builds it", "Where client data goes"],
+        "rows": [
+          ["OGAC", "{managedPrice} a month for your whole team, plus Boost credits for the AI", "Built for you, first five in 14 days", "Your own walled-off workspace, private AI with zero data retention"],
+          ["Relevance AI", "No, talk to sales", "You build each agent", "Relevance AI's cloud, SOC 2 Type II"],
+          ["Lindy", "$49.99 a month for each active user", "You build each agent", "Lindy's cloud"],
+          ["Gumloop", "Pro in credits, plus an 8% fee on each run", "You build each agent", "Gumloop's cloud"],
+          ["n8n", "Free on your own server, or from €20 a month billed yearly", "You", "Your own server, or n8n's cloud"],
+          ["Activepieces", "Free, open source, on your own server", "You", "Your own server"]
+        ]
+      }
+    },
+    {
+      "id": "example",
+      "heading": "What a small team actually needs, for example",
+      "paragraphs": [
+        "For example, a four-person financial planning firm wants an agent that reads each new client's statements, pulls out the numbers for the first review and drafts a summary for the planner. That's the kind of job Relevance AI is pitched at.",
+        "With Relevance AI, the owner starts with a sales call to find out the price, then builds the agent. With n8n or Activepieces, someone on the team sets up a server and builds it. With OGAC, the owner describes the job on a call, it's built as one of the first five, and the statements go to an AI that keeps nothing."
+      ]
+    },
+    {
+      "id": "when-rivals-win",
+      "heading": "When another pick is better",
+      "bullets": [
+        "Stay with Relevance AI if you're a larger company with a team to build agents and need SOC 2 Type II on paper.",
+        "Pick Lindy if you want to build your own agents with a price you can see today.",
+        "Pick n8n or Activepieces if you have a developer and want it all on your own server.",
+        "Pick OGAC if you hold client data and want the agents built and kept running for you."
+      ]
+    }
+  ],
+  "sources": [
+    { "label": "Relevance AI's pricing page", "href": "https://relevanceai.com/pricing" },
+    { "label": "Lindy's pricing page", "href": "https://www.lindy.ai/pricing" },
+    { "label": "Gumloop's pricing page", "href": "https://www.gumloop.com/pricing" },
+    { "label": "Gumloop's credits page", "href": "https://docs.gumloop.com/core-concepts/credits" },
+    { "label": "n8n's pricing page", "href": "https://n8n.io/pricing/" },
+    { "label": "Activepieces on GitHub", "href": "https://github.com/activepieces/activepieces" }
+  ],
+  "related": [
+    { "label": "The best Lindy alternatives", "href": "/lindy-alternatives" },
+    { "label": "The best Gumloop alternatives", "href": "/gumloop-alternatives" },
+    { "label": "AI automation for one monthly fee", "href": "/ai-automation-flat-price" },
+    { "label": "The best AI agents for a small business", "href": "/best-ai-agents-small-business" }
+  ],
+  "faq": {
+    "heading": "Questions owners ask about Relevance AI alternatives",
+    "items": [
+      {
+        "q": "What is the best Relevance AI alternative for a small business?",
+        "a": "OGAC, if you want the agents built for you at a price you can see. Your first five are built in 14 days at no cost, then Managed is {managedPrice} a month for your whole team, with the AI on Boost credits."
+      },
+      {
+        "q": "How much does Relevance AI cost?",
+        "a": "Its pricing page shows one plan with no public price. You talk to its sales team to get one."
+      },
+      {
+        "q": "Is there an open source Relevance AI alternative?",
+        "a": "Activepieces is open source under the MIT licence, and n8n's Community edition is free to run on your own server. OGAC's self-install is free for up to 25 people, with the code public on GitHub."
+      },
+      {
+        "q": "Is there a free Relevance AI alternative?",
+        "a": "n8n and Activepieces are free on your own server, if someone can run it. OGAC builds your first five automations at no cost, and you only pay if you keep them."
+      },
+      {
+        "q": "Can you rebuild agents we made on Relevance AI?",
+        "a": "Yes. Tell us what each agent does on the call and it's rebuilt for you as part of your first five, at no cost."
+      },
+      {
+        "q": "Where does the AI run on OGAC?",
+        "a": "On Boost, our private AI, with zero data retention. Your workspace is walled off from every other customer."
+      }
+    ]
+  },
+  "close": {
+    "heading": "A price you can see, and agents built for you",
+    "body": "Book a call and tell us the agents you'd want. Your first five are built at no cost, and you see them working before you pay a thing.",
+    "homeLink": "See how OGAC works"
+  }
+}

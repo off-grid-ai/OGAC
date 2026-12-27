@@ -1,0 +1,163 @@
+{
+  "path": "/ai-automation-agency-reddit",
+  "question": "What does Reddit say about hiring an AI automation agency?",
+  "meta": {
+    "title": "Hiring an AI Automation Agency: Reading the Reddit Threads",
+    "description": "How to read Reddit threads on AI automation agencies, the questions to ask before you hire one, and how OGAC's flat monthly fee compares.",
+    "published": "2026-12-27",
+    "modified": "2026-12-27"
+  },
+  "hero": {
+    "forWho": "For owners with a team under 10 thinking about hiring an agency",
+    "headline": "What does Reddit say about hiring an AI automation agency?",
+    "answer": "Use those threads for the questions they raise, and be careful with the answers, because many posters are starting an agency themselves. OGAC answers the questions that matter up front: who keeps it running, where client data goes and what you pay each month. Your first five automations are built in 14 days at no cost, then it's {managedPrice} a month to run them.",
+    "offer": "Your first five automations, built in 14 days, at no cost."
+  },
+  "glance": {
+    "heading": "At a glance",
+    "items": [
+      "Check who's posting: a buyer, or someone selling",
+      "The build is half the job. Upkeep is the other half",
+      "Ask where your client data goes before you hire",
+      "OGAC: built in 14 days at no cost, then {managedPrice} a month"
+    ]
+  },
+  "sections": [
+    {
+      "id": "reading-threads",
+      "heading": "How to read Reddit threads about AI automation agencies",
+      "paragraphs": [
+        "Search Reddit for AI automation agencies and you'll find a lot of threads. When you look at who's posting, many of them are people starting an agency, asking how to find clients or whether the business pays. Far fewer are owners who hired one and came back to say how it went.",
+        "That doesn't make the threads useless. It means you should read them the way you'd read a forum for any trade: useful for the questions people raise, careful with the answers. This page doesn't quote threads. It turns the questions owners keep asking into a checklist you can use on any agency, including us."
+      ],
+      "bullets": [
+        "Look at the poster's history. Are they selling automation, or buying it?",
+        "Prefer a specific story, like what was built, what it saved and what broke, over general praise or warnings.",
+        "Notice what a thread leaves out: upkeep, data and monthly cost are often missing.",
+        "Treat any reply that ends in a sales pitch, a course or a direct message as an ad."
+      ]
+    },
+    {
+      "id": "questions",
+      "heading": "Eight questions to ask before you hire an agency",
+      "table": {
+        "columns": [
+          "Question",
+          "Why it matters"
+        ],
+        "rows": [
+          [
+            "What exactly will you build, and by when?",
+            "A vague scope turns into a long invoice"
+          ],
+          [
+            "Who fixes it when an app changes?",
+            "Automations break when the apps they use change, often quietly"
+          ],
+          [
+            "What do I pay each month after handover?",
+            "A one-off build fee can hide hosting, tool plans and support"
+          ],
+          [
+            "Which tools and accounts will it run on, and who owns them?",
+            "If the agency owns the accounts, you can't leave cleanly"
+          ],
+          [
+            "Where does my client data go, and who keeps it?",
+            "Each tool and AI company in the chain may hold a copy"
+          ],
+          [
+            "Can I see one you built for a business like mine?",
+            "A real example beats a promise"
+          ],
+          [
+            "What happens if it doesn't save me time?",
+            "You want a way out before you've paid for everything"
+          ],
+          [
+            "Who do I call when something stops?",
+            "A freelancer between projects may not answer"
+          ]
+        ]
+      },
+      "outro": "An agency that answers all eight clearly, in writing, is worth talking to. One that can't answer the second and third is selling you a build and leaving the upkeep to you."
+    },
+    {
+      "id": "options",
+      "heading": "The other options, and when each is better",
+      "paragraphs": [
+        "Hiring an agency isn't the only route. If you enjoy building and have the evenings, learning an automation tool yourself costs the least money, and you'll understand every part of it. If the work needs a judgment call on every item, an assistant may be a better fit than any automation. If you only need one simple connection, a free plan on a builder tool may be all you need.",
+        "An agency makes sense when you want the hours back without learning a tool, and the chores repeat every week. The question is whether it stays someone's job to keep things running after the build."
+      ]
+    },
+    {
+      "id": "example",
+      "heading": "An example: two ways the same project can go",
+      "paragraphs": [
+        "For example, a six-person agency hires a freelancer to automate client onboarding and invoice chasing. The build goes well. Three months later an app they use changes how it sends data, the chaser quietly stops, and they find out when a client's invoice is 60 days late. The freelancer has moved on to other work, and nobody on the team knows how it was built.",
+        "The same project with upkeep included goes differently. The chaser stops, it gets noticed and fixed, and the owner hears about it in a short note. That difference is why the second and third questions above matter more than the build price."
+      ]
+    },
+    {
+      "id": "why-ogac",
+      "heading": "How OGAC answers the checklist",
+      "paragraphs": [
+        "You describe your busywork on a short call. Your first five automations are built for you and running on your real work within 14 days, at no cost. If they don't earn their keep, you walk away and pay nothing.",
+        "After that, {managedPrice} a month covers building, hosting and fixing whatever breaks, for your whole team, and you add new automations by describing them. The AI runs on Boost, our private AI, paid for in Boost credits, with zero data retention, in your own walled-off workspace. Self-install on your own server is free for up to 25 people, and the code is public on GitHub."
+      ]
+    }
+  ],
+  "sources": [],
+  "related": [
+    {
+      "label": "What an AI automation agency costs",
+      "href": "/ai-automation-agency-cost"
+    },
+    {
+      "label": "A done-for-you AI automation agency",
+      "href": "/done-for-you-ai-automation-agency"
+    },
+    {
+      "label": "What Reddit says about AI automation for small business",
+      "href": "/ai-automation-small-business-reddit"
+    },
+    {
+      "label": "Hire someone to automate your business",
+      "href": "/hire-someone-to-automate-business"
+    }
+  ],
+  "faq": {
+    "heading": "Questions owners ask about AI automation agencies",
+    "items": [
+      {
+        "q": "Is hiring an AI automation agency worth it?",
+        "a": "It can be, when your chores repeat every week and someone keeps the automations running after the build. Ask who fixes things and what you pay each month before you sign."
+      },
+      {
+        "q": "Why do so many Reddit threads seem to sell agencies?",
+        "a": "Many posters are starting an agency themselves. Check the poster's history and treat replies that end in a pitch as ads."
+      },
+      {
+        "q": "What's the biggest risk with an agency?",
+        "a": "Nobody owning upkeep. Automations break when the apps they use change, and a one-off build leaves you to notice and fix it."
+      },
+      {
+        "q": "Should I build automations myself instead?",
+        "a": "If you enjoy it and have the time, yes. It costs the least money. If you'd rather have the hours back, have them built and kept running for you."
+      },
+      {
+        "q": "Where does my client data go with an agency?",
+        "a": "Into every tool and AI company the agency builds on. Ask for the list. On OGAC it stays in your own walled-off workspace, and the AI keeps none of it."
+      },
+      {
+        "q": "What does OGAC cost?",
+        "a": "Your first five automations are built in 14 days at no cost. Then it's {managedPrice} a month for your whole team, with the AI on Boost credits."
+      }
+    ]
+  },
+  "close": {
+    "heading": "Ask us the eight questions",
+    "body": "Book a call, bring the checklist and tell us the chores you'd hand over. Your first five automations are built at no cost and running on your real work within 14 days.",
+    "homeLink": "See how OGAC works"
+  }
+}

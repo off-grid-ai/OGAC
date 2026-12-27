@@ -1,0 +1,144 @@
+{
+  "path": "/automate-invoices-quickbooks",
+  "question": "How do I automate invoices in QuickBooks?",
+  "meta": {
+    "title": "How to Automate Invoices in QuickBooks",
+    "description": "Set up recurring invoices and automatic reminders in QuickBooks Online, step by step, and what OGAC automates where QuickBooks stops.",
+    "published": "2026-12-27",
+    "modified": "2026-12-27"
+  },
+  "hero": {
+    "forWho": "For owners with a team under 10 who bill clients in QuickBooks Online",
+    "headline": "How do I automate invoices in QuickBooks?",
+    "answer": "Use two settings QuickBooks Online already has: recurring invoice templates for clients you bill the same way each month, and automatic reminders for unpaid invoices. For invoices built from hours, emails or odd client rules, OGAC builds the automation and runs it. Your first five are built in 14 days at no cost, then it's {managedPrice} a month.",
+    "offer": "Your first five automations, built in 14 days, at no cost."
+  },
+  "glance": {
+    "heading": "At a glance",
+    "items": [
+      "Recurring templates: Scheduled, Reminder or Unscheduled",
+      "Up to three automatic reminders per unpaid invoice",
+      "Reminders go only on invoices you've emailed",
+      "For everything else, OGAC builds it, for {managedPrice} a month"
+    ]
+  },
+  "sections": [
+    {
+      "id": "recurring",
+      "heading": "Step 1: set up recurring invoices",
+      "paragraphs": [
+        "Recurring invoices suit clients you bill the same way each period, like a monthly retainer. Intuit's help page lays out the steps in QuickBooks Online:"
+      ],
+      "bullets": [
+        "Go to All apps, then Accounting, then Recurring transactions, and select New.",
+        "Pick Invoice as the transaction type and select OK.",
+        "Name the template and pick a type: Scheduled, Reminder or Unscheduled.",
+        "For Scheduled or Reminder, set how often it repeats.",
+        "Choose whether to include unbilled charges, automatically send emails or print later.",
+        "Fill in the invoice details and select Save template."
+      ],
+      "outro": "You can also open an invoice you've already sent, select Manage, then Scheduling, and turn on the switch to make the invoice recurring."
+    },
+    {
+      "id": "types",
+      "heading": "Which template type to pick",
+      "table": {
+        "columns": ["Type", "What QuickBooks does", "Use it for"],
+        "rows": [
+          ["Scheduled", "Creates each invoice in the series for you, on the schedule you set", "A retainer that's the same every month"],
+          ["Reminder", "Creates it at regular times, but you edit and send it yourself", "A bill that changes a little each month"],
+          ["Unscheduled", "Saves the template with no schedule, for you to use when you need it", "Work you bill now and then"]
+        ]
+      },
+      "outro": "Intuit's page also says recurring invoices are saved as drafts for you to review and finalize, so send yourself a test invoice first and see how your account behaves before a client gets one."
+    },
+    {
+      "id": "reminders",
+      "heading": "Step 2: turn on automatic reminders",
+      "paragraphs": [
+        "Reminders chase unpaid invoices for you. Intuit's help page gives these steps:"
+      ],
+      "bullets": [
+        "Select the Settings gear, then Account and settings, then the Sales tab.",
+        "In the Reminders section, select Edit and turn on Automatic invoice reminders.",
+        "Turn on Reminder 1 and set how many days before or after the due date it goes.",
+        "Add a second and third reminder if you want them.",
+        "Edit the subject line and message, then select Save, then Done."
+      ],
+      "outro": "Reminders can go up to 90 days before or after the due date. They only go on unpaid invoices you've already emailed to the customer, and every reminder uses the same template settings."
+    },
+    {
+      "id": "where-it-stops",
+      "heading": "Where QuickBooks stops",
+      "paragraphs": [
+        "Those two settings cover a fixed retainer well, and they're part of what you already pay for. If that's all your billing is, set them up and you're done.",
+        "Most small firms have billing that doesn't fit a template. Hours live in a timesheet tool or a spreadsheet. A client wants invoices split by project. The purchase order number arrives in an email. A reminder to a client of ten years should sound different from one to a new client. An invoice you printed instead of emailing never gets a reminder at all. That's the work someone still does by hand at month end."
+      ]
+    },
+    {
+      "id": "example",
+      "heading": "What an AI automation adds on top",
+      "paragraphs": [
+        "For example, a small marketing agency bills two clients on a retainer and six by the hour. The retainers run on Scheduled templates in QuickBooks. For the rest, an automation reads the month's logged hours, groups them by client and job, applies each person's rate, picks up purchase order numbers from client emails and creates the drafts in QuickBooks.",
+        "The owner gets one message with every draft. They approve them, and the invoices go out from QuickBooks as usual. Unpaid ones get a nudge in the owner's words, with a firmer note for invoices more than 30 days late, and the owner sees who has paid on Monday morning. QuickBooks stays where the books live. The automation does the month-end typing and the chasing QuickBooks can't."
+      ]
+    },
+    {
+      "id": "why-ogac",
+      "heading": "Why OGAC fits a firm that already uses QuickBooks",
+      "paragraphs": [
+        "You keep QuickBooks. You describe how you bill on a short call, the apps your automations need get connected for you, and your first five automations are running on your real work within 14 days, at no cost.",
+        "Invoices carry client names and what they owe you, so the AI behind them matters. On OGAC it runs on Boost, our private AI, with zero data retention, in your own walled-off workspace. After the first 14 days it's {managedPrice} a month for your whole team, covering the building, hosting and upkeep, with the AI on Boost credits."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "Intuit: create recurring transactions in QuickBooks Online",
+      "href": "https://quickbooks.intuit.com/learn-support/en-us/help-article/recurring-transactions/create-recurring-transactions-quickbooks-online/L3WoKX2R8_US_en_US"
+    },
+    {
+      "label": "Intuit: send invoice reminders in QuickBooks Online",
+      "href": "https://quickbooks.intuit.com/learn-support/en-us/help-article/invoicing/send-invoice-reminders-automatically-manually/L84cQjpxo_US_en_US"
+    }
+  ],
+  "related": [
+    { "label": "How to automate invoicing for a small firm", "href": "/how-to-automate-invoicing" },
+    { "label": "How to automate invoice processing with AI", "href": "/automate-invoice-processing-ai" },
+    { "label": "What AI can automate for a small accounting firm", "href": "/ai-for-accounting-firms" }
+  ],
+  "faq": {
+    "heading": "Questions owners ask about QuickBooks invoices",
+    "items": [
+      {
+        "q": "Can QuickBooks send invoices automatically?",
+        "a": "Yes, with a Scheduled recurring template and automatically send emails turned on. Intuit also notes recurring invoices may be saved as drafts for you to review, so test it on your account first."
+      },
+      {
+        "q": "How many reminders can QuickBooks send?",
+        "a": "Up to three per unpaid invoice, each set up to 90 days before or after the due date."
+      },
+      {
+        "q": "Why didn't a client get a reminder?",
+        "a": "Intuit's page says reminders only go on unpaid invoices you've already emailed to the customer. An invoice you printed or sent another way won't get one."
+      },
+      {
+        "q": "Can QuickBooks build invoices from my timesheets?",
+        "a": "A recurring template can include unbilled charges already in QuickBooks. If your hours live in another tool, an automation can read them and create the drafts for you."
+      },
+      {
+        "q": "Do I have to stop using QuickBooks to use OGAC?",
+        "a": "No. QuickBooks stays where your books live, and the apps your automations need get connected for you."
+      },
+      {
+        "q": "What does OGAC cost?",
+        "a": "Your first five automations are built in 14 days at no cost. Then it's {managedPrice} a month for your whole team, with the AI on Boost credits."
+      }
+    ]
+  },
+  "close": {
+    "heading": "Let month-end billing run itself",
+    "body": "Book a call and show us how you bill in QuickBooks today. Your first five automations are built at no cost and running on your real work within 14 days.",
+    "homeLink": "See how OGAC works"
+  }
+}

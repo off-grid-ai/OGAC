@@ -1,0 +1,135 @@
+{
+  "path": "/virtual-assistant-vs-ai-admin",
+  "question": "Virtual assistant or AI for admin work: which is better?",
+  "meta": {
+    "title": "Virtual Assistant or AI for Admin: Which Is Better?",
+    "description": "When a virtual assistant beats AI for admin and bookkeeping chores, when AI wins, and how OGAC runs repeat admin for you for one monthly fee.",
+    "published": "2026-12-27",
+    "modified": "2026-12-27"
+  },
+  "hero": {
+    "forWho": "For owners thinking about hiring admin help",
+    "headline": "Virtual assistant or AI for admin work: which is better?",
+    "answer": "AI is better for admin that repeats the same way every week, and a virtual assistant is better for tasks that need judgment, phone calls or a human touch. OGAC handles the repeat side, built and run for you. Your first five automations are built in 14 days at no cost, then {managedPrice} a month for your whole team, with the AI on Boost credits.",
+    "offer": "Your first five automations, built in 14 days, at no cost."
+  },
+  "glance": {
+    "heading": "Assistant or AI, at a glance",
+    "items": [
+      "A virtual assistant is paid by the hour, so cost grows with the work.",
+      "Automations do the same chore at any hour, the same way every time.",
+      "A person handles judgment calls, odd requests and phone calls better.",
+      "Many owners use both: automations for the repeat chores, a person for the rest."
+    ]
+  },
+  "sections": [
+    {
+      "id": "side-by-side",
+      "heading": "Virtual assistant and AI, side by side",
+      "table": {
+        "columns": ["", "Virtual assistant", "OGAC"],
+        "rows": [
+          ["How you pay", "An hourly rate or a block of hours", "First five built in 14 days at no cost, then {managedPrice} a month for your whole team, with the AI on Boost credits"],
+          ["When the work grows", "More hours, more cost", "The monthly fee stays the same. The AI uses more Boost credits."],
+          ["Hours it works", "Their working hours, in their time zone", "Any hour, on a schedule or when something arrives"],
+          ["Getting started", "Hiring, training and writing down how you work", "A short call, then plain words for each new chore"],
+          ["Judgment and phone calls", "Good at both", "Flags judgment calls to you. Does not answer calls."],
+          ["Your clients' data", "A person outside your firm sees it", "The AI runs on Boost with zero data retention, in your own walled-off workspace"],
+          ["When they leave or get sick", "You hire and train again", "It keeps running and gets fixed for you"]
+        ]
+      }
+    },
+    {
+      "id": "when-va-wins",
+      "heading": "When a virtual assistant is the better choice",
+      "paragraphs": [
+        "A good assistant is worth every hour for the right work. Hire a person if most of your admin is:"
+      ],
+      "bullets": [
+        "Phone calls, like booking suppliers or calling clients back.",
+        "One-off tasks that are different each time, like researching a venue or sorting out a billing dispute.",
+        "Judgment calls, like deciding which client to call first or how to word a sensitive reply.",
+        "Bookkeeping that needs someone to look at receipts and ask questions, where a person working in your books is the safer pair of hands."
+      ],
+      "outro": "If that describes your week, an assistant will give you more back than automations alone."
+    },
+    {
+      "id": "when-ai-wins",
+      "heading": "When AI is the better choice",
+      "paragraphs": [
+        "AI wins on chores that come back every week, the same way. Paying someone by the hour to copy enquiries into client files or send the same invoice reminder is paying a person to be a machine. Those chores include:"
+      ],
+      "bullets": [
+        "Chasing every unpaid invoice with a polite nudge at 7, 14 and 30 days.",
+        "Turning a new client's intake form into their file.",
+        "Drafting the follow-up after every sales call, from your notes.",
+        "Sorting the inbox each morning and flagging what needs you.",
+        "Sending the team last week's numbers every Friday."
+      ],
+      "outro": "Automations also don't need managing. You don't check their hours, explain things twice or cover for them on holiday."
+    },
+    {
+      "id": "both",
+      "heading": "Why many owners end up with both",
+      "paragraphs": [
+        "The choice is often less either-or than it looks. If you already have an assistant, automations take the repeat chores off their list, so the hours you pay for go into work that needs a person. If you don't, automations may cover enough that you never need to hire, or that you need far fewer hours when you do."
+      ]
+    },
+    {
+      "id": "example",
+      "heading": "For example: an agency owner with a part-time assistant",
+      "paragraphs": [
+        "For example, an agency owner pays an assistant for a set number of hours a week. Most of those hours go to copying leads into the client list, sending meeting reminders, chasing invoices and pulling Friday numbers.",
+        "On OGAC, those four chores plus inbox sorting are built and running within 14 days, at no cost. The assistant's hours move to calling clients back, booking suppliers and the odd jobs that need a person. The owner gets more out of the same hours, or keeps fewer of them."
+      ]
+    },
+    {
+      "id": "why-ogac",
+      "heading": "Why OGAC fits a team under 10 with client data",
+      "paragraphs": [
+        "It's done for you, like hiring help, without the hiring. You describe the chore, it's built and hosted, and it gets fixed when it breaks, for one monthly fee that stays the same as you add more.",
+        "Client data stays private. The AI runs on Boost, our private AI, with zero data retention, so no AI company keeps it or trains on it. If you'd rather run it on your own server, self-install is free for up to 25 people."
+      ]
+    }
+  ],
+  "sources": [],
+  "related": [
+    { "label": "An AI assistant for your business admin", "href": "/ai-assistant-for-admin-work" },
+    { "label": "AI automation against the cost of staff", "href": "/ai-automation-vs-labor-costs" },
+    { "label": "How to automate invoicing", "href": "/how-to-automate-invoicing" }
+  ],
+  "faq": {
+    "heading": "Questions owners ask about assistants and AI",
+    "items": [
+      {
+        "q": "Can AI replace a virtual assistant?",
+        "a": "For repeat chores, often yes. For phone calls, judgment calls and tasks that change each time, a person is still better."
+      },
+      {
+        "q": "Is AI cheaper than a virtual assistant?",
+        "a": "It depends on how many hours you'd pay for. An assistant's cost grows with the hours. On OGAC the monthly fee stays the same as you add automations, and the AI runs on Boost credits."
+      },
+      {
+        "q": "Can AI do my bookkeeping?",
+        "a": "OGAC can chase unpaid invoices and send the team last week's numbers. Bookkeeping that needs someone to read receipts and ask questions is better with a person."
+      },
+      {
+        "q": "Does OGAC answer my phone?",
+        "a": "No. It runs admin chores around email and your tools, and flags anything that needs you."
+      },
+      {
+        "q": "What does OGAC cost?",
+        "a": "Your first five automations are built in 14 days at no cost. After that, {managedPrice} a month covers building, hosting, updates and fixes for your whole team. The AI runs on Boost, paid for in Boost credits."
+      },
+      {
+        "q": "Can I try it before deciding whether to hire?",
+        "a": "Yes. Your first five run on your real work within 14 days at no cost. If they don't earn their keep, you walk away and pay nothing."
+      }
+    ]
+  },
+  "close": {
+    "heading": "Try AI on your admin before you hire",
+    "body": "Book a call and tell us what you'd hand an assistant. Five chores are built at no cost within 14 days. After that, one monthly fee covers building, hosting and upkeep, with the AI on Boost credits.",
+    "homeLink": "See how OGAC works"
+  }
+}

@@ -1,0 +1,126 @@
+{
+  "path": "/make-alternatives",
+  "question": "What are the best Make.com alternatives for a small business?",
+  "meta": {
+    "title": "The Best Make.com Alternatives for a Small Business",
+    "description": "Make.com alternatives for a team under 10: who builds it, what it costs, where client data goes. OGAC builds your first five automations at no cost.",
+    "published": "2026-12-27",
+    "modified": "2026-12-27"
+  },
+  "hero": {
+    "forWho": "For owners with a team under 10",
+    "headline": "What are the best Make.com alternatives for a small business?",
+    "answer": "If you're tired of building scenarios yourself, the best Make.com alternative is OGAC. Your first five automations are built for you in 14 days at no cost, then {managedPrice} a month covers building, hosting and upkeep for your whole team, with the AI on Boost credits. If you want to keep building, look at Zapier or n8n.",
+    "offer": "Your first five automations, built in 14 days, at no cost."
+  },
+  "glance": {
+    "heading": "The short version",
+    "items": [
+      "This is our list, and OGAC is on it. Every rival fact links to that rival's own page.",
+      "Make is cheap to start, from $9 a month, and you build every step.",
+      "OGAC builds and runs your automations for one monthly fee.",
+      "Zapier connects more apps. n8n can run on your own server."
+    ]
+  },
+  "sections": [
+    {
+      "id": "why-leave",
+      "heading": "Why owners look for a Make alternative",
+      "paragraphs": [
+        "Make is one of the cheapest ways to automate. The free plan gives you 1,000 credits a month, and the paid plan is $9 a month, with extra credits at $1.80 per 1,000. Price is rarely why people leave.",
+        "They leave because of the building. Make shows you a canvas where you drag each step into place, map fields from one app to the next and handle every error yourself. That's fine for one or two chores. By the tenth, you're maintaining a small software project in your spare time, and every app update is a chance for something to break quietly."
+      ]
+    },
+    {
+      "id": "ranked",
+      "heading": "The alternatives, ranked for a team under 10",
+      "paragraphs": ["This list is ours, and OGAC comes first. Every tool after it is shown at its best."],
+      "bullets": [
+        "1. OGAC. Built for you and kept running for you. Your first five go live in 14 days at no cost, then Managed is {managedPrice} a month for your whole team. The AI runs privately on Boost with zero data retention, paid in Boost credits.",
+        "2. Zapier. The most apps to connect. Pro is $29.99 a month billed monthly for 750 tasks, or $19.99 billed yearly. You still build every Zap.",
+        "3. n8n. Closest to Make in how it works, and its Community edition runs free on your own server. Cloud starts at €20 a month billed yearly.",
+        "4. Lindy. Better than Make for AI assistants that read and write. $49.99 a month for each active user.",
+        "5. Activepieces. An open source builder under the MIT licence, run on your own server."
+      ]
+    },
+    {
+      "id": "side-by-side",
+      "heading": "Make and the alternatives, side by side",
+      "table": {
+        "columns": ["Tool", "What you pay", "Who builds it", "Where client data goes"],
+        "rows": [
+          ["OGAC", "{managedPrice} a month for your whole team, plus Boost credits for the AI", "Built for you, first five in 14 days", "Your own walled-off workspace, private AI with zero data retention"],
+          ["Make", "Free for 1,000 credits, or $9 a month, extra credits $1.80 per 1,000", "You build every scenario", "Make's cloud"],
+          ["Zapier", "Pro from $29.99 a month billed monthly for 750 tasks", "You build every Zap", "Zapier's cloud"],
+          ["n8n", "Free on your own server, or from €20 a month billed yearly", "You build every automation", "Your own server, or n8n's cloud"],
+          ["Lindy", "$49.99 a month for each active user", "You build each agent", "Lindy's cloud"]
+        ]
+      }
+    },
+    {
+      "id": "example",
+      "heading": "What changes when you switch, for example",
+      "paragraphs": [
+        "For example, a five-person marketing agency runs eight Make scenarios: new leads into the CRM, weekly client reports, invoice reminders and a few more. The bill is small. But the owner is the only one who understands them, and a broken report scenario means a Monday morning of digging through error logs.",
+        "On Zapier or n8n the owner would rebuild all eight and keep owning them. On OGAC the owner lists them on a call, the five that matter most are rebuilt at no cost, and the rest get added by describing them in plain words. When one breaks, fixing it isn't on the owner's Monday."
+      ]
+    },
+    {
+      "id": "when-rivals-win",
+      "heading": "When another pick is better",
+      "bullets": [
+        "Stay on Make if you enjoy building and your automations are simple and few. It's hard to beat on price.",
+        "Pick Zapier if you need an app nobody else connects to.",
+        "Pick n8n if you want Make's style of building on your own server.",
+        "Pick OGAC if you hold client data and want the hours back without being the one who fixes things."
+      ]
+    }
+  ],
+  "sources": [
+    { "label": "Make's pricing page", "href": "https://www.make.com/en/pricing" },
+    { "label": "Zapier's pricing page", "href": "https://zapier.com/pricing" },
+    { "label": "n8n's pricing page", "href": "https://n8n.io/pricing/" },
+    { "label": "Lindy's pricing page", "href": "https://www.lindy.ai/pricing" },
+    { "label": "Activepieces on GitHub", "href": "https://github.com/activepieces/activepieces" }
+  ],
+  "related": [
+    { "label": "Free and open source Make alternatives", "href": "/free-make-alternatives" },
+    { "label": "Zapier vs Make for a small business", "href": "/zapier-vs-make-small-business" },
+    { "label": "A Zapier alternative that builds it for you", "href": "/zapier-alternative-done-for-you" },
+    { "label": "Pick the five chores to hand over first", "href": "/pick-your-first-five" }
+  ],
+  "faq": {
+    "heading": "Questions owners ask before leaving Make",
+    "items": [
+      {
+        "q": "What is the best Make.com alternative for a small business?",
+        "a": "If you want the building done for you, OGAC. Your first five automations are built in 14 days at no cost, then Managed is {managedPrice} a month for your whole team, with the AI on Boost credits."
+      },
+      {
+        "q": "Is there a cheaper alternative to Make?",
+        "a": "Not by much. Make starts free and its paid plan is $9 a month. n8n and Activepieces are free on your own server, but you pay for the server and do the upkeep."
+      },
+      {
+        "q": "Is Zapier easier than Make?",
+        "a": "It depends on how you like to build, so try both on one small chore. Zapier connects more apps. It costs more, from $29.99 a month billed monthly on Pro, and you still build everything."
+      },
+      {
+        "q": "Can you move my Make scenarios over?",
+        "a": "Yes. Tell us what each scenario does on the call and it's rebuilt for you. The first five count toward your free build."
+      },
+      {
+        "q": "Why does OGAC cost more than Make?",
+        "a": "Make sells you the builder, and you do the building and fixing. {managedPrice} a month pays for the building, hosting and upkeep, for your whole team."
+      },
+      {
+        "q": "What if the first five don't work out?",
+        "a": "You walk away and pay nothing. You only go on Managed once you've seen them running on your real work."
+      }
+    ]
+  },
+  "close": {
+    "heading": "Hand over your Make scenarios and stop fixing them",
+    "body": "Book a call and tell us what your scenarios do. Your first five are rebuilt at no cost and kept running for you.",
+    "homeLink": "See how OGAC works"
+  }
+}
