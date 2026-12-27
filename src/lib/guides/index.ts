@@ -85,6 +85,7 @@ import bAiForManagementConsultants from './ai-for-management-consultants.json' w
 import bAiConsultantsForSmallBusiness from './ai-consultants-for-small-business.json' with { type: 'json' };
 import bAiAutomationConsultant from './ai-automation-consultant.json' with { type: 'json' };
 import bAiAutomationAgencyForSmallBusiness from './ai-automation-agency-for-small-business.json' with { type: 'json' };
+import features from './features.json' with { type: 'json' };
 
 type GuideWords = Omit<GuideCopy, 'happens'>;
 
@@ -171,6 +172,7 @@ export const GUIDES: readonly GuideCopy[] = [
   bAiConsultantsForSmallBusiness,
   bAiAutomationConsultant,
   bAiAutomationAgencyForSmallBusiness,
+  features,
 ].map(withSteps);
 
 /** The guide at a path, for the route that renders it. Throws so a typo fails the build, not the visitor. */

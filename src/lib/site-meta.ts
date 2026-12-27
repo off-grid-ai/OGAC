@@ -15,6 +15,13 @@ export const OG_IMAGE = {
   height: 1440,
 } as const;
 
+/** True on the public marketing host. Pages written for the on-prem host's buyers (/journey, /fleet-control)
+ *  send owners on the marketing host to /features instead (docs/POSITIONING.md). Port and case are ignored. */
+export function isMarketingHost(host: string | null | undefined): boolean {
+  if (!host) return false;
+  return host.toLowerCase().replace(/:\d+$/, '') === new URL(SITE_URL).hostname;
+}
+
 /** The absolute URL of a public path, for canonicals, the sitemap and JSON-LD. */
 export function absoluteUrl(path: string): string {
   const p = path.startsWith('/') ? path : `/${path}`;
@@ -26,6 +33,8 @@ export const INDEXED_PATHS = [
   '/',
   '/articles',
   '/pick-your-first-five',
+  // What OGAC does, in the owner's words.
+  '/features',
   // The one-screen booking page for the 14 days.
   '/start',
   '/ai-automation-flat-price',
