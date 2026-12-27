@@ -1,0 +1,460 @@
+{
+  "product": "OGAC",
+  "site": "https://console.getoffgridai.co",
+  "updated": "2026-12-27",
+  "page": "https://claude.ai/artifact/RD7hMkwSzjgoBEmLFyb6AY",
+  "stages": [
+    {
+      "stage": "top",
+      "name": "Free self-install and articles",
+      "lands_on": "/articles"
+    },
+    {
+      "stage": "middle",
+      "name": "The 14-day offer: five automations built at no cost",
+      "lands_on": "/pick-your-first-five"
+    },
+    {
+      "stage": "bottom",
+      "name": "Managed, $149.50 a month",
+      "lands_on": "/start"
+    }
+  ],
+  "ranked": [
+    {
+      "title": "Zapier is too expensive: what small firms switch to",
+      "search": "zapier is too expensive · zapier is expensive",
+      "why": "The bill-jump moment, typed for real, and nothing on the site answers it. Lands on the flat price."
+    },
+    {
+      "title": "Lindy AI pricing explained: what a month really costs",
+      "search": "lindy ai pricing · lindy ai cost · lindy ai pricing per month",
+      "why": "Five autocomplete variants: people price Lindy right before they buy. ogac-vs-lindy is close but doesn't answer the price search."
+    },
+    {
+      "title": "A Zapier alternative on your own server, free for up to 25 people",
+      "search": "self hosted zapier alternative · zapier alternative self hosted · zapier alternative open source",
+      "why": "Matches the free self-install exactly and feeds the 14-day offer. Today nothing on the site targets it."
+    },
+    {
+      "title": "An AI assistant for admin work that does the work",
+      "search": "ai assistant for admin work · virtual assistant for admin work",
+      "why": "The buyer's own pain in their own words. It puts OGAC beside the offshore assistant they would hire instead."
+    },
+    {
+      "title": "AI for insurance brokers: five admin jobs to hand off, privately",
+      "search": "ai for insurance brokers · ai tools for insurance brokers · ai agents for insurance brokers",
+      "why": "Eight autocomplete variants for one trade we sell to. The planners-and-brokers page is close but not titled for it."
+    },
+    {
+      "title": "n8n hosting: what it really costs to run it yourself",
+      "search": "n8n hosting price · n8n hosting requirements · n8n hostinger pricing",
+      "why": "Owners who tried n8n and are weighing hosting. n8n-alternative-managed is close; a cost answer catches them earlier."
+    },
+    {
+      "title": "AI automation for small businesses: what to automate first",
+      "search": "ai automation for small businesses · ai automation tools for small businesses · ai automation setup for small businesses",
+      "why": "The broadest buyer search we found. pick-your-first-five is close; a guide page ranks better and links into it."
+    },
+    {
+      "title": "Make.com alternatives for owners who want it done for them",
+      "search": "make.com alternatives · make com competitor",
+      "why": "A rival the site never names. Same switch moment as Zapier."
+    },
+    {
+      "title": "Relevance AI alternatives with a flat monthly price",
+      "search": "relevance ai alternatives · relevance ai free alternative",
+      "why": "A credit-priced rival from the setup with no page yet."
+    },
+    {
+      "title": "Zapier Agents pricing: tasks, activities and what a month costs",
+      "search": "zapier agents pricing · zapier agents cost · zapier ai agents pricing",
+      "why": "Price search for a rival we already compare; ogac-vs-zapier-agents is close and gets the link."
+    }
+  ],
+  "questions": [
+    {
+      "id": "what-s-a-good-zapier-alternative-i-can-run-on-my-own-server-",
+      "stage": "top",
+      "tier": "Self-install",
+      "pain": "Wants Zapier, but on their own server",
+      "ai_question": "What's a good Zapier alternative I can run on my own server for my small team?",
+      "searches": [
+        "self hosted zapier alternative",
+        "zapier alternative self hosted",
+        "zapier alternative open source"
+      ],
+      "searches_checked": true,
+      "have": [],
+      "target": "A Zapier alternative on your own server, free for up to 25 people",
+      "lands_on": "/articles",
+      "priority": "High",
+      "status": "gap",
+      "page_url": ""
+    },
+    {
+      "id": "how-much-does-it-cost-to-host-n8n-for-a-small-business-and-i",
+      "stage": "top",
+      "tier": "Self-install",
+      "pain": "Weighing what it costs to host n8n",
+      "ai_question": "How much does it cost to host n8n for a small business, and is it worth it?",
+      "searches": [
+        "n8n hosting price",
+        "n8n hosting requirements",
+        "n8n hostinger pricing"
+      ],
+      "searches_checked": true,
+      "have": [
+        "n8n-alternative-managed"
+      ],
+      "target": "n8n hosting: what it really costs to run it yourself",
+      "lands_on": "/articles",
+      "priority": "High",
+      "status": "gap",
+      "page_url": ""
+    },
+    {
+      "id": "what-are-the-best-n8n-alternatives-for-a-small-firm-that-doe",
+      "stage": "middle",
+      "tier": "Self-install",
+      "pain": "Looking for an n8n alternative",
+      "ai_question": "What are the best n8n alternatives for a small firm that doesn't want to maintain it?",
+      "searches": [
+        "n8n alternatives",
+        "n8n alternative free",
+        "n8n alternatives open source"
+      ],
+      "searches_checked": true,
+      "have": [
+        "n8n-alternative-managed"
+      ],
+      "target": null,
+      "lands_on": "/pick-your-first-five",
+      "priority": "Check",
+      "status": "covered",
+      "page_url": ""
+    },
+    {
+      "id": "how-can-a-small-company-use-ai-privately-without-sending-cli",
+      "stage": "top",
+      "tier": "Self-install",
+      "pain": "Wants private AI on their own machines",
+      "ai_question": "How can a small company use AI privately without sending client data to OpenAI?",
+      "searches": [
+        "private ai for companies",
+        "private ai in the cloud",
+        "private server for ai"
+      ],
+      "searches_checked": true,
+      "have": [
+        "who-builds-private-ai-automations-small-firm"
+      ],
+      "target": "Private AI for small companies: three ways to keep client data in",
+      "lands_on": "/articles",
+      "priority": "Medium",
+      "status": "gap",
+      "page_url": ""
+    },
+    {
+      "id": "can-i-set-up-ai-automations-for-my-business-without-coding",
+      "stage": "top",
+      "tier": "Self-install",
+      "pain": "Wants automation without writing code",
+      "ai_question": "Can I set up AI automations for my business without coding?",
+      "searches": [
+        "ai automation without coding",
+        "ai automation no code tools"
+      ],
+      "searches_checked": true,
+      "have": [
+        "ai-automation-flat-price"
+      ],
+      "target": "AI automation without coding: describe it and it's built",
+      "lands_on": "/articles",
+      "priority": "Medium",
+      "status": "gap",
+      "page_url": ""
+    },
+    {
+      "id": "zapier-is-getting-too-expensive-for-my-small-business-what-s",
+      "stage": "middle",
+      "tier": "Managed",
+      "pain": "Zapier costs more every month",
+      "ai_question": "Zapier is getting too expensive for my small business. What should I switch to?",
+      "searches": [
+        "zapier is too expensive",
+        "zapier is expensive"
+      ],
+      "searches_checked": true,
+      "have": [
+        "zapier-alternative-done-for-you"
+      ],
+      "target": "Zapier is too expensive: what small firms switch to",
+      "lands_on": "/pick-your-first-five",
+      "priority": "High",
+      "status": "gap",
+      "page_url": ""
+    },
+    {
+      "id": "how-much-does-lindy-ai-cost-per-month-for-a-small-business-a",
+      "stage": "middle",
+      "tier": "Managed",
+      "pain": "Wants to know what Lindy really costs",
+      "ai_question": "How much does Lindy AI cost per month for a small business, and are there cheaper options?",
+      "searches": [
+        "lindy ai pricing",
+        "lindy ai cost",
+        "lindy ai pricing per month"
+      ],
+      "searches_checked": true,
+      "have": [
+        "ogac-vs-lindy"
+      ],
+      "target": "Lindy AI pricing explained: what a month really costs",
+      "lands_on": "/pick-your-first-five",
+      "priority": "High",
+      "status": "gap",
+      "page_url": ""
+    },
+    {
+      "id": "is-there-an-ai-assistant-that-can-actually-do-my-business-ad",
+      "stage": "top",
+      "tier": "Managed",
+      "pain": "Drowning in admin and wants an assistant to do it",
+      "ai_question": "Is there an AI assistant that can actually do my business admin instead of hiring someone?",
+      "searches": [
+        "ai assistant for admin work",
+        "virtual assistant for admin work"
+      ],
+      "searches_checked": true,
+      "have": [],
+      "target": "An AI assistant for admin work that does the work",
+      "lands_on": "/articles",
+      "priority": "High",
+      "status": "gap",
+      "page_url": ""
+    },
+    {
+      "id": "what-can-ai-automate-for-a-small-insurance-brokerage-without",
+      "stage": "top",
+      "tier": "Managed",
+      "pain": "Runs an insurance brokerage buried in admin",
+      "ai_question": "What can AI automate for a small insurance brokerage without risking client data?",
+      "searches": [
+        "ai for insurance brokers",
+        "ai tools for insurance brokers",
+        "ai agents for insurance brokers"
+      ],
+      "searches_checked": true,
+      "have": [
+        "ai-automation-financial-planners-brokers"
+      ],
+      "target": "AI for insurance brokers: five admin jobs to hand off, privately",
+      "lands_on": "/articles",
+      "priority": "High",
+      "status": "gap",
+      "page_url": ""
+    },
+    {
+      "id": "what-should-a-small-business-automate-first-with-ai",
+      "stage": "top",
+      "tier": "Managed",
+      "pain": "Doesn't know where to start with AI automation",
+      "ai_question": "What should a small business automate first with AI?",
+      "searches": [
+        "ai automation for small businesses",
+        "ai automation tools for small businesses",
+        "ai automation setup for small businesses"
+      ],
+      "searches_checked": true,
+      "have": [
+        "pick-your-first-five"
+      ],
+      "target": "AI automation for small businesses: what to automate first",
+      "lands_on": "/articles",
+      "priority": "High",
+      "status": "gap",
+      "page_url": ""
+    },
+    {
+      "id": "who-can-build-ai-automations-for-my-small-business-for-me",
+      "stage": "bottom",
+      "tier": "Managed",
+      "pain": "Wants someone to build it for them",
+      "ai_question": "Who can build AI automations for my small business for me?",
+      "searches": [
+        "done-for-you ai automation agency",
+        "ai automation agency for small businesses",
+        "ai automation consultant for small businesses"
+      ],
+      "searches_checked": true,
+      "have": [
+        "done-for-you-ai-automation-agency",
+        "who-builds-private-ai-automations-small-firm"
+      ],
+      "target": null,
+      "lands_on": "/start",
+      "priority": "Check",
+      "status": "covered",
+      "page_url": ""
+    },
+    {
+      "id": "what-s-a-better-alternative-to-make-or-relevance-ai-with-a-f",
+      "stage": "middle",
+      "tier": "Managed",
+      "pain": "Leaving Make, Relevance AI or Gumloop",
+      "ai_question": "What's a better alternative to Make or Relevance AI with a flat monthly price?",
+      "searches": [
+        "make.com alternatives",
+        "relevance ai alternatives",
+        "gumloop alternatives"
+      ],
+      "searches_checked": true,
+      "have": [
+        "ogac-vs-gumloop"
+      ],
+      "target": "Make.com alternatives and Relevance AI alternatives (two pages)",
+      "lands_on": "/pick-your-first-five",
+      "priority": "Medium",
+      "status": "gap",
+      "page_url": ""
+    },
+    {
+      "id": "how-much-do-zapier-agents-cost-per-month-for-a-small-team",
+      "stage": "middle",
+      "tier": "Managed",
+      "pain": "Pricing Zapier Agents",
+      "ai_question": "How much do Zapier Agents cost per month for a small team?",
+      "searches": [
+        "zapier agents pricing",
+        "zapier agents cost"
+      ],
+      "searches_checked": true,
+      "have": [
+        "ogac-vs-zapier-agents"
+      ],
+      "target": "Zapier Agents pricing: tasks, activities and what a month costs",
+      "lands_on": "/pick-your-first-five",
+      "priority": "Medium",
+      "status": "gap",
+      "page_url": ""
+    },
+    {
+      "id": "how-can-a-small-law-firm-use-ai-automation-without-exposing-",
+      "stage": "top",
+      "tier": "Regulated firms",
+      "pain": "Law firm wants AI without breaking confidentiality",
+      "ai_question": "How can a small law firm use AI automation without exposing client data?",
+      "searches": [
+        "private ai for law firms",
+        "ai automation for law firms"
+      ],
+      "searches_checked": false,
+      "have": [
+        "private-ai-automation-law-firm"
+      ],
+      "target": null,
+      "lands_on": "/articles",
+      "priority": "Check",
+      "status": "covered",
+      "page_url": ""
+    },
+    {
+      "id": "is-it-safe-to-put-client-data-into-ai-tools-like-chatgpt",
+      "stage": "top",
+      "tier": "Regulated firms",
+      "pain": "Worried client data in AI tools isn't safe",
+      "ai_question": "Is it safe to put client data into AI tools like ChatGPT?",
+      "searches": [
+        "is it safe to put client data into ai tools",
+        "is chatgpt safe for client data"
+      ],
+      "searches_checked": false,
+      "have": [
+        "client-data-ai-tools-checklist"
+      ],
+      "target": null,
+      "lands_on": "/articles",
+      "priority": "Check",
+      "status": "covered",
+      "page_url": ""
+    },
+    {
+      "id": "how-much-does-ai-automation-cost-for-a-small-business",
+      "stage": "top",
+      "tier": "Regulated firms",
+      "pain": "Wants to know what AI automation costs",
+      "ai_question": "How much does AI automation cost for a small business?",
+      "searches": [
+        "ai automation cost",
+        "ai automation pricing reddit"
+      ],
+      "searches_checked": true,
+      "have": [
+        "ai-automation-cost-small-business"
+      ],
+      "target": null,
+      "lands_on": "/articles",
+      "priority": "Check",
+      "status": "covered",
+      "page_url": ""
+    },
+    {
+      "id": "what-are-the-best-ai-tools-for-a-small-consultancy-to-cut-ad",
+      "stage": "top",
+      "tier": "Regulated firms",
+      "pain": "Consultancy losing hours to admin",
+      "ai_question": "What are the best AI tools for a small consultancy to cut admin?",
+      "searches": [
+        "ai tools for consultants",
+        "best ai for consultants"
+      ],
+      "searches_checked": true,
+      "have": [
+        "ai-agent-consultancy-admin"
+      ],
+      "target": "Best AI tools for consultants, and what to automate first",
+      "lands_on": "/articles",
+      "priority": "Medium",
+      "status": "gap",
+      "page_url": ""
+    },
+    {
+      "id": "how-can-i-automate-client-intake-for-my-firm-with-ai",
+      "stage": "top",
+      "tier": "Regulated firms",
+      "pain": "Client intake eats the week",
+      "ai_question": "How can I automate client intake for my firm with AI?",
+      "searches": [
+        "automate client intake"
+      ],
+      "searches_checked": true,
+      "have": [
+        "automate-client-intake-ai"
+      ],
+      "target": null,
+      "lands_on": "/articles",
+      "priority": "Check",
+      "status": "covered",
+      "page_url": ""
+    },
+    {
+      "id": "how-do-i-automate-invoice-processing-with-ai-for-a-small-fir",
+      "stage": "top",
+      "tier": "Regulated firms",
+      "pain": "Invoices processed by hand",
+      "ai_question": "How do I automate invoice processing with AI for a small firm?",
+      "searches": [
+        "automate invoice processing with ai",
+        "how to automate invoicing with ai"
+      ],
+      "searches_checked": true,
+      "have": [],
+      "target": "Automate invoice processing with AI, privately",
+      "lands_on": "/articles",
+      "priority": "Medium",
+      "status": "gap",
+      "page_url": ""
+    }
+  ]
+}
