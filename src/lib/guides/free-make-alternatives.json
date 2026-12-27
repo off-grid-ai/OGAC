@@ -1,0 +1,121 @@
+{
+  "path": "/free-make-alternatives",
+  "question": "Is there a free or open source Make.com alternative?",
+  "meta": {
+    "title": "Free and Open Source Make.com Alternatives",
+    "description": "Free and open source Make.com alternatives, and the hours each one costs you. OGAC builds your first five automations in 14 days at no cost.",
+    "published": "2026-12-27",
+    "modified": "2026-12-27"
+  },
+  "hero": {
+    "forWho": "For owners who outgrew Make's free plan",
+    "headline": "Is there a free or open source Make.com alternative?",
+    "answer": "Yes, n8n and Activepieces both run free on your own server, and Activepieces is open source. OGAC is the free start that needs no building: your first five automations are built for you in 14 days at no cost. If you keep them, Managed is {managedPrice} a month, with the AI on Boost credits.",
+    "offer": "Your first five automations, built in 14 days, at no cost."
+  },
+  "glance": {
+    "heading": "The short version",
+    "items": [
+      "Make's own free plan is 1,000 credits a month and two active scenarios.",
+      "Activepieces is open source under the MIT licence.",
+      "n8n's Community edition runs free on your own server, under a fair-code licence.",
+      "OGAC builds your first five at no cost, and self-install is free for up to 25 people."
+    ]
+  },
+  "sections": [
+    {
+      "id": "make-free",
+      "heading": "What Make's free plan gives you",
+      "paragraphs": [
+        "Make already has a free plan. You get 1,000 credits a month, two active scenarios, and scheduled runs no more often than every 15 minutes. Each step in a scenario uses a credit, so a five-step scenario that runs twice a day uses about 300 credits a month.",
+        "That's enough for one or two small chores, and the two-scenario limit is usually the wall you reach. The paid plan is $9 a month, with extra credits at $1.80 per 1,000, so paying Make is cheap. People who search for a free alternative usually want one of two things: no limits at all, or their data on their own server."
+      ]
+    },
+    {
+      "id": "options",
+      "heading": "The free and open source options",
+      "bullets": [
+        "n8n Community edition. The closest to Make: a canvas where you connect steps. Free to run on your own server, with the code on GitHub under n8n's fair-code Sustainable Use License. No scenario limits, but you run the server.",
+        "Activepieces. Its Community edition is open source under the MIT licence and runs on your own server. Also yours to host, update and fix.",
+        "OGAC. Your first five automations are built for you in 14 days at no cost. Self-install on your own server is free for up to 25 people, with the code public on GitHub. Managed, where we host and run it, is {managedPrice} a month."
+      ]
+    },
+    {
+      "id": "what-it-takes",
+      "heading": "What running your own takes",
+      "paragraphs": [
+        "Free software moves the work onto you. Someone picks a server, installs the software, keeps it updated, sets up backups and decides who can log in. Then they rebuild every Make scenario by hand, because nothing moves across on its own.",
+        "For example, a three-person accounting practice moves four Make scenarios to n8n on a small server to keep client statements off someone else's cloud. One partner spends two weekends on the move. After that, every update and every broken run is theirs. Their data is on their own server, which is what they wanted, and their weekends are shorter.",
+        "That's a fair trade if someone on the team enjoys it. If it's the owner squeezing it in, free costs more than it looks."
+      ]
+    },
+    {
+      "id": "compare",
+      "heading": "Side by side",
+      "table": {
+        "columns": ["Option", "What's free", "Limits", "Who builds and fixes it"],
+        "rows": [
+          ["OGAC", "First five built for you, or self-install for up to 25 people", "None on the number of automations", "Built and kept running for you on Managed"],
+          ["Make", "Free plan in Make's cloud", "1,000 credits, two active scenarios, every 15 minutes at most", "You"],
+          ["n8n", "Community edition on your own server", "Your server's size", "You"],
+          ["Activepieces", "MIT Community edition on your own server", "Your server's size", "You"]
+        ]
+      }
+    },
+    {
+      "id": "pick",
+      "heading": "Which one to pick",
+      "bullets": [
+        "One or two small chores and happy in the cloud: stay on Make's free plan.",
+        "A developer on the team and data that must stay with you: n8n or Activepieces.",
+        "Client data, no time to build, and a team that wants the hours back: OGAC, first five at no cost."
+      ]
+    }
+  ],
+  "sources": [
+    { "label": "Make's pricing page", "href": "https://www.make.com/en/pricing" },
+    { "label": "n8n's pricing page", "href": "https://n8n.io/pricing/" },
+    { "label": "n8n on GitHub", "href": "https://github.com/n8n-io/n8n" },
+    { "label": "Activepieces on GitHub", "href": "https://github.com/activepieces/activepieces" }
+  ],
+  "related": [
+    { "label": "The best Make.com alternatives", "href": "/make-alternatives" },
+    { "label": "Free Zapier alternatives", "href": "/free-zapier-alternatives" },
+    { "label": "Free n8n alternatives", "href": "/free-n8n-alternative" },
+    { "label": "A Zapier alternative on your own server", "href": "/zapier-alternative-own-server" }
+  ],
+  "faq": {
+    "heading": "Questions owners ask about free Make alternatives",
+    "items": [
+      {
+        "q": "Is Make.com free?",
+        "a": "Make has a free plan with 1,000 credits a month and two active scenarios. The paid plan is $9 a month."
+      },
+      {
+        "q": "What is the best open source Make alternative?",
+        "a": "Activepieces is open source under the MIT licence. n8n is the closest in style to Make and free to run yourself, under a fair-code licence rather than a strict open source one."
+      },
+      {
+        "q": "Can I move my Make scenarios to n8n?",
+        "a": "Not automatically. You rebuild each one by hand. On OGAC, you tell us what each scenario does and it's rebuilt for you, with the first five at no cost."
+      },
+      {
+        "q": "Is OGAC free?",
+        "a": "Your first five automations are built at no cost, and self-install is free for up to 25 people. Managed is {managedPrice} a month, with the AI on Boost credits."
+      },
+      {
+        "q": "Is running my own server safer for client data?",
+        "a": "It keeps the data with you, but the security becomes your job. On OGAC Managed your workspace is walled off and the AI runs on Boost with zero data retention."
+      },
+      {
+        "q": "What does a free tool cost in practice?",
+        "a": "A server, plus the hours to set it up, rebuild your scenarios and fix them when apps change."
+      }
+    ]
+  },
+  "close": {
+    "heading": "Free to start, with nothing to rebuild yourself",
+    "body": "Book a call and tell us what your Make scenarios do. Your first five are rebuilt at no cost and kept running for you.",
+    "homeLink": "See how OGAC works"
+  }
+}

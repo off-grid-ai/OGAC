@@ -1,0 +1,127 @@
+{
+  "path": "/how-to-automate-invoicing",
+  "question": "How do I automate invoicing for a small firm?",
+  "meta": {
+    "title": "How to Automate Invoicing for a Small Firm",
+    "description": "What automated invoicing is, the steps a small firm can hand to AI, and when your accounting app is enough. OGAC builds your first five in 14 days.",
+    "published": "2026-12-27",
+    "modified": "2026-12-27"
+  },
+  "hero": {
+    "forWho": "For owners with a team under 10 who bill clients every month",
+    "headline": "How do I automate invoicing for a small firm?",
+    "answer": "Automate the three steps that eat the time: turning hours or retainers into invoices, sending them on the same day each month, and chasing the ones that go unpaid. OGAC builds those automations and runs them for you. Your first five are built in 14 days at no cost, then it's {managedPrice} a month, with the AI on Boost credits.",
+    "offer": "Your first five automations, built in 14 days, at no cost."
+  },
+  "glance": {
+    "heading": "At a glance",
+    "items": [
+      "Automated invoicing means invoices build, send and chase themselves",
+      "Fixed retainers: your accounting app's recurring invoices may be enough",
+      "Hours, projects and odd clients: that's where AI helps",
+      "Your first five automations built in 14 days at no cost on OGAC"
+    ]
+  },
+  "sections": [
+    {
+      "id": "what-it-is",
+      "heading": "What automated invoicing is",
+      "paragraphs": [
+        "Automated invoicing means the invoice gets built, sent and followed up without someone sitting down to do it. For a small firm, billing usually happens in a rush at month end: someone pulls hours from a timesheet, works out what each client owes, writes the invoices, emails them, and then spends the next month remembering who hasn't paid.",
+        "Each of those steps follows rules you could write on a page. That's what makes invoicing a good first thing to automate. AI adds one more thing: it can read the messy parts, like a timesheet with notes, a contract that says what's billable, or a client's email asking to split the invoice, and turn them into a clean draft."
+      ]
+    },
+    {
+      "id": "the-steps",
+      "heading": "The steps to automate, in order",
+      "bullets": [
+        "Collect: pull each client's hours, expenses or milestones from where they already live.",
+        "Build: turn them into a draft invoice with the right rates, purchase order number and contact.",
+        "Review: send you the drafts in one list so you can approve or fix them in minutes.",
+        "Send: email each approved invoice on the same day every month, with a short note.",
+        "Chase: nudge unpaid invoices at 7, 14 and 30 days, politely and in your words.",
+        "Report: tell you on Monday who has paid, who hasn't and what's coming in."
+      ],
+      "outro": "Do them in that order. A perfect chaser is no use if the invoice it chases went out wrong."
+    },
+    {
+      "id": "when-app-is-enough",
+      "heading": "When your accounting app is enough",
+      "paragraphs": [
+        "If your clients pay the same amount every month, start with the recurring invoices and payment reminders built into your accounting app. They are part of what you already pay for, and they cover a fixed retainer well. Our page on automating invoices in QuickBooks walks through those settings.",
+        "The app runs out when billing needs judgment. Hours that sit in another tool, clients who want invoices split by project, rates that change by person, purchase order numbers that arrive by email, a reminder that should sound different for a client of ten years than for a new one. That's the work people still do by hand at month end, and it's where an AI automation earns its keep."
+      ]
+    },
+    {
+      "id": "options",
+      "heading": "Ways to automate the rest",
+      "table": {
+        "columns": ["Option", "Time from you", "Money"],
+        "rows": [
+          ["Do it by hand with an AI chat", "Every month, every invoice", "A chat plan, plus your evenings"],
+          ["Build it in an automation tool", "Days to build, then fixing it when an app changes", "The tool's monthly plan"],
+          ["Hire a bookkeeper or assistant", "Explaining and checking their work", "An hourly rate"],
+          ["OGAC", "A short call to describe how you bill", "{managedPrice} a month, with the AI on Boost credits"]
+        ]
+      },
+      "outro": "A bookkeeper is the better choice when the hard part is the accounting itself, like tax or reconciling accounts. An automation is better when the hard part is the repetition."
+    },
+    {
+      "id": "example",
+      "heading": "An example from a five-person consultancy",
+      "paragraphs": [
+        "For example, a consultancy bills most clients by the hour and two on a fixed monthly retainer. On the last working day of the month, an automation reads each consultant's logged hours, groups them by client and project, applies each person's rate and adds the purchase order number from the client's last email.",
+        "The owner gets one message with every draft and the total for the month. They fix one rate, approve the rest, and the invoices go out that afternoon with a short note to each client. A week later, unpaid ones get a polite nudge. On Monday the owner sees who has paid and who hasn't, without opening the accounting app."
+      ]
+    },
+    {
+      "id": "why-ogac",
+      "heading": "Why OGAC fits a small firm",
+      "paragraphs": [
+        "You describe how you bill on a short call, in plain words. There's no builder to learn and nothing to wire up. Your first five automations are built around chores like invoicing and chasing, and they're running on your real work within 14 days, at no cost.",
+        "Invoices name your clients and what they paid you, so the AI behind them matters. On OGAC it runs on Boost, our private AI, with zero data retention, in your own walled-off workspace. After the first 14 days it's {managedPrice} a month for your whole team, covering the building, hosting and upkeep, with the AI on Boost credits. Self-install on your own server is free for up to 25 people."
+      ]
+    }
+  ],
+  "sources": [],
+  "related": [
+    { "label": "How to automate invoices in QuickBooks", "href": "/automate-invoices-quickbooks" },
+    { "label": "How to automate invoice processing with AI", "href": "/automate-invoice-processing-ai" },
+    { "label": "Real chores by kind of business", "href": "/pick-your-first-five" },
+    { "label": "What AI automation costs a small business", "href": "/ai-automation-cost-small-business" }
+  ],
+  "faq": {
+    "heading": "Questions owners ask about automated invoicing",
+    "items": [
+      {
+        "q": "What is automated invoicing?",
+        "a": "Invoices that build, send and chase themselves on a schedule, from the data you already have, with you approving them before they go out."
+      },
+      {
+        "q": "Can AI write invoices from my timesheets?",
+        "a": "Yes. It can read logged hours, group them by client and project, apply the right rates and build a draft for you to approve."
+      },
+      {
+        "q": "Should invoices go out without me seeing them?",
+        "a": "Start with a review step. Once the drafts have been right for a few months, you can let fixed retainers go out on their own and keep reviewing the rest."
+      },
+      {
+        "q": "Can it chase unpaid invoices too?",
+        "a": "Yes. Chasing unpaid invoices at 7, 14 and 30 days is a good first automation, written in your words."
+      },
+      {
+        "q": "Do I have to leave my accounting app?",
+        "a": "No. Your automations work with the tools you already use, and the apps they need get connected for you."
+      },
+      {
+        "q": "What does OGAC cost?",
+        "a": "Your first five automations are built in 14 days at no cost. Then it's {managedPrice} a month for your whole team, with the AI on Boost credits."
+      }
+    ]
+  },
+  "close": {
+    "heading": "Get month-end billing off your desk",
+    "body": "Book a call and tell us how you bill today, from timesheets to the chasing. Your first five automations are built at no cost and running on your real work within 14 days.",
+    "homeLink": "See how OGAC works"
+  }
+}

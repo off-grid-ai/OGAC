@@ -1,0 +1,193 @@
+{
+  "path": "/ai-automation-without-coding",
+  "question": "Can I set up AI automation without coding?",
+  "meta": {
+    "title": "Can You Set Up AI Automation Without Coding?",
+    "description": "Yes, you can set up AI automation without writing code. Here are the ways, what each takes, and how OGAC builds your first five in 14 days at no cost.",
+    "published": "2026-12-27",
+    "modified": "2026-12-27"
+  },
+  "hero": {
+    "forWho": "For owners with a team under 10",
+    "headline": "Can I set up AI automation without coding?",
+    "answer": "Yes. Visual tools need no code, though you still learn them and fix what breaks, and OGAC goes further: you describe the chore in plain words, and it's built and run for you for {managedPrice} a month, with the AI on Boost credits. Your first five are built in 14 days at no cost.",
+    "offer": "Your first five automations, built in 14 days, at no cost."
+  },
+  "glance": {
+    "heading": "At a glance",
+    "items": [
+      "You don't need to write code to automate with AI.",
+      "Visual tools still take learning, building and fixing.",
+      "Agent builders take plain words, and you test and fix the agents.",
+      "With OGAC you describe it, and it's built and run for you."
+    ]
+  },
+  "sections": [
+    {
+      "id": "three-ways",
+      "heading": "Three ways to automate without writing code",
+      "paragraphs": [
+        "Coding used to be the price of entry. It isn't any more. An owner with no technical background has three real routes.",
+        "Visual connector tools, like Zapier, Make and n8n, let you pick what starts an automation and drag in the steps that follow, including AI steps that read or draft. You don't write code, but you do think like a builder: which app, which field, what happens when something's missing.",
+        "Agent builders, like Lindy and Gumloop, let you describe an agent in words and give it access to your apps. It feels closer to talking than building, and you still test each agent on real work and adjust it when it gets things wrong.",
+        "Done-for-you services build the automation from your description and run it for you. There's nothing to learn, and you pay a monthly fee instead of your evenings."
+      ]
+    },
+    {
+      "id": "what-each-takes",
+      "heading": "What each route takes from you",
+      "table": {
+        "columns": [
+          "",
+          "What you learn",
+          "What it costs to start",
+          "Who fixes it"
+        ],
+        "rows": [
+          [
+            "Zapier",
+            "Its editor, apps and task limits",
+            "$29.99 a month on Pro for 750 tasks, billed monthly",
+            "You do"
+          ],
+          [
+            "Make",
+            "Its visual editor and credits",
+            "$9 a month for its paid plan",
+            "You do"
+          ],
+          [
+            "n8n",
+            "Its editor, and hosting if you run it yourself",
+            "€20 a month on Starter, billed yearly",
+            "You do"
+          ],
+          [
+            "Lindy",
+            "How to write and test agents",
+            "$49.99 a month for each active user",
+            "You do"
+          ],
+          [
+            "Gumloop",
+            "How to build and test flows and agents",
+            "A credit plan, priced on its pricing page",
+            "You do"
+          ],
+          [
+            "OGAC",
+            "Nothing. You describe the chore",
+            "First five at no cost, then {managedPrice} a month for your whole team, with the AI on Boost credits",
+            "Done for you"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "learning-it",
+      "heading": "Can you learn AI automation without coding?",
+      "paragraphs": [
+        "Yes, and plenty of people do. Pick one tool, follow its tutorials and automate one small chore first, like sending yourself a summary of new enquiries each morning. Expect a few weekends before you're comfortable, and more before you trust it with client work.",
+        "The harder part is the ongoing upkeep. Apps change, logins expire and clients send things in formats you didn't plan for. An automation you built is one you look after. If you enjoy that, it's a useful skill. If you started because you wanted your evenings back, it can turn into a second job."
+      ]
+    },
+    {
+      "id": "agentic-without-code",
+      "heading": "Creating AI agents without code",
+      "paragraphs": [
+        "An AI agent is an automation that decides some of its own steps: it reads a request, picks what to do and uses your apps to do it. Agent builders let you create one by writing instructions in plain words.",
+        "Agents are powerful and less predictable than fixed steps. For a small firm with client data, keep them on a short leash: clear instructions, limited access, and a person approving anything that goes to a client. That takes testing, and testing takes time."
+      ]
+    },
+    {
+      "id": "for-example",
+      "heading": "For example: client intake",
+      "paragraphs": [
+        "For example, a law firm wants every new enquiry turned into a client file, with the intake form sent and a conflict search requested. On a visual tool, the owner connects the inbox, sets up the AI step that pulls out the details, maps each field to the file, adds the email and the request, and tests it on a dozen real enquiries.",
+        "With OGAC the owner says it in a sentence on the call. It's built, connected to the tools the firm already uses and running within 14 days, and when something changes, fixing it is part of the monthly fee."
+      ]
+    },
+    {
+      "id": "why-ogac",
+      "heading": "Why OGAC suits owners who don't want to build",
+      "paragraphs": [
+        "OGAC is for owners with a team under 10 who tried an automation tool and gave up, or never started. Your first five automations are built in 14 days at no cost. Then Managed is {managedPrice} a month for your whole team, covering building, hosting and upkeep, and each new chore is one plain-words message away.",
+        "The AI runs privately on Boost, paid for in Boost credits, with zero data retention, inside your own walled-off workspace. If someone on your team does want to tinker, self-install on your own server is free for up to 25 people."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "Zapier's pricing page",
+      "href": "https://zapier.com/pricing"
+    },
+    {
+      "label": "Make's pricing page",
+      "href": "https://www.make.com/en/pricing"
+    },
+    {
+      "label": "n8n's pricing page",
+      "href": "https://n8n.io/pricing/"
+    },
+    {
+      "label": "Lindy's pricing page",
+      "href": "https://www.lindy.ai/pricing"
+    },
+    {
+      "label": "Gumloop's pricing page",
+      "href": "https://www.gumloop.com/pricing"
+    }
+  ],
+  "related": [
+    {
+      "label": "What AI automation is, in plain words",
+      "href": "/what-is-ai-automation"
+    },
+    {
+      "label": "AI automation tools for a small business",
+      "href": "/ai-automation-tools-small-business"
+    },
+    {
+      "label": "Building AI agents for a small business",
+      "href": "/building-ai-agents-small-business"
+    },
+    {
+      "label": "Zapier alternative that builds automations for you",
+      "href": "/zapier-alternative-done-for-you"
+    }
+  ],
+  "faq": {
+    "heading": "Questions owners ask about automating without code",
+    "items": [
+      {
+        "q": "Can I set up AI automation without coding?",
+        "a": "Yes. Visual tools and agent builders need no code, though you still learn the tool and fix what breaks. With OGAC you describe the chore and it's built for you, with your first five at no cost."
+      },
+      {
+        "q": "Which tool is easiest for a beginner?",
+        "a": "The easiest is the one you don't have to learn. If you want to build yourself, start with one tool and one small chore, and expect a few weekends of learning."
+      },
+      {
+        "q": "Can I build AI agents without code?",
+        "a": "Yes, agent builders let you write instructions in plain words. Test each agent on real work and keep a person approving anything that goes to a client."
+      },
+      {
+        "q": "How long does it take to learn?",
+        "a": "A few weekends for a simple automation, and longer before you trust it with client work. With OGAC your first five are running in 14 days without you learning anything."
+      },
+      {
+        "q": "What does done for you cost?",
+        "a": "With OGAC, your first five cost nothing. Then it's {managedPrice} a month for your whole team, with the AI on Boost credits."
+      },
+      {
+        "q": "Is my clients' data safe?",
+        "a": "With OGAC your workspace is walled off from everyone else's, and the AI runs on Boost with zero data retention, so no AI company keeps it or trains on it."
+      }
+    ]
+  },
+  "close": {
+    "heading": "Describe it. Skip the building.",
+    "body": "Book a call and tell us the chores you keep doing by hand. Your first five are built at no cost, and you see them run before you pay a thing.",
+    "homeLink": "See how OGAC works"
+  }
+}

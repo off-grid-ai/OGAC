@@ -1,0 +1,177 @@
+{
+  "path": "/n8n-hostinger-vs-managed",
+  "question": "n8n on Hostinger or done for you: which is cheaper for a small firm?",
+  "meta": {
+    "title": "n8n on Hostinger or Done for You: Which Is Cheaper?",
+    "description": "n8n on a Hostinger server costs little in cash and a lot in hours. How it compares with n8n Cloud and with OGAC building and running it for a small firm.",
+    "published": "2026-12-27",
+    "modified": "2026-12-27"
+  },
+  "hero": {
+    "forWho": "For owners comparing a cheap server with having it done for them",
+    "headline": "n8n on Hostinger or done for you: which is cheaper for a small firm?",
+    "answer": "In cash, Hostinger is cheaper, but counting your hours to set up, build and fix, it often isn't. OGAC builds and runs your automations for {managedPrice} a month, and your first five are built in 14 days at no cost, so you can compare with real numbers before you pay.",
+    "offer": "Your first five automations, built in 14 days, at no cost."
+  },
+  "glance": {
+    "heading": "At a glance",
+    "items": [
+      "Hostinger sells servers with n8n already installed.",
+      "Its low prices are paid upfront for 24 months, then renew higher.",
+      "You still build, update and fix everything yourself.",
+      "OGAC is {managedPrice} a month with all of that done for you."
+    ]
+  },
+  "sections": [
+    {
+      "id": "what-hostinger-sells",
+      "heading": "What Hostinger sells for n8n",
+      "paragraphs": [
+        "Hostinger offers four small servers with n8n already installed, from 1 virtual processor and 4 GB of memory up to 4 processors and 10 GB. You pick a starting template: plain n8n, n8n set up to run many jobs at once, or a version with ready-made automations to copy.",
+        "The low monthly prices on its page are introductory. All plans are paid upfront for a 24-month term, and they renew at higher prices for the next term. There's a 30-day money-back guarantee. Read the renewal price on the page before you compare it with anything else."
+      ]
+    },
+    {
+      "id": "side-by-side",
+      "heading": "Hostinger, n8n Cloud and OGAC side by side",
+      "table": {
+        "columns": [
+          "",
+          "n8n on Hostinger",
+          "n8n Cloud",
+          "OGAC Managed"
+        ],
+        "rows": [
+          [
+            "What you pay",
+            "A low monthly price, paid upfront for 24 months, renewing higher",
+            "Starter €20 a month billed yearly, for 2.5K executions",
+            "{managedPrice} a month for your whole team, with the AI on Boost credits"
+          ],
+          [
+            "Who sets up the server",
+            "Hostinger installs n8n. Domain, backups and security are yours.",
+            "n8n",
+            "We do"
+          ],
+          [
+            "Who builds the automations",
+            "You",
+            "You",
+            "Your first five are built for you in 14 days. Then you describe new ones."
+          ],
+          [
+            "Who fixes them when an app changes",
+            "You",
+            "You",
+            "We do"
+          ],
+          [
+            "Updates",
+            "You apply them",
+            "n8n",
+            "We do"
+          ],
+          [
+            "Where client data goes",
+            "Your server, plus whichever AI company your automations call",
+            "n8n's cloud, plus your AI company",
+            "Your own walled-off workspace, with the AI on Boost keeping nothing"
+          ]
+        ]
+      },
+      "outro": "Hostinger's details come from its n8n hosting page. n8n's from its pricing page."
+    },
+    {
+      "id": "the-hours",
+      "heading": "The cost that decides it: your hours",
+      "paragraphs": [
+        "A server with n8n installed is a starting line, not a finish. You still point a domain at it, set up backups, keep it updated and learn n8n well enough to build each automation. Then, when a connected app changes how it sends data, an automation can stop quietly until a client notices.",
+        "For example, say you run a five-person consultancy. You buy the mid-size Hostinger plan for two years. You spend a weekend getting it secure and backed up, three or four evenings building your first automations, and an hour or two most months on updates and fixes. Put your own hourly rate on those hours. If the total is less than {managedPrice} a month, Hostinger is the cheaper choice for you. For most owners who bill their time, it isn't."
+      ]
+    },
+    {
+      "id": "when-hostinger-wins",
+      "heading": "When Hostinger is the better pick",
+      "bullets": [
+        "You enjoy servers and building, and count those hours as fun, not cost.",
+        "You need one or two simple automations.",
+        "You're happy to commit to a 24-month term upfront."
+      ]
+    },
+    {
+      "id": "why-ogac",
+      "heading": "Why a small firm with client data picks OGAC",
+      "paragraphs": [
+        "One fee covers the building, the hosting, the updates and the fixes. You describe each chore in plain words and it's built for you, with no builder to learn.",
+        "Privacy holds all the way to the AI. Your firm gets its own walled-off workspace, and the AI runs on Boost, our private AI, with zero data retention, paid for in Boost credits. If a client wants everything on your own server, OGAC self-install is free for up to 25 people."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "Hostinger's n8n hosting plans",
+      "href": "https://www.hostinger.com/vps/n8n-hosting"
+    },
+    {
+      "label": "n8n's pricing page",
+      "href": "https://n8n.io/pricing/"
+    },
+    {
+      "label": "n8n's production requirements",
+      "href": "https://docs.n8n.io/deploy/host-n8n/install-options/production-requirements"
+    }
+  ],
+  "related": [
+    {
+      "label": "How much it costs to host n8n",
+      "href": "/n8n-hosting-cost"
+    },
+    {
+      "label": "What you need to host n8n yourself",
+      "href": "/n8n-hosting-requirements"
+    },
+    {
+      "label": "What AI automation costs a small business",
+      "href": "/ai-automation-cost-small-business"
+    },
+    {
+      "label": "An n8n alternative that runs it for you",
+      "href": "/n8n-alternative-managed"
+    }
+  ],
+  "faq": {
+    "heading": "Questions owners ask about n8n on Hostinger",
+    "items": [
+      {
+        "q": "How much does Hostinger charge for n8n?",
+        "a": "Hostinger lists four plans with n8n installed. The low monthly prices are introductory, paid upfront for a 24-month term, and renew higher. Its n8n hosting page has the current figures."
+      },
+      {
+        "q": "Is n8n already installed on Hostinger?",
+        "a": "Yes. Its n8n plans come with n8n installed from a template you pick. The domain, backups, updates and building the automations are still yours."
+      },
+      {
+        "q": "Which Hostinger plan do I need for n8n?",
+        "a": "Hostinger's smallest n8n plan has 1 virtual processor and 4 GB of memory. More automations running at once need more memory, so size up if you plan to run many."
+      },
+      {
+        "q": "Is Hostinger cheaper than OGAC?",
+        "a": "In cash, yes. Counting the hours to set up, build, update and fix, it often isn't. OGAC's {managedPrice} a month covers all of that work."
+      },
+      {
+        "q": "Can I move my Hostinger automations to OGAC?",
+        "a": "Yes. Tell us what they do and they're rebuilt for you. Each one counts toward your first five, built in 14 days at no cost."
+      },
+      {
+        "q": "How is the AI paid for on OGAC?",
+        "a": "The AI runs on Boost, our private AI, paid for in Boost credits as your automations use it, with zero data retention."
+      }
+    ]
+  },
+  "close": {
+    "heading": "Compare with real automations, not guesses",
+    "body": "Book a call and name the chores you'd hand over first. Your first five automations will be running on your real work within 14 days, at no cost.",
+    "homeLink": "See how OGAC works"
+  }
+}

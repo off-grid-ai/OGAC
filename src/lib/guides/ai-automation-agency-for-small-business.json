@@ -1,0 +1,131 @@
+{
+  "path": "/ai-automation-agency-for-small-business",
+  "question": "What should a small business expect from an AI automation agency?",
+  "meta": {
+    "title": "AI Automation Agency for Small Business: What to Expect",
+    "description": "What a small business should expect from an AI automation agency: the steps, the costs, the red flags. OGAC builds your first five in 14 days at no cost.",
+    "published": "2026-12-27",
+    "modified": "2026-12-27"
+  },
+  "hero": {
+    "forWho": "For owners with a team under 10",
+    "headline": "What should a small business expect from an AI automation agency?",
+    "answer": "Expect a scoping call, a written quote, a build over a few weeks and a handover, then a monthly retainer if you want it kept working. OGAC folds all of that into one fee. Your first five automations are built in 14 days at no cost, then it's {managedPrice} a month, with private AI on Boost credits.",
+    "offer": "Your first five automations, built in 14 days, at no cost."
+  },
+  "glance": {
+    "heading": "What to expect",
+    "items": [
+      "A scoping call, a written quote and a build that takes weeks",
+      "A project fee, then a retainer if you want upkeep",
+      "Ask who owns the automations and where client data goes",
+      "OGAC: first five in 14 days at no cost, then {managedPrice} a month"
+    ]
+  },
+  "sections": [
+    {
+      "id": "the-steps",
+      "heading": "What a good agency engagement looks like",
+      "paragraphs": [
+        "Agencies differ, but a good one takes you through the same steps:"
+      ],
+      "bullets": [
+        "Scoping: a call or two where they learn the chores and the apps you use.",
+        "A written quote: what gets built, by when, for how much, and what happens after launch.",
+        "The build: they connect your apps, add the AI steps and test on sample work.",
+        "Testing on your real work: you see it run before you sign off.",
+        "Handover: you get notes on how it works and who to call when it breaks.",
+        "Upkeep: a monthly retainer, or fixes billed as new work."
+      ],
+      "outro": "If an agency skips the written quote or the testing on your real work, that's a reason to keep looking."
+    },
+    {
+      "id": "what-it-costs",
+      "heading": "What it costs, in money and in your time",
+      "paragraphs": [
+        "Most agencies charge a project fee for the build and a monthly retainer for upkeep. The fee depends on how many automations you want and how many apps they touch, so quotes vary widely. Ask for the build and the first year of upkeep as one number, so you compare like with like.",
+        "Your time counts too. Scoping calls, reviews and testing all come from your week. A build that takes six weeks is six weeks of the chores still landing on you."
+      ]
+    },
+    {
+      "id": "red-flags",
+      "heading": "Questions to ask, and the answers that should worry you",
+      "table": {
+        "columns": ["Ask", "A good answer", "A worrying answer"],
+        "rows": [
+          ["Who fixes it when an app changes?", "We do, within a set time, and it's in the retainer", "You can call us and we'll quote"],
+          ["Who owns the automations?", "You do, in accounts you control", "They live in our account"],
+          ["Where does client data go?", "A named list of tools and AI providers, and whether they keep data", "Don't worry, it's secure"],
+          ["Can I see it run before I pay in full?", "Yes, on your real work", "Once it's finished"]
+        ]
+      }
+    },
+    {
+      "id": "for-example",
+      "heading": "An agency project, for example",
+      "paragraphs": [
+        "Say, for example, a seven-person financial planning firm hires an agency to automate meeting prep and follow-ups. Scoping takes two weeks, the build takes four, and the firm pays a project fee. Everything works at handover. The firm then pays a retainer each month so someone fixes it when the calendar app or the CRM changes.",
+        "That can be a good deal. The question is whether you want a project, or whether you want the chores gone with the upkeep included from day one."
+      ]
+    },
+    {
+      "id": "ogac",
+      "heading": "How OGAC compares to an agency",
+      "paragraphs": [
+        "OGAC works like an agency that never hands over. On a short call you walk us through the chores. Your first five automations are built and running on your real work within 14 days, at no cost, so you see them work before you pay anything. If they don't earn their keep, you walk away.",
+        "If they do, Managed is {managedPrice} a month for your whole team. That covers building, hosting, updates and fixing whatever breaks, for as many automations as you add. You describe new ones in plain words. Your automations run in your own walled-off workspace, and the AI runs on Boost, our private AI, with zero data retention, paid for in Boost credits."
+      ]
+    },
+    {
+      "id": "when-agency",
+      "heading": "When an agency is the better pick",
+      "bullets": [
+        "You need a custom app or a client-facing tool, not admin automations.",
+        "You have a one-off job, like moving years of records between systems.",
+        "Someone on your team will own the automations after handover and wants them built in a tool they know.",
+        "You want everything on your own server and a team to set it up. Self-install of OGAC is free for up to 25 people, but you run it."
+      ]
+    }
+  ],
+  "sources": [],
+  "related": [
+    { "label": "What an AI automation agency costs", "href": "/ai-automation-agency-cost" },
+    { "label": "Done-for-you AI automation for a small agency", "href": "/done-for-you-ai-automation-agency" },
+    { "label": "AI automation agencies, as asked on Reddit", "href": "/ai-automation-agency-reddit" },
+    { "label": "What an AI automation consultant does", "href": "/ai-automation-consultant" }
+  ],
+  "faq": {
+    "heading": "Questions owners ask about AI automation agencies",
+    "items": [
+      {
+        "q": "How long does an AI automation agency take?",
+        "a": "It depends on the scope. Ask for a date in the written quote. On OGAC your first five automations are running on your real work within 14 days."
+      },
+      {
+        "q": "Do agencies charge a monthly fee?",
+        "a": "Many charge a project fee for the build, then a monthly retainer for upkeep. Ask for both as one number for the first year."
+      },
+      {
+        "q": "Who owns the automations an agency builds?",
+        "a": "Ask before you sign. A good agency builds in accounts you control, so you keep them if you part ways."
+      },
+      {
+        "q": "Is my client data safe with an agency?",
+        "a": "Ask for a named list of every tool and AI provider your data passes through. On OGAC it stays in your own walled-off workspace and the AI keeps none of it."
+      },
+      {
+        "q": "Is OGAC an agency?",
+        "a": "It does what an agency does and then keeps running it. Your first five are built in 14 days at no cost, then it's {managedPrice} a month with the AI on Boost credits."
+      },
+      {
+        "q": "What if the first five don't help?",
+        "a": "You walk away and pay nothing. The first five cost nothing so you can watch them run before you decide."
+      }
+    ]
+  },
+  "close": {
+    "heading": "See it run before you pay",
+    "body": "Book a call, bring the chores you'd hand an agency, and your first five automations will be running on your real work within 14 days, at no cost.",
+    "homeLink": "See how OGAC works"
+  }
+}

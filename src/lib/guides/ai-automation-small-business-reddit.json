@@ -1,0 +1,122 @@
+{
+  "path": "/ai-automation-small-business-reddit",
+  "question": "What do small business owners on Reddit say about AI automation?",
+  "meta": {
+    "title": "AI Automation for Small Business: Reading Reddit Well",
+    "description": "How to read Reddit threads on AI automation for a small business, and the questions to ask. OGAC builds your first five automations in 14 days at no cost.",
+    "published": "2026-12-27",
+    "modified": "2026-12-27"
+  },
+  "hero": {
+    "forWho": "For owners with a team under 10",
+    "headline": "What do small business owners on Reddit say about AI automation?",
+    "answer": "Reddit is a good place to hear from owners in your shoes, if you read it with care: ask who is answering, what the automation really does, and who keeps it running. OGAC answers those questions plainly: it builds and runs your automations for {managedPrice} a month, with the AI on Boost credits, and your first five are built in 14 days at no cost.",
+    "offer": "Your first five automations, built in 14 days, at no cost."
+  },
+  "glance": {
+    "heading": "At a glance",
+    "items": [
+      "Read each reply with an eye on who wrote it.",
+      "The useful posts name the chore, the tool and the hours.",
+      "Ask who fixes it when it breaks, and what it costs all in.",
+      "OGAC builds your first five in 14 days, at no cost."
+    ]
+  },
+  "sections": [
+    {
+      "id": "why-owners-ask-reddit",
+      "heading": "Why owners ask Reddit first",
+      "paragraphs": [
+        "Searching for AI automation brings up pages from the people who sell it, this one included. Reddit feels like the place to hear from someone who has no stake in your answer: another owner who tried it on a real business and can tell you how it went.",
+        "That instinct is sound. Subreddits like r/smallbusiness and r/Entrepreneur are where owners can compare notes. You just need to read them the way you'd read reviews of a contractor: carefully, and with an eye on who's talking.",
+        "We won't quote threads or put words in anyone's mouth here. What follows is how to get real value from those threads, and plain answers to the questions worth asking in them."
+      ]
+    },
+    {
+      "id": "read-with-care",
+      "heading": "How to read a thread with care",
+      "paragraphs": ["Before you trust a reply, run through these:"],
+      "bullets": [
+        "Who wrote it? Click the profile. If every post points to an agency or a course, it's a pitch.",
+        "What size is their business? A tip from a hundred-person company may not fit a team of five.",
+        "Do they name the chore? A specific job, like chasing invoices or client intake, is worth more than talk of saving time.",
+        "Do they say how long it took to build, and who keeps it running now?",
+        "When was it posted? Tools and prices change, so recent first-hand stories are worth the most."
+      ]
+    },
+    {
+      "id": "questions-to-ask",
+      "heading": "The questions worth asking in any thread",
+      "paragraphs": [
+        "If you post your own question, you'll get better answers by being specific. Say what your firm does, how many people you have, which chores eat your week and whether you hold client data. Then ask:"
+      ],
+      "bullets": [
+        "Which chore did you automate first, and how many hours a week did it save?",
+        "Did you build it yourself, use a freelancer, or have it done for you?",
+        "What broke in the first few months, and who fixed it?",
+        "What does it cost you each month, all in, including the AI?",
+        "Where does your clients' data go, and did that matter to your clients?"
+      ]
+    },
+    {
+      "id": "for-example",
+      "heading": "For example: turning a thread into a decision",
+      "paragraphs": [
+        "For example, say you run a four-person bookkeeping practice and picture two replies: one owner built invoice chasing on a connector tool in a weekend, and another gave up after it kept stopping. Both can be true. The question for you is which side you'd land on.",
+        "If you enjoy building and have the evenings, the first owner's route can work for you. If your evenings are already full, the second owner's story is the warning. Either way, you now know what to ask any tool or service: who does the building, and who does the fixing."
+      ]
+    },
+    {
+      "id": "our-answers",
+      "heading": "Our answers to those questions",
+      "paragraphs": [
+        "Here's how OGAC answers the same questions, so you can compare it with what you read.",
+        "Who builds it? We do. On a short call you name the chores, and your first five are built, connected to the tools you already use and running on your real work within 14 days, at no cost.",
+        "Who fixes it? We do. Managed is {managedPrice} a month for your whole team, and that covers building, hosting, updates and fixing whatever breaks. The AI runs on Boost, paid for in Boost credits as your automations use it.",
+        "Where does client data go? Into your own walled-off workspace. The AI runs privately on Boost with zero data retention. Self-install on your own server is free for up to 25 people, and the code is public on GitHub, so anyone can read it.",
+        "Who's behind it? Wednesday, the team behind Off Grid AI, which has been downloaded over a hundred thousand times and is paid for by hundreds of people."
+      ]
+    }
+  ],
+  "sources": [],
+  "related": [
+    { "label": "What owners on Reddit say about automation agencies", "href": "/ai-automation-agency-reddit" },
+    { "label": "Zapier alternatives owners talk about on Reddit", "href": "/zapier-alternatives-reddit" },
+    { "label": "What AI can automate for a small business", "href": "/ai-automation-for-small-business" },
+    { "label": "What AI automation costs a small business", "href": "/ai-automation-cost-small-business" }
+  ],
+  "faq": {
+    "heading": "Questions owners ask after reading Reddit",
+    "items": [
+      {
+        "q": "Is AI automation worth it for a small business?",
+        "a": "It is when it takes over chores that repeat every week and someone keeps it running. OGAC builds your first five in 14 days at no cost, so you see whether it's worth it on your own work before you pay."
+      },
+      {
+        "q": "How do I spot a sales pitch in a thread?",
+        "a": "Check the poster's profile. If their posts keep pointing to an agency, a course or a tool they sell, read their reply as an ad."
+      },
+      {
+        "q": "Why do automations stop working?",
+        "a": "Apps change, logins expire and clients send things in new formats. If you built it, the fixing lands on you, so ask who fixes it before you start."
+      },
+      {
+        "q": "What does OGAC cost?",
+        "a": "Your first five automations cost nothing. Then it's {managedPrice} a month for your whole team, with the AI on Boost credits as your automations use it."
+      },
+      {
+        "q": "Can I see OGAC's code?",
+        "a": "Yes. The code is public on GitHub, and self-install on your own server is free for up to 25 people."
+      },
+      {
+        "q": "What if the first five don't work out?",
+        "a": "You walk away and pay nothing."
+      }
+    ]
+  },
+  "close": {
+    "heading": "Test it on your own work, not someone else's story",
+    "body": "Book a call and tell us the chores your team keeps doing by hand. Your first five are built at no cost, and you see the hours come back before you pay a thing.",
+    "homeLink": "See how OGAC works"
+  }
+}

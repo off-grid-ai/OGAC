@@ -1,0 +1,130 @@
+{
+  "path": "/ai-automation-agency-cost",
+  "question": "How much does an AI automation agency cost?",
+  "meta": {
+    "title": "How Much Does an AI Automation Agency Cost?",
+    "description": "How AI automation agencies charge, the bills underneath and the costs after launch. OGAC is one monthly fee, with your first five built at no cost.",
+    "published": "2026-12-27",
+    "modified": "2026-12-27"
+  },
+  "hero": {
+    "forWho": "For owners with a team under 10",
+    "headline": "How much does an AI automation agency cost?",
+    "answer": "Most agencies charge a setup fee for each project, often with a monthly retainer for support, and you usually pay the tool and AI bills on top. OGAC charges no setup fee: your first five automations are built in 14 days at no cost, then it's {managedPrice} a month to build, host and keep them running, with the AI on Boost credits.",
+    "offer": "Your first five automations, built in 14 days, at no cost."
+  },
+  "glance": {
+    "heading": "At a glance",
+    "items": [
+      "Agencies price by project, by the hour or by monthly retainer.",
+      "The tool and AI bills often sit on top of the quote.",
+      "Fixes and new automations can cost extra after launch.",
+      "OGAC: no setup fee, then {managedPrice} a month."
+    ]
+  },
+  "sections": [
+    {
+      "id": "how-agencies-charge",
+      "heading": "The three ways agencies charge",
+      "paragraphs": [
+        "AI automation agencies don't share one price list, and quotes for similar work can differ a lot. They almost always fall into one of three shapes."
+      ],
+      "table": {
+        "columns": ["", "How it works", "What to watch"],
+        "rows": [
+          ["Project fee", "One price to scope, build and hand over a set of automations", "Fixes and changes after handover are often extra"],
+          ["Hourly", "You pay for the time spent building, testing and fixing", "Hard to budget, and every breakage is a new bill"],
+          ["Setup plus retainer", "A project fee to build, then a monthly fee for support and changes", "Check what the retainer covers and how many hours"],
+          ["OGAC", "No setup fee. First five built in 14 days at no cost, then {managedPrice} a month", "The AI runs on Boost credits as your automations use it"]
+        ]
+      }
+    },
+    {
+      "id": "bills-underneath",
+      "heading": "The bills underneath the quote",
+      "paragraphs": [
+        "Many agencies build on an automation tool and an AI service, and those come with their own bills, usually in your name. For example, Zapier's Pro plan starts at $29.99 a month billed monthly for 750 tasks, and Team is $103.50 a month. Make's paid plan starts at $9 a month, with extra credits at $1.80 per 1,000. n8n starts at €20 a month on Starter, billed yearly.",
+        "On top of that, the AI steps use an AI service, billed by how much it's used. Ask any agency to list every bill you'll pay each month, not just theirs."
+      ]
+    },
+    {
+      "id": "after-launch",
+      "heading": "What it costs after launch",
+      "paragraphs": [
+        "The quote covers the build. The cost that surprises owners comes later. Apps change, logins expire and your own way of working shifts. Each one can stop an automation, and on a project or hourly deal each fix is billed.",
+        "New automations work the same way. Want one more chore handled next month? That's a new quote. Over a year, the fixes and additions can add up to more than the first project.",
+        "So compare the total cost over a year, with the tool bills, the AI, the fixes and the extra automations you'll want."
+      ]
+    },
+    {
+      "id": "for-example",
+      "heading": "For example: a five-person consultancy",
+      "paragraphs": [
+        "For example, a consultancy wants five automations: inbox sorting, invoice chasing, call follow-ups, timesheets from the calendar and a weekly client update. An agency quotes a project fee to build them, plus a tool plan and AI usage each month in the firm's name.",
+        "Three months in, the calendar app changes and timesheets stop. That's a support ticket and a bill, or the owner fixes it. Then the firm wants a sixth automation for proposals. That's a new quote.",
+        "On OGAC the same five are built in 14 days at no cost. After that the firm pays {managedPrice} a month plus the AI on Boost credits. The timesheet fix and the sixth automation are part of that fee."
+      ]
+    },
+    {
+      "id": "when-agency-wins",
+      "heading": "When an agency is the better pick",
+      "paragraphs": [
+        "A custom agency makes sense when you need something unusual built inside your own software, when your team wants to own and maintain the automations afterwards, or when you need a large one-off project with a fixed scope.",
+        "For a team under 10 that mostly wants its weekly admin handled, a done-for-you monthly service is usually simpler to budget."
+      ]
+    },
+    {
+      "id": "why-ogac",
+      "heading": "What OGAC costs, all of it",
+      "paragraphs": [
+        "OGAC is for owners with a team under 10 who hold client data they can't leak. Your first five automations are built in 14 days at no cost. Then Managed is {managedPrice} a month for your whole team, covering building, hosting, updates, fixing whatever breaks and every new automation you add.",
+        "The AI runs privately on Boost, paid for in Boost credits as your automations use it, with zero data retention, inside your own walled-off workspace. Self-install on your own server is free for up to 25 people."
+      ]
+    }
+  ],
+  "sources": [
+    { "label": "Zapier's pricing page", "href": "https://zapier.com/pricing" },
+    { "label": "Make's pricing page", "href": "https://www.make.com/en/pricing" },
+    { "label": "n8n's pricing page", "href": "https://n8n.io/pricing/" }
+  ],
+  "related": [
+    { "label": "Done-for-you AI automation for a small agency", "href": "/done-for-you-ai-automation-agency" },
+    { "label": "What AI automation costs a small business", "href": "/ai-automation-cost-small-business" },
+    { "label": "What owners on Reddit say about automation agencies", "href": "/ai-automation-agency-reddit" },
+    { "label": "What AI automation services include", "href": "/ai-automation-services-small-business" }
+  ],
+  "faq": {
+    "heading": "Questions owners ask about agency pricing",
+    "items": [
+      {
+        "q": "How much does an AI automation agency cost?",
+        "a": "Agencies charge by project, by the hour or as setup plus a monthly retainer, and you usually pay the tool and AI bills on top. OGAC has no setup fee: your first five are built at no cost, then it's {managedPrice} a month."
+      },
+      {
+        "q": "Why do agency quotes vary so much?",
+        "a": "Each agency scopes the work its own way, builds on different tools and covers different amounts of support. Compare what's included over a year, not the headline number."
+      },
+      {
+        "q": "Are fixes included after launch?",
+        "a": "Ask every agency. On OGAC Managed, fixing whatever breaks is part of the monthly fee."
+      },
+      {
+        "q": "Do I pay for the automation tool as well?",
+        "a": "With many agencies, yes, usually in your name. With OGAC the building and hosting are in the {managedPrice} a month, and the AI runs on Boost credits."
+      },
+      {
+        "q": "What does adding a new automation cost?",
+        "a": "With an agency it's often a new quote. With OGAC you describe it in plain words, and it's built for the same monthly fee."
+      },
+      {
+        "q": "What if the first five don't work out?",
+        "a": "You walk away and pay nothing. You only stay on Managed once you've seen them running on your real work."
+      }
+    ]
+  },
+  "close": {
+    "heading": "Skip the quote. See it working first.",
+    "body": "Book a call and tell us the chores your team keeps doing by hand. Your first five are built at no cost, and you see them run before you pay a thing.",
+    "homeLink": "See how OGAC works"
+  }
+}

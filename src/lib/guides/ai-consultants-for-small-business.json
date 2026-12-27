@@ -1,0 +1,127 @@
+{
+  "path": "/ai-consultants-for-small-business",
+  "question": "Should a small business hire an AI consultant?",
+  "meta": {
+    "title": "Should a Small Business Hire an AI Consultant?",
+    "description": "When an AI consultant is worth it for a small business, and when having the work built for you is better. OGAC builds your first five in 14 days at no cost.",
+    "published": "2026-12-27",
+    "modified": "2026-12-27"
+  },
+  "hero": {
+    "forWho": "For owners with a team under 10",
+    "headline": "Should a small business hire an AI consultant?",
+    "answer": "Hire an AI consultant if you need a plan or a custom build nobody sells. If you already know the admin you want gone, OGAC builds it for you instead. Your first five automations are built in 14 days at no cost, then it's {managedPrice} a month to host them and keep them running, with private AI on Boost credits.",
+    "offer": "Your first five automations, built in 14 days, at no cost."
+  },
+  "glance": {
+    "heading": "The short answer",
+    "items": [
+      "A consultant sells advice and a plan, usually by the day or the project",
+      "Someone still has to build it and keep it running after",
+      "If you can name the chores, skip the plan and get them built",
+      "OGAC: first five in 14 days at no cost, then {managedPrice} a month"
+    ]
+  },
+  "sections": [
+    {
+      "id": "what-they-do",
+      "heading": "What an AI consultant does for a small business",
+      "paragraphs": [
+        "An AI consultant looks at how your business runs and tells you where AI can help. A typical engagement starts with interviews and a look at your tools, then ends with a written plan: which chores to automate, which tools to use and in what order. Some consultants also build what they recommend. Many hand you the plan and leave the building to you or to someone else.",
+        "That's useful when you don't know where to start. It's less useful when you already know. Most owners under ten people can name their worst chores in a minute: chasing invoices, sorting the inbox, writing the same follow-up after every call. Paying for a plan that tells you that is paying to hear what you already know."
+      ]
+    },
+    {
+      "id": "four-options",
+      "heading": "Your four options, and what each costs you",
+      "table": {
+        "columns": ["", "What you get", "Your money", "Your time"],
+        "rows": [
+          ["AI consultant", "A plan, sometimes a build", "Day rates or a project fee", "Interviews, workshops and reading the report"],
+          ["AI automation agency", "A build to your spec", "A project fee, often plus a monthly retainer", "Scoping, reviews and testing"],
+          ["Do it yourself with a tool", "Whatever you build", "A monthly plan", "Learning, building and fixing when apps change"],
+          ["OGAC", "Your chores built, hosted and kept running", "First five at no cost, then {managedPrice} a month, AI on Boost credits", "A short call, then plain-words requests"]
+        ]
+      },
+      "outro": "Consultant and agency rates vary widely, so ask for a written quote that names what's included after launch."
+    },
+    {
+      "id": "when-hire",
+      "heading": "When hiring an AI consultant is the right call",
+      "paragraphs": [
+        "A consultant earns their fee in a few situations. Hire one if:"
+      ],
+      "bullets": [
+        "You can't name the chores, because nobody has mapped how work moves through the business.",
+        "You want AI inside your own product, which is a software decision with real trade-offs.",
+        "You're in a regulated field and need someone to work through the rules with your lawyer.",
+        "You have a large, unusual job, like moving years of records out of an old system."
+      ]
+    },
+    {
+      "id": "when-skip",
+      "heading": "When you can skip the consultant",
+      "paragraphs": [
+        "If you can list the admin you want gone, you don't need a plan. You need it built, and you need someone to keep it working when an app changes next month. That second part is where small businesses get stuck. A consultant's plan, or an agency's build, often ends at handover. After that, a broken automation is your problem or another invoice.",
+        "OGAC is built for that gap. On a short call you walk us through the chores the way you do them today. Your first five automations are built and running on your real work within 14 days, at no cost. If they don't earn their keep, you walk away and pay nothing. If they do, Managed is {managedPrice} a month for your whole team, covering building, hosting, updates and fixing whatever breaks."
+      ]
+    },
+    {
+      "id": "for-example",
+      "heading": "Two owners, for example",
+      "paragraphs": [
+        "Take, for example, two six-person firms. The first is an accounting practice that wants AI to read scanned client records from three old systems and match them to new files. Nobody knows where to begin. A consultant is a good hire here, because the first job is working out what's possible.",
+        "The second is a marketing agency whose owner says: chase late invoices, draft the weekly client report, sort the shared inbox, turn call notes into tasks, and remind clients before meetings. That owner already wrote the plan in one breath. Paying for a strategy phase adds weeks and adds nothing. Having those five built is the faster route."
+      ]
+    },
+    {
+      "id": "client-data",
+      "heading": "Ask any consultant where your client data goes",
+      "paragraphs": [
+        "Whoever builds your automations decides where your clients' details travel. Ask which tools they connect, which AI provider each step calls and whether that provider keeps or trains on your data.",
+        "On OGAC the answer is short. Your automations run in your own walled-off workspace, and the AI runs on Boost, our private AI, with zero data retention. Self-install on your own server is free for up to 25 people, with the code public on GitHub."
+      ]
+    }
+  ],
+  "sources": [],
+  "related": [
+    { "label": "What an AI automation consultant does", "href": "/ai-automation-consultant" },
+    { "label": "What to expect from an AI automation agency", "href": "/ai-automation-agency-for-small-business" },
+    { "label": "Hire someone to automate your business", "href": "/hire-someone-to-automate-business" },
+    { "label": "Real chores to hand over first, by kind of business", "href": "/pick-your-first-five" }
+  ],
+  "faq": {
+    "heading": "Questions owners ask about AI consultants",
+    "items": [
+      {
+        "q": "Do small businesses need an AI consultant?",
+        "a": "Only if you can't name the chores or need a custom build. If you can list the admin you want gone, get it built instead of paying for a plan."
+      },
+      {
+        "q": "What's the difference between an AI consultant and an agency?",
+        "a": "A consultant mostly sells advice and a plan. An agency mostly sells a build. Either can leave you holding the upkeep once the project ends."
+      },
+      {
+        "q": "What should I ask an AI consultant before hiring?",
+        "a": "Ask what you'll have running at the end, who fixes it when an app changes, what that costs, and where your client data goes at every step."
+      },
+      {
+        "q": "Is OGAC a consultant?",
+        "a": "No. OGAC builds your automations, hosts them and keeps them running for one monthly fee. Your first five are built in 14 days at no cost."
+      },
+      {
+        "q": "What happens after the first five?",
+        "a": "You stay on Managed at {managedPrice} a month for your whole team and describe new chores in plain words. The AI runs on Boost credits."
+      },
+      {
+        "q": "Can I run it on my own server?",
+        "a": "Yes. Self-install is free for up to 25 people, with the code public on GitHub. You set it up and keep it running."
+      }
+    ]
+  },
+  "close": {
+    "heading": "Already know the chores? Get them built",
+    "body": "Book a call, bring the admin you want gone, and your first five automations will be running on your real work within 14 days, at no cost.",
+    "homeLink": "See how OGAC works"
+  }
+}

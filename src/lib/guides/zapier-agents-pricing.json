@@ -1,0 +1,136 @@
+{
+  "path": "/zapier-agents-pricing",
+  "question": "How much do Zapier Agents cost a small team?",
+  "meta": {
+    "title": "Zapier Agents Pricing: What a Small Team Pays",
+    "description": "How Zapier Agents are priced: activities, plan limits and add-ons, in plain words. Or OGAC builds your first five automations at no cost.",
+    "published": "2026-12-27",
+    "modified": "2026-12-27"
+  },
+  "hero": {
+    "forWho": "For owners pricing AI agents for their team",
+    "headline": "How much do Zapier Agents cost a small team?",
+    "answer": "Basic Zapier Agents come with every Zapier plan, even Free, with 400 activities a month, and a paid Agents add-on raises that to 1,500. OGAC prices it differently: your first five automations are built for you in 14 days at no cost, then it's {managedPrice} a month for your whole team, with the AI on Boost credits.",
+    "offer": "Your first five automations, built in 14 days, at no cost."
+  },
+  "glance": {
+    "heading": "The short version",
+    "items": [
+      "Agents are measured in activities, separate from your Zap tasks.",
+      "Free gives 400 activities a month. The Pro add-on gives 1,500.",
+      "At the limit your agents stop until your next billing date or an upgrade.",
+      "On OGAC the agents are built for you and kept running for one monthly fee."
+    ]
+  },
+  "sections": [
+    {
+      "id": "how-priced",
+      "heading": "How Zapier prices its agents",
+      "paragraphs": [
+        "Zapier's pricing page says every plan includes basic access to Agents, with premium add-ons sold separately. The add-on is billed on its own, on top of whatever Zapier plan you're on, and its allowance resets on your billing date each month.",
+        "Usage is counted in activities. Zapier's help center lists each of these as one activity: an agent starting from something that happened, a lookup in a knowledge source, an action in an app, a web search, a web page read, and a message through its Chrome extension. Using activities doesn't touch your Zap task count.",
+        "Zapier's help page also says it's moving Agents into AI by Zapier, so read the latest terms before you commit."
+      ]
+    },
+    {
+      "id": "limits",
+      "heading": "What each level gives you",
+      "paragraphs": [
+        "From Zapier's help center. Its pricing page doesn't list a dollar price for the add-on, so check it in your account before you buy."
+      ],
+      "table": {
+        "columns": ["", "Activities a month", "Most in one run", "Tests count?"],
+        "rows": [
+          ["Agents on Free", "400", "10", "Yes"],
+          ["Agents Pro add-on", "1,500", "40", "No"],
+          ["Agents top level", "Custom", "40", "No"],
+          [
+            "OGAC",
+            "No activity allowance. The monthly fee stays the same, and the AI uses Boost credits as it works",
+            "Built around the chore",
+            "Built and tested for you"
+          ]
+        ]
+      },
+      "outro": "On a Team account, everyone shares one pool of activities."
+    },
+    {
+      "id": "how-fast",
+      "heading": "How fast activities go",
+      "paragraphs": [
+        "Zapier's own example: a daily agent that finds one matching email and acts on it uses four activities. If it finds two emails, it uses seven. So a small agent running once a day on a quiet inbox uses about 120 activities a month, and a busy inbox can use several times that.",
+        "When you hit the limit, Zapier emails you at 80% and 100%, and then your agents stop: no actions, searches or lookups until your next billing date, unless you upgrade. An agent may go slightly over to finish a run, and you aren't charged for that."
+      ]
+    },
+    {
+      "id": "example",
+      "heading": "For example: an inbox agent for a small consultancy",
+      "paragraphs": [
+        "For example, say you run a four-person consultancy and want an agent that reads new enquiries, looks up the sender, drafts a reply and logs it in your sheet. With 15 enquiries a day, each one using a lookup, a search, a draft and a log, that's around 60 activities a day before testing. The Free 400 would run out in under a week, and the 1,500 on Pro would last most of a month.",
+        "You'd also write the agent's instructions, connect the apps and test it until it behaves, then fix it when an app changes. On OGAC you'd describe the chore on a call, and it would be built, running and kept working for you, as one of your first five, within 14 days at no cost."
+      ]
+    },
+    {
+      "id": "when-zapier",
+      "heading": "When Zapier Agents are the better pick",
+      "bullets": [
+        "You already run Zaps and want your agents in the same place.",
+        "Your use is light and fits inside the free 400 activities.",
+        "You like writing and tweaking agent instructions yourself.",
+        "You need an app few others connect to. Zapier reaches over 10,000."
+      ]
+    },
+    {
+      "id": "why-ogac",
+      "heading": "Why OGAC fits a small firm with client data",
+      "paragraphs": [
+        "An agent that reads client emails sees everything your clients tell you. On OGAC your automations run in your own walled-off workspace, and the AI runs on Boost, our private AI, with zero data retention, so no AI company keeps it or trains on it.",
+        "Managed is {managedPrice} a month for your whole team, covering building, hosting and upkeep, with the AI paid in Boost credits as it's used. Self-install on your own server is free for up to 25 people."
+      ]
+    }
+  ],
+  "sources": [
+    { "label": "Zapier's pricing page", "href": "https://zapier.com/pricing" },
+    { "label": "Zapier's help page on Agents usage", "href": "https://help.zapier.com/hc/en-us/articles/26559132765325" }
+  ],
+  "related": [
+    { "label": "OGAC vs Zapier Agents", "href": "/ogac-vs-zapier-agents" },
+    { "label": "Which Zapier plan a small business needs", "href": "/zapier-pricing-plans-small-business" },
+    { "label": "AI agents for a small business", "href": "/ai-agents-for-small-business" },
+    { "label": "Lindy AI pricing", "href": "/lindy-ai-pricing" }
+  ],
+  "faq": {
+    "heading": "Questions owners ask about Zapier Agents pricing",
+    "items": [
+      {
+        "q": "Are Zapier Agents free?",
+        "a": "Basic access comes with every Zapier plan, including Free, with 400 activities a month. A paid Agents add-on raises that to 1,500 a month."
+      },
+      {
+        "q": "Do Zapier Agents use tasks?",
+        "a": "Zapier's help center says agents use activities, and using activities doesn't affect your Zap task usage. The two are counted separately."
+      },
+      {
+        "q": "What happens when I run out of activities?",
+        "a": "Your agents stop until your next billing date, unless you upgrade. Zapier emails you at 80% and 100% of your limit."
+      },
+      {
+        "q": "Does my whole team share one allowance?",
+        "a": "Yes. On Team accounts, everyone shares one pool of activities."
+      },
+      {
+        "q": "How is OGAC priced?",
+        "a": "{managedPrice} a month for your whole team, for building, hosting and keeping your automations running. The AI runs on Boost, paid in Boost credits as it's used. Your first five are built in 14 days at no cost."
+      },
+      {
+        "q": "Can you rebuild my Zapier agents?",
+        "a": "Yes. Tell us what each agent does on the call and it's rebuilt for you. Those count toward your first five."
+      }
+    ]
+  },
+  "close": {
+    "heading": "Have your agents built for you",
+    "body": "Book a call and tell us the chores you'd hand to an agent. Your first five are built and running on your real work within 14 days, at no cost.",
+    "homeLink": "See how OGAC works"
+  }
+}

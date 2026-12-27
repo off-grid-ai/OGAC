@@ -1,0 +1,121 @@
+{
+  "path": "/what-is-ai-automation",
+  "question": "What is AI automation, in plain words for an owner?",
+  "meta": {
+    "title": "What Is AI Automation? A Plain Answer for Owners",
+    "description": "AI automation in plain words: software that reads, sorts and drafts your routine work. OGAC builds your first five automations in 14 days at no cost.",
+    "published": "2026-12-27",
+    "modified": "2026-12-27"
+  },
+  "hero": {
+    "forWho": "For owners with a team under 10",
+    "headline": "What is AI automation, in plain words?",
+    "answer": "AI automation is software that does a routine job for you from start to finish, and uses AI for the parts that need reading or writing, like sorting an email or drafting a reply. OGAC builds these automations for you and runs them for {managedPrice} a month, with the AI on Boost credits. Your first five are built in 14 days at no cost.",
+    "offer": "Your first five automations, built in 14 days, at no cost."
+  },
+  "glance": {
+    "heading": "At a glance",
+    "items": [
+      "An automation is one chore, done from start to finish without you.",
+      "The AI part reads, sorts, sums up and drafts.",
+      "It runs in the background, every time, on schedule.",
+      "OGAC builds your first five in 14 days, at no cost."
+    ]
+  },
+  "sections": [
+    {
+      "id": "plain-definition",
+      "heading": "The plain definition",
+      "paragraphs": [
+        "An automation is a chore that runs on its own. Something happens, like an email arriving, a form being filled in or Friday morning coming round, and a set of steps follows without anyone lifting a finger.",
+        "Plain automation has been around for years. It's good at fixed rules: copy this form into that spreadsheet, send this reminder on that date. It breaks down the moment the work needs someone to read or think, because a rule can't tell a complaint from a new enquiry.",
+        "AI automation adds that missing piece. The AI reads the email and works out what it's about. It pulls the name, date and amount out of a messy form. It writes the first draft of a reply in your tone, or sums up a thread in three lines. Then the automation carries on with the next step."
+      ]
+    },
+    {
+      "id": "three-parts",
+      "heading": "What every AI automation is made of",
+      "paragraphs": ["Strip any AI automation down and you find the same three parts:"],
+      "bullets": [
+        "A starting point: a new email, a form, a calendar event or a time of day.",
+        "The AI step: read it, sort it, pull out the details, or write a draft.",
+        "The action: file it, send it, update a spreadsheet, or ask you to approve it."
+      ],
+      "outro": "Chain a few of those together and one chore runs from start to finish while you do something else."
+    },
+    {
+      "id": "for-example",
+      "heading": "For example: a new client enquiry",
+      "paragraphs": [
+        "For example, take a small law firm. A new enquiry lands in the inbox. By hand, someone reads it, decides whether it's a real matter, copies the details into a client file, sends the intake form and asks for a conflict search. That can eat half an hour, and it waits until someone has time.",
+        "As an AI automation, the enquiry is read the moment it arrives. The AI picks out the name, the matter and the other party. A client file is opened, the intake form goes out, and the conflict search request lands with the right person. A partner sees a short summary and decides whether to take it on. The judgment stays human. The typing goes."
+      ]
+    },
+    {
+      "id": "what-it-isnt",
+      "heading": "What AI automation is not",
+      "paragraphs": [
+        "It's not a chatbot you type questions into. ChatGPT or Claude used by hand can help you write faster, but you still copy, paste and press send yourself. An automation does the job without you opening anything.",
+        "It's not a robot running your business either. It does the same routine job well, many times over. Anything that commits you to a client, like advice, a price or a judgment call, should still pass a person before it goes out.",
+        "And it's not free of upkeep. Apps change, logins expire and clients send forms in new formats. Someone has to notice when an automation stops and fix it. On most tools that someone is you."
+      ]
+    },
+    {
+      "id": "using-ai-for-automation",
+      "heading": "Using AI for automation: how owners actually start",
+      "paragraphs": [
+        "There are three common routes. You can learn an automation tool and build each chore yourself, which is cheap in money and costly in evenings. You can hire a freelancer to build it, which saves the learning and leaves you paying again whenever it breaks. Or you can have it built and run for you for a monthly fee, so the building and the fixing are someone else's job.",
+        "Whichever route you pick, start small. Choose one chore that comes round every week, that you do the same way each time and that you'd be glad never to do again."
+      ]
+    },
+    {
+      "id": "why-ogac",
+      "heading": "Where OGAC fits",
+      "paragraphs": [
+        "OGAC is for owners with a team under 10, like consultancies, agencies, law firms, planners and brokers, who hold client data they can't leak. You describe your busywork in plain words on a short call. Your first five automations are built and running on your real work within 14 days, at no cost.",
+        "If they earn their keep, Managed is {managedPrice} a month for your whole team, covering building, hosting and keeping everything running. The AI runs privately on Boost, paid for in Boost credits, with zero data retention, inside your own walled-off workspace."
+      ]
+    }
+  ],
+  "sources": [],
+  "related": [
+    { "label": "What AI can automate for a small business", "href": "/ai-automation-for-small-business" },
+    { "label": "Setting up AI automation without coding", "href": "/ai-automation-without-coding" },
+    { "label": "Pick the five chores to hand over first", "href": "/pick-your-first-five" },
+    { "label": "What AI automation costs a small business", "href": "/ai-automation-cost-small-business" }
+  ],
+  "faq": {
+    "heading": "Questions owners ask about AI automation",
+    "items": [
+      {
+        "q": "What is AI automation?",
+        "a": "Software that does a routine job from start to finish and uses AI for the reading and writing parts, like sorting an email, pulling details from a form or drafting a reply."
+      },
+      {
+        "q": "How is it different from regular automation?",
+        "a": "Regular automation follows fixed rules and stops when the work needs reading or judgment. AI automation can read a message, tell what it's about and write a draft, so far more of your admin can run on its own."
+      },
+      {
+        "q": "Is AI automation the same as ChatGPT?",
+        "a": "No. ChatGPT helps when you open it and type. An automation runs without you, every time the chore comes round, and can use AI inside its steps."
+      },
+      {
+        "q": "Do I need to know how to code?",
+        "a": "No. With OGAC you describe the chore in plain words and it's built for you. Your first five are built in 14 days at no cost."
+      },
+      {
+        "q": "What does it cost?",
+        "a": "With OGAC, your first five cost nothing. After that it's {managedPrice} a month for your whole team, with the AI on Boost credits as your automations use it."
+      },
+      {
+        "q": "Is my clients' data safe?",
+        "a": "With OGAC your workspace is walled off from everyone else's, and the AI runs on Boost with zero data retention. Self-install on your own server is free for up to 25 people."
+      }
+    ]
+  },
+  "close": {
+    "heading": "See AI automation on your own work",
+    "body": "Book a call and tell us the chores you keep doing by hand. Your first five are built at no cost, and you watch them run before you pay a thing.",
+    "homeLink": "See how OGAC works"
+  }
+}

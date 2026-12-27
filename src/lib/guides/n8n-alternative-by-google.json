@@ -1,0 +1,156 @@
+{
+  "path": "/n8n-alternative-by-google",
+  "question": "Is there an n8n alternative from Google?",
+  "meta": {
+    "title": "Is There an n8n Alternative From Google?",
+    "description": "What Google offers instead of n8n: Workspace Studio, Opal and a Google Cloud tool for developers, who each suits, and when OGAC fits a small firm better.",
+    "published": "2026-12-27",
+    "modified": "2026-12-27"
+  },
+  "hero": {
+    "forWho": "For owners who run their business on Google Workspace",
+    "headline": "Is there an n8n alternative from Google?",
+    "answer": "Yes, partly: Google Workspace Studio lets you describe an automation in plain words and Gemini builds it inside Workspace. OGAC is the choice when your chores reach beyond Google and you want them built for you. Your first five automations run in 14 days at no cost, then it's {managedPrice} a month.",
+    "offer": "Your first five automations, built in 14 days, at no cost."
+  },
+  "glance": {
+    "heading": "At a glance",
+    "items": [
+      "Workspace Studio builds AI agents inside Google Workspace from plain words.",
+      "It comes with several Workspace business plans.",
+      "Opal, from Google Labs, builds small AI apps and is still experimental.",
+      "None of them runs on your own server, and you still do the building."
+    ]
+  },
+  "sections": [
+    {
+      "id": "what-google-offers",
+      "heading": "What Google actually offers",
+      "paragraphs": [
+        "Google doesn't sell an n8n clone. It has three products that cover parts of what n8n does, each aimed at a different person."
+      ],
+      "table": {
+        "columns": [
+          "Google product",
+          "What it does",
+          "Who it suits"
+        ],
+        "rows": [
+          [
+            "Workspace Studio",
+            "You describe a task in plain words and Gemini builds an agent that runs it across Gmail, Drive, Sheets and some other apps",
+            "Teams already on a Google Workspace business plan"
+          ],
+          [
+            "Opal",
+            "Builds small AI apps from a description, as a chain of steps you can share",
+            "People trying ideas. Google calls it new and experimental."
+          ],
+          [
+            "Developer tools on Google Cloud",
+            "Tools for IT teams to connect business apps and data in Google's cloud",
+            "Developers and IT teams, not owners"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "workspace-studio",
+      "heading": "Workspace Studio is the closest match",
+      "paragraphs": [
+        "Google launched Workspace Studio in December 2025. Its own example is a plain request like \"every Friday, ping me to update my tracker\", which Gemini turns into an agent. It works with Gmail, Drive and Sheets, connects to apps like Asana, Jira, Mailchimp and Salesforce, and can send messages to other tools through webhooks.",
+        "It comes with Google Workspace Business Starter, Standard and Plus, and the matching larger plans. So if your firm already pays for Workspace, you can try it without a new bill.",
+        "The limits are the ones you'd expect. It's strongest inside Google's own apps. You or your team still design, test and fix each agent. And it runs in Google's cloud, so there's no option to keep it on your own server."
+      ]
+    },
+    {
+      "id": "when-google-wins",
+      "heading": "When Google's option is the better pick",
+      "bullets": [
+        "Your files, email and calendars all live in Google Workspace.",
+        "Your chores stay inside Gmail, Drive and Sheets.",
+        "Someone on your team is happy to build and adjust the agents.",
+        "You want to try automation before paying for anything new."
+      ],
+      "outro": "If that's you, start with Workspace Studio. It costs you nothing extra to try."
+    },
+    {
+      "id": "example",
+      "heading": "Where it runs out",
+      "paragraphs": [
+        "For example, say a six-person brokerage keeps email in Gmail, but client records sit in a separate CRM and invoices in an accounting app. A chore like \"when a client's renewal is 30 days out, pull their file, draft the reminder and log it in the CRM\" crosses three systems. Some of that may connect, some may not, and someone has to build it, test it and fix it when the CRM changes.",
+        "That gap, between a tool that can build automations and having them built and kept working, is where most owners stall."
+      ]
+    },
+    {
+      "id": "where-ogac-fits",
+      "heading": "Where OGAC fits",
+      "paragraphs": [
+        "OGAC builds the automations for you, across the tools you already use. You describe the chore in plain words on a short call, and your first five are built and running on your real work within 14 days, at no cost.",
+        "After that, Managed is {managedPrice} a month for your whole team, covering building, hosting, updates and fixes. Your firm gets its own walled-off workspace, and the AI runs on Boost, our private AI, with zero data retention, paid for in Boost credits. If a client wants everything on your own server, self-install is free for up to 25 people."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "Google Workspace Updates: Workspace Studio",
+      "href": "https://workspaceupdates.googleblog.com/2025/12/workspace-studio.html"
+    },
+    {
+      "label": "Google for Developers: introducing Opal",
+      "href": "https://developers.googleblog.com/en/introducing-opal/"
+    },
+    {
+      "label": "n8n's pricing page",
+      "href": "https://n8n.io/pricing/"
+    }
+  ],
+  "related": [
+    {
+      "label": "Open source n8n alternatives",
+      "href": "/n8n-alternatives-open-source"
+    },
+    {
+      "label": "A free n8n alternative for a small business",
+      "href": "/free-n8n-alternative"
+    },
+    {
+      "label": "An n8n alternative that runs it for you",
+      "href": "/n8n-alternative-managed"
+    }
+  ],
+  "faq": {
+    "heading": "Questions owners ask about Google and n8n",
+    "items": [
+      {
+        "q": "Does Google have an n8n alternative?",
+        "a": "The closest is Google Workspace Studio. You describe a task in plain words and Gemini builds an agent that runs it inside Workspace. It comes with several Workspace business plans."
+      },
+      {
+        "q": "Is Workspace Studio free?",
+        "a": "It comes with Google Workspace Business Starter, Standard and Plus and the larger plans, so there's no separate fee if you already pay for one of those."
+      },
+      {
+        "q": "What is Google Opal?",
+        "a": "Opal is a Google Labs tool that builds small AI apps from a description. Google launched it as a new, experimental tool, in a public beta that started in the US only."
+      },
+      {
+        "q": "Can I run Google's tools on my own server?",
+        "a": "No. They run in Google's cloud. If you need automations on your own server, OGAC self-install is free for up to 25 people."
+      },
+      {
+        "q": "Does OGAC work with Google Workspace?",
+        "a": "Your automations work with the tools you already use. The apps they need get connected for you on the call, and more whenever you ask."
+      },
+      {
+        "q": "What does OGAC cost?",
+        "a": "Your first five automations are built in 14 days at no cost. After that, Managed is {managedPrice} a month for your whole team, with the AI on Boost credits."
+      }
+    ]
+  },
+  "close": {
+    "heading": "Have it built across every tool you use",
+    "body": "Book a call and name the chores that eat your week. Your first five automations will be running on your real work within 14 days, at no cost.",
+    "homeLink": "See how OGAC works"
+  }
+}

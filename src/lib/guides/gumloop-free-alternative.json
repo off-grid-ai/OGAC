@@ -1,0 +1,126 @@
+{
+  "path": "/gumloop-free-alternative",
+  "question": "Is there a free or open source Gumloop alternative?",
+  "meta": {
+    "title": "Free and Open Source Gumloop Alternatives",
+    "description": "Free and open source Gumloop alternatives, and what each costs you in hours. OGAC builds your first five automations in 14 days at no cost.",
+    "published": "2026-12-27",
+    "modified": "2026-12-27"
+  },
+  "hero": {
+    "forWho": "For owners who want Gumloop's power without the bill",
+    "headline": "Is there a free or open source Gumloop alternative?",
+    "answer": "Yes, Activepieces is open source and n8n has a free edition, and both run on your own server. OGAC is the free start that needs no building: your first five automations are built for you in 14 days at no cost, then Managed is {managedPrice} a month, with the AI on Boost credits.",
+    "offer": "Your first five automations, built in 14 days, at no cost."
+  },
+  "glance": {
+    "heading": "The short version",
+    "items": [
+      "Gumloop's credits page lists a paid Pro plan and a custom plan, with a 14-day trial that needs a card.",
+      "Activepieces is open source under the MIT licence.",
+      "n8n's Community edition is free to run on your own server, under a fair-code licence.",
+      "OGAC builds your first five for you at no cost, and self-install is free for up to 25 people."
+    ]
+  },
+  "sections": [
+    {
+      "id": "gumloop-free",
+      "heading": "Does Gumloop have a free plan?",
+      "paragraphs": [
+        "Gumloop's credits page lists two plans: Pro, paid monthly in credits, and a custom plan through sales. New subscribers can start a 14-day Pro trial, but it needs a card and turns into a paid plan unless you cancel. On top of the credits, each run carries an 8% fee on what it uses.",
+        "So if you want something that stays free, you're looking at software you run yourself, a free plan somewhere else, or a service that builds for free and charges once it works."
+      ]
+    },
+    {
+      "id": "options",
+      "heading": "The free and open source options",
+      "bullets": [
+        "Activepieces. Its Community edition is open source under the MIT licence. It runs on your own server, and you build each automation.",
+        "n8n Community edition. Free to run on your own server, with the code on GitHub. Strictly it's fair-code under n8n's Sustainable Use License, not open source, which matters if you want to resell it but rarely for a small firm's own use.",
+        "Make's free plan. 1,000 credits a month and two active scenarios, in Make's cloud. Not open source, but free for one or two small chores. Paid starts at $9 a month.",
+        "OGAC. Your first five automations are built for you in 14 days at no cost. Self-install on your own server is free for up to 25 people, and the code is public on GitHub."
+      ]
+    },
+    {
+      "id": "hidden-cost",
+      "heading": "What running it yourself really takes",
+      "paragraphs": [
+        "Free software still needs a server, and someone to set it up, keep it updated, back it up and decide who can log in. Then that person builds every automation, and fixes each one when an app changes a field or a login runs out.",
+        "For example, a two-partner law practice runs n8n on a small cloud server to file intake forms and draft first replies. The software is free. But a partner now owns the server, the updates and the fixes, and when a form stops filing on a Friday, it waits until someone finds the time.",
+        "If you have someone who enjoys that work, it's a fine trade. If the person is you, the cost is the evenings you were trying to win back."
+      ]
+    },
+    {
+      "id": "compare",
+      "heading": "Side by side",
+      "table": {
+        "columns": ["Option", "What's free", "Who builds and fixes it", "Licence"],
+        "rows": [
+          ["OGAC", "First five built for you, or self-install for up to 25 people", "Built and kept running for you on Managed", "Code public on GitHub"],
+          ["Activepieces", "Community edition on your own server", "You", "MIT, open source"],
+          ["n8n", "Community edition on your own server", "You", "Fair-code, Sustainable Use License"],
+          ["Make", "1,000 credits a month in Make's cloud", "You", "Closed"],
+          ["Gumloop", "A 14-day Pro trial with a card", "You", "Closed"]
+        ]
+      }
+    },
+    {
+      "id": "pick",
+      "heading": "Which one to pick",
+      "bullets": [
+        "You have a developer and want true open source: Activepieces.",
+        "You have someone technical and want the biggest community: n8n.",
+        "You need one small automation in the cloud: Make's free plan.",
+        "You hold client data and want the work done without building: OGAC, first five at no cost."
+      ]
+    }
+  ],
+  "sources": [
+    { "label": "Gumloop's pricing page", "href": "https://www.gumloop.com/pricing" },
+    { "label": "Gumloop's credits page", "href": "https://docs.gumloop.com/core-concepts/credits" },
+    { "label": "Activepieces on GitHub", "href": "https://github.com/activepieces/activepieces" },
+    { "label": "n8n on GitHub", "href": "https://github.com/n8n-io/n8n" },
+    { "label": "n8n's pricing page", "href": "https://n8n.io/pricing/" },
+    { "label": "Make's pricing page", "href": "https://www.make.com/en/pricing" }
+  ],
+  "related": [
+    { "label": "The best Gumloop alternatives", "href": "/gumloop-alternatives" },
+    { "label": "OGAC vs Gumloop, side by side", "href": "/ogac-vs-gumloop" },
+    { "label": "Open source n8n alternatives", "href": "/n8n-alternatives-open-source" },
+    { "label": "Free Make alternatives", "href": "/free-make-alternatives" }
+  ],
+  "faq": {
+    "heading": "Questions owners ask about free Gumloop alternatives",
+    "items": [
+      {
+        "q": "Is Gumloop free?",
+        "a": "Its credits page lists a paid Pro plan and a custom plan. New subscribers can try Pro for 14 days with a card on file, and it becomes paid unless you cancel."
+      },
+      {
+        "q": "Is there an open source Gumloop alternative?",
+        "a": "Activepieces is open source under the MIT licence and runs on your own server. n8n's Community edition is free to run yourself under a fair-code licence."
+      },
+      {
+        "q": "Is OGAC open source?",
+        "a": "The code is public on GitHub, and self-install on your own server is free for up to 25 people. Managed, where we build, host and keep it running, is {managedPrice} a month."
+      },
+      {
+        "q": "What does a free tool cost in practice?",
+        "a": "The server, plus the hours to set it up, build each automation and fix it when apps change. On a small team that's usually the owner's evenings."
+      },
+      {
+        "q": "Can you rebuild my Gumloop agents?",
+        "a": "Yes. Tell us what each one does on the call and it's rebuilt as part of your first five, at no cost."
+      },
+      {
+        "q": "Where does the AI run on OGAC?",
+        "a": "On Boost, our private AI, with zero data retention, paid in Boost credits. Nothing your clients tell you is kept or trained on."
+      }
+    ]
+  },
+  "close": {
+    "heading": "Free to start, and nothing to build",
+    "body": "Book a call and tell us the chores you'd hand over. Your first five are built at no cost, and you only pay once they're saving you hours.",
+    "homeLink": "See how OGAC works"
+  }
+}

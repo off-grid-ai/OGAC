@@ -1,0 +1,147 @@
+{
+  "path": "/best-ai-agents-small-business",
+  "question": "What are the best AI agents for a small business?",
+  "meta": {
+    "title": "The Best AI Agents for a Small Business",
+    "description": "How the main AI agent tools compare for a small team on price, effort and privacy, and when OGAC, which builds and runs agents for you, is the better pick.",
+    "published": "2026-12-27",
+    "modified": "2026-12-27"
+  },
+  "hero": {
+    "forWho": "For owners who want AI agents without a second job building them",
+    "headline": "What are the best AI agents for a small business?",
+    "answer": "The best AI agent is the one that is still running in three months. For most small teams that means having agents built and kept working, which is what OGAC does. Your first five are built in 14 days at no cost, then {managedPrice} a month for your whole team, with the AI on Boost credits. If you enjoy building, an agent builder costs less in dollars.",
+    "offer": "Your first five automations, built in 14 days, at no cost."
+  },
+  "glance": {
+    "heading": "The best AI agents, at a glance",
+    "items": [
+      "There are three kinds: chat assistants you use by hand, builders you set up yourself, and agents built for you.",
+      "Builders charge by tasks, credits, runs or people. Each counts something different.",
+      "The hidden cost on a builder is your evenings: setup, testing and fixing.",
+      "OGAC builds and runs them for one monthly fee, with private AI on Boost credits."
+    ]
+  },
+  "sections": [
+    {
+      "id": "how-to-judge",
+      "heading": "How to judge an AI agent for a small business",
+      "paragraphs": [
+        "Feature lists all look alike. Four questions tell them apart for a team under 10:"
+      ],
+      "bullets": [
+        "Who builds it? You, someone on your team, or the people you pay.",
+        "Who fixes it when an app or a form changes? This is where most agents quietly die.",
+        "What does it count? Tasks, credits, runs or people, and what happens when you go over.",
+        "Where does the AI run, and does it keep what your clients tell it?"
+      ]
+    },
+    {
+      "id": "the-options",
+      "heading": "The main options, side by side",
+      "paragraphs": [
+        "Here is what each charges and who does the work, from each tool's own pricing page."
+      ],
+      "table": {
+        "columns": ["", "What you pay", "Who builds and fixes it"],
+        "rows": [
+          ["ChatGPT or Claude by hand", "Your chat plan", "Nobody builds it. You paste and copy each time."],
+          ["Zapier", "Free for 100 tasks a month. Pro from $29.99 a month billed monthly ($19.99 billed yearly). Team is $103.50 a month billed monthly.", "You"],
+          ["Lindy", "$49.99 a month for each active user, with top-ups at $10 per 1,000 credits", "You"],
+          ["Make", "Free for 1,000 credits a month, paid from $9 a month", "You"],
+          ["n8n", "Free on your own server, or cloud from €20 a month billed yearly", "You, plus the server if you run it yourself"],
+          ["Gumloop", "Priced in credits, with a custom plan for a private cloud", "You, with help on the custom plan"],
+          ["Relevance AI", "No public price. You talk to sales.", "You"],
+          ["OGAC", "First five built in 14 days at no cost, then {managedPrice} a month for your whole team, with the AI on Boost credits", "Built for you and kept running for you"]
+        ]
+      },
+      "outro": "A five-person team on Lindy pays $249.95 a month before a single top-up, and still builds every agent itself."
+    },
+    {
+      "id": "when-a-builder-wins",
+      "heading": "When a builder tool is the better pick",
+      "paragraphs": [
+        "Be honest with yourself here, because a builder can save you real money. Pick one if:"
+      ],
+      "bullets": [
+        "You or someone on your team likes building and has a few spare hours a week.",
+        "Your chores are simple, like one form going into one sheet, with little AI reading involved.",
+        "Your clients' data is not sensitive, so where the AI runs matters less.",
+        "You are happy to fix things yourself when an app changes."
+      ],
+      "outro": "If two or more of those are not true for you, the dollars you save on a builder go out again as your time."
+    },
+    {
+      "id": "reddit-advice",
+      "heading": "What owners tend to find when they try",
+      "paragraphs": [
+        "Search forums for the best AI agents and the threads split the same way. Builders who enjoy tinkering recommend the tool they know. Owners who tried and stopped say the same thing in different words: it worked in the demo, then broke when something changed, and nobody had time to fix it.",
+        "That is the real test. An agent that saves you five hours a week only counts if it is still running next quarter."
+      ]
+    },
+    {
+      "id": "example",
+      "heading": "For example: a small agency picking its first agents",
+      "paragraphs": [
+        "For example, a four-person agency wants three agents: new enquiries into client files, a reminder the day before every meeting, and a polite chase on unpaid invoices.",
+        "On a builder, the owner learns the tool, builds and tests each one over a few evenings, and keeps an eye on them each week. On OGAC, the owner names those three plus two more on a call, and all five run on the agency's real work within 14 days, at no cost. If they don't earn their keep, the agency walks away and pays nothing."
+      ]
+    },
+    {
+      "id": "why-ogac",
+      "heading": "Why OGAC fits a team under 10 with client data",
+      "paragraphs": [
+        "OGAC is done for you. You describe the chore in plain words, it gets built and hosted, and it gets fixed when it breaks. One monthly fee covers that for as many automations as you add.",
+        "The AI runs on Boost, our private AI, with zero data retention, in your own walled-off workspace. No AI company keeps what your clients tell you or trains on it. Self-install on your own server is free for up to 25 people, and the code is public on GitHub."
+      ]
+    }
+  ],
+  "sources": [
+    { "label": "Zapier's pricing page", "href": "https://zapier.com/pricing" },
+    { "label": "Lindy's pricing page", "href": "https://www.lindy.ai/pricing" },
+    { "label": "Make's pricing page", "href": "https://www.make.com/en/pricing" },
+    { "label": "n8n's pricing page", "href": "https://n8n.io/pricing/" },
+    { "label": "Gumloop's pricing page", "href": "https://www.gumloop.com/pricing" },
+    { "label": "Relevance AI's pricing page", "href": "https://relevanceai.com/pricing" }
+  ],
+  "related": [
+    { "label": "What AI agents can do for a small business", "href": "/ai-agents-for-small-business" },
+    { "label": "Lindy alternatives", "href": "/lindy-alternatives" },
+    { "label": "What owners on Reddit say about AI automation", "href": "/ai-automation-small-business-reddit" },
+    { "label": "What a month costs on each tool", "href": "/ai-automation-flat-price" }
+  ],
+  "faq": {
+    "heading": "Questions owners ask about the best AI agents",
+    "items": [
+      {
+        "q": "What is the best AI agent for a small business?",
+        "a": "The one that is still running in three months. If you like building, a builder tool is cheapest in dollars. If you'd rather not, OGAC builds and runs them for you, with your first five built in 14 days at no cost."
+      },
+      {
+        "q": "Is there a free AI agent tool?",
+        "a": "Yes. Zapier has a free plan for 100 tasks a month, Make has one for 1,000 credits, and n8n is free on your own server. You build and fix everything yourself on all three."
+      },
+      {
+        "q": "Why does OGAC cost more than a builder plan?",
+        "a": "A builder plan gives you the tool, and you do the building and fixing. {managedPrice} a month pays for that work to be done for you, for your whole team, with the AI on Boost credits."
+      },
+      {
+        "q": "Can I move agents I already built?",
+        "a": "Yes. Tell us what your current agents do and they're rebuilt for you, and they count toward your first five."
+      },
+      {
+        "q": "Which AI agents keep client data private?",
+        "a": "Ask each tool where its AI runs and whether it keeps what you send it. On OGAC the AI runs on Boost with zero data retention, in your own walled-off workspace."
+      },
+      {
+        "q": "How long until my agents are running?",
+        "a": "On OGAC, your first five run on your real work within 14 days of your call."
+      }
+    ]
+  },
+  "close": {
+    "heading": "Skip the building. Get five agents running in 14 days.",
+    "body": "Book a call and name the chores you want gone. Five are built at no cost within 14 days. After that, one monthly fee covers building, hosting and upkeep, with the AI on Boost credits.",
+    "homeLink": "See how OGAC works"
+  }
+}

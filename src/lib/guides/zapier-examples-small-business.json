@@ -1,0 +1,121 @@
+{
+  "path": "/zapier-examples-small-business",
+  "question": "What do small businesses actually automate with tools like Zapier?",
+  "meta": {
+    "title": "Zapier Examples: What Small Businesses Automate",
+    "description": "Real examples of what small firms automate with tools like Zapier, by kind of business. OGAC builds your first five in 14 days at no cost.",
+    "published": "2026-12-27",
+    "modified": "2026-12-27"
+  },
+  "hero": {
+    "forWho": "For owners deciding what to automate first",
+    "headline": "What do small businesses actually automate with tools like Zapier?",
+    "answer": "Mostly the same handful of chores: chasing invoices, sorting enquiries, filing documents, sending client updates and building the weekly numbers. OGAC builds these for you instead of handing you a builder. Your first five are built in 14 days at no cost, then {managedPrice} a month keeps them running, with the AI on Boost credits.",
+    "offer": "Your first five automations, built in 14 days, at no cost."
+  },
+  "glance": {
+    "heading": "The short version",
+    "items": [
+      "The best first automations come round every week and are done the same way each time.",
+      "Money, enquiries, documents, updates and reports cover most of them.",
+      "On Zapier you build each one. On OGAC they're built for you.",
+      "Pick five, and your first five are built at no cost."
+    ]
+  },
+  "sections": [
+    {
+      "id": "what-makes-a-good-one",
+      "heading": "What makes a chore worth automating",
+      "paragraphs": [
+        "Before the examples, the test. A chore is a good first pick when it comes round every week or every day, you do it the same way each time, it lives in your inbox, calendar or a spreadsheet, and you'd be glad never to do it again.",
+        "If a chore needs your judgement each time, automate the part before the judgement. Let the automation gather the documents and draft the note, and keep the decision for yourself."
+      ]
+    },
+    {
+      "id": "every-business",
+      "heading": "Examples every small business can use",
+      "bullets": [
+        "Chase every unpaid invoice with a polite nudge at 7, 14 and 30 days.",
+        "Sort your inbox each morning and flag the emails that need you today.",
+        "Draft the follow-up email after every call, from your notes.",
+        "Send the team last week's numbers every Friday.",
+        "Turn meeting notes into a to-do list for each person.",
+        "Remind clients the day before every meeting."
+      ]
+    },
+    {
+      "id": "by-firm",
+      "heading": "Examples by kind of firm",
+      "table": {
+        "columns": ["Kind of firm", "Chores owners hand over first"],
+        "rows": [
+          ["Consultancies", "Turn a discovery call into a first-draft proposal. Fill in timesheets from your calendar. Pull each client's hours into a monthly report and invoice."],
+          ["Agencies", "Build each client's monthly ads and traffic report. Turn a brief into tasks for the team. Chase client sign-off on drafts until it comes in."],
+          ["Law firms", "Turn a new enquiry into a client file and a conflict search request. Draft the engagement letter from the intake details. Remind you of every court and filing date a week ahead."],
+          ["Financial planners", "Prepare each client's review pack before the meeting. Chase clients for forms and statements. Book every annual review before it falls due."]
+        ]
+      }
+    },
+    {
+      "id": "zapier-vs-built",
+      "heading": "Building these on Zapier versus having them built",
+      "paragraphs": [
+        "Each example above can be built on Zapier. You pick the app that starts it, add the steps, map the fields and test it. Pro is $29.99 a month billed monthly for 750 tasks, and Team is $103.50 a month billed monthly for 2,000 tasks. Zapier counts a task each time it completes a unit of work for you, so a busy invoice chaser can use a lot of them.",
+        "For example, an invoice chaser on Zapier looks at your accounting app each morning, finds invoices 7, 14 and 30 days overdue, writes a nudge for each and sends it. That's an evening to build and test. Then a client pays half, or your accounting app renames a field, and it sends the wrong email. You find out from the client.",
+        "On OGAC you describe the same chore in plain words: chase every unpaid invoice at 7, 14 and 30 days, and stop the moment it's paid. It's built for you, hosted for you and fixed for you when something changes."
+      ]
+    },
+    {
+      "id": "client-data",
+      "heading": "The examples that touch client data",
+      "paragraphs": [
+        "Look back at the list. Intake forms, statements, engagement letters and review packs are full of things clients told you in confidence. When an automation uses AI to read or draft them, the question is where that text goes.",
+        "On OGAC each customer gets a workspace walled off from every other, and the AI runs on Boost, our private AI, with zero data retention. If a client wants it on your own server, self-install is free for up to 25 people."
+      ]
+    }
+  ],
+  "sources": [
+    { "label": "Zapier's pricing page", "href": "https://zapier.com/pricing" },
+    { "label": "Make's pricing page", "href": "https://www.make.com/en/pricing" }
+  ],
+  "related": [
+    { "label": "Pick the five chores to hand over first", "href": "/pick-your-first-five" },
+    { "label": "A Zapier alternative that builds it for you", "href": "/zapier-alternative-done-for-you" },
+    { "label": "AI automation for small businesses", "href": "/ai-automation-for-small-business" },
+    { "label": "Automate client intake with AI", "href": "/automate-client-intake-ai" }
+  ],
+  "faq": {
+    "heading": "Questions owners ask about what to automate",
+    "items": [
+      {
+        "q": "What do small businesses automate with Zapier?",
+        "a": "Mostly chasing invoices, sorting enquiries, filing documents, sending client updates and building weekly reports. These come round often and are done the same way each time."
+      },
+      {
+        "q": "What should I automate first?",
+        "a": "A chore that comes round every week, is done the same way each time and lives in your inbox, calendar or a spreadsheet. Invoice chasing and meeting follow-ups are common first picks."
+      },
+      {
+        "q": "Do I need Zapier to automate these?",
+        "a": "No. You can build them yourself on Zapier, Make or similar tools, or have them built for you. On OGAC your first five are built in 14 days at no cost."
+      },
+      {
+        "q": "How many automations does a small business need?",
+        "a": "Five well-chosen ones is a good start. Each one that saves an hour a week gives you back about four hours a month."
+      },
+      {
+        "q": "What does OGAC cost after the first five?",
+        "a": "Managed is {managedPrice} a month for your whole team, for building, hosting and keeping every automation running. The AI runs on Boost credits."
+      },
+      {
+        "q": "Can you rebuild the Zaps I already have?",
+        "a": "Yes. Tell us what each Zap does on the call and it's rebuilt for you, counting toward your first five."
+      }
+    ]
+  },
+  "close": {
+    "heading": "Pick your five, and have them built",
+    "body": "Book a call and bring the chores from this page that sound like your week. Your first five are built at no cost, and you see the hours come back before you decide.",
+    "homeLink": "See how OGAC works"
+  }
+}

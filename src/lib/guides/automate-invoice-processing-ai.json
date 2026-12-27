@@ -1,0 +1,170 @@
+{
+  "path": "/automate-invoice-processing-ai",
+  "question": "How do I automate invoice processing with AI?",
+  "meta": {
+    "title": "How to Automate Invoice Processing With AI",
+    "description": "How a small firm can hand incoming invoices to AI: read, file, match and queue for approval. OGAC builds your first five automations in 14 days at no cost.",
+    "published": "2026-12-27",
+    "modified": "2026-12-27"
+  },
+  "hero": {
+    "forWho": "For owners with a team under 10 who still key in supplier invoices by hand",
+    "headline": "How do I automate invoice processing with AI?",
+    "answer": "Have AI read each invoice as it arrives, pull out the supplier, amount, due date and line items, file it, and queue it for your approval. OGAC builds that for you and runs it. Your first five automations are built in 14 days at no cost, then it's {managedPrice} a month, with the AI running privately on Boost credits.",
+    "offer": "Your first five automations, built in 14 days, at no cost."
+  },
+  "glance": {
+    "heading": "At a glance",
+    "items": [
+      "AI reads the invoice, so nobody types it in",
+      "You still approve every payment",
+      "Start with the invoices that arrive by email",
+      "{managedPrice} a month on OGAC, with the AI on Boost credits"
+    ]
+  },
+  "sections": [
+    {
+      "id": "what-processing-means",
+      "heading": "What invoice processing is, and which parts AI can take",
+      "paragraphs": [
+        "Invoice processing is everything that happens between a supplier's invoice landing in your inbox and the payment going out. In most small firms it looks the same: someone opens the email, downloads the PDF, types the details into the accounting app, works out which client or project it belongs to, asks the owner if it's fine to pay, and files the PDF somewhere they'll never find it again.",
+        "AI is now good at the reading part. It can open a PDF or a photo of a receipt, find the supplier name, invoice number, date, amount, tax and line items, and put them in the right fields. That was the step that used to need a person, because every supplier lays out their invoice differently."
+      ],
+      "bullets": [
+        "Spot invoices in the shared inbox and save each attachment.",
+        "Read the supplier, number, date, amount, tax and line items.",
+        "Match each one to a client, project or purchase you already know about.",
+        "Flag duplicates and amounts that look different from last month.",
+        "Send you a short daily list to approve, then file everything by supplier and month."
+      ]
+    },
+    {
+      "id": "your-options",
+      "heading": "Your options, and what each costs you",
+      "paragraphs": [
+        "Small teams handle invoices in one of these ways today. Each costs something, in money, in your evenings or in risk."
+      ],
+      "table": {
+        "columns": [
+          "Option",
+          "What it costs you",
+          "Best when"
+        ],
+        "rows": [
+          [
+            "Paste each invoice into an AI chat",
+            "Your time on every invoice, and client data in a chat tool",
+            "You get a handful a month"
+          ],
+          [
+            "Use your accounting app's own capture",
+            "Usually part of your plan, but you still match and file",
+            "Every invoice goes straight into one app"
+          ],
+          [
+            "Build it yourself in an automation tool",
+            "Evenings to build, and you fix it when it breaks",
+            "You enjoy building and have the time"
+          ],
+          [
+            "An assistant does it",
+            "An hourly rate, every month",
+            "The work needs judgment on every item"
+          ],
+          [
+            "OGAC",
+            "{managedPrice} a month, with the AI on Boost credits",
+            "You want it built, run and kept working for you"
+          ]
+        ]
+      },
+      "outro": "If your accounting app already reads invoices well and you only get a few a week, use that and stop there. The rest of this page is for when the volume or the mess has outgrown it."
+    },
+    {
+      "id": "example",
+      "heading": "What it looks like in a real week",
+      "paragraphs": [
+        "For example, take a design agency of six people. Invoices come in from freelancers, printers, software subscriptions and stock photo sites, all to one shared inbox. Each Friday the office manager spends a morning typing them in and chasing the owner for approvals.",
+        "With an automation in place, each invoice is read the moment it arrives. The details go into the accounting app as a draft bill, matched to the client job where the invoice mentions one. Anything that looks off, like a second invoice with the same number or a freelancer billing twice their usual amount, gets a note. On Friday morning the owner gets one message with the week's bills, approves them in a few minutes, and the files are already sorted by supplier and month.",
+        "Nothing gets paid without the owner saying yes. What disappears is the typing, the downloading and the hunting for PDFs."
+      ]
+    },
+    {
+      "id": "how-to-start",
+      "heading": "How to start without making a mess",
+      "bullets": [
+        "Pick one inbox where invoices land, and send everything there.",
+        "Write down how you handle an invoice today, step by step, including who approves what.",
+        "Start with read, file and queue for approval. Leave paying to a person.",
+        "Run it next to your old way for two weeks and compare what it got right.",
+        "Then add matching and the checks for duplicates and odd amounts."
+      ],
+      "outro": "The written-down steps matter more than the tool. If you can't say how you handle an invoice, no AI can do it for you."
+    },
+    {
+      "id": "client-data",
+      "heading": "Invoices carry client data, so where the AI runs matters",
+      "paragraphs": [
+        "Supplier invoices often name your clients, their projects and what you spent on them. Pasting them into a free AI chat sends that to a company that may keep it. Each extra tool you connect is one more company holding the same file.",
+        "On OGAC your automations run in your own walled-off workspace, and the AI runs on Boost, our private AI, with zero data retention. No AI company keeps what's on your invoices or trains on it. If you'd rather keep everything on your own server, self-install is free for up to 25 people, and the code is public on GitHub."
+      ]
+    },
+    {
+      "id": "why-ogac",
+      "heading": "Why OGAC fits a team under 10",
+      "paragraphs": [
+        "You describe how you handle invoices on a short call, in plain words. Your first five automations are built around chores like this one and running on your real work within 14 days, at no cost. If they don't earn their keep, you walk away.",
+        "After that, {managedPrice} a month covers building, hosting and fixing whatever breaks, for your whole team. The AI they use runs on Boost credits. The apps your automations need get connected for you, so you keep the accounting app you already use."
+      ]
+    }
+  ],
+  "sources": [],
+  "related": [
+    {
+      "label": "How to automate invoicing for a small firm",
+      "href": "/how-to-automate-invoicing"
+    },
+    {
+      "label": "How to automate invoices in QuickBooks",
+      "href": "/automate-invoices-quickbooks"
+    },
+    {
+      "label": "What AI can automate for a small accounting firm",
+      "href": "/ai-for-accounting-firms"
+    },
+    {
+      "label": "Is it safe to put client data into AI tools?",
+      "href": "/client-data-ai-tools-checklist"
+    }
+  ],
+  "faq": {
+    "heading": "Questions owners ask about AI and invoices",
+    "items": [
+      {
+        "q": "Can AI read invoices from any supplier?",
+        "a": "It reads most PDFs, scans and photos well, even when every supplier lays out their invoice differently. Handwritten or very blurry ones still need a person, so the automation flags them instead of guessing."
+      },
+      {
+        "q": "Will AI pay invoices without asking me?",
+        "a": "Not unless you want it to. The safe setup reads, files and queues each invoice, then you approve the payment. Paying stays with a person."
+      },
+      {
+        "q": "Do I need to change my accounting app?",
+        "a": "No. Your automations work with the tools you already use, and the apps they need get connected for you."
+      },
+      {
+        "q": "How long does it take to set up?",
+        "a": "On OGAC your first five automations are running on your real work within 14 days. Building it yourself in an automation tool depends on your evenings."
+      },
+      {
+        "q": "Is it safe to let AI read invoices with client names on them?",
+        "a": "It depends where the AI runs. On OGAC the AI runs on Boost with zero data retention, in your own walled-off workspace, so no AI company keeps or trains on what it reads."
+      }
+    ]
+  },
+  "close": {
+    "heading": "Stop typing in invoices",
+    "body": "Book a call and walk us through how an invoice moves through your firm today. Your first five automations are built at no cost and running on your real work within 14 days.",
+    "homeLink": "See how OGAC works"
+  }
+}

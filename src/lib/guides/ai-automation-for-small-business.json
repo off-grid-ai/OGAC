@@ -1,0 +1,134 @@
+{
+  "path": "/ai-automation-for-small-business",
+  "question": "What can AI automate for a small business?",
+  "meta": {
+    "title": "AI Automation for Small Business: What It Can Do",
+    "description": "What AI can take off a small team's plate, from invoices to client updates, and what to keep. OGAC builds your first five in 14 days at no cost.",
+    "published": "2026-12-27",
+    "modified": "2026-12-27"
+  },
+  "hero": {
+    "forWho": "For owners with a team under 10",
+    "headline": "What can AI automate for a small business?",
+    "answer": "AI can take over the admin that comes round every week: sorting your inbox, chasing invoices, turning intake forms into client files, drafting follow-ups and sending reports. OGAC builds those automations for you and keeps them running for {managedPrice} a month, with the AI on Boost credits. Your first five are built in 14 days at no cost.",
+    "offer": "Your first five automations, built in 14 days, at no cost."
+  },
+  "glance": {
+    "heading": "At a glance",
+    "items": [
+      "AI is good at reading, sorting, drafting and chasing.",
+      "Keep the judgment calls and the final send with a person.",
+      "The best first picks repeat every week and follow the same steps.",
+      "OGAC builds your first five in 14 days, at no cost."
+    ]
+  },
+  "sections": [
+    {
+      "id": "what-it-does-well",
+      "heading": "What AI does well in a small business",
+      "paragraphs": [
+        "Older automation could only follow fixed rules: when a form comes in, copy it to a spreadsheet. AI adds the part that used to need a person. It can read an email and tell what it's about, pull the details out of a messy form, write a first draft in your tone and sum up a long thread in a few lines.",
+        "Put those together and a lot of the work between you and your clients can run on its own. Here are the kinds of jobs it handles well:"
+      ],
+      "bullets": [
+        "Your inbox: sort it each morning and flag the emails that need you today.",
+        "Money: chase every unpaid invoice with a polite nudge at 7, 14 and 30 days.",
+        "New clients: turn an intake form into their file and send the welcome email.",
+        "Calls and meetings: draft the follow-up from your notes and turn notes into a to-do list for each person.",
+        "Reporting: send the team last week's numbers every Friday, or build each client's monthly report.",
+        "Reminders: remind clients the day before every meeting, and chase the documents you're waiting on."
+      ]
+    },
+    {
+      "id": "by-kind-of-firm",
+      "heading": "What it looks like in your kind of firm",
+      "paragraphs": [
+        "The jobs change with the kind of work you do, but the shape is the same: something comes in, it gets read and sorted, and the next step goes out on time."
+      ],
+      "table": {
+        "columns": ["Kind of firm", "Busywork AI can take over"],
+        "rows": [
+          ["Consultancy", "Turn a discovery call into a first-draft proposal, and send each client a weekly update on their project"],
+          ["Agency", "Build each client's monthly ads and traffic report, and chase sign-off on drafts until it comes in"],
+          ["Law firm", "Turn a new enquiry into a client file, and draft the engagement letter from the intake details"],
+          ["Financial planner", "Prepare each client's review pack, and chase the forms and statements you need"],
+          ["Broker", "Remind clients of renewals 60 days out, and tell you which papers are missing from an application"]
+        ]
+      }
+    },
+    {
+      "id": "what-to-keep",
+      "heading": "What to keep with a person",
+      "paragraphs": [
+        "AI is quick and tireless, and it can still get things wrong. A good rule for a small firm: let it do the reading, sorting and drafting, and keep a person on anything that commits you to something.",
+        "That means advice to a client, a price, a legal or financial judgment, and anything sent to someone upset. In those cases the automation prepares the draft and you approve it with one click. You keep the say, and you skip the typing."
+      ]
+    },
+    {
+      "id": "for-example",
+      "heading": "For example: one week at a five-person consultancy",
+      "paragraphs": [
+        "For example, take a consultancy of five. On Monday the owner spends an hour going through the inbox and another chasing three late invoices. After every client call someone types up the follow-up. On Friday a partner pulls the hours from the calendar into timesheets and sends the weekly numbers.",
+        "With five automations in place, the inbox is sorted before anyone logs in, the invoice nudges go out on schedule, follow-ups arrive as drafts ready to send, timesheets fill in from the calendar and the Friday numbers land on their own. The work still happens. The team just stops doing it by hand."
+      ]
+    },
+    {
+      "id": "ways-to-get-it",
+      "heading": "Three ways to get it running",
+      "paragraphs": [
+        "You can build it yourself with an automation tool. It's cheap to start, but you learn the tool, wire up each step and fix it when an app changes. For many owners that's a few weekends and then a lot of evenings.",
+        "You can use ChatGPT or Claude by hand. That helps with drafting, but nothing runs on its own, and you paste client details into a chat each time.",
+        "Or you can have it built and run for you. You describe the chore in plain words, and someone else builds it, hosts it and keeps it working. That costs more than a starter plan, and it's the route where the hours you meant to save actually stay saved."
+      ]
+    },
+    {
+      "id": "why-ogac",
+      "heading": "Why OGAC fits a small firm with client data",
+      "paragraphs": [
+        "OGAC is built for owners with a team under 10 who hold client data they can't leak. On a short call you name the chores you'd hand over first. Your first five are built, connected to the tools you already use and running on your real work within 14 days, at no cost.",
+        "After that, Managed is {managedPrice} a month for your whole team. That covers building, hosting and keeping every automation running. The AI runs privately on Boost, paid for in Boost credits, with zero data retention, inside your own walled-off workspace. Rather run it on your own server? Self-install is free for up to 25 people."
+      ]
+    }
+  ],
+  "sources": [],
+  "related": [
+    { "label": "Pick the five chores to hand over first", "href": "/pick-your-first-five" },
+    { "label": "What AI automation is, in plain words", "href": "/what-is-ai-automation" },
+    { "label": "What AI automation costs a small business", "href": "/ai-automation-cost-small-business" },
+    { "label": "AI agents for a small business", "href": "/ai-agents-for-small-business" }
+  ],
+  "faq": {
+    "heading": "Questions owners ask about what AI can automate",
+    "items": [
+      {
+        "q": "What can AI automate for a small business?",
+        "a": "The admin that repeats: sorting email, chasing invoices, turning intake forms into client files, drafting follow-ups, sending reminders and building reports. OGAC builds your first five in 14 days at no cost, then keeps them running for {managedPrice} a month."
+      },
+      {
+        "q": "What should I automate first?",
+        "a": "Pick a chore that comes round every week, that you do the same way each time and that lives in your inbox, calendar or a spreadsheet. Chasing unpaid invoices and sorting new enquiries are common first picks."
+      },
+      {
+        "q": "Can AI talk to my clients for me?",
+        "a": "It can draft the message and send routine ones like reminders and invoice nudges. For advice, prices or anything sensitive, keep a person on the final send. The automation prepares it, and you approve it."
+      },
+      {
+        "q": "Will it work with the tools I already use?",
+        "a": "Yes. Your automations are hooked up to the email, calendar, files and apps you already use, and more get added whenever you ask."
+      },
+      {
+        "q": "Is it safe to let AI read client data?",
+        "a": "It depends on where the AI runs. With OGAC your workspace is walled off from everyone else's, and the AI runs on Boost with zero data retention, so no AI company keeps what your clients tell you or trains on it."
+      },
+      {
+        "q": "What if the first five don't work out?",
+        "a": "You walk away and pay nothing. You only stay on Managed once you've seen the five running on your real work."
+      }
+    ]
+  },
+  "close": {
+    "heading": "Find out what AI can take off your plate",
+    "body": "Book a call and tell us the chores your team keeps doing by hand. Your first five are built at no cost, and you see the hours come back before you pay a thing.",
+    "homeLink": "See how OGAC works"
+  }
+}

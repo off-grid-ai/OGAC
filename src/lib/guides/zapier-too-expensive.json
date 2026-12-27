@@ -1,0 +1,147 @@
+{
+  "path": "/zapier-too-expensive",
+  "question": "Zapier is too expensive: what do small firms switch to?",
+  "meta": {
+    "title": "Zapier Is Too Expensive: What Small Firms Switch To",
+    "description": "Why your Zapier bill keeps climbing, how to cut it, and what small firms switch to. OGAC builds your first five automations at no cost.",
+    "published": "2026-12-27",
+    "modified": "2026-12-27"
+  },
+  "hero": {
+    "forWho": "For owners watching the Zapier bill climb",
+    "headline": "Zapier is too expensive: what do small firms switch to?",
+    "answer": "Most switch to Make or n8n to pay less per step, and rebuild every Zap themselves. OGAC is the other way out: tell us what your Zaps do and your first five are rebuilt for you in 14 days at no cost. Then it's {managedPrice} a month for your whole team, however many automations you add, with the AI on Boost credits.",
+    "offer": "Your first five automations, built in 14 days, at no cost."
+  },
+  "glance": {
+    "heading": "The short version",
+    "items": [
+      "Zapier charges a task for each action, so busy months cost more.",
+      "Paying yearly and trimming steps can cut the bill before you switch.",
+      "Make and n8n cost less per step, and you rebuild everything yourself.",
+      "OGAC rebuilds your Zaps for you, then charges one monthly fee."
+    ]
+  },
+  "sections": [
+    {
+      "id": "why-it-climbs",
+      "heading": "Why the Zapier bill keeps climbing",
+      "paragraphs": [
+        "Zapier counts a task every time a Zap takes an action. A Zap that adds a row, sends an email and posts to your team chat uses three tasks each time it runs. So the more your business does, the more you pay.",
+        "Pro starts at $29.99 a month billed monthly for 750 tasks. Once you need more than one person on the account, Team starts at $103.50 a month billed monthly for 2,000 tasks. Run out of tasks and your Zaps stop until next cycle, unless pay-per-task is on, which charges 2.5 times the base rate on monthly plans."
+      ]
+    },
+    {
+      "id": "cut-first",
+      "heading": "Cut the bill before you switch",
+      "paragraphs": ["Switching takes time, so try these first:"],
+      "bullets": [
+        "Pay yearly. Pro drops from $29.99 to $19.99 a month, and Team from $103.50 to $69.",
+        "Look at your task history and find the Zap that uses the most. It's often one you forgot.",
+        "Stop Zaps from running on things they'll ignore, so they don't spend tasks for nothing.",
+        "Turn off Zaps nobody needs anymore.",
+        "Leave pay-per-task off if you'd rather a Zap pause than cost 2.5 times as much."
+      ],
+      "outro": "If the bill is still too high after that, the problem is the way you're charged, and it's time to look elsewhere."
+    },
+    {
+      "id": "where-they-go",
+      "heading": "Where small firms go instead",
+      "paragraphs": [
+        "Figures come from each tool's own pricing page."
+      ],
+      "table": {
+        "columns": ["", "What you pay", "What changes", "Who rebuilds your Zaps"],
+        "rows": [
+          [
+            "Make",
+            "$9 a month for 5,000 credits, extra at $1.80 per 1,000",
+            "Much cheaper per step, harder to learn",
+            "You do"
+          ],
+          [
+            "n8n",
+            "Free on your own server, or €20 a month billed yearly for 2.5K executions in its cloud",
+            "Counts whole runs, not each step, with unlimited users",
+            "You do"
+          ],
+          [
+            "OGAC",
+            "{managedPrice} a month for your whole team, with the AI on Boost credits",
+            "One fee for building, hosting and upkeep, as many automations as you add",
+            "Built for you, counting toward your first five"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "switch-cost",
+      "heading": "The cost of switching nobody mentions",
+      "paragraphs": [
+        "A cheaper tool saves money each month. The move costs hours up front. You learn a new tool, rebuild every Zap in it, test each one on real work and fix what you missed. If you have ten Zaps, that's weeks of evenings.",
+        "And then you fix them in the new tool when an app changes, the same as before. Saving on the bill and spending it in time is a poor trade for a busy owner."
+      ]
+    },
+    {
+      "id": "example",
+      "heading": "For example: a recruitment firm on Team",
+      "paragraphs": [
+        "For example, say you run a six-person recruitment firm on Zapier Team. Each new candidate runs through a Zap with five actions: file, sheet, email, calendar, team chat. A busy month of applicants burns through 2,000 tasks fast, and the next tier up costs more again.",
+        "On Make you'd pay less per step, after rebuilding the candidate Zap and the others yourself. On OGAC you'd tell us what the candidate Zap and four others do. They'd be rebuilt for you within 14 days at no cost, and after that the fee doesn't change when you hire or when applicants spike. The AI uses more Boost credits as it does more."
+      ]
+    },
+    {
+      "id": "why-ogac",
+      "heading": "Why OGAC fits a small firm",
+      "paragraphs": [
+        "OGAC is for owners under 10 people who want the hours back, not another tool to run. {managedPrice} a month covers building your automations, hosting them and fixing them, for your whole team. Your automations run in your own walled-off workspace, and the AI runs on Boost with zero data retention, which matters if you hold client data.",
+        "If you'd rather pay nothing for the software, self-install on your own server is free for up to 25 people."
+      ]
+    }
+  ],
+  "sources": [
+    { "label": "Zapier's pricing page", "href": "https://zapier.com/pricing" },
+    { "label": "Make's pricing page", "href": "https://www.make.com/en/pricing" },
+    { "label": "n8n's pricing page", "href": "https://n8n.io/pricing/" }
+  ],
+  "related": [
+    { "label": "Which Zapier plan a small business needs", "href": "/zapier-pricing-plans-small-business" },
+    { "label": "Free Zapier alternatives", "href": "/free-zapier-alternatives" },
+    { "label": "A Zapier alternative that builds it for you", "href": "/zapier-alternative-done-for-you" },
+    { "label": "AI automation built and run for one monthly fee", "href": "/ai-automation-flat-price" }
+  ],
+  "faq": {
+    "heading": "Questions owners ask when Zapier gets expensive",
+    "items": [
+      {
+        "q": "Why is Zapier so expensive?",
+        "a": "Zapier counts a task for every action a Zap takes, so multi-step Zaps and busy months use tasks fast. Team, for more than one person, starts at $103.50 a month billed monthly for 2,000 tasks."
+      },
+      {
+        "q": "How can I lower my Zapier bill?",
+        "a": "Pay yearly, which takes Pro from $29.99 to $19.99 a month. Then find the Zaps using the most tasks, stop them running on things they ignore, and turn off the ones you no longer need."
+      },
+      {
+        "q": "What is cheaper than Zapier?",
+        "a": "Make starts at $9 a month and n8n is free on your own server. Both are cheaper per step, and you rebuild and fix every automation yourself."
+      },
+      {
+        "q": "Is OGAC cheaper than Zapier?",
+        "a": "It depends on how much you run. OGAC is {managedPrice} a month for your whole team, with the building and upkeep done for you, and the AI on Boost credits. Your first five are built at no cost, so you can compare on your real work."
+      },
+      {
+        "q": "Do I have to rebuild my Zaps myself?",
+        "a": "Not on OGAC. Tell us what each Zap does on the call and it's rebuilt for you. Those count toward your first five."
+      },
+      {
+        "q": "What if the first five don't work out?",
+        "a": "You walk away and pay nothing, and your Zaps are still on Zapier."
+      }
+    ]
+  },
+  "close": {
+    "heading": "Get your Zaps rebuilt at no cost",
+    "body": "Book a call and tell us what your Zaps do. Your first five are rebuilt and running within 14 days, at no cost, so you can compare before you cancel anything.",
+    "homeLink": "See how OGAC works"
+  }
+}

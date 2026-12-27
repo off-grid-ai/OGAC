@@ -1,0 +1,135 @@
+{
+  "path": "/ai-automation-tools-small-business",
+  "question": "Which AI automation tools suit a small business?",
+  "meta": {
+    "title": "AI Automation Tools for a Small Business, Compared",
+    "description": "The AI automation tools small teams try, what each costs and who does the building. OGAC builds your first five automations in 14 days at no cost.",
+    "published": "2026-12-27",
+    "modified": "2026-12-27"
+  },
+  "hero": {
+    "forWho": "For owners with a team under 10",
+    "headline": "Which AI automation tools suit a small business?",
+    "answer": "If you like building, a connector tool like Zapier, Make or n8n, or an agent builder like Lindy, will do the job for a low monthly price. If you'd rather not build at all, OGAC builds and runs your automations for {managedPrice} a month, with the AI on Boost credits. Your first five are built in 14 days at no cost.",
+    "offer": "Your first five automations, built in 14 days, at no cost."
+  },
+  "glance": {
+    "heading": "At a glance",
+    "items": [
+      "Connector tools link your apps with steps you set up.",
+      "Agent builders let you describe an agent, then you test and fix it.",
+      "Both are cheap to start, and you do the building.",
+      "OGAC builds and runs them for you, first five in 14 days."
+    ]
+  },
+  "sections": [
+    {
+      "id": "four-kinds",
+      "heading": "The four kinds of tool owners try",
+      "paragraphs": [
+        "Most AI automation tools fall into four groups. The real difference between them is who does the building and the fixing, more than the features list.",
+        "Connector tools such as Zapier, Make and n8n link your apps together. You pick what starts each automation and add the steps, with AI steps where you need reading or drafting. They connect to most of the apps a small firm uses.",
+        "Agent builders such as Lindy, Gumloop and Relevance AI let you describe an AI agent and give it tools. They feel closer to plain words, and you still test each agent on real work and fix it when it goes wrong.",
+        "AI chat used by hand, like ChatGPT or Claude, helps with drafting but runs nothing on its own. And done-for-you services build and run the automations for you."
+      ]
+    },
+    {
+      "id": "what-they-cost",
+      "heading": "What each costs a small team to start",
+      "paragraphs": ["Prices straight from each tool's own pricing page:"],
+      "table": {
+        "columns": ["", "Starts at", "Who builds it"],
+        "rows": [
+          ["Zapier", "$29.99 a month on Pro for 750 tasks billed monthly, or $19.99 billed yearly", "You do"],
+          ["Make", "$9 a month for its paid plan, with extra credits at $1.80 per 1,000", "You do"],
+          ["n8n", "€20 a month on Starter, billed yearly, or free on your own server", "You do"],
+          ["Lindy", "$49.99 a month for each active user, with top-ups at $10 per 1,000 credits", "You do"],
+          ["Gumloop", "A credit plan, with credits used by the AI models and tools each run calls", "You do"],
+          ["Relevance AI", "No public price. You talk to sales", "You do"],
+          ["OGAC", "{managedPrice} a month for your whole team, with the AI on Boost credits", "Built for you, first five in 14 days"]
+        ]
+      },
+      "outro": "The starting price leaves out your hours. Add the evenings spent learning the tool, building each automation and fixing it later."
+    },
+    {
+      "id": "how-to-choose",
+      "heading": "How to choose",
+      "paragraphs": ["Ask four questions before you pay for anything:"],
+      "bullets": [
+        "Who builds it? If the answer is you, count the hours honestly.",
+        "Who fixes it when an app changes or a login expires?",
+        "How does the price grow: per person, per task, or per credit?",
+        "Where does your clients' data go, and which AI company sees it?"
+      ],
+      "outro": "For a team that holds client data, the last question often decides it."
+    },
+    {
+      "id": "when-diy-wins",
+      "heading": "When a build-it-yourself tool is the better pick",
+      "paragraphs": [
+        "A connector tool or agent builder is a fine choice if you enjoy building, have spare evenings and need one or two simple automations. It's also right if someone on your team is technical and wants to own it. n8n on your own server costs nothing but that person's time.",
+        "If none of that is you, the cheapest tool can end up the most expensive, because the hours you meant to save go into keeping it working."
+      ]
+    },
+    {
+      "id": "for-example",
+      "heading": "For example: chasing unpaid invoices",
+      "paragraphs": [
+        "For example, say you want every unpaid invoice chased at 7, 14 and 30 days. On a connector tool you connect your accounting app and email, set up the timing, write the three messages and test it on real invoices. Each nudge uses tasks or credits. When your accounting app changes something, you fix it.",
+        "With OGAC you say it in one sentence on the call. It's built, connected to the tools you already use and running within 14 days, and if it stops, fixing it is part of the monthly fee."
+      ]
+    },
+    {
+      "id": "why-ogac",
+      "heading": "Why OGAC suits a team under 10 with client data",
+      "paragraphs": [
+        "OGAC is for consultancies, agencies, law firms, planners and brokers that want the hours back without learning a tool. Your first five automations are built in 14 days at no cost. If they earn their keep, Managed is {managedPrice} a month for your whole team, covering building, hosting and upkeep.",
+        "The AI runs privately on Boost, paid for in Boost credits, with zero data retention, inside your own walled-off workspace. Rather run it yourself? Self-install on your own server is free for up to 25 people, and the code is public on GitHub."
+      ]
+    }
+  ],
+  "sources": [
+    { "label": "Zapier's pricing page", "href": "https://zapier.com/pricing" },
+    { "label": "Make's pricing page", "href": "https://www.make.com/en/pricing" },
+    { "label": "n8n's pricing page", "href": "https://n8n.io/pricing/" },
+    { "label": "Lindy's pricing page", "href": "https://www.lindy.ai/pricing" },
+    { "label": "Gumloop's pricing page", "href": "https://www.gumloop.com/pricing" },
+    { "label": "Relevance AI's pricing page", "href": "https://relevanceai.com/pricing" }
+  ],
+  "related": [
+    { "label": "The best flat-price AI automation tool", "href": "/best-flat-price-ai-automation-tool" },
+    { "label": "Zapier vs Make for a small business", "href": "/zapier-vs-make-small-business" },
+    { "label": "Setting up AI automation without coding", "href": "/ai-automation-without-coding" },
+    { "label": "OGAC vs Lindy, side by side", "href": "/ogac-vs-lindy" }
+  ],
+  "faq": {
+    "heading": "Questions owners ask about AI automation tools",
+    "items": [
+      {
+        "q": "What is the best AI automation tool for a small business?",
+        "a": "If you like building, a connector tool or agent builder works for a low monthly price. If you'd rather not build, OGAC builds and runs your automations for {managedPrice} a month, and your first five cost nothing."
+      },
+      {
+        "q": "Is there a free AI automation tool?",
+        "a": "Some tools have free tiers with small limits, and some can run free on your own server if you set them up. OGAC self-install is free for up to 25 people, and on Managed your first five are built at no cost."
+      },
+      {
+        "q": "Why does OGAC cost more than a $9 plan?",
+        "a": "A $9 plan sells you the tool, and you do the building and the fixing. {managedPrice} a month pays for the building, hosting and upkeep for your whole team."
+      },
+      {
+        "q": "Do these tools keep my clients' data private?",
+        "a": "Each one sends data through its own cloud and the AI models it connects to, so read each policy. OGAC gives you a walled-off workspace, and the AI runs on Boost with zero data retention."
+      },
+      {
+        "q": "Can I switch later if I start on another tool?",
+        "a": "Yes. Tell us what your current automations do on the call and they're rebuilt for you. Moving them over counts toward your first five."
+      }
+    ]
+  },
+  "close": {
+    "heading": "Skip the tool. Get the automations.",
+    "body": "Book a call and tell us the chores your team keeps doing by hand. Your first five are built at no cost, and you see them run before you pay a thing.",
+    "homeLink": "See how OGAC works"
+  }
+}

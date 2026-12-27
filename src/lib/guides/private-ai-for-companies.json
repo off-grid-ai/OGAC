@@ -1,0 +1,168 @@
+{
+  "path": "/private-ai-for-companies",
+  "question": "How can a small company use AI privately?",
+  "meta": {
+    "title": "Private AI for Companies: A Small Firm's Options",
+    "description": "How a small company can use AI privately: business plans, private AI in the cloud or your own server, and how OGAC keeps client data private.",
+    "published": "2026-12-27",
+    "modified": "2026-12-27"
+  },
+  "hero": {
+    "forWho": "For small firms that want AI's help without handing over client data",
+    "headline": "How can a small company use AI privately?",
+    "answer": "Use AI on terms that keep nothing and train on nothing, in a space walled off from other customers. OGAC does that for your automations: your own workspace, with the AI on Boost and zero data retention. Your first five automations are built in 14 days at no cost, then it's {managedPrice} a month, with the AI on Boost credits.",
+    "offer": "Your first five automations, built in 14 days, at no cost."
+  },
+  "glance": {
+    "heading": "At a glance",
+    "items": [
+      "Free and personal AI plans may train on what you type.",
+      "Business plans from OpenAI and Anthropic don't train on your data by default.",
+      "Private AI in the cloud works when nothing is kept and nothing is trained on.",
+      "Your own server is the most private, and the most work."
+    ]
+  },
+  "sections": [
+    {
+      "id": "what-private-means",
+      "heading": "What private AI means for a company",
+      "paragraphs": [
+        "Private AI means three things. The AI company doesn't train its models on what you send. It doesn't keep your data, or keeps it only for a short, stated time. And your data sits apart from other customers' data.",
+        "Where the AI physically runs matters less than those three. A cloud service that keeps nothing can be more private than a server in your office that nobody updates."
+      ]
+    },
+    {
+      "id": "four-options",
+      "heading": "Four ways to use AI privately, from easiest to most work",
+      "table": {
+        "columns": [
+          "Option",
+          "How private",
+          "What it costs you"
+        ],
+        "rows": [
+          [
+            "Business plans of ChatGPT or Claude",
+            "No training on your data by default. Admins can set how long data is kept.",
+            "A monthly fee per person, and everyone has to stay on the work account"
+          ],
+          [
+            "The AI companies' developer access with zero data retention",
+            "OpenAI offers zero data retention on eligible endpoints",
+            "A developer to build on it, and a bill based on use"
+          ],
+          [
+            "A private AI service like Boost, inside OGAC",
+            "Zero data retention, and your own walled-off workspace",
+            "{managedPrice} a month for your automations, with the AI on Boost credits"
+          ],
+          [
+            "AI on your own server",
+            "Data never leaves your building",
+            "Costly hardware, and someone to set it up and keep it running"
+          ]
+        ]
+      },
+      "outro": "Each option is only as private as the account your team actually signs in to."
+    },
+    {
+      "id": "private-cloud",
+      "heading": "Can private AI run in the cloud?",
+      "paragraphs": [
+        "Yes. Private AI in the cloud is about the terms, not the building. OpenAI says it doesn't train on business and developer customers' data by default, and Anthropic's commercial terms say it may not train on what its business customers send. Zero data retention goes further: what you send is used to answer and then not kept.",
+        "The weak spot is usually people, not servers. A partner who pastes a client email into a personal AI account on a free plan undoes every business plan the firm pays for. OpenAI's help page says its plans for individuals may train on what you type unless you turn it off."
+      ]
+    },
+    {
+      "id": "example",
+      "heading": "An example: a small planning practice",
+      "paragraphs": [
+        "For example, say a four-person financial planning practice wants AI to sum up client meetings, draft follow-up emails and chase missing documents. Option one is a business plan for each person, with a rule that client work only happens there. That covers the drafting, but each chore is still done by hand.",
+        "Option two is to have the chores automated in a private workspace, where the AI keeps nothing. The summaries and chasers happen on their own, and client details never sit with an outside AI company."
+      ]
+    },
+    {
+      "id": "when-not-ogac",
+      "heading": "When a business plan alone is enough",
+      "bullets": [
+        "You mostly want help drafting and thinking, not chores that run on their own.",
+        "Your team will stay on the firm's business account for every client task.",
+        "You have no repeated admin worth automating yet."
+      ]
+    },
+    {
+      "id": "why-ogac",
+      "heading": "Why OGAC fits a small firm with client data",
+      "paragraphs": [
+        "OGAC builds your automations and runs them in your own walled-off workspace, kept apart from every other customer. The AI runs on Boost, our private AI, with zero data retention, so no AI company keeps what your clients tell you or trains on it.",
+        "Managed is {managedPrice} a month for building, hosting and keeping every automation running, with the AI paid for in Boost credits. If you want it all on your own server, self-install is free for up to 25 people, with the code public on GitHub."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "OpenAI: business data privacy",
+      "href": "https://openai.com/business-data/"
+    },
+    {
+      "label": "OpenAI: how your data is used to improve model performance",
+      "href": "https://help.openai.com/en/articles/5722486-how-your-data-is-used-to-improve-model-performance"
+    },
+    {
+      "label": "Anthropic's commercial terms",
+      "href": "https://www.anthropic.com/legal/commercial-terms"
+    }
+  ],
+  "related": [
+    {
+      "label": "Should you run AI on your own server?",
+      "href": "/private-server-for-ai"
+    },
+    {
+      "label": "Is ChatGPT safe for client data?",
+      "href": "/is-chatgpt-safe-for-client-data"
+    },
+    {
+      "label": "Is it safe to put client data into AI tools?",
+      "href": "/client-data-ai-tools-checklist"
+    },
+    {
+      "label": "Private AI automation for a law firm",
+      "href": "/private-ai-automation-law-firm"
+    }
+  ],
+  "faq": {
+    "heading": "Questions small firms ask about private AI",
+    "items": [
+      {
+        "q": "What is private AI for companies?",
+        "a": "AI used on terms where the provider doesn't train on your data, keeps little or none of it, and holds it apart from other customers. It can run in the cloud or on your own server."
+      },
+      {
+        "q": "Is ChatGPT private for business use?",
+        "a": "OpenAI says it doesn't train on data from ChatGPT Business and its other business plans by default. Personal plans are different: they may train on what you type unless you turn it off."
+      },
+      {
+        "q": "Do I need my own server for private AI?",
+        "a": "No. A cloud service with zero data retention and a walled-off workspace keeps client data private without hardware to buy. Your own server makes sense when a client insists."
+      },
+      {
+        "q": "How does OGAC keep AI private?",
+        "a": "Your automations run in your own walled-off workspace, and the AI runs on Boost with zero data retention. No AI company keeps what your clients tell you or trains on it."
+      },
+      {
+        "q": "Can OGAC run on our own server?",
+        "a": "Yes. Self-install is free for up to 25 people, and client data never leaves your server. You set it up and keep it running."
+      },
+      {
+        "q": "What does OGAC cost?",
+        "a": "Your first five automations are built in 14 days at no cost. Then Managed is {managedPrice} a month for your whole team, with the AI on Boost credits."
+      }
+    ]
+  },
+  "close": {
+    "heading": "Put AI to work without giving away client data",
+    "body": "Book a call and name the chores your team does by hand. Your first five automations are built in your own private workspace, running on your real work within 14 days, at no cost.",
+    "homeLink": "See how OGAC works"
+  }
+}

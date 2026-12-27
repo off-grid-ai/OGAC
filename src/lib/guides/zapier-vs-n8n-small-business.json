@@ -1,0 +1,165 @@
+{
+  "path": "/zapier-vs-n8n-small-business",
+  "question": "Zapier or n8n: which should a small business pick?",
+  "meta": {
+    "title": "Zapier or n8n: Which Should a Small Business Pick?",
+    "description": "Zapier vs n8n for a team under 10: price, servers and who builds it. Or OGAC builds your first five automations in 14 days at no cost.",
+    "published": "2026-12-27",
+    "modified": "2026-12-27"
+  },
+  "hero": {
+    "forWho": "For owners choosing between Zapier and n8n",
+    "headline": "Zapier or n8n: which should a small business pick?",
+    "answer": "Pick Zapier if you want the easiest start, and n8n if you have someone technical and want it cheaper or on your own server, and on both you build and fix it yourself. OGAC builds your first five automations for you in 14 days at no cost, then keeps them running for {managedPrice} a month, with the AI on Boost credits.",
+    "offer": "Your first five automations, built in 14 days, at no cost."
+  },
+  "glance": {
+    "heading": "The short version",
+    "items": [
+      "Zapier is the easier start and runs only in its own cloud.",
+      "n8n is free on your own server and has unlimited users on every plan.",
+      "n8n takes more skill to build and, on your own server, to keep running.",
+      "OGAC builds it for you, hosted or on your own server."
+    ]
+  },
+  "sections": [
+    {
+      "id": "the-difference",
+      "heading": "How Zapier and n8n differ",
+      "paragraphs": [
+        "Zapier is made for owners who've never built an automation. You pick an app, pick what happens, pick what follows, and it runs in Zapier's cloud. It counts a task each time a Zap takes an action.",
+        "n8n is made for people comfortable with a bit of technical work. You drag steps onto a canvas, connect each app and map the fields from one step to the next. You can run it in n8n's cloud, where it counts executions, one for each full run, or install the free Community edition on your own server.",
+        "So the choice comes down to two things: who on your team will build it, and whether your data needs to stay on your own server."
+      ]
+    },
+    {
+      "id": "side-by-side",
+      "heading": "Zapier and n8n, side by side",
+      "paragraphs": [
+        "Figures come from each tool's own pricing page."
+      ],
+      "table": {
+        "columns": ["", "Zapier", "n8n", "OGAC"],
+        "rows": [
+          [
+            "Starts at",
+            "Free for 100 tasks. Pro from $19.99 a month billed yearly for 750 tasks",
+            "Free on your own server. Cloud Starter €20 a month billed yearly for 2.5K executions",
+            "First five built at no cost, then {managedPrice} a month, with the AI on Boost credits"
+          ],
+          [
+            "Next step up",
+            "Team, $69 a month billed yearly for 2,000 tasks, up to 25 people",
+            "Pro, €50 a month billed yearly for 10K executions",
+            "The same fee as you add automations"
+          ],
+          [
+            "People",
+            "One seat on Free and Pro. Up to 25 on Team",
+            "Unlimited users on every plan",
+            "Your whole team"
+          ],
+          [
+            "On your own server",
+            "No",
+            "Yes, the Community edition",
+            "Yes, self-install free for up to 25 people"
+          ],
+          [
+            "Who builds it",
+            "You, the easier way",
+            "You, with more technical skill",
+            "Built for you, first five in 14 days"
+          ],
+          [
+            "Who keeps it running",
+            "Zapier runs it. You fix what breaks",
+            "You, on your own server, or n8n on its cloud",
+            "We do"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "hidden-cost",
+      "heading": "The cost each one hides",
+      "paragraphs": [
+        "Zapier's hidden cost is the bill as you grow. Each action is a task, so a busy month needs a bigger tier. If you run out, your Zaps stop until next cycle unless pay-per-task is on, which charges 2.5 times the base rate on monthly plans.",
+        "n8n's hidden cost is time. The free edition is free because you run the server: setup, updates, backups and the fix when something stops at 2am. Even on n8n's cloud, building takes more skill than Zapier."
+      ]
+    },
+    {
+      "id": "example",
+      "heading": "For example: a financial planning practice",
+      "paragraphs": [
+        "For example, say you run a five-person financial planning practice. You want meeting notes turned into a follow-up email, documents chased before each annual review and a reminder sent when a client's paperwork is missing. Client data matters, so you'd like it off shared clouds.",
+        "Zapier can't run on your own server. n8n can, so you'd find someone to install it, build the three automations and keep it all updated. If that's a staff member, it's part of their week from now on.",
+        "On OGAC those three, plus two more, would be built for you within 14 days at no cost. They'd run in your own walled-off workspace with the AI on Boost and zero data retention, or on your own server if a client asks."
+      ]
+    },
+    {
+      "id": "when-each",
+      "heading": "When each one is the right pick",
+      "bullets": [
+        "Zapier: you want to build it yourself, quickly, and your use is light.",
+        "Zapier: you rely on an app few tools connect to. Zapier reaches over 10,000.",
+        "n8n: you have a developer who's happy to build and host it.",
+        "n8n: you want it free on your own server and have the time to run it.",
+        "OGAC: you want it built, kept running and private, without learning either tool."
+      ]
+    },
+    {
+      "id": "why-ogac",
+      "heading": "Why OGAC fits a small firm with client data",
+      "paragraphs": [
+        "OGAC gives you what owners like about n8n, private and on your own server if you want it, without the building or the server. Managed is {managedPrice} a month for your whole team, covering building, hosting and upkeep, with the AI paid in Boost credits.",
+        "Self-install is free for up to 25 people, with the code public on GitHub. Either way you describe new chores in plain words and they're built."
+      ]
+    }
+  ],
+  "sources": [
+    { "label": "Zapier's pricing page", "href": "https://zapier.com/pricing" },
+    { "label": "n8n's pricing page", "href": "https://n8n.io/pricing/" },
+    { "label": "n8n's Community edition page", "href": "https://docs.n8n.io/hosting/community-edition-features/" }
+  ],
+  "related": [
+    { "label": "Zapier or Make for a small business", "href": "/zapier-vs-make-small-business" },
+    { "label": "An n8n alternative that runs it for you", "href": "/n8n-alternative-managed" },
+    { "label": "Run a Zapier alternative on your own server", "href": "/zapier-alternative-own-server" },
+    { "label": "What hosting n8n costs", "href": "/n8n-hosting-cost" }
+  ],
+  "faq": {
+    "heading": "Questions owners ask about Zapier and n8n",
+    "items": [
+      {
+        "q": "Is n8n cheaper than Zapier?",
+        "a": "Usually. The Community edition is free on your own server, and n8n's cloud starts at €20 a month billed yearly with unlimited users. You pay in time instead: building takes more skill, and you run the server."
+      },
+      {
+        "q": "Is n8n harder than Zapier?",
+        "a": "Yes, for most owners. Zapier is built for people who've never automated anything. n8n suits someone comfortable mapping fields between steps."
+      },
+      {
+        "q": "Can I run Zapier on my own server?",
+        "a": "No. Zapier runs only in its own cloud. n8n and OGAC can both run on your own server."
+      },
+      {
+        "q": "Is there an option where nobody on my team builds it?",
+        "a": "Yes, OGAC. You name your chores on a short call, and your first five are built and running on your real work within 14 days, at no cost."
+      },
+      {
+        "q": "Can you move my Zaps or n8n automations over?",
+        "a": "Yes. Tell us what each one does and it's rebuilt for you. Those count toward your first five."
+      },
+      {
+        "q": "What does OGAC cost after the first five?",
+        "a": "{managedPrice} a month for your whole team, for building, hosting and keeping your automations running. The AI runs on Boost credits. Self-install is free for up to 25 people."
+      }
+    ]
+  },
+  "close": {
+    "heading": "Have it built instead of picking a builder",
+    "body": "Book a call and tell us the chores you'd build in Zapier or n8n. Your first five are built and running within 14 days, at no cost.",
+    "homeLink": "See how OGAC works"
+  }
+}

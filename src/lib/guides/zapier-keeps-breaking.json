@@ -1,0 +1,133 @@
+{
+  "path": "/zapier-keeps-breaking",
+  "question": "Zapier keeps breaking: how do I stop fixing my automations?",
+  "meta": {
+    "title": "Zapier Keeps Breaking: How to Stop Fixing Your Zaps",
+    "description": "Why Zaps break, how to make them break less, and how to hand the fixing to someone else. OGAC builds and keeps your automations running.",
+    "published": "2026-12-27",
+    "modified": "2026-12-27"
+  },
+  "hero": {
+    "forWho": "For owners tired of fixing Zaps at night",
+    "headline": "Zapier keeps breaking: how do I stop fixing my automations?",
+    "answer": "Most broken Zaps come from an expired app connection, a changed field or a hit task limit, and you can make them break less but never zero, so to stop fixing them, hand them over. OGAC rebuilds your first five for you in 14 days at no cost, then keeps them running for {managedPrice} a month, with the AI on Boost credits.",
+    "offer": "Your first five automations, built in 14 days, at no cost."
+  },
+  "glance": {
+    "heading": "The short version",
+    "items": [
+      "Zaps break when an app connection drops, a field changes or tasks run out.",
+      "Zapier turns off a Zap that errors on almost every run.",
+      "Fewer steps, clear alerts and a weekly look cut the breakages.",
+      "On OGAC the fixing is our job, for one monthly fee."
+    ]
+  },
+  "sections": [
+    {
+      "id": "why-zaps-break",
+      "heading": "Why your Zaps keep breaking",
+      "paragraphs": [
+        "A Zap is a chain of apps passing information along. When any link in that chain changes, the Zap stops or does the wrong thing. Here are the usual causes, several from Zapier's own help page on Zaps that aren't running:"
+      ],
+      "bullets": [
+        "An app connection expires or loses access. Zapier can turn the Zap off with the message \"Zap turned off due to an app connection issue.\"",
+        "An app changes a field or a form gets a new question, so the data no longer lands where the Zap expects it.",
+        "You hit your task limit. Zapier holds actions for every Zap on your account until the next cycle.",
+        "A Zap errors on almost every run. Zapier turns off a Zap that errors 95% of the time once it has run more than 20 times in a week.",
+        "Your plan changes, or a trial ends, and steps your new plan doesn't cover are held.",
+        "Someone edits a Zap. Editing turns it off until it's switched back on."
+      ]
+    },
+    {
+      "id": "break-less",
+      "heading": "How to make Zaps break less",
+      "paragraphs": ["You can't stop apps changing, but you can find out sooner and fix faster:"],
+      "bullets": [
+        "Keep Zaps short. Each extra step is another place to break.",
+        "Send error emails to someone who reads them, not a shared inbox nobody opens.",
+        "Look at your Zap history once a week for runs that stopped or did nothing.",
+        "Reconnect apps before passwords change, and after anyone who set them up leaves.",
+        "Keep a one-line note of what each Zap does, so whoever fixes it knows what it should do.",
+        "Leave room in your task allowance so a busy month doesn't stop everything."
+      ],
+      "outro": "Each of these takes time every week. That's the real cost of a Zap: building it once, then looking after it for good."
+    },
+    {
+      "id": "who-fixes",
+      "heading": "The question is who does the fixing",
+      "paragraphs": [
+        "On Zapier, every plan sells you the tool and the tasks. The fixing is yours. For a solo owner that means evenings. For a small team it means whoever built the Zap, who is often the busiest person in the firm.",
+        "You have three ways out. Keep fixing it yourself, with the habits above. Pay a freelancer by the hour each time something breaks. Or hand the automations to a service that builds them and keeps them running for one fee."
+      ]
+    },
+    {
+      "id": "example",
+      "heading": "For example: a small insurance brokerage",
+      "paragraphs": [
+        "For example, say you run a four-person brokerage. Your quote request Zap takes the web form, creates the client in your sheet, emails the underwriter and books a call. One Monday the form tool adds a new question and the fields shift. The Zap keeps running, putting phone numbers where names should be, and you notice on Thursday when a client asks why nobody called.",
+        "You fix it in an hour, after spending three working out what went wrong. On OGAC you'd tell us what that Zap and four others do. They'd be rebuilt for you within 14 days at no cost, and when the form changes, fixing it is our job."
+      ]
+    },
+    {
+      "id": "when-keep",
+      "heading": "When staying on Zapier makes sense",
+      "bullets": [
+        "Your Zaps are short and rarely break.",
+        "Someone on the team enjoys looking after them.",
+        "You rely on an app few tools connect to. Zapier reaches over 10,000."
+      ]
+    },
+    {
+      "id": "why-ogac",
+      "heading": "Why OGAC fits a small firm",
+      "paragraphs": [
+        "OGAC is {managedPrice} a month for your whole team. It covers building your automations, hosting them, updates and fixing whatever breaks. Your automations run in your own walled-off workspace, and the AI runs on Boost with zero data retention, paid in Boost credits as it's used.",
+        "If you'd rather run it on your own server, self-install is free for up to 25 people, and the fixing is yours again."
+      ]
+    }
+  ],
+  "sources": [
+    { "label": "Zapier's pricing page", "href": "https://zapier.com/pricing" },
+    { "label": "Zapier's help page on Zaps that aren't running", "href": "https://help.zapier.com/hc/en-us/articles/8496216132621-Zap-is-not-running" }
+  ],
+  "related": [
+    { "label": "A Zapier alternative that builds it for you", "href": "/zapier-alternative-done-for-you" },
+    { "label": "Zapier is too expensive: what to switch to", "href": "/zapier-too-expensive" },
+    { "label": "Hire someone to automate your business", "href": "/hire-someone-to-automate-business" },
+    { "label": "Done-for-you AI automation agency", "href": "/done-for-you-ai-automation-agency" }
+  ],
+  "faq": {
+    "heading": "Questions owners ask when Zaps keep breaking",
+    "items": [
+      {
+        "q": "Why does my Zap keep turning off?",
+        "a": "Usually an app connection issue, a hit task limit, or a Zap that errors on almost every run. Zapier turns off a Zap that errors 95% of the time once it has run more than 20 times in a week."
+      },
+      {
+        "q": "Why did my Zap stop without an error?",
+        "a": "Often an app changed a field, so the Zap runs but sends the wrong data or nothing at all. Look at the Zap's history for runs that did nothing."
+      },
+      {
+        "q": "How do I stop fixing Zaps myself?",
+        "a": "Hand them to someone whose job it is. On OGAC your first five automations are rebuilt for you in 14 days at no cost, and after that fixing whatever breaks is part of the {managedPrice} monthly fee."
+      },
+      {
+        "q": "Can you move my Zaps over?",
+        "a": "Yes. Tell us what each Zap does on the call and it's rebuilt for you. Those count toward your first five."
+      },
+      {
+        "q": "What does OGAC cost?",
+        "a": "{managedPrice} a month for your whole team, for building, hosting and keeping your automations running. The AI runs on Boost credits."
+      },
+      {
+        "q": "What if the first five don't work out?",
+        "a": "You walk away and pay nothing, and your Zaps are still on Zapier."
+      }
+    ]
+  },
+  "close": {
+    "heading": "Hand over the fixing",
+    "body": "Book a call and tell us the Zaps you're tired of fixing. Your first five are rebuilt and running within 14 days, at no cost.",
+    "homeLink": "See how OGAC works"
+  }
+}

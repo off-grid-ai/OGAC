@@ -1,0 +1,136 @@
+{
+  "path": "/ai-agents-for-small-business",
+  "question": "What can AI agents do for a small business?",
+  "meta": {
+    "title": "What AI Agents Can Do for a Small Business",
+    "description": "The admin AI agents take off a small team's plate, what they cost in time and money, and how OGAC builds and runs them for you with private AI.",
+    "published": "2026-12-27",
+    "modified": "2026-12-27"
+  },
+  "hero": {
+    "forWho": "For owners with a team under 10",
+    "headline": "What can AI agents do for a small business?",
+    "answer": "AI agents take over the repeat admin in your week: reading enquiries, filing client details, drafting follow-ups, chasing invoices and sending the Friday numbers. With OGAC they are built and run for you, so you never learn a tool. Your first five are built in 14 days at no cost, then {managedPrice} a month, with the AI on Boost credits.",
+    "offer": "Your first five automations, built in 14 days, at no cost."
+  },
+  "glance": {
+    "heading": "AI agents, at a glance",
+    "items": [
+      "An AI agent is a set of steps that reads, decides and acts on your behalf, the same way every time.",
+      "The best first jobs are chores you repeat every week and could explain to a new hire in five minutes.",
+      "You can build agents yourself on a builder tool, or have them built and kept running for you.",
+      "On OGAC the AI runs privately on Boost, with zero data retention."
+    ]
+  },
+  "sections": [
+    {
+      "id": "what-an-agent-is",
+      "heading": "What an AI agent is, in plain words",
+      "paragraphs": [
+        "An AI agent is a helper that does a chore from start to finish without you in the middle. It watches for something to happen, like a new email or a date on the calendar, reads what came in, works out what to do, and does it in the tools you already use.",
+        "The word gets stretched a lot. Some people mean a chatbot you type questions into. For a small business, the useful kind is quieter: it runs in the background and hands you back hours, and you only hear from it when something needs you.",
+        "ChatGPT or Claude used by hand is not an agent. You still paste each email in and copy each answer out. An agent does the pasting and the copying for you."
+      ]
+    },
+    {
+      "id": "jobs-agents-do",
+      "heading": "Jobs AI agents do well for a small team",
+      "paragraphs": [
+        "The jobs that pay back fastest are the ones you do by hand every week, the same way each time. These are the ones owners name most often:"
+      ],
+      "bullets": [
+        "Turn a new client's intake form or email into their file, with the details pulled out.",
+        "Draft the follow-up email after every sales call, from your notes.",
+        "Chase every unpaid invoice with a polite nudge at 7, 14 and 30 days.",
+        "Sort your inbox each morning and flag the emails that need you today.",
+        "Remind clients the day before every meeting.",
+        "Send the team last week's numbers every Friday."
+      ],
+      "outro": "Each one is small. Five of them together are often a day of your week."
+    },
+    {
+      "id": "what-agents-dont-do",
+      "heading": "What AI agents are bad at",
+      "paragraphs": [
+        "Agents are good at the same task done many times. They are poor at judgment calls you make once, like pricing a big job, handling an upset client or deciding who to hire. Keep those for yourself and let the agent flag them to you.",
+        "They also need a clear rule for when to stop and ask. A good agent drafts the awkward reply and waits for your yes, instead of sending it. That is how you keep control while the hours come back."
+      ]
+    },
+    {
+      "id": "ways-to-get-agents",
+      "heading": "Three ways to get AI agents, and what each costs you",
+      "paragraphs": [
+        "Every route costs money and time. The split is different on each."
+      ],
+      "table": {
+        "columns": ["", "What you pay", "Who builds it", "Who fixes it"],
+        "rows": [
+          ["ChatGPT or Claude by hand", "Your chat plan", "Nobody. You paste and copy each time.", "You"],
+          ["Agent builder you learn", "Lindy is $49.99 a month for each active user. Zapier Pro is $29.99 a month billed monthly.", "You, in your evenings", "You, when an app or a form changes"],
+          ["OGAC", "First five built in 14 days at no cost, then {managedPrice} a month for your whole team, with the AI on Boost credits", "Built for you", "Kept running for you"]
+        ]
+      },
+      "outro": "If you enjoy building and your chores are simple, a builder tool can cost less in dollars. If your evenings are the scarce thing, having agents built for you costs less overall."
+    },
+    {
+      "id": "example",
+      "heading": "For example: a five-person consultancy",
+      "paragraphs": [
+        "For example, picture a consultancy of five where the owner spends Sunday night on admin. New enquiries sit in the inbox until Monday. Follow-ups after calls go out late or not at all. Invoices get chased when someone remembers.",
+        "On a short call the owner names five chores: intake, call follow-ups, invoice chasing, meeting reminders and the Friday numbers. Within 14 days those five run on the firm's real work. New clients hear back the same day, follow-ups are drafted for the owner to approve, and overdue invoices get nudged on schedule. Sunday night goes back to the owner."
+      ]
+    },
+    {
+      "id": "why-ogac",
+      "heading": "Why OGAC fits a small team that holds client data",
+      "paragraphs": [
+        "Most agent tools hand you a builder and expect you to do the rest. OGAC is done for you: you describe the busywork in plain words, it gets built, hosted and fixed when it breaks, for one monthly fee that stays the same as you add more.",
+        "If your clients trust you with money, health or legal matters, where the AI runs matters. On OGAC the AI runs on Boost, our private AI, with zero data retention, so no AI company keeps what your clients tell you or trains on it. Your workspace is walled off from every other customer. If you'd rather run it on your own server, self-install is free for up to 25 people."
+      ]
+    }
+  ],
+  "sources": [
+    { "label": "Lindy's pricing page", "href": "https://www.lindy.ai/pricing" },
+    { "label": "Zapier's pricing page", "href": "https://zapier.com/pricing" }
+  ],
+  "related": [
+    { "label": "The best AI agents for a small business", "href": "/best-ai-agents-small-business" },
+    { "label": "Build your own AI agents or have them built", "href": "/building-ai-agents-small-business" },
+    { "label": "Real chores by kind of business", "href": "/pick-your-first-five" },
+    { "label": "AI automation for a small business", "href": "/ai-automation-for-small-business" }
+  ],
+  "faq": {
+    "heading": "Questions owners ask about AI agents",
+    "items": [
+      {
+        "q": "What is an AI agent for a small business?",
+        "a": "A helper that does one chore from start to finish on its own, like turning an enquiry into a client file and replying. It runs in the background and flags you only when something needs you."
+      },
+      {
+        "q": "Which chore should my first AI agent do?",
+        "a": "One you repeat every week, the same way each time, that you could explain to a new hire in five minutes. Client intake, call follow-ups and invoice chasing are common first picks."
+      },
+      {
+        "q": "Do I need to know how to code?",
+        "a": "Not on OGAC. You describe the chore on a call, or in plain words later, and it gets built for you."
+      },
+      {
+        "q": "Will an AI agent send things without asking me?",
+        "a": "Only if you want it to. For anything sensitive, the agent drafts and waits for your yes. Routine messages, like meeting reminders, can go out on their own."
+      },
+      {
+        "q": "What does OGAC cost?",
+        "a": "Your first five automations are built in 14 days at no cost. After that, {managedPrice} a month covers building, hosting, updates and fixes for your whole team. The AI runs privately on Boost, paid for in Boost credits."
+      },
+      {
+        "q": "Is my clients' data safe with AI agents?",
+        "a": "It depends where the AI runs. On OGAC it runs on Boost with zero data retention, in your own walled-off workspace, so no AI company keeps it or trains on it."
+      }
+    ]
+  },
+  "close": {
+    "heading": "Get your first five AI agents built for you",
+    "body": "Book a call and tell us the chores that eat your week. Five are built at no cost within 14 days. After that, one monthly fee covers building, hosting and upkeep, with the AI on Boost credits.",
+    "homeLink": "See how OGAC works"
+  }
+}

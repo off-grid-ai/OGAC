@@ -1,0 +1,128 @@
+{
+  "path": "/ai-automation-services-small-business",
+  "question": "What do AI automation services for a small business include?",
+  "meta": {
+    "title": "AI Automation Services for a Small Business",
+    "description": "What an AI automation service should include, from setup to upkeep, and what to ask before you sign. OGAC builds your first five in 14 days at no cost.",
+    "published": "2026-12-27",
+    "modified": "2026-12-27"
+  },
+  "hero": {
+    "forWho": "For owners with a team under 10",
+    "headline": "What do AI automation services for a small business include?",
+    "answer": "A good AI automation service finds your busywork, builds the automations, connects them to your tools, hosts them and fixes them when something changes. OGAC does all of that for {managedPrice} a month, with the AI on Boost credits. Setup costs nothing: your first five are built in 14 days at no cost.",
+    "offer": "Your first five automations, built in 14 days, at no cost."
+  },
+  "glance": {
+    "heading": "At a glance",
+    "items": [
+      "Setup is the visible part. Upkeep is where most services differ.",
+      "Ask who fixes it, how fast, and what it costs.",
+      "Ask where your clients' data goes and which AI sees it.",
+      "OGAC covers setup, hosting and upkeep for one monthly fee."
+    ]
+  },
+  "sections": [
+    {
+      "id": "what-a-service-covers",
+      "heading": "What a full service covers",
+      "paragraphs": ["An AI automation service should take a chore from your head to running on its own, and keep it running. That means six jobs:"],
+      "bullets": [
+        "Finding the work: a call to list your busywork and pick what gives the most hours back.",
+        "Building: turning each chore into steps, with AI where it needs reading or drafting.",
+        "Connecting: hooking it up to your email, calendar, files and the apps you already use.",
+        "Testing on real work: running it on your actual clients and invoices before you rely on it.",
+        "Hosting: somewhere for it to run every day, safely, without you looking after a server.",
+        "Upkeep: watching for failures, fixing what breaks and building the next chore you ask for."
+      ],
+      "outro": "Many offers cover the first four and stop. The last two decide whether you still have working automations in six months."
+    },
+    {
+      "id": "setup-vs-upkeep",
+      "heading": "Setup is a project. Upkeep never ends.",
+      "paragraphs": [
+        "AI automation setup for a small business is the part everyone quotes for: a few weeks of building, then a handover. It feels finished on the day it goes live.",
+        "Then real life starts. An app changes a field, a login expires, a client sends a form in a new format, or you change how you do the job. Each one can stop an automation quietly. If upkeep isn't part of the service, you either learn to fix it yourself or pay again every time.",
+        "So when you compare services, look past the setup price. Ask what happens in month three."
+      ]
+    },
+    {
+      "id": "how-services-charge",
+      "heading": "How services usually charge",
+      "paragraphs": [
+        "Freelancers often charge by the hour, for the build and again for each fix. Agencies tend to quote a setup fee for the project, sometimes with a monthly retainer for support on top. Some sell training so your team can maintain it.",
+        "Underneath any of these, you may also pay for the automation tool itself and for the AI it uses. Ask whether those bills are in the quote or land on your card separately."
+      ]
+    },
+    {
+      "id": "questions-to-ask",
+      "heading": "Questions to ask before you sign",
+      "paragraphs": ["Put these to any service, including us:"],
+      "bullets": [
+        "Will I see it working on my real work before I pay?",
+        "Who fixes it when it breaks, and is that in the price?",
+        "Can I add new automations later, and what does each one cost?",
+        "Where do my clients' details go, and does the AI company keep them?",
+        "Which tools and bills sit underneath, and who pays for them?",
+        "What happens to my automations if I leave?"
+      ]
+    },
+    {
+      "id": "for-example",
+      "heading": "For example: a broker's renewals",
+      "paragraphs": [
+        "For example, an insurance broker with four staff wants renewal reminders automated. A one-off setup gets reminders going out 60 days before each policy runs out, with the client's current terms. It works well for two months.",
+        "Then the broker's client list moves to a new spreadsheet, and the reminders stop. Nobody notices until a client renews elsewhere. With upkeep in the service, the change is spotted and fixed. Without it, the broker is back to doing renewals by hand, or paying for another fix."
+      ]
+    },
+    {
+      "id": "why-ogac",
+      "heading": "What the OGAC service includes",
+      "paragraphs": [
+        "OGAC is built for owners with a team under 10 who hold client data. On a short call you walk us through your busywork. Your first five automations are built, connected to the tools you already use and running on your real work within 14 days, at no cost.",
+        "If they earn their keep, Managed is {managedPrice} a month for your whole team. That covers building, hosting, setup, updates and fixing whatever breaks, plus every new automation you ask for. The AI runs privately on Boost, paid for in Boost credits, with zero data retention, in your own walled-off workspace. Rather run it yourself? Self-install on your own server is free for up to 25 people."
+      ]
+    }
+  ],
+  "sources": [],
+  "related": [
+    { "label": "Done-for-you AI automation for a small agency", "href": "/done-for-you-ai-automation-agency" },
+    { "label": "How much an AI automation agency costs", "href": "/ai-automation-agency-cost" },
+    { "label": "Who builds private AI automations for a small firm", "href": "/who-builds-private-ai-automations-small-firm" },
+    { "label": "Hire someone to automate your business", "href": "/hire-someone-to-automate-business" }
+  ],
+  "faq": {
+    "heading": "Questions owners ask about AI automation services",
+    "items": [
+      {
+        "q": "What do AI automation services include?",
+        "a": "Finding your busywork, building the automations, connecting them to your tools, testing them on real work, hosting them and fixing them when something changes. OGAC covers all of it for {managedPrice} a month."
+      },
+      {
+        "q": "How long does setup take?",
+        "a": "With OGAC, your first five automations are running on your real work within 14 days of the call, at no cost."
+      },
+      {
+        "q": "Is there a setup fee?",
+        "a": "Not with OGAC. Your first five are built at no cost. You only pay {managedPrice} a month if you stay on Managed, with the AI on Boost credits."
+      },
+      {
+        "q": "Who fixes things when they break?",
+        "a": "On OGAC Managed, fixing whatever breaks is part of the monthly fee. You don't pay per fix."
+      },
+      {
+        "q": "Can you rebuild automations I already have?",
+        "a": "Yes. Tell us what your current tools do on the call and they're rebuilt for you. Moving them over counts toward your first five."
+      },
+      {
+        "q": "Is my clients' data safe with a service?",
+        "a": "Ask every service where it goes. With OGAC your workspace is walled off from everyone else's, and the AI runs on Boost with zero data retention."
+      }
+    ]
+  },
+  "close": {
+    "heading": "Get the whole service, starting at no cost",
+    "body": "Book a call and tell us the chores your team keeps doing by hand. Your first five are built at no cost, and you see them run before you pay a thing.",
+    "homeLink": "See how OGAC works"
+  }
+}

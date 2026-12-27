@@ -1,0 +1,159 @@
+{
+  "path": "/private-server-for-ai",
+  "question": "Should a small business run AI on its own private server?",
+  "meta": {
+    "title": "Should a Small Business Run AI on Its Own Server?",
+    "description": "When a private server for AI makes sense for a small business, what it costs in hardware and hours, and how OGAC gives you private AI either way.",
+    "published": "2026-12-27",
+    "modified": "2026-12-27"
+  },
+  "hero": {
+    "forWho": "For owners who want AI but don't want client data leaving the firm",
+    "headline": "Should a small business run AI on its own private server?",
+    "answer": "Only if a client insists or you have someone technical with time to spare. For most small firms, OGAC is the simpler route: private AI on Boost with zero data retention, in your own walled-off workspace. Your first five automations are built in 14 days at no cost, then it's {managedPrice} a month.",
+    "offer": "Your first five automations, built in 14 days, at no cost."
+  },
+  "glance": {
+    "heading": "At a glance",
+    "items": [
+      "Your own server keeps every file in your hands, and every problem too.",
+      "Good AI on your own machine needs costly hardware.",
+      "Private AI in the cloud can keep nothing and train on nothing.",
+      "OGAC runs either way: Managed, or free on your own server for up to 25 people."
+    ]
+  },
+  "sections": [
+    {
+      "id": "what-it-involves",
+      "heading": "What running AI on your own server involves",
+      "paragraphs": [
+        "There are two parts. The AI model itself, which needs a computer strong enough to run it at a useful speed, usually with a powerful graphics card. And the software around it, which turns that model into something your team can use for real chores.",
+        "Both need someone to set them up, update them, back them up and fix them. The models you can download and run yourself are free, but the bigger, smarter ones need costlier machines. A server in a cupboard also needs power, cooling and a plan for when it breaks."
+      ]
+    },
+    {
+      "id": "compare",
+      "heading": "Your own server or private AI in the cloud",
+      "table": {
+        "columns": [
+          "",
+          "Your own server",
+          "Private AI in the cloud"
+        ],
+        "rows": [
+          [
+            "Where client data sits",
+            "In your building, on your machine",
+            "With the provider, under its terms"
+          ],
+          [
+            "Training on your data",
+            "None, it's your machine",
+            "None, if the terms say so in writing"
+          ],
+          [
+            "Upfront cost",
+            "Hardware that can run AI well",
+            "Nothing to buy"
+          ],
+          [
+            "Ongoing work",
+            "Updates, backups, security and repairs, all yours",
+            "The provider's job"
+          ],
+          [
+            "How smart the AI is",
+            "Limited by the machine you can afford",
+            "Not limited by your hardware"
+          ],
+          [
+            "Who it suits",
+            "Firms with a technical person and a client who demands it",
+            "Most small firms that hold client data"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "when-own-server",
+      "heading": "When your own server is the right call",
+      "bullets": [
+        "A client contract says their data must never leave a machine you control.",
+        "Someone on your team has run servers before and wants the job.",
+        "You already own suitable hardware.",
+        "Your rules or your insurer ask for it in writing."
+      ],
+      "outro": "If two or more of these fit, a private server is worth pricing up properly."
+    },
+    {
+      "id": "example",
+      "heading": "An example: a five-person law practice",
+      "paragraphs": [
+        "For example, say a five-person law practice wants AI to sort the inbox, draft engagement letters and chase clients for documents. Buying a server means choosing hardware, installing a model and building the automations on top, then keeping all of it running between matters. That's weeks of work for someone, and the risk sits with whoever set it up.",
+        "Private AI in the cloud gets the same chores done with client data kept by no AI company. If one client later insists on their own server, the practice can move that work there."
+      ]
+    },
+    {
+      "id": "ogac-both",
+      "heading": "OGAC works either way",
+      "paragraphs": [
+        "On Managed, OGAC builds your automations and runs them in your own walled-off workspace, apart from every other customer. The AI runs on Boost, our private AI, with zero data retention, so no AI company keeps what your clients tell you or trains on it. It's {managedPrice} a month for building, hosting and upkeep, with the AI paid for in Boost credits.",
+        "On self-install, OGAC runs on your own server and client data never leaves it. It's free for up to 25 people, the code is public on GitHub, and you set it up and keep it running."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "OpenAI: business data privacy",
+      "href": "https://openai.com/business-data/"
+    },
+    {
+      "label": "Anthropic's commercial terms",
+      "href": "https://www.anthropic.com/legal/commercial-terms"
+    }
+  ],
+  "related": [
+    {
+      "label": "How a small company can use AI privately",
+      "href": "/private-ai-for-companies"
+    },
+    {
+      "label": "Is it safe to put client data into AI tools?",
+      "href": "/client-data-ai-tools-checklist"
+    },
+    {
+      "label": "Private AI automation for a law firm",
+      "href": "/private-ai-automation-law-firm"
+    }
+  ],
+  "faq": {
+    "heading": "Questions owners ask about a private server for AI",
+    "items": [
+      {
+        "q": "Is a private server the most secure way to use AI?",
+        "a": "It keeps data in your building, but only stays secure if someone keeps it updated and backed up. A well-run cloud service with zero data retention is often safer than a server nobody looks after."
+      },
+      {
+        "q": "What hardware do I need to run AI myself?",
+        "a": "A computer strong enough to run the model at a useful speed, usually with a powerful graphics card. The bigger the model, the costlier the machine."
+      },
+      {
+        "q": "Can AI in the cloud be private?",
+        "a": "Yes, when the provider doesn't train on your data and keeps nothing, or keeps it only briefly under stated terms. Boost, the AI behind OGAC, has zero data retention."
+      },
+      {
+        "q": "Can OGAC run on my own server?",
+        "a": "Yes. Self-install is free for up to 25 people, and client data never leaves your server. You set it up and keep it running."
+      },
+      {
+        "q": "What does OGAC Managed cost?",
+        "a": "Your first five automations are built in 14 days at no cost. Then it's {managedPrice} a month for your whole team, with the AI on Boost credits."
+      }
+    ]
+  },
+  "close": {
+    "heading": "Private AI, without a server to babysit",
+    "body": "Book a call and name the chores you'd hand over first. Your first five automations will be running in your own private workspace within 14 days, at no cost.",
+    "homeLink": "See how OGAC works"
+  }
+}

@@ -1,0 +1,131 @@
+{
+  "path": "/n8n-alternatives-open-source",
+  "question": "What are the best open source n8n alternatives?",
+  "meta": {
+    "title": "Open Source n8n Alternatives for a Small Team",
+    "description": "The open source n8n alternatives, their licenses, what running one on your own server takes, and when OGAC building and running it for you fits better.",
+    "published": "2026-12-27",
+    "modified": "2026-12-27"
+  },
+  "hero": {
+    "forWho": "For owners who want automations on their own server, with code anyone can read",
+    "headline": "What are the best open source n8n alternatives?",
+    "answer": "Activepieces, Windmill, Automatisch and Huginn are the best known, each free to run on your own server if you set it up and keep it running. OGAC is the other route: public code on GitHub, free on your own server for up to 25 people, or built and run for you. Your first five automations are built in 14 days at no cost, then it's {managedPrice} a month.",
+    "offer": "Your first five automations, built in 14 days, at no cost."
+  },
+  "glance": {
+    "heading": "At a glance",
+    "items": [
+      "n8n calls itself fair-code, not open source: its code is public, with limits on use.",
+      "Activepieces and Huginn use the MIT license. Windmill and Automatisch use AGPL.",
+      "Every one of them is free to download. The server and the hours are not.",
+      "OGAC is free on your own server for up to 25 people, or built and run for you."
+    ]
+  },
+  "sections": [
+    {
+      "id": "is-n8n-open-source",
+      "heading": "First, is n8n itself open source?",
+      "paragraphs": [
+        "Not in the strict sense. n8n's own GitHub page calls it fair-code, shared under its Sustainable Use License and a separate paid license. The code is public and you can run it on your own server, but the license limits what you can do with it, such as selling it as a service.",
+        "For a small firm running its own admin, that limit rarely matters. It matters if you want a license your lawyer already knows, or if you plan to build something on top of it to sell. That's when people go looking for an alternative with a standard open source license."
+      ]
+    },
+    {
+      "id": "the-options",
+      "heading": "The open source n8n alternatives, side by side",
+      "paragraphs": [
+        "Each of these is free to download from GitHub. The license column comes from each project's own page. What none of them includes is someone to set it up, build your automations or fix them when an app changes."
+      ],
+      "table": {
+        "columns": ["Tool", "License", "Best for"],
+        "rows": [
+          ["Activepieces", "MIT for the community edition. Extra features sit under a paid license.", "Owners who want something close to n8n, with a visual builder, on their own server"],
+          ["Windmill", "AGPLv3, with paid licenses for reselling", "Teams with a developer who writes scripts in Python or TypeScript"],
+          ["Automatisch", "AGPL-3.0 for the community edition, with a paid edition", "Connecting common business apps on a server you control"],
+          ["Huginn", "MIT", "Technical people who want agents that watch the web and act on it"],
+          ["OGAC", "Public code on GitHub, free on your own server for up to 25 people", "Owners who want the automations built for them, on their server or run for them"]
+        ]
+      },
+      "outro": "Read each license yourself before you build on it. The short version above is no substitute for the full text."
+    },
+    {
+      "id": "what-it-takes",
+      "heading": "What running one on your own server takes",
+      "paragraphs": [
+        "Free software still needs a home. n8n's own production guide is a fair picture of what any of these asks for: a 64-bit Linux server, Docker, a PostgreSQL database, storage that survives a restart, a domain name, a security certificate, a firewall and a backup plan. It also warns not to put the app straight on the internet, so you add a reverse proxy in front.",
+        "Then come the parts that never end. Updates arrive and need applying. Backups need testing. When an app you connect changes how it sends data, an automation can stop quietly, and someone has to notice and fix it.",
+        "For example, say a five-person consultancy runs Activepieces on a small rented server. The software costs nothing. The partner who set it up spends a weekend on the first install, then an evening here and there on updates and fixes. If that partner enjoys it, that's a good trade. If their hours are worth more with clients, it isn't."
+      ]
+    },
+    {
+      "id": "when-open-source-wins",
+      "heading": "When an open source tool is the right pick",
+      "bullets": [
+        "Someone on your team enjoys building and has the hours to keep a server running.",
+        "You want to change the code itself, not only use it.",
+        "You need a standard license for a product you plan to build and sell.",
+        "You have one or two simple automations and a spare server already."
+      ],
+      "outro": "If none of those sound like you, the free download is the cheap part, and your time is the real price."
+    },
+    {
+      "id": "where-ogac-fits",
+      "heading": "Where OGAC fits for a small team with client data",
+      "paragraphs": [
+        "Most owners searching for open source want two things: data that stays private, and no bill that grows with every run. OGAC gives you both without making you the person who runs the server.",
+        "On self-install, OGAC runs on your own server and client data never leaves it. It's free for up to 25 people, and the code is public on GitHub, so anyone you trust can read what it does.",
+        "On Managed, we build, host and keep your automations running for {managedPrice} a month. Your firm gets its own walled-off workspace, and the AI runs on Boost, our private AI, with zero data retention, paid for in Boost credits. You describe a chore in plain words and it's built for you, with no builder to learn."
+      ]
+    }
+  ],
+  "sources": [
+    { "label": "n8n on GitHub, with its license", "href": "https://github.com/n8n-io/n8n" },
+    { "label": "n8n's pricing page", "href": "https://n8n.io/pricing/" },
+    { "label": "n8n's production requirements", "href": "https://docs.n8n.io/deploy/host-n8n/install-options/production-requirements" },
+    { "label": "Activepieces on GitHub", "href": "https://github.com/activepieces/activepieces" },
+    { "label": "Windmill on GitHub", "href": "https://github.com/windmill-labs/windmill" },
+    { "label": "Automatisch on GitHub", "href": "https://github.com/automatisch/automatisch" },
+    { "label": "Huginn on GitHub", "href": "https://github.com/huginn/huginn" }
+  ],
+  "related": [
+    { "label": "A free n8n alternative for a small business", "href": "/free-n8n-alternative" },
+    { "label": "What you need to host n8n yourself", "href": "/n8n-hosting-requirements" },
+    { "label": "How much it costs to host n8n", "href": "/n8n-hosting-cost" },
+    { "label": "An n8n alternative that runs it for you", "href": "/n8n-alternative-managed" }
+  ],
+  "faq": {
+    "heading": "Questions owners ask about open source n8n alternatives",
+    "items": [
+      {
+        "q": "Is n8n open source?",
+        "a": "n8n calls itself fair-code. Its code is public and you can run it on your own server, but its Sustainable Use License limits some uses, such as selling it as a service. It isn't open source in the strict sense."
+      },
+      {
+        "q": "What is the closest open source alternative to n8n?",
+        "a": "Activepieces is the closest for most owners. It has a visual builder like n8n, and its community edition uses the MIT license, though some extra features need a paid license."
+      },
+      {
+        "q": "Are open source automation tools really free?",
+        "a": "The software is free. You still pay for a server, and someone spends hours setting it up, applying updates, testing backups and fixing automations when an app changes. The AI the automations call usually costs extra too."
+      },
+      {
+        "q": "Is OGAC open source?",
+        "a": "OGAC's code is public on GitHub, so anyone can read it, and self-install on your own server is free for up to 25 people. Read the license in the repository for the exact terms."
+      },
+      {
+        "q": "Can I have my data on my own server without running it myself?",
+        "a": "Not quite. A server you own needs someone to look after it. The middle ground is Managed: your own walled-off workspace that we run, with the AI on Boost keeping nothing your clients tell you."
+      },
+      {
+        "q": "What does OGAC cost?",
+        "a": "Your first five automations are built in 14 days at no cost. After that, Managed is {managedPrice} a month for your whole team, with the AI on Boost credits. Self-install is free for up to 25 people."
+      }
+    ]
+  },
+  "close": {
+    "heading": "Keep the privacy, skip the server work",
+    "body": "Book a call and name the chores you'd hand over first. Your first five automations will be built and running on your real work within 14 days, at no cost.",
+    "homeLink": "See how OGAC works"
+  }
+}

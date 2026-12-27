@@ -1,0 +1,122 @@
+{
+  "path": "/hire-someone-to-automate-business",
+  "question": "Who do I hire to automate my business?",
+  "meta": {
+    "title": "Who Do I Hire to Automate My Business?",
+    "description": "Freelancer, agency, an in-house hire or a done-for-you service: who to hire to automate a small business, what each costs, and where OGAC fits.",
+    "published": "2026-12-27",
+    "modified": "2026-12-27"
+  },
+  "hero": {
+    "forWho": "For owners ready to pay someone to take the busywork away",
+    "headline": "Who do I hire to automate my business?",
+    "answer": "For a team under 10, hire someone who builds your automations and keeps them running, so you're never left fixing them. OGAC does both for one monthly fee. Your first five automations are built in 14 days at no cost, then {managedPrice} a month for your whole team, with the AI on Boost credits. A freelancer suits a single one-off job.",
+    "offer": "Your first five automations, built in 14 days, at no cost."
+  },
+  "glance": {
+    "heading": "Who to hire, at a glance",
+    "items": [
+      "A freelancer builds one thing for a project fee. Upkeep is usually on you.",
+      "An agency or consultant maps and builds more, for a bigger project fee or retainer.",
+      "An in-house hire costs a salary and knows your business best.",
+      "A done-for-you service like OGAC builds and keeps it running for a monthly fee."
+    ]
+  },
+  "sections": [
+    {
+      "id": "four-choices",
+      "heading": "The four people you could hire",
+      "table": {
+        "columns": ["", "How you pay", "Who keeps it running", "Best for"],
+        "rows": [
+          ["Freelancer", "A project fee or hourly rate", "You, or the freelancer again for another fee", "One clear job you can describe fully"],
+          ["Automation agency or consultant", "A project fee, often with a retainer for upkeep", "The agency, if you keep paying the retainer", "Larger firms with many processes to map"],
+          ["Someone in-house", "A salary", "That person, until they leave", "Firms big enough to keep them busy full time"],
+          ["OGAC", "First five built in 14 days at no cost, then {managedPrice} a month for your whole team, with the AI on Boost credits", "OGAC, as part of the monthly fee", "Teams under 10 with client data"]
+        ]
+      }
+    },
+    {
+      "id": "questions-to-ask",
+      "heading": "Questions to ask anyone before you hire them",
+      "paragraphs": [
+        "Whoever you talk to, these answers tell you what you're really buying:"
+      ],
+      "bullets": [
+        "Who fixes it when an app, a form or a price changes, and what does that cost?",
+        "Will I own it, and can someone else take it over if you stop?",
+        "Where does the AI run, and does it keep what my clients tell it?",
+        "What do I have to learn or look after myself?",
+        "When will the first automation run on my real work, not in a demo?",
+        "What happens if it doesn't save me time?"
+      ],
+      "outro": "If the answer to the first question is \"you\", you're buying a build and keeping the upkeep."
+    },
+    {
+      "id": "when-freelancer-wins",
+      "heading": "When a freelancer or agency is the better pick",
+      "paragraphs": [
+        "A freelancer is a good fit for one well-defined job, like moving a spreadsheet into a new tool, especially if you or someone on your team is happy to keep it running afterwards.",
+        "A larger agency or consultant fits a bigger firm with many departments and processes to map, where a long discovery phase pays for itself. And if you have enough automation work to fill someone's week, an in-house hire will know your business better than anyone outside it.",
+        "For a team under 10 that wants five to ten chores gone and never wants to think about them again, a monthly service is usually the better fit."
+      ]
+    },
+    {
+      "id": "example",
+      "heading": "For example: a small brokerage that tried a freelancer",
+      "paragraphs": [
+        "For example, a five-person brokerage pays a freelancer to build a lead-to-client-file automation. It works for a few months. Then the web form changes, leads stop arriving in the client list, and nobody notices for two weeks. The freelancer is booked up, so the owner spends a weekend trying to fix it.",
+        "On OGAC, the owner names that chore and four others on a call, like renewal reminders and the Friday numbers. All five run on real work within 14 days, at no cost. When the form changes again, it's fixed as part of the monthly fee, and the owner finds out after the fact."
+      ]
+    },
+    {
+      "id": "why-ogac",
+      "heading": "Why OGAC fits a team under 10 with client data",
+      "paragraphs": [
+        "OGAC is the hire who builds it and stays. You describe the busywork in plain words, it gets built and hosted, and it gets fixed when it breaks. One monthly fee covers as many automations as you add. If you already have Zaps or scenarios, tell us what they do and they're rebuilt for you.",
+        "The AI runs on Boost, our private AI, with zero data retention, in a workspace walled off from every other customer. Behind it is Wednesday, the team behind Off Grid AI, which over a hundred thousand people have downloaded. The code is public on GitHub, and self-install on your own server is free for up to 25 people."
+      ]
+    }
+  ],
+  "sources": [],
+  "related": [
+    { "label": "What an AI automation agency costs", "href": "/ai-automation-agency-cost" },
+    { "label": "Do you need a local AI automation agency?", "href": "/ai-automation-agency-near-me" },
+    { "label": "Hiring an AI automation consultant", "href": "/ai-automation-consultant" },
+    { "label": "Build your own AI agents or have them built", "href": "/building-ai-agents-small-business" }
+  ],
+  "faq": {
+    "heading": "Questions owners ask before hiring someone to automate",
+    "items": [
+      {
+        "q": "Who can automate my business processes?",
+        "a": "A freelancer, an automation agency or consultant, someone in-house, or a done-for-you service like OGAC. The big difference is who keeps it running after it's built."
+      },
+      {
+        "q": "Should I hire a freelancer to build my automations?",
+        "a": "For one clear job, yes, if you're happy to keep it running yourself. For several chores you never want to look at again, a monthly service fits better."
+      },
+      {
+        "q": "What do I need to prepare before hiring someone?",
+        "a": "A list of the chores you repeat every week and roughly how long each takes. On OGAC, that list is all you bring to the call."
+      },
+      {
+        "q": "Can you take over automations someone else built?",
+        "a": "Yes. Tell us what they do and they're rebuilt for you, and they count toward your first five."
+      },
+      {
+        "q": "What does OGAC cost?",
+        "a": "Your first five automations are built in 14 days at no cost. After that, {managedPrice} a month covers building, hosting, updates and fixes for your whole team. The AI runs on Boost, paid for in Boost credits."
+      },
+      {
+        "q": "What if the automations don't work for my business?",
+        "a": "If your first five don't earn their keep in the 14 days, you walk away and pay nothing."
+      }
+    ]
+  },
+  "close": {
+    "heading": "Hire the team that builds it and keeps it running",
+    "body": "Book a call and bring your list of chores. Five are built at no cost within 14 days. After that, one monthly fee covers building, hosting and upkeep, with the AI on Boost credits.",
+    "homeLink": "See how OGAC works"
+  }
+}

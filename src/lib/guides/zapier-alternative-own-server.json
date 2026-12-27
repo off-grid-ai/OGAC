@@ -1,0 +1,153 @@
+{
+  "path": "/zapier-alternative-own-server",
+  "question": "What's a Zapier alternative I can run on my own server?",
+  "meta": {
+    "title": "A Zapier Alternative You Can Run on Your Own Server",
+    "description": "Zapier only runs in its own cloud. Here are the alternatives you can run on your own server, and what it takes. OGAC self-install is free for up to 25 people.",
+    "published": "2026-12-27",
+    "modified": "2026-12-27"
+  },
+  "hero": {
+    "forWho": "For owners who want client data on their own server",
+    "headline": "What's a Zapier alternative I can run on my own server?",
+    "answer": "You can't put Zapier on your own server, so you need a tool built for it. OGAC installs on your own server for free for up to 25 people, and n8n has a free Community edition. Or OGAC builds your first five automations in 14 days at no cost and runs them in a private workspace for {managedPrice} a month.",
+    "offer": "Your first five automations, built in 14 days, at no cost."
+  },
+  "glance": {
+    "heading": "The short version",
+    "items": [
+      "Zapier runs only in Zapier's cloud. There's no version for your own server.",
+      "n8n's Community edition and OGAC's self-install both run on your own server.",
+      "On your own server you set it up, update it, back it up and fix it.",
+      "OGAC Managed gives you a walled-off workspace and private AI, with nothing to run."
+    ]
+  },
+  "sections": [
+    {
+      "id": "can-you",
+      "heading": "Can you run Zapier on your own server?",
+      "paragraphs": [
+        "No. Zapier runs in its own cloud, and your Zaps, and the logins to every app you connect, live there. There's no version you can install yourself, on any plan.",
+        "So if a client, a regulator or your own rules say the data has to stay on a server you control, you need a different tool. Two that run on your own server are n8n and OGAC."
+      ]
+    },
+    {
+      "id": "options",
+      "heading": "The options, side by side",
+      "paragraphs": [
+        "Here is what each one gives you on your own server. Rival figures come from each tool's own pricing page."
+      ],
+      "table": {
+        "columns": ["", "On your own server", "What it costs", "Who builds the automations"],
+        "rows": [
+          [
+            "Zapier",
+            "Not possible. Zapier's cloud only",
+            "Pro from $19.99 a month billed yearly",
+            "You do"
+          ],
+          [
+            "n8n",
+            "The Community edition, with code on GitHub",
+            "Free, or €667 a month billed yearly for Business, which runs on your own server only",
+            "You do"
+          ],
+          [
+            "OGAC self-install",
+            "The whole product, with code public on GitHub",
+            "Free for up to 25 people",
+            "You describe it in plain words"
+          ],
+          [
+            "OGAC Managed",
+            "No server for you. Your own walled-off workspace instead",
+            "{managedPrice} a month, with the AI on Boost credits",
+            "Built for you, first five in 14 days"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "what-it-takes",
+      "heading": "What running it yourself really takes",
+      "paragraphs": [
+        "The software is free. The job around it isn't. Someone has to pick and pay for a server, install the tool, keep it updated, take backups and watch for anything that stops.",
+        "Then there's the AI. If your automations read emails or write drafts, they pass text to an AI model. On your own server you still have to decide where that model runs, and whether the company behind it keeps what it reads.",
+        "If you have someone on the team who likes this work, it's a fair trade. If that someone is you, at night, the free price costs you evenings."
+      ]
+    },
+    {
+      "id": "example",
+      "heading": "For example: a small law practice",
+      "paragraphs": [
+        "For example, say you run a four-person law practice. A client asks that their files never sit on a tool you don't control. You want new matters opened from the intake form, documents chased before each meeting and a weekly status note sent to each client.",
+        "On n8n you'd install the Community edition on a server, build the three automations step by step, connect your email and files, and keep it all running. On OGAC self-install you'd install it on your server and describe each chore in plain words.",
+        "Or you'd skip the server. On OGAC Managed those three, plus two more, would be built for you within 14 days at no cost, running in your own walled-off workspace with the AI on Boost and zero data retention."
+      ]
+    },
+    {
+      "id": "licence",
+      "heading": "If you searched for open source",
+      "paragraphs": [
+        "Both n8n and OGAC put their code on GitHub, so you or your IT person can read it before you trust it with client data. OGAC's code is public under a source-available licence. Read the licence of any tool before you build your business on it, so you know what you're allowed to change and resell."
+      ]
+    },
+    {
+      "id": "when-server",
+      "heading": "When your own server is the right pick",
+      "paragraphs": ["Run it yourself if:"],
+      "bullets": [
+        "A client contract says their data must stay on a server you control.",
+        "You have someone on the team who can install, update and back up a server.",
+        "You'd rather spend time than money, and your team is under 25 people.",
+        "You want to read and change the code yourself."
+      ],
+      "outro": "If none of those is you, Managed gives you the privacy without the server: a walled-off workspace, private AI on Boost credits and nothing to look after."
+    }
+  ],
+  "sources": [
+    { "label": "Zapier's pricing page", "href": "https://zapier.com/pricing" },
+    { "label": "n8n's pricing page", "href": "https://n8n.io/pricing/" },
+    { "label": "n8n's Community edition page", "href": "https://docs.n8n.io/hosting/community-edition-features/" }
+  ],
+  "related": [
+    { "label": "A Zapier alternative that builds it for you", "href": "/zapier-alternative-done-for-you" },
+    { "label": "What hosting n8n costs", "href": "/n8n-hosting-cost" },
+    { "label": "An n8n alternative that runs it for you", "href": "/n8n-alternative-managed" },
+    { "label": "A private server for AI", "href": "/private-server-for-ai" }
+  ],
+  "faq": {
+    "heading": "Questions owners ask about running it themselves",
+    "items": [
+      {
+        "q": "Can you run Zapier on your own server?",
+        "a": "No. Zapier runs only in its own cloud, on every plan. To keep automations on your own server you need a tool like n8n or OGAC."
+      },
+      {
+        "q": "Is there an open source Zapier alternative?",
+        "a": "n8n and OGAC both put their code on GitHub and both run on your own server. OGAC's code is public under a source-available licence, and self-install is free for up to 25 people."
+      },
+      {
+        "q": "How much does it cost to run OGAC on my own server?",
+        "a": "Self-install is free for up to 25 people. You pay for your own server and the time to set it up and keep it running."
+      },
+      {
+        "q": "Do I need a server to keep client data private?",
+        "a": "No. On OGAC Managed your automations run in your own walled-off workspace, and the AI runs on Boost with zero data retention, so no AI company keeps what your clients tell you or trains on it."
+      },
+      {
+        "q": "What does OGAC self-install include?",
+        "a": "The whole product, with the code public on GitHub. You set it up on your own server and keep it running yourself."
+      },
+      {
+        "q": "Who builds the automations if I run it myself?",
+        "a": "On self-install you describe each chore in plain words and set it up yourself. On Managed, your first five are built for you in 14 days at no cost."
+      }
+    ]
+  },
+  "close": {
+    "heading": "Keep client data private, with or without a server",
+    "body": "Book a call and tell us where your data has to live and which chores you want gone. Your first five are built at no cost, on Managed or on your own server.",
+    "homeLink": "See how OGAC works"
+  }
+}

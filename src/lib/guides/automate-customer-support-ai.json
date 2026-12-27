@@ -1,0 +1,130 @@
+{
+  "path": "/automate-customer-support-ai",
+  "question": "How can a small business automate customer support with AI?",
+  "meta": {
+    "title": "How to Automate Customer Support With AI",
+    "description": "The ways a small business can automate customer support with AI, what each costs in time and money, and how OGAC builds and runs support email chores.",
+    "published": "2026-12-27",
+    "modified": "2026-12-27"
+  },
+  "hero": {
+    "forWho": "For owners who answer client emails themselves",
+    "headline": "How can a small business automate customer support with AI?",
+    "answer": "Start with the email side: sort what comes in, reply at once to say you've got it, draft answers to common questions for you to approve, and flag what needs you. OGAC builds and runs that for you. Your first five automations are built in 14 days at no cost, then {managedPrice} a month, with the AI on Boost credits.",
+    "offer": "Your first five automations, built in 14 days, at no cost."
+  },
+  "glance": {
+    "heading": "Automating support, at a glance",
+    "items": [
+      "Most small-business support is email from people who already pay you.",
+      "The safest first step is AI that drafts and flags, with you approving what goes out.",
+      "A chatbot on your website suits high volumes of simple questions from strangers.",
+      "On OGAC the AI runs privately on Boost, with zero data retention."
+    ]
+  },
+  "sections": [
+    {
+      "id": "what-to-automate",
+      "heading": "What parts of support to automate first",
+      "paragraphs": [
+        "Support at a small firm is rarely a ticket queue. It's clients emailing you, often about their own case, account or project. You still talk to them. You just stop doing the sorting, copying and chasing around each reply.",
+        "These are the pieces that pay back fastest:"
+      ],
+      "bullets": [
+        "Sort the inbox each morning and flag the emails that need you today.",
+        "Send an instant reply that says the message arrived and when to expect an answer.",
+        "Draft answers to the questions you get every week, for you to read and send.",
+        "Pull the client's details into the reply so you don't go looking for them.",
+        "Nudge you when a client has waited too long for an answer.",
+        "Send the polite follow-up when a client goes quiet after you asked for something."
+      ]
+    },
+    {
+      "id": "options",
+      "heading": "Four ways to do it, and what each costs you",
+      "table": {
+        "columns": ["", "What you pay", "Your time", "Best for"],
+        "rows": [
+          ["Saved replies in your inbox", "Nothing extra", "You still read, pick and send each one", "A handful of emails a day"],
+          ["A help desk with an AI chatbot", "A monthly fee, often per person", "Setting it up, feeding it answers, moving clients to it", "Many simple questions from strangers"],
+          ["Build it on a tool like Zapier", "Free for 100 tasks a month. Pro from $29.99 a month billed monthly.", "Building, testing and fixing each step", "Owners who like building"],
+          ["OGAC", "First five built in 14 days at no cost, then {managedPrice} a month for your whole team, with the AI on Boost credits", "A short call, then plain words for each new one", "Small teams answering clients by email"]
+        ]
+      }
+    },
+    {
+      "id": "when-chatbot-wins",
+      "heading": "When a chatbot or help desk is the better pick",
+      "paragraphs": [
+        "If you sell to the public and get many of the same questions a day, like order status, opening hours or returns, a help desk with a chatbot on your website is built for that. It answers strangers at any hour and hands the hard ones to a person.",
+        "For a firm of under 10 people whose clients email about their own matters, a chatbot often gets in the way. Clients want to hear from you. There, AI that works quietly behind your inbox does more good than AI that talks to clients on your behalf."
+      ]
+    },
+    {
+      "id": "keep-it-human",
+      "heading": "How to automate support without losing the personal touch",
+      "paragraphs": [
+        "Let the AI do the parts clients never see: sorting, finding the file, drafting. Keep the sending with you for anything that matters, at least at first. Once a draft type is right nine times out of ten, you can let that kind go out on its own.",
+        "Write down your answers to the ten questions you get most. That list becomes what the AI drafts from, so replies sound like you."
+      ]
+    },
+    {
+      "id": "example",
+      "heading": "For example: a small accounting firm in tax season",
+      "paragraphs": [
+        "For example, a four-person accounting firm gets a flood of client emails in tax season, many asking what documents to send or whether something arrived.",
+        "On OGAC, five chores are built in 14 days: each email gets an instant reply, the inbox is sorted each morning with urgent ones flagged, common questions get a draft answer with the client's details filled in, clients who owe documents get a polite nudge, and anyone waiting more than two days gets flagged to a partner. The team still writes the hard answers. They stop spending the first hour of every day sorting."
+      ]
+    },
+    {
+      "id": "why-ogac",
+      "heading": "Why OGAC fits a small team that holds client data",
+      "paragraphs": [
+        "Support emails carry the most private things clients tell you. On OGAC the AI runs on Boost, our private AI, with zero data retention, in your own walled-off workspace, so no AI company keeps those emails or trains on them.",
+        "It's done for you: built, hosted and fixed when it breaks, for one monthly fee that stays the same as you add more. If you'd rather run it on your own server, self-install is free for up to 25 people."
+      ]
+    }
+  ],
+  "sources": [
+    { "label": "Zapier's pricing page", "href": "https://zapier.com/pricing" }
+  ],
+  "related": [
+    { "label": "Is ChatGPT safe for client data?", "href": "/is-chatgpt-safe-for-client-data" },
+    { "label": "An AI assistant for your business admin", "href": "/ai-assistant-for-admin-work" },
+    { "label": "Should you use an AI voice agent for calls?", "href": "/ai-voice-agents-small-business" }
+  ],
+  "faq": {
+    "heading": "Questions owners ask about automating support",
+    "items": [
+      {
+        "q": "Can AI answer my customer emails for me?",
+        "a": "It can draft them well, with the client's details filled in. For a small firm, the safest start is AI that drafts and you approve, then letting routine kinds go out on their own once they're right."
+      },
+      {
+        "q": "Do I need a chatbot on my website?",
+        "a": "Only if you get many simple questions from strangers. If clients email you about their own matters, AI behind your inbox usually helps more."
+      },
+      {
+        "q": "Does OGAC run a chatbot or answer calls?",
+        "a": "No. OGAC builds and runs automations around your email and tools, like sorting, instant replies, drafts and follow-ups."
+      },
+      {
+        "q": "Will clients know a reply was drafted by AI?",
+        "a": "Not if you read and send it. Drafts come from your own answers to common questions, so they sound like you."
+      },
+      {
+        "q": "What does OGAC cost?",
+        "a": "Your first five automations are built in 14 days at no cost. After that, {managedPrice} a month covers building, hosting, updates and fixes for your whole team. The AI runs on Boost, paid for in Boost credits."
+      },
+      {
+        "q": "Does it work with the inbox I already use?",
+        "a": "Yes. Your five are hooked up to the tools you already use, and more get added whenever you ask."
+      }
+    ]
+  },
+  "close": {
+    "heading": "Get your support inbox sorted for you",
+    "body": "Book a call and show us what lands in your inbox each day. Five chores are built at no cost within 14 days. After that, one monthly fee covers building, hosting and upkeep, with the AI on Boost credits.",
+    "homeLink": "See how OGAC works"
+  }
+}

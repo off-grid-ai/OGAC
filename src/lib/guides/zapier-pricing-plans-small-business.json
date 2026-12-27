@@ -1,0 +1,173 @@
+{
+  "path": "/zapier-pricing-plans-small-business",
+  "question": "Which Zapier plan does a small business actually need?",
+  "meta": {
+    "title": "Which Zapier Plan Does a Small Business Need?",
+    "description": "Zapier's Free, Pro and Team plans in plain words, and how to work out which one you need. Or OGAC builds your first five automations at no cost.",
+    "published": "2026-12-27",
+    "modified": "2026-12-27"
+  },
+  "hero": {
+    "forWho": "For owners picking a Zapier plan",
+    "headline": "Which Zapier plan does a small business actually need?",
+    "answer": "Most small firms need Pro if one person builds the Zaps, and Team once two or more people share the account. OGAC is the other choice: your first five automations are built for you in 14 days at no cost, then it's {managedPrice} a month for your whole team, with the AI on Boost credits.",
+    "offer": "Your first five automations, built in 14 days, at no cost."
+  },
+  "glance": {
+    "heading": "The short version",
+    "items": [
+      "Free: 100 tasks a month, two-step Zaps, one seat.",
+      "Pro: from $19.99 a month billed yearly for 750 tasks, with multi-step Zaps.",
+      "Team: from $69 a month billed yearly for 2,000 tasks and up to 25 people.",
+      "On every plan you build and fix the Zaps yourself."
+    ]
+  },
+  "sections": [
+    {
+      "id": "the-plans",
+      "heading": "Zapier's plans in plain words",
+      "paragraphs": [
+        "Figures come from Zapier's pricing page. Paying yearly costs about a third less than paying monthly."
+      ],
+      "table": {
+        "columns": [
+          "",
+          "Billed yearly",
+          "Billed monthly",
+          "What you get"
+        ],
+        "rows": [
+          [
+            "Free",
+            "Free",
+            "Free",
+            "100 tasks a month, two-step Zaps only, one seat, no filters or paths"
+          ],
+          [
+            "Pro",
+            "From $19.99 a month",
+            "From $29.99 a month",
+            "750 tasks a month to start, one seat, multi-step Zaps with filters and paths, bigger task tiers for more"
+          ],
+          [
+            "Team",
+            "From $69 a month",
+            "From $103.50 a month",
+            "2,000 tasks a month to start, up to 25 people, single sign-on"
+          ],
+          [
+            "OGAC Managed",
+            "{managedPrice} a month",
+            "{managedPrice} a month",
+            "Built for you, hosted and kept running, your whole team, AI on Boost credits"
+          ]
+        ]
+      },
+      "outro": "Both Pro and Team come in bigger task tiers, each costing more. Very large volumes go to Zapier's sales team."
+    },
+    {
+      "id": "count-tasks",
+      "heading": "How to work out how many tasks you need",
+      "paragraphs": [
+        "Zapier counts one task for each action a Zap takes. The step that starts a Zap doesn't count. So for each Zap, multiply its actions by how often it runs in a month, then add the Zaps together.",
+        "Leave room. If you run out, your Zaps stop until next cycle, unless you turn on pay-per-task. That charges 2.5 times the base rate on monthly plans, or 1.25 times on yearly plans, and even then Zaps pause once you reach three times your plan's tasks."
+      ]
+    },
+    {
+      "id": "which-plan",
+      "heading": "Which plan fits which firm",
+      "bullets": [
+        "Free fits if you have one or two Zaps, each with a single action, run by one person.",
+        "Pro fits if one person builds and owns the Zaps, and they have a few steps each.",
+        "Team fits once two or more people need to build or edit Zaps, or you want single sign-on.",
+        "None fit well if nobody on the team has time to build and fix them."
+      ]
+    },
+    {
+      "id": "example",
+      "heading": "For example: a four-person accounting firm",
+      "paragraphs": [
+        "For example, say you run a four-person accounting firm with three Zaps. New client onboarding has four actions and runs 20 times a month: 80 tasks. Invoice reminders have two actions and run 150 times: 300 tasks. A weekly report has three actions and runs four times: 12 tasks. That's 392 tasks a month.",
+        "Pro's 750 tasks covers it with room to spare, if one person builds and owns all three. If two of you need to edit them, you're on Team at $69 a month billed yearly. In tax season, when reminders double, you'd watch the count.",
+        "On OGAC you'd tell us those three chores and two more. All five would be built and running within 14 days at no cost, and after that the fee stays the same in busy months. The AI uses more Boost credits as it does more."
+      ]
+    },
+    {
+      "id": "missing",
+      "heading": "What no Zapier plan includes",
+      "paragraphs": [
+        "Every plan sells you the tool and the tasks. None includes someone to build the Zaps, test them on your real work or fix them when an app changes a field. That part is your time, and it's usually the bigger cost.",
+        "Zapier also runs only in its own cloud, so the logins to every app you connect live there. If you hold client data, that's worth knowing before you pick a plan."
+      ]
+    },
+    {
+      "id": "why-ogac",
+      "heading": "Why OGAC fits a small firm",
+      "paragraphs": [
+        "OGAC is {managedPrice} a month for your whole team, covering building, hosting and keeping your automations running. Your automations run in your own walled-off workspace, and the AI runs on Boost with zero data retention, paid in Boost credits as it's used. Self-install is free for up to 25 people on your own server."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "Zapier's pricing page",
+      "href": "https://zapier.com/pricing"
+    },
+    {
+      "label": "Zapier's guide to what counts as a task",
+      "href": "https://zapier.com/blog/what-is-a-task-in-zapier/"
+    }
+  ],
+  "related": [
+    {
+      "label": "Zapier is too expensive: what to switch to",
+      "href": "/zapier-too-expensive"
+    },
+    {
+      "label": "Zapier Agents pricing",
+      "href": "/zapier-agents-pricing"
+    },
+    {
+      "label": "Free Zapier alternatives",
+      "href": "/free-zapier-alternatives"
+    },
+    {
+      "label": "Zapier examples for a small business",
+      "href": "/zapier-examples-small-business"
+    }
+  ],
+  "faq": {
+    "heading": "Questions owners ask about Zapier's plans",
+    "items": [
+      {
+        "q": "What does Zapier's free plan include?",
+        "a": "100 tasks a month, two-step Zaps only, one seat, and no filters or paths. Anything with more than one action needs Pro."
+      },
+      {
+        "q": "How much is Zapier Pro?",
+        "a": "From $19.99 a month billed yearly, or $29.99 billed monthly, for 750 tasks. Bigger task tiers cost more."
+      },
+      {
+        "q": "When do I need Zapier Team?",
+        "a": "When two or more people need to build or edit Zaps, or you want single sign-on. It starts at $69 a month billed yearly, or $103.50 billed monthly, for 2,000 tasks and up to 25 people."
+      },
+      {
+        "q": "What happens if I run out of tasks?",
+        "a": "Your Zaps stop until next cycle, unless pay-per-task is on. That charges 2.5 times the base rate on monthly plans and 1.25 times on yearly plans."
+      },
+      {
+        "q": "Is there an option where I don't build the Zaps?",
+        "a": "Yes, OGAC. Your first five automations are built for you in 14 days at no cost, then it's {managedPrice} a month for your whole team, with the AI on Boost credits."
+      },
+      {
+        "q": "Can you move my existing Zaps over?",
+        "a": "Yes. Tell us what each Zap does on the call and it's rebuilt for you. Those count toward your first five."
+      }
+    ]
+  },
+  "close": {
+    "heading": "Skip the plan maths",
+    "body": "Book a call and tell us the chores you'd put in Zapier. Your first five are built and running within 14 days, at no cost.",
+    "homeLink": "See how OGAC works"
+  }
+}

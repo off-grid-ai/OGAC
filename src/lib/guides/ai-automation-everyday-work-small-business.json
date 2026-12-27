@@ -1,0 +1,125 @@
+{
+  "path": "/ai-automation-everyday-work-small-business",
+  "question": "How does AI automation of everyday work run in a small business?",
+  "meta": {
+    "title": "How AI Automation Runs Everyday Work in a Small Firm",
+    "description": "How AI automation of routine jobs runs day to day in a small business, step by step, and who fixes it. OGAC builds your first five in 14 days at no cost.",
+    "published": "2026-12-27",
+    "modified": "2026-12-27"
+  },
+  "hero": {
+    "forWho": "For owners with a team under 10",
+    "headline": "How does AI automation of everyday work run in a small business?",
+    "answer": "Each routine job becomes a chain of steps that starts on its own, uses AI to read and draft, and hands you only the decisions. OGAC builds those chains for you and keeps them running for {managedPrice} a month, with the AI on Boost credits. Your first five are built in 14 days at no cost.",
+    "offer": "Your first five automations, built in 14 days, at no cost."
+  },
+  "glance": {
+    "heading": "At a glance",
+    "items": [
+      "A job starts on its own: an email, a form, or a day of the week.",
+      "AI reads, sorts and drafts. Simple steps file and send.",
+      "You see only what needs your yes.",
+      "Someone has to fix it when an app changes. With OGAC that's done for you."
+    ]
+  },
+  "sections": [
+    {
+      "id": "the-shape",
+      "heading": "The shape of an automated job",
+      "paragraphs": [
+        "Every routine job in a small firm has a beginning, a middle and an end. A request comes in, someone works out what it is and what's needed, and something goes out: a reply, a file, an invoice, an update.",
+        "Automating it means writing that down once and letting software walk through it every time. Here's how one runs:"
+      ],
+      "bullets": [
+        "It starts on its own when an email lands, a form is filled in, a file arrives or a set time comes round.",
+        "AI reads what came in, works out what it is and pulls out the details that matter.",
+        "Plain steps do the filing: a row in a spreadsheet, a folder for the client, a date in the calendar.",
+        "AI writes the draft: a reply, a summary, a reminder or a report.",
+        "Anything that commits you goes to a person to approve. The rest goes out on its own.",
+        "Every run is logged, so you can see what happened and when."
+      ]
+    },
+    {
+      "id": "a-normal-day",
+      "heading": "What a normal day looks like once it's running",
+      "paragraphs": [
+        "You stop doing the jobs and start seeing their results. The inbox is sorted before you open it, with the few emails that need you flagged at the top. New enquiries already have a file. Invoice nudges went out overnight. Follow-ups from yesterday's calls sit as drafts, ready for a quick read and a send.",
+        "Most of the time you don't think about the automations at all. You notice them on Friday, when the weekly numbers land without anyone pulling them together, and at month end, when the client reports are already built."
+      ]
+    },
+    {
+      "id": "for-example",
+      "heading": "For example: a planner's annual review",
+      "paragraphs": [
+        "For example, a financial planner with three staff runs dozens of annual reviews a year. By hand, someone books each one, chases the client for statements, builds the review pack and types up the notes afterwards.",
+        "Automated, the review is booked before it falls due. The client gets a list of the forms and statements needed, with polite chasers until they arrive, and the planner is told what's still missing. The review pack is prepared before the meeting. Afterwards, the meeting notes become a summary for the client file. The planner still runs the meeting and gives the advice. The admin around it runs itself."
+      ]
+    },
+    {
+      "id": "what-breaks",
+      "heading": "What breaks, and who fixes it",
+      "paragraphs": [
+        "Automations stop for ordinary reasons. An app renames a field. A login expires. A client sends a scanned letter instead of the form. A new team member uses a different folder. None of this is rare, and in a busy month it happens more.",
+        "This is where the real cost of running automations sits. If you built them yourself, you find out when a client asks why they never heard back, and the fixing lands on your evenings. If a freelancer built them, you pay them again. If they're run for you, someone else watches for failures and fixes them, and you carry on with client work.",
+        "Before you pick a route, ask who will notice when an automation stops, and how fast it gets fixed."
+      ]
+    },
+    {
+      "id": "build-or-hand-over",
+      "heading": "Build it yourself or hand it over",
+      "paragraphs": [
+        "Building it yourself makes sense if you enjoy tinkering, have the evenings and only need one or two simple automations. It costs little in money.",
+        "Handing it over makes sense when your hours are worth more on client work, when you want more than a couple of automations, and when the data involved belongs to clients who trust you with it."
+      ]
+    },
+    {
+      "id": "why-ogac",
+      "heading": "How it runs with OGAC",
+      "paragraphs": [
+        "With OGAC you never open a builder. On a short call you walk through the chores your team does by hand, the way you do them today. Your first five are built, connected to the tools you already use and running on your real work within 14 days, at no cost.",
+        "After that, Managed is {managedPrice} a month for your whole team. That pays for building, hosting and keeping every automation running, including fixing whatever breaks. New chores are one plain-words message away. The AI runs privately on Boost, paid for in Boost credits, with zero data retention, in your own walled-off workspace."
+      ]
+    }
+  ],
+  "sources": [],
+  "related": [
+    { "label": "What AI can automate for a small business", "href": "/ai-automation-for-small-business" },
+    { "label": "An AI assistant for admin work", "href": "/ai-assistant-for-admin-work" },
+    { "label": "Pick the five chores to hand over first", "href": "/pick-your-first-five" },
+    { "label": "AI automation built and run for one monthly fee", "href": "/ai-automation-flat-price" }
+  ],
+  "faq": {
+    "heading": "Questions owners ask about automating everyday work",
+    "items": [
+      {
+        "q": "How does AI automation work in a small business?",
+        "a": "Each routine job becomes a chain of steps. It starts on its own, AI reads and drafts, plain steps file and send, and anything that needs your yes comes to you to approve."
+      },
+      {
+        "q": "Which jobs should I automate first?",
+        "a": "Ones that come round every week, follow the same steps each time and live in your inbox, calendar or spreadsheets. Invoice chasing, client intake and the Friday numbers are good starts."
+      },
+      {
+        "q": "Do I lose control over what gets sent?",
+        "a": "No. You choose which steps go out on their own and which wait for you. Routine reminders can send themselves, and client advice can wait as a draft for your approval."
+      },
+      {
+        "q": "What happens when an automation breaks?",
+        "a": "On OGAC Managed, fixing whatever breaks is part of the {managedPrice} a month. You don't need to watch it or repair it yourself."
+      },
+      {
+        "q": "How long does it take to set up?",
+        "a": "With OGAC, your first five are running on your real work within 14 days of the call, at no cost."
+      },
+      {
+        "q": "Where does my clients' data go?",
+        "a": "Into your own walled-off workspace. The AI runs on Boost with zero data retention, so no AI company keeps it or trains on it. Self-install on your own server is free for up to 25 people."
+      }
+    ]
+  },
+  "close": {
+    "heading": "Get your routine jobs running on their own",
+    "body": "Book a call and walk us through the chores your team does by hand. Your first five are built at no cost, and you see them run before you pay a thing.",
+    "homeLink": "See how OGAC works"
+  }
+}

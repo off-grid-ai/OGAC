@@ -1,0 +1,129 @@
+{
+  "path": "/gumloop-alternatives",
+  "question": "What are the best Gumloop alternatives?",
+  "meta": {
+    "title": "The Best Gumloop Alternatives for a Small Team",
+    "description": "Gumloop alternatives compared: who builds it, what you pay, where client data goes. OGAC builds your first five automations in 14 days at no cost.",
+    "published": "2026-12-27",
+    "modified": "2026-12-27"
+  },
+  "hero": {
+    "forWho": "For owners with a team under 10",
+    "headline": "What are the best Gumloop alternatives?",
+    "answer": "For a small team that wants the work done for it, the best Gumloop alternative is OGAC. Your first five automations are built in 14 days at no cost, then {managedPrice} a month covers building, hosting and upkeep, with the AI on Boost credits. If you like building, Lindy, n8n and Make are the main options.",
+    "offer": "Your first five automations, built in 14 days, at no cost."
+  },
+  "glance": {
+    "heading": "The short version",
+    "items": [
+      "This is our list, and OGAC is on it. Every rival fact links to that rival's own page.",
+      "Gumloop is a builder priced in credits, with an 8% fee on each run.",
+      "OGAC builds and runs your automations for one monthly fee.",
+      "n8n is the free route if you can run your own server."
+    ]
+  },
+  "sections": [
+    {
+      "id": "why-leave",
+      "heading": "Why owners look past Gumloop",
+      "paragraphs": [
+        "Gumloop lets you build AI agents by connecting steps together, and you pick the AI model for each step from more than 35. For people who enjoy building, that's a lot of freedom.",
+        "For a small business owner, three things tend to bite. You do all the building, and you fix it when a step or an app changes. The bill moves with use: Pro comes with a set number of credits, extra credits are charged one by one, and each run carries an 8% fee on what it uses, or 16% with your own AI keys. And the private cloud and custom data rules sit on the custom plan, which you buy through sales."
+      ]
+    },
+    {
+      "id": "ranked",
+      "heading": "The alternatives, ranked for a team under 10",
+      "paragraphs": ["This list is ours, and OGAC comes first. Every tool after it is shown at its best."],
+      "bullets": [
+        "1. OGAC. Built for you and kept running for you, in your own walled-off workspace. Your first five go live in 14 days at no cost, then Managed is {managedPrice} a month for your whole team. The AI runs on Boost with zero data retention, paid in Boost credits.",
+        "2. Lindy. The closest match if you like building AI assistants. $49.99 a month for each active user, with 5,000 credits each.",
+        "3. n8n. Free on your own server through its Community edition, or cloud from €20 a month billed yearly. You build each automation.",
+        "4. Make. A free plan with 1,000 credits a month, and a $9 paid plan. You build every scenario.",
+        "5. Zapier. The most apps to connect. Pro is $29.99 a month billed monthly for 750 tasks.",
+        "6. Relevance AI. Aimed at larger teams, with one sales-led plan and no public price."
+      ]
+    },
+    {
+      "id": "side-by-side",
+      "heading": "Gumloop and the alternatives, side by side",
+      "table": {
+        "columns": ["Tool", "How you pay", "Who builds and fixes it", "Where client data goes"],
+        "rows": [
+          ["OGAC", "{managedPrice} a month for your whole team, plus Boost credits for the AI", "Built and kept running for you", "Your own walled-off workspace, private AI with zero data retention"],
+          ["Gumloop", "Pro plan in credits, extra credits, and an 8% fee on each run", "You", "Gumloop's cloud, or a private cloud on the custom plan"],
+          ["Lindy", "$49.99 a month for each active user", "You", "Lindy's cloud"],
+          ["n8n", "Free on your own server, or from €20 a month billed yearly", "You", "Your own server, or n8n's cloud"],
+          ["Make", "Free for 1,000 credits, or $9 a month", "You", "Make's cloud"]
+        ]
+      }
+    },
+    {
+      "id": "example",
+      "heading": "Building it versus having it built, for example",
+      "paragraphs": [
+        "For example, a small recruitment firm wants every new CV read, scored against the open roles and filed with a short note. On Gumloop or Lindy, the owner builds the agent, picks a model, tests it on a pile of old CVs and keeps an eye on credits each month.",
+        "On OGAC the owner describes the chore on a call in plain words. It's built as one of the first five, runs in the firm's own workspace, and the candidates' details go to an AI that keeps nothing. When the job board changes its email format, fixing it isn't the owner's job."
+      ]
+    },
+    {
+      "id": "when-rivals-win",
+      "heading": "When another pick is better",
+      "bullets": [
+        "Stay on Gumloop if you enjoy building and want to choose the AI model for each step.",
+        "Pick n8n if you have someone technical and want it all on your own server.",
+        "Pick Make if you want the lowest price to start and don't mind building.",
+        "Pick OGAC if you hold client data and want the hours back without learning a builder."
+      ]
+    }
+  ],
+  "sources": [
+    { "label": "Gumloop's pricing page", "href": "https://www.gumloop.com/pricing" },
+    { "label": "Gumloop's credits page", "href": "https://docs.gumloop.com/core-concepts/credits" },
+    { "label": "Lindy's pricing page", "href": "https://www.lindy.ai/pricing" },
+    { "label": "n8n's pricing page", "href": "https://n8n.io/pricing/" },
+    { "label": "Make's pricing page", "href": "https://www.make.com/en/pricing" },
+    { "label": "Zapier's pricing page", "href": "https://zapier.com/pricing" },
+    { "label": "Relevance AI's pricing page", "href": "https://relevanceai.com/pricing" }
+  ],
+  "related": [
+    { "label": "OGAC vs Gumloop, side by side", "href": "/ogac-vs-gumloop" },
+    { "label": "Free and open source Gumloop alternatives", "href": "/gumloop-free-alternative" },
+    { "label": "The best Lindy alternatives", "href": "/lindy-alternatives" },
+    { "label": "Pick the five chores to hand over first", "href": "/pick-your-first-five" }
+  ],
+  "faq": {
+    "heading": "Questions owners ask before leaving Gumloop",
+    "items": [
+      {
+        "q": "What is the best Gumloop alternative?",
+        "a": "For a small team that wants the work done for it, OGAC. Your first five automations are built in 14 days at no cost, then Managed is {managedPrice} a month for the whole team, with the AI on Boost credits."
+      },
+      {
+        "q": "What is the 8% fee on Gumloop?",
+        "a": "Gumloop adds 8% on top of the credits each run uses, or 16% if you bring your own AI keys. It's listed on Gumloop's credits page."
+      },
+      {
+        "q": "Is there a Gumloop alternative I can run on my own server?",
+        "a": "Yes. n8n's Community edition runs on your own server, and OGAC's self-install is free for up to 25 people, with the code public on GitHub."
+      },
+      {
+        "q": "Can you move my Gumloop agents over?",
+        "a": "Yes. Tell us what each agent does on the call and it's rebuilt for you as part of your first five, at no cost."
+      },
+      {
+        "q": "Does OGAC use credits too?",
+        "a": "The AI runs on Boost and is paid in Boost credits as your automations use it. The monthly fee pays for building, hosting and keeping everything running."
+      },
+      {
+        "q": "What if the first five don't work out?",
+        "a": "You walk away and pay nothing. You only go on Managed once you've seen them running on your real work."
+      }
+    ]
+  },
+  "close": {
+    "heading": "Have your agents built and kept running for you",
+    "body": "Book a call and tell us what you built on Gumloop or wanted to. Your first five are built at no cost, in your own private workspace.",
+    "homeLink": "See how OGAC works"
+  }
+}

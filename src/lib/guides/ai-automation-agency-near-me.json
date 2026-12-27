@@ -1,0 +1,129 @@
+{
+  "path": "/ai-automation-agency-near-me",
+  "question": "Do I need a local AI automation agency?",
+  "meta": {
+    "title": "Do I Need a Local AI Automation Agency?",
+    "description": "When a local AI automation agency is worth it, when remote works just as well, what to ask any agency, and how OGAC builds and runs automations for you.",
+    "published": "2026-12-27",
+    "modified": "2026-12-27"
+  },
+  "hero": {
+    "forWho": "For owners searching for an AI automation agency near them",
+    "headline": "Do I need a local AI automation agency?",
+    "answer": "Usually not. OGAC, for one, builds and runs your automations after a short video call, because the work happens online. What matters more is who keeps them working and where your clients' data goes. Your first five are built in 14 days at no cost, then {managedPrice} a month for your whole team, with the AI on Boost credits.",
+    "offer": "Your first five automations, built in 14 days, at no cost."
+  },
+  "glance": {
+    "heading": "Local or remote, at a glance",
+    "items": [
+      "The building happens in your online tools, wherever the builder sits.",
+      "Local helps if you want people in your office or in-person training.",
+      "Ask any agency who fixes it when it breaks, and what that costs.",
+      "OGAC works over a call and keeps your automations running for a monthly fee."
+    ]
+  },
+  "sections": [
+    {
+      "id": "does-local-matter",
+      "heading": "Does a local agency do anything a remote one can't?",
+      "paragraphs": [
+        "Automation work happens inside your email, calendar, files and the apps you run your business on. All of those are online, so a builder down the road and a builder in another city do the same work in the same way. Your first meeting is likely to be a video call either way.",
+        "Where local can help: you want someone in your office to watch how the team works, you'd like hands-on training for staff, or you simply trust a face you can meet for coffee. Those are fair reasons. They're about comfort and training more than about the automations themselves."
+      ]
+    },
+    {
+      "id": "what-matters-more",
+      "heading": "What matters more than distance",
+      "paragraphs": [
+        "Whoever you pick, near or far, these decide whether you get your hours back:"
+      ],
+      "bullets": [
+        "Who keeps it running after the build, and whether that's in the price.",
+        "How soon the first automation runs on your real work.",
+        "Where the AI runs, and whether it keeps what your clients tell it.",
+        "Whether you have to learn a tool or look after anything yourself.",
+        "What happens if it doesn't save you time."
+      ]
+    },
+    {
+      "id": "options",
+      "heading": "Your options, side by side",
+      "table": {
+        "columns": ["", "How you work together", "How you pay", "Who keeps it running"],
+        "rows": [
+          ["Local agency", "In person and on calls", "A project fee, often with a retainer", "The agency, while you pay the retainer"],
+          ["Remote agency or freelancer", "Calls and messages", "A project fee or hourly rate", "Often you, after handover"],
+          ["Build it yourself", "Just you", "A builder plan, like Zapier Pro from $29.99 a month billed monthly", "You"],
+          ["OGAC", "A short video call, then plain-words messages", "First five built in 14 days at no cost, then {managedPrice} a month, with the AI on Boost credits", "OGAC, as part of the monthly fee"]
+        ]
+      }
+    },
+    {
+      "id": "when-local-wins",
+      "heading": "When a local agency is the better pick",
+      "paragraphs": [
+        "Go local if in-person matters to how you buy. That might be because your team is wary of AI and needs someone in the room to bring them along, because your work involves paper and physical steps someone needs to see, or because you want regular face-to-face training.",
+        "Go local too if you have a large project with many departments to map and want a long discovery phase on site. For a team under 10 that wants five chores gone, that's usually more than you need."
+      ]
+    },
+    {
+      "id": "example",
+      "heading": "For example: a small accounting practice",
+      "paragraphs": [
+        "For example, the owner of a six-person accounting practice searches for an AI automation agency near them, finds one, and gets a proposal for a discovery workshop followed by a build project.",
+        "The alternative: a short video call where the owner names five chores, like chasing clients for documents, turning enquiries into client files, sorting the inbox, chasing unpaid invoices and sending the Friday numbers. On OGAC those five run on the practice's real work within 14 days, at no cost. If they don't earn their keep, the owner walks away and pays nothing."
+      ]
+    },
+    {
+      "id": "why-ogac",
+      "heading": "Why OGAC fits a team under 10 with client data",
+      "paragraphs": [
+        "OGAC is done for you from one call. You describe the busywork in plain words, it's built and hosted, and it gets fixed when it breaks, for one monthly fee that covers as many automations as you add.",
+        "Your clients' data stays private wherever you are. The AI runs on Boost, our private AI, with zero data retention, in a workspace walled off from every other customer. If you want it on your own server, in your own office, self-install is free for up to 25 people."
+      ]
+    }
+  ],
+  "sources": [
+    { "label": "Zapier's pricing page", "href": "https://zapier.com/pricing" }
+  ],
+  "related": [
+    { "label": "Who to hire to automate your business", "href": "/hire-someone-to-automate-business" },
+    { "label": "An AI automation agency for a small business", "href": "/ai-automation-agency-for-small-business" },
+    { "label": "What an AI automation agency costs", "href": "/ai-automation-agency-cost" },
+    { "label": "A done-for-you AI automation agency", "href": "/done-for-you-ai-automation-agency" }
+  ],
+  "faq": {
+    "heading": "Questions owners ask about AI automation agencies",
+    "items": [
+      {
+        "q": "Is it better to hire a local AI automation agency?",
+        "a": "Only if in-person work or training matters to you. The automations themselves are built and run online, so a remote team does the same work."
+      },
+      {
+        "q": "What does an AI automation agency do?",
+        "a": "It finds the chores worth automating, builds them in your tools and, if you keep paying, keeps them running. Ask whether upkeep is in the price."
+      },
+      {
+        "q": "Is OGAC an AI automation agency?",
+        "a": "It works like one that never hands you the upkeep. Your automations are built for you, hosted and kept running for one monthly fee."
+      },
+      {
+        "q": "How do we work together if you're not local?",
+        "a": "A short video call to name your chores. After that, you describe new ones in plain words, and your first five run on your real work within 14 days."
+      },
+      {
+        "q": "What does OGAC cost?",
+        "a": "Your first five automations are built in 14 days at no cost. After that, {managedPrice} a month covers building, hosting, updates and fixes for your whole team. The AI runs on Boost, paid for in Boost credits."
+      },
+      {
+        "q": "Can I keep it on a server in my own office?",
+        "a": "Yes. Self-install is free for up to 25 people. You set it up and keep it running yourself, and the code is public on GitHub."
+      }
+    ]
+  },
+  "close": {
+    "heading": "Get five automations running from one call",
+    "body": "Book a call from wherever you are and name the chores you want gone. Five are built at no cost within 14 days. After that, one monthly fee covers building, hosting and upkeep, with the AI on Boost credits.",
+    "homeLink": "See how OGAC works"
+  }
+}

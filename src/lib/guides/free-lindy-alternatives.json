@@ -1,0 +1,125 @@
+{
+  "path": "/free-lindy-alternatives",
+  "question": "Is there a free alternative to Lindy AI?",
+  "meta": {
+    "title": "Is There a Free Alternative to Lindy AI?",
+    "description": "The free ways to get what Lindy does, and what each one costs you in hours. OGAC builds your first five automations in 14 days at no cost.",
+    "published": "2026-12-27",
+    "modified": "2026-12-27"
+  },
+  "hero": {
+    "forWho": "For owners who want AI help without another per-person bill",
+    "headline": "Is there a free alternative to Lindy AI?",
+    "answer": "Yes, a few, but free usually means you build and run it yourself. OGAC is the free way to start without building: your first five automations are built for you in 14 days at no cost. If you keep them, Managed is {managedPrice} a month for your whole team, with the AI on Boost credits.",
+    "offer": "Your first five automations, built in 14 days, at no cost."
+  },
+  "glance": {
+    "heading": "The short version",
+    "items": [
+      "Lindy's own free plan is $50 of credits that last 7 days.",
+      "n8n and Activepieces are free if you run them on your own server.",
+      "Make has a free plan with 1,000 credits a month.",
+      "OGAC builds your first five for you at no cost, then charges one monthly fee."
+    ]
+  },
+  "sections": [
+    {
+      "id": "lindy-free",
+      "heading": "What Lindy gives you for free",
+      "paragraphs": [
+        "Lindy has a free plan, but it's a trial in practice. You get $50 of credits, and they last 7 days. After that, the Team plan is $49.99 a month for each active user, with 5,000 credits each, and top-ups cost $10 per 1,000 credits.",
+        "So if you're looking for something that stays free, Lindy isn't it. The question is which kind of free suits you: free software you run yourself, a free plan with tight limits, or free building with a fee only once it works."
+      ]
+    },
+    {
+      "id": "free-options",
+      "heading": "The free options, and the catch with each",
+      "bullets": [
+        "n8n Community edition. A version of n8n you run on your own server, with the code on GitHub under its fair-code licence. The software costs nothing. You pay for the server, and you build, update and fix every automation yourself.",
+        "Activepieces. Its Community edition is open source under the MIT licence and runs on your own server. Same trade as n8n: free software, your hours.",
+        "Make's free plan. 1,000 credits a month, two active scenarios, and runs no more often than every 15 minutes. Fine for one small chore, tight for a business. The paid plan is $9 a month.",
+        "ChatGPT or Claude by hand. Free or cheap, and good for drafting. Nothing runs on its own, so you're still the one copying and pasting.",
+        "OGAC. Your first five automations are built for you in 14 days at no cost. If they earn their keep, Managed is {managedPrice} a month. If you'd rather run it yourself, self-install is free for up to 25 people."
+      ]
+    },
+    {
+      "id": "real-cost",
+      "heading": "What free really costs a small team",
+      "paragraphs": [
+        "Free software moves the cost from your card to your calendar. Someone has to set up the server, keep it updated, build each automation and fix it when an app changes a field or a login expires. On a team under 10, that someone is usually the owner, at night.",
+        "For example, an owner at a three-person agency sets up n8n to file new client briefs into folders and post a summary to the team chat. It takes a weekend to build. Two months later the form app changes, the automation stops, and nobody notices for a week. The software was free. The weekend and the missed briefs weren't."
+      ]
+    },
+    {
+      "id": "compare",
+      "heading": "Free options side by side",
+      "table": {
+        "columns": ["Option", "What's free", "Who builds and fixes it", "Where client data goes"],
+        "rows": [
+          ["OGAC", "Your first five automations, built in 14 days, or self-install for up to 25 people", "Built and kept running for you on Managed", "Your own walled-off workspace, private AI with zero data retention"],
+          ["Lindy", "$50 of credits for 7 days", "You", "Lindy's cloud"],
+          ["n8n", "The Community edition on your own server", "You", "Your own server"],
+          ["Activepieces", "The MIT Community edition on your own server", "You", "Your own server"],
+          ["Make", "1,000 credits a month, two active scenarios", "You", "Make's cloud"]
+        ]
+      }
+    },
+    {
+      "id": "when-free-wins",
+      "heading": "When a free tool is the right call",
+      "bullets": [
+        "You or someone on your team enjoys building and has time each week to keep things running.",
+        "You only need one or two small automations that don't touch client files.",
+        "You want everything on your own server and have someone to look after it.",
+        "If none of those fit, free building with a monthly fee afterwards is usually cheaper than free software."
+      ]
+    }
+  ],
+  "sources": [
+    { "label": "Lindy's pricing page", "href": "https://www.lindy.ai/pricing" },
+    { "label": "n8n's pricing page", "href": "https://n8n.io/pricing/" },
+    { "label": "n8n on GitHub", "href": "https://github.com/n8n-io/n8n" },
+    { "label": "Activepieces on GitHub", "href": "https://github.com/activepieces/activepieces" },
+    { "label": "Make's pricing page", "href": "https://www.make.com/en/pricing" }
+  ],
+  "related": [
+    { "label": "The best Lindy alternatives", "href": "/lindy-alternatives" },
+    { "label": "What Lindy costs each month", "href": "/lindy-ai-pricing" },
+    { "label": "OGAC vs Lindy, side by side", "href": "/ogac-vs-lindy" },
+    { "label": "Free Zapier alternatives", "href": "/free-zapier-alternatives" }
+  ],
+  "faq": {
+    "heading": "Questions owners ask about free Lindy alternatives",
+    "items": [
+      {
+        "q": "Is Lindy AI free?",
+        "a": "Lindy has a free plan with $50 of credits that last 7 days. After that, the Team plan is $49.99 a month for each active user."
+      },
+      {
+        "q": "What is the best free alternative to Lindy?",
+        "a": "If you can run a server and build, n8n or Activepieces. If you'd rather not build, OGAC builds your first five automations in 14 days at no cost, and you only pay {managedPrice} a month if you keep them."
+      },
+      {
+        "q": "Is OGAC free?",
+        "a": "Your first five automations are built at no cost, and self-install on your own server is free for up to 25 people. Managed, where we host and keep everything running, is {managedPrice} a month, with the AI on Boost credits."
+      },
+      {
+        "q": "Are open source tools safe for client data?",
+        "a": "They can be, because the data stays on your server. The risk moves to you: updates, backups and who can log in. On OGAC Managed your workspace is walled off and the AI keeps nothing."
+      },
+      {
+        "q": "What happens when Lindy's free credits run out?",
+        "a": "The free credits last 7 days. To keep your agents running after that, you move to a paid plan, and on the Team plan extra credits cost $10 per 1,000."
+      },
+      {
+        "q": "Can you rebuild what I made on Lindy's free plan?",
+        "a": "Yes. Tell us what each agent does on the call and it's rebuilt as part of your first five, at no cost."
+      }
+    ]
+  },
+  "close": {
+    "heading": "Start free, without building anything",
+    "body": "Book a call and tell us the chores you want gone. Your first five are built at no cost, and you only pay once you've seen them save you hours.",
+    "homeLink": "See how OGAC works"
+  }
+}

@@ -1,0 +1,123 @@
+{
+  "path": "/ai-marketing-automation-small-business",
+  "question": "What marketing can a small business automate with AI?",
+  "meta": {
+    "title": "AI Marketing Automation for a Small Business",
+    "description": "The marketing a small firm can hand to AI, from follow-ups to client reports, and what to keep personal. OGAC builds your first five in 14 days at no cost.",
+    "published": "2026-12-27",
+    "modified": "2026-12-27"
+  },
+  "hero": {
+    "forWho": "For owners with a team under 10",
+    "headline": "What marketing can a small business automate with AI?",
+    "answer": "AI can take over the repeat marketing work: following up every enquiry and sales call, sorting new leads, drafting newsletters from your notes and building client reports. OGAC builds those automations for you and runs them for {managedPrice} a month, with the AI on Boost credits. Your first five are built in 14 days at no cost.",
+    "offer": "Your first five automations, built in 14 days, at no cost."
+  },
+  "glance": {
+    "heading": "At a glance",
+    "items": [
+      "Speed matters most: reply to every enquiry quickly, every time.",
+      "AI drafts in your tone. You approve what goes out under your name.",
+      "Follow-ups and reports are the easiest wins.",
+      "OGAC builds your first five in 14 days, at no cost."
+    ]
+  },
+  "sections": [
+    {
+      "id": "where-marketing-leaks",
+      "heading": "Where a small firm's marketing leaks",
+      "paragraphs": [
+        "In a firm of under ten people, marketing is rarely the big campaign. It's the small jobs that fall through the cracks when everyone is busy with client work: the enquiry nobody replied to until Thursday, the sales call with no follow-up, the newsletter that skipped a month, the case study that never got written.",
+        "These jobs are routine, they repeat, and they matter. That makes them good work for AI."
+      ]
+    },
+    {
+      "id": "what-to-automate",
+      "heading": "Marketing work AI can take over",
+      "paragraphs": ["Here are the jobs that suit AI automation best in a small firm:"],
+      "bullets": [
+        "Reply to every new enquiry quickly, with a note that answers what they asked and offers a time to talk.",
+        "Sort new leads by what they need and how ready they are, and flag the ones worth a call today.",
+        "Draft the follow-up email after every sales call, from your notes.",
+        "Chase quiet leads with a short, polite check-in after a week or two.",
+        "Turn your notes or a recorded call into a first draft of a newsletter or post.",
+        "Build each client's monthly ads and traffic report, for agencies.",
+        "Log every call and email against the right contact, so nothing gets lost."
+      ]
+    },
+    {
+      "id": "keep-it-personal",
+      "heading": "What to keep personal",
+      "paragraphs": [
+        "Your buyers chose a small firm partly because they deal with real people. So let AI do the drafting and the timing, and keep your own eyes on anything that speaks for you in public or makes a promise.",
+        "A good setup sends routine replies and reminders on its own, and holds newsletters, posts and proposals as drafts for you to read and approve. You keep your voice. You lose the blank page and the forgotten follow-up."
+      ]
+    },
+    {
+      "id": "for-example",
+      "heading": "For example: a small agency's new business",
+      "paragraphs": [
+        "For example, a six-person design agency gets a handful of enquiries a week through its site and by email. By hand, replies wait until the owner has a free hour, and sales calls end with good intentions and no follow-up.",
+        "Automated, each enquiry gets a reply within minutes that answers the question and offers times for a call. After the call, a follow-up draft built from the notes is waiting for the owner to read and send. Leads that go quiet get a short check-in a week later. Every contact is logged. The owner still has the conversations. The chasing runs itself."
+      ]
+    },
+    {
+      "id": "tools-or-done-for-you",
+      "heading": "Marketing software, a freelancer, or done for you",
+      "paragraphs": [
+        "Email marketing software is good at sending newsletters to a list. It's less good at reading an enquiry, writing a personal follow-up or pulling numbers into a client report, and you still set up every sequence yourself.",
+        "A marketing freelancer brings ideas and writing, paid by the hour or by the month. They still do the routine sending by hand, and they need access to your inbox and contacts.",
+        "Having the automations built and run for you sits in between. The routine work runs on its own, you approve what speaks for you, and nobody on your team has to learn a tool."
+      ]
+    },
+    {
+      "id": "why-ogac",
+      "heading": "Why OGAC fits a small firm's marketing",
+      "paragraphs": [
+        "With OGAC you describe the marketing chores you keep dropping, in plain words, on a short call. Your first five are built, connected to the email, calendar and files you already use, and running within 14 days, at no cost.",
+        "After that, Managed is {managedPrice} a month for your whole team, covering building, hosting and keeping every automation running. Your leads and clients' details stay in your own walled-off workspace, and the AI runs privately on Boost, paid for in Boost credits, with zero data retention."
+      ]
+    }
+  ],
+  "sources": [],
+  "related": [
+    { "label": "What AI can automate for a small business", "href": "/ai-automation-for-small-business" },
+    { "label": "Done-for-you AI automation for a small agency", "href": "/done-for-you-ai-automation-agency" },
+    { "label": "Cheapest way to automate client intake with AI", "href": "/automate-client-intake-ai" },
+    { "label": "Pick the five chores to hand over first", "href": "/pick-your-first-five" }
+  ],
+  "faq": {
+    "heading": "Questions owners ask about AI marketing automation",
+    "items": [
+      {
+        "q": "What marketing can I automate with AI?",
+        "a": "Replies to new enquiries, lead sorting, follow-ups after sales calls, check-ins with quiet leads, first drafts of newsletters and posts, and client reports. OGAC builds your first five in 14 days at no cost."
+      },
+      {
+        "q": "Will AI marketing sound robotic?",
+        "a": "It can if nobody reads it. Keep routine replies short and factual, and have newsletters, posts and proposals wait as drafts for you to edit and approve."
+      },
+      {
+        "q": "Do I need marketing software as well?",
+        "a": "Not for the routine follow-up work. If you already send newsletters from a tool, your automations can work alongside it."
+      },
+      {
+        "q": "What does it cost?",
+        "a": "With OGAC, your first five automations cost nothing. Then it's {managedPrice} a month for your whole team, with the AI on Boost credits as your automations use it."
+      },
+      {
+        "q": "Is my contact list safe?",
+        "a": "Your workspace is walled off from everyone else's, and the AI runs on Boost with zero data retention, so no AI company keeps your leads' details or trains on them."
+      },
+      {
+        "q": "What if the first five don't work out?",
+        "a": "You walk away and pay nothing. You only stay on Managed once you've seen them running on your real work."
+      }
+    ]
+  },
+  "close": {
+    "heading": "Stop letting enquiries go cold",
+    "body": "Book a call and tell us which marketing chores keep slipping. Your first five are built at no cost, and you see them run before you pay a thing.",
+    "homeLink": "See how OGAC works"
+  }
+}

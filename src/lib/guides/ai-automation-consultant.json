@@ -1,0 +1,128 @@
+{
+  "path": "/ai-automation-consultant",
+  "question": "What does an AI automation consultant do, and do I need one?",
+  "meta": {
+    "title": "AI Automation Consultant: What They Do, Do You Need One",
+    "description": "What an AI automation consultant does for a small business, what it costs you in time, and the other routes. OGAC builds your first five in 14 days at no cost.",
+    "published": "2026-12-27",
+    "modified": "2026-12-27"
+  },
+  "hero": {
+    "forWho": "For owners with a team under 10",
+    "headline": "What does an AI automation consultant do, and do I need one?",
+    "answer": "An AI automation consultant maps your chores, builds automations for them and hands them over for you to run. OGAC does the building and then keeps running them for you. Your first five automations are built in 14 days at no cost, then it's {managedPrice} a month for your whole team, with private AI on Boost credits.",
+    "offer": "Your first five automations, built in 14 days, at no cost."
+  },
+  "glance": {
+    "heading": "At a glance",
+    "items": [
+      "A consultant maps, builds and hands over, then the project ends",
+      "The hard part is who keeps it running after handover",
+      "They don't need to be near you; the work is done remotely",
+      "OGAC builds your first five in 14 days at no cost, then {managedPrice} a month"
+    ]
+  },
+  "sections": [
+    {
+      "id": "what-they-do",
+      "heading": "What an AI automation consultant does",
+      "paragraphs": [
+        "Most engagements follow the same four steps, whoever you hire:"
+      ],
+      "bullets": [
+        "Map: they interview you and your team and list the chores done by hand every week.",
+        "Pick: they choose which chores to automate first and which tools to build them in.",
+        "Build: they connect your apps, add the AI steps and test on sample work.",
+        "Hand over: they show you how it works, leave some notes and close the project."
+      ],
+      "outro": "Some offer a monthly support plan after handover. Many don't, and fixes are billed as new work."
+    },
+    {
+      "id": "the-catch",
+      "heading": "The part nobody quotes for: after handover",
+      "paragraphs": [
+        "Automations break. An app changes a screen, a client sends a file in a new format, a password expires. When that happens after the project ends, someone has to notice and fix it. If that someone is you, you're back to learning the tool the consultant built in, which is the thing you hired them to avoid.",
+        "So before you hire, ask three questions. Who gets the alert when something breaks? Who fixes it, and how fast? What does that cost each month? A good consultant answers all three in writing."
+      ]
+    },
+    {
+      "id": "options",
+      "heading": "Your options side by side",
+      "table": {
+        "columns": ["", "Who builds it", "Who keeps it running", "What it costs you"],
+        "rows": [
+          ["Do it yourself", "You", "You", "A tool's monthly plan, plus your evenings"],
+          ["Freelance consultant", "The consultant", "You, or the consultant on a retainer", "A project fee or day rate, then fixes or a retainer"],
+          ["Automation agency", "The agency's team", "The agency, if you keep paying a retainer", "A project fee, then a monthly retainer"],
+          ["OGAC", "Built for you, first five in 14 days", "We host it and keep it working", "First five at no cost, then {managedPrice} a month, AI on Boost credits"]
+        ]
+      },
+      "outro": "Rates for consultants and agencies vary widely, so compare written quotes that include the months after launch."
+    },
+    {
+      "id": "do-you-need-one",
+      "heading": "Do you need one?",
+      "paragraphs": [
+        "You likely need a consultant if your process is unusual enough that someone has to study it before anything gets built, or you want a custom tool inside your own product. You also need one if your team already has a person who will own the automations day to day and only needs them set up.",
+        "You likely don't need one if you can name your five worst chores, nobody on your team wants to look after automations, and you'd rather pay one monthly fee than a project fee plus fixes. That describes most consultancies, agencies and professional firms under ten people."
+      ]
+    },
+    {
+      "id": "for-example",
+      "heading": "Handover, for example",
+      "paragraphs": [
+        "Say, for example, a five-person law practice hires a consultant to automate client intake. The consultant builds it, it works, and the project closes. Two months later the intake form changes, new clients stop getting their welcome email, and nobody notices for a week. The owner either learns the tool or pays for a fix.",
+        "On OGAC the same intake automation is built for you and hosted by us. When something breaks, fixing it is part of the monthly fee. You never open the tool it runs in."
+      ]
+    },
+    {
+      "id": "near-me",
+      "heading": "Do they need to be near you?",
+      "paragraphs": [
+        "No. Searching for an AI automation consultant near you makes sense if you want to meet in person, but the work itself happens in your apps and on calls. What matters more than distance is who keeps it running and where your client data goes.",
+        "On OGAC your automations run in your own walled-off workspace, and the AI runs on Boost, our private AI, with zero data retention. Self-install on your own server is free for up to 25 people, with the code public on GitHub."
+      ]
+    }
+  ],
+  "sources": [],
+  "related": [
+    { "label": "Should a small business hire an AI consultant?", "href": "/ai-consultants-for-small-business" },
+    { "label": "Finding an AI automation agency near you", "href": "/ai-automation-agency-near-me" },
+    { "label": "What an AI automation agency costs", "href": "/ai-automation-agency-cost" },
+    { "label": "AI automation agencies, as asked on Reddit", "href": "/ai-automation-agency-reddit" }
+  ],
+  "faq": {
+    "heading": "Questions owners ask about automation consultants",
+    "items": [
+      {
+        "q": "What does an AI automation consultant do?",
+        "a": "They map the chores you do by hand, build automations for them in a tool, test them and hand them over. Some offer support after; many bill fixes as new work."
+      },
+      {
+        "q": "Do I need an AI automation consultant for a small business?",
+        "a": "Not if you can name the chores and want them run for you. A consultant fits unusual processes, custom builds, or a team with someone ready to own the automations."
+      },
+      {
+        "q": "Should I trust advice on Reddit about hiring one?",
+        "a": "Read it as one view among many. Whatever you read, ask any consultant who fixes it after handover, what that costs and where your client data goes."
+      },
+      {
+        "q": "Does the consultant need to be local?",
+        "a": "No. The work happens in your apps and on calls, so a consultant anywhere can do it. Pick on upkeep and privacy, not distance."
+      },
+      {
+        "q": "How is OGAC different from a consultant?",
+        "a": "A consultant's project ends at handover. OGAC builds your automations, hosts them and keeps them working for {managedPrice} a month, after your first five are built in 14 days at no cost."
+      },
+      {
+        "q": "Who pays for the AI on OGAC?",
+        "a": "The AI runs privately on Boost, paid for in Boost credits. The monthly fee covers building, hosting and keeping every automation running."
+      }
+    ]
+  },
+  "close": {
+    "heading": "Get it built and kept running",
+    "body": "Book a call, bring the chores you'd hand a consultant, and your first five automations will be running on your real work within 14 days, at no cost.",
+    "homeLink": "See how OGAC works"
+  }
+}

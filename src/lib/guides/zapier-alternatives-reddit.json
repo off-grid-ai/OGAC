@@ -1,0 +1,162 @@
+{
+  "path": "/zapier-alternatives-reddit",
+  "question": "What Zapier alternatives do small business owners on Reddit recommend?",
+  "meta": {
+    "title": "Zapier Alternatives in 2026: A Straight Answer",
+    "description": "The Zapier alternatives owners ask about on Reddit, what each costs and who does the building. OGAC builds your first five automations at no cost.",
+    "published": "2026-12-27",
+    "modified": "2026-12-27"
+  },
+  "hero": {
+    "forWho": "For owners with a team under 10",
+    "headline": "What Zapier alternatives do small business owners recommend?",
+    "answer": "The names you'll see most are Make, n8n and Lindy, and each one still has you build every automation. OGAC is the one that builds them for you: your first five in 14 days at no cost. After that it's {managedPrice} a month for your whole team, with the AI on Boost credits.",
+    "offer": "Your first five automations, built in 14 days, at no cost."
+  },
+  "glance": {
+    "heading": "The short version",
+    "items": [
+      "Make is the cheapest paid way in, from $9 a month.",
+      "n8n is free on your own server, if someone can run it.",
+      "Lindy is for building your own AI assistants, priced per person.",
+      "OGAC builds your automations for you and keeps them running."
+    ]
+  },
+  "sections": [
+    {
+      "id": "our-answer",
+      "heading": "Our answer, without the thread",
+      "paragraphs": [
+        "Reddit is a good place to hear what went wrong for other owners. It's a hard place to get a straight answer, because the replies come from people with very different needs: a solo founder with one Zap, an agency running hundreds, a developer who enjoys building.",
+        "So instead of quoting posts, here's how we'd answer the question if a small firm owner asked us. Every rival figure comes from that tool's own pricing page, linked below."
+      ]
+    },
+    {
+      "id": "the-names",
+      "heading": "The alternatives worth a look",
+      "paragraphs": [
+        "These are the tools most owners end up comparing, and what each is good at."
+      ],
+      "table": {
+        "columns": ["", "Good for", "What it costs to start", "Who builds it"],
+        "rows": [
+          [
+            "Make",
+            "Owners who like building and want more steps for less money",
+            "Free for 1,000 credits a month, or $9 a month for 5,000",
+            "You do"
+          ],
+          [
+            "n8n",
+            "Teams with a developer, or anyone who wants it on their own server",
+            "Free on your own server, or €20 a month billed yearly in n8n's cloud",
+            "You do"
+          ],
+          [
+            "Lindy",
+            "Building your own AI assistants",
+            "$49.99 a month for each active user",
+            "You do"
+          ],
+          [
+            "Zapier",
+            "The most apps to connect, over 10,000",
+            "Free for 100 tasks, Pro from $19.99 a month billed yearly",
+            "You do"
+          ],
+          [
+            "OGAC",
+            "Owners who want the automations built and kept running for them",
+            "First five built at no cost, then {managedPrice} a month",
+            "Built for you"
+          ]
+        ]
+      },
+      "outro": "Every tool except OGAC sells you the parts. The building and fixing stay with you."
+    },
+    {
+      "id": "four-questions",
+      "heading": "Four questions to ask of any recommendation",
+      "paragraphs": [
+        "When someone tells you their favourite tool, run it past these before you switch:"
+      ],
+      "bullets": [
+        "Who builds it? If the answer is you, count the weekends.",
+        "What does it cost at your volume, not at the starter price? Tasks, credits and seats add up.",
+        "Who fixes it when an app changes? A broken automation you don't notice is worse than none.",
+        "Where does your clients' data go? Most tools run in their own cloud and pass text to an AI company."
+      ]
+    },
+    {
+      "id": "example",
+      "heading": "For example: a five-person agency",
+      "paragraphs": [
+        "For example, say you run a five-person agency on Zapier and the bill keeps climbing. Someone suggests Make because it's cheaper per step. That's true, and you'd still rebuild every Zap yourself in a new tool, then fix them in a new tool.",
+        "Someone else suggests Lindy for the AI parts. For five people that's $249.95 a month before any top-ups at $10 per 1,000 credits, and you still build each assistant.",
+        "On OGAC you'd tell us what your current Zaps do. They're rebuilt for you and count toward your first five, built within 14 days at no cost."
+      ]
+    },
+    {
+      "id": "when-build",
+      "heading": "When building it yourself is the better pick",
+      "paragraphs": [
+        "If you enjoy building, have a developer on the team, or only need one or two simple automations, Make or n8n will save you money. That's a fine choice, and plenty of owners make it.",
+        "If you've tried a builder and given up, or never found the evenings to start, a cheaper builder won't change that. The work is the problem, not the price."
+      ]
+    },
+    {
+      "id": "why-ogac",
+      "heading": "Why OGAC fits a small firm with client data",
+      "paragraphs": [
+        "OGAC is for owners under 10 people who hold client data they can't leak: consultancies, agencies, and practices like law and financial planning. Your automations run in your own walled-off workspace, and the AI runs on Boost with zero data retention.",
+        "Managed is {managedPrice} a month for building, hosting and keeping everything running, with the AI paid in Boost credits. If you'd rather run it yourself, self-install is free for up to 25 people and the code is public on GitHub."
+      ]
+    }
+  ],
+  "sources": [
+    { "label": "Zapier's pricing page", "href": "https://zapier.com/pricing" },
+    { "label": "Make's pricing page", "href": "https://www.make.com/en/pricing" },
+    { "label": "n8n's pricing page", "href": "https://n8n.io/pricing/" },
+    { "label": "Lindy's pricing page", "href": "https://www.lindy.ai/pricing" }
+  ],
+  "related": [
+    { "label": "Free Zapier alternatives", "href": "/free-zapier-alternatives" },
+    { "label": "Zapier or Make for a small business", "href": "/zapier-vs-make-small-business" },
+    { "label": "What owners on Reddit say about n8n alternatives", "href": "/n8n-alternatives-reddit" },
+    { "label": "Zapier and Lindy alternatives for client work", "href": "/zapier-lindy-alternatives-client-data" }
+  ],
+  "faq": {
+    "heading": "Questions owners ask about Zapier alternatives",
+    "items": [
+      {
+        "q": "What is the best Zapier alternative for a small business?",
+        "a": "If you want to build it yourself for less, Make or n8n. If you want it built and kept running for you, OGAC, with your first five automations built in 14 days at no cost."
+      },
+      {
+        "q": "What is the cheapest Zapier alternative?",
+        "a": "n8n's Community edition is free on your own server, and Make's paid plan starts at $9 a month. Both leave the building and fixing to you."
+      },
+      {
+        "q": "Is there a Zapier alternative that builds the automations for me?",
+        "a": "Yes, OGAC. You name the chores on a short call, and your first five are built and running on your real work within 14 days, at no cost."
+      },
+      {
+        "q": "Can you move my Zaps over?",
+        "a": "Yes. Tell us what each Zap does and it's rebuilt for you. Those count toward your first five."
+      },
+      {
+        "q": "Which Zapier alternative keeps client data private?",
+        "a": "On OGAC your automations run in your own walled-off workspace, and the AI runs on Boost with zero data retention. You can also run it on your own server, free for up to 25 people."
+      },
+      {
+        "q": "How is OGAC's AI paid for?",
+        "a": "The AI runs on Boost, our private AI, and you pay for it in Boost credits as your automations use it. The {managedPrice} monthly fee covers building, hosting and upkeep."
+      }
+    ]
+  },
+  "close": {
+    "heading": "Skip the rebuild in a new tool",
+    "body": "Book a call and tell us what your Zaps do, or the chores you never got round to. Your first five are built at no cost, and you see them run before you pay.",
+    "homeLink": "See how OGAC works"
+  }
+}
