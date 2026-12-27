@@ -1,0 +1,177 @@
+{
+  "path": "/client-data-ai-tools-checklist",
+  "question": "is it safe to put client data into AI tools",
+  "meta": {
+    "title": "Is It Safe to Put Client Data Into AI Tools?",
+    "description": "A plain checklist small firms can run on any AI tool before client data goes in, and how OGAC keeps client data private, all the way to the AI.",
+    "published": "2026-12-27",
+    "modified": "2026-12-27"
+  },
+  "hero": {
+    "forWho": "For small firms that hold client data",
+    "headline": "Is it safe to put client data into AI tools? A plain checklist for small firms",
+    "answer": "It's safe when you know where the data goes, who keeps it and whether anyone trains on it, and many tools fail that test by default. OGAC passes it: your own walled-off workspace, and AI on Boost with zero data retention. Your first five automations are built in 14 days at no cost, then it's {managedPrice} a month.",
+    "offer": "Your first five automations, built in 14 days, at no cost."
+  },
+  "glance": {
+    "heading": "At a glance",
+    "items": [
+      "Free and personal AI chat plans can train on what you type, unless you turn it off.",
+      "Every tool you connect sends client data to its own servers and its own AI company.",
+      "Ask eight questions before any client data goes into a new tool.",
+      "OGAC keeps client data in your own workspace, and the AI keeps none of it."
+    ]
+  },
+  "sections": [
+    {
+      "id": "where-it-goes",
+      "heading": "Where client data goes when you paste it into AI",
+      "paragraphs": [
+        "When someone on your team pastes a client email into a free AI chat, it leaves your firm. OpenAI says plainly that on its plans for individuals, Free, Plus and Pro, it may use your content to train its models. It's on by default, and you turn it off under Settings, then Data controls.",
+        "Business plans are different. OpenAI doesn't train on its business and API customers' data by default, and Anthropic's commercial terms say it may not train on what its business customers send. So the same AI can be fine or not, depending on which plan your staff are signed in to.",
+        "Each automation tool you connect stores client data on its own servers and passes it to its own AI company. Five tools can mean five companies holding the same file."
+      ]
+    },
+    {
+      "id": "checklist",
+      "heading": "The checklist: eight questions to ask any AI tool",
+      "paragraphs": [
+        "Run these before client data goes into a new tool. The answers sit in its privacy policy and terms. If you can't find one, email them and ask."
+      ],
+      "table": {
+        "columns": ["Question", "Why it matters", "A good answer"],
+        "rows": [
+          [
+            "Does it train on what I send?",
+            "Training can mix your clients' details into a model other people use",
+            "No, on every plan you'll use, in writing"
+          ],
+          [
+            "How long does it keep my data?",
+            "Data that's kept can leak, be subpoenaed or be read by staff",
+            "Nothing kept, or a short, stated limit you can live with"
+          ],
+          [
+            "Which other companies see it?",
+            "The tool may pass your data to an AI company and other suppliers",
+            "A short, named list, and no AI company keeps it"
+          ],
+          [
+            "Is my data kept apart from other customers?",
+            "Shared systems mean one mistake can show your data to someone else",
+            "Your own walled-off workspace"
+          ],
+          [
+            "Can I delete it, for good?",
+            "A client may ask you to, and your rules may require it",
+            "Yes, from inside the tool, with a stated time to delete backups"
+          ],
+          [
+            "Who on my team can see what?",
+            "Not everyone needs every client file",
+            "You choose who sees which data"
+          ],
+          [
+            "Which account is my team signed in to?",
+            "A personal plan on a work laptop undoes every other answer",
+            "Everyone on the firm's business account, none on personal ones"
+          ],
+          [
+            "What do my clients and my rules allow?",
+            "Engagement letters and professional rules may limit where data goes",
+            "You've read them, and told clients where their data is handled"
+          ]
+        ]
+      },
+      "outro": "A tool that can't give you a clear answer to the first three shouldn't see client data."
+    },
+    {
+      "id": "red-flags",
+      "heading": "Red flags to look for",
+      "paragraphs": ["Any one of these is a reason to stop and ask before going further:"],
+      "bullets": [
+        "Staff using free or personal AI accounts for client work.",
+        "Terms that say the company may use your content to improve its services.",
+        "No stated limit on how long your data is kept.",
+        "Every automation tool you use connected to a different AI company."
+      ]
+    },
+    {
+      "id": "regulated-firms",
+      "heading": "For lawyers, planners and brokers",
+      "paragraphs": [
+        "If you hold client data under a duty of confidence, the bar is higher. Your professional body, regulator or insurer may have its own guidance on AI tools, and your engagement letters may say where client data can go. Read both before you pick a tool.",
+        "The safe pattern is the same in every case: the fewest companies holding client data, nobody training on it, and a record of where it lives that you could show a client who asks."
+      ]
+    },
+    {
+      "id": "how-ogac-answers",
+      "heading": "How OGAC answers the checklist",
+      "paragraphs": [
+        "On Managed, OGAC runs in our cloud, and your firm gets its own walled-off workspace, kept apart from every other customer. The AI runs on Boost, our private AI, paid for in credits, with zero data retention. No AI company keeps what your clients tell you or trains on it.",
+        "On self-install, OGAC runs on your own server and client data never leaves it. It's free for up to 25 people, and the code is public on GitHub, so anyone on your side can read exactly what it does.",
+        "Either way, your automations live in one place instead of five tools, so there's one answer to give when a client asks where their data goes."
+      ]
+    },
+    {
+      "id": "this-week",
+      "heading": "Three things to do this week",
+      "bullets": [
+        "Ask your team which AI tools they use for client work, and on which accounts.",
+        "Run the eight questions on each one, starting with the tool that sees the most client data.",
+        "Move client work off any tool that fails the first three questions."
+      ],
+      "outro": "Then list the chores you'd hand to AI. That list is your first five."
+    }
+  ],
+  "sources": [
+    {
+      "label": "OpenAI: how your data is used to improve model performance",
+      "href": "https://help.openai.com/en/articles/5722486-how-your-data-is-used-to-improve-model-performance"
+    },
+    {
+      "label": "Anthropic's commercial terms",
+      "href": "https://www.anthropic.com/legal/commercial-terms"
+    }
+  ],
+  "related": [
+    { "label": "Private AI automation for a small law firm", "href": "/private-ai-automation-law-firm" },
+    { "label": "AI automation for financial planners and brokers", "href": "/ai-automation-financial-planners-brokers" },
+    { "label": "Zapier and Lindy alternatives for client data", "href": "/zapier-lindy-alternatives-client-data" },
+    { "label": "Who builds private AI automations for a small firm", "href": "/who-builds-private-ai-automations-small-firm" }
+  ],
+  "faq": {
+    "heading": "Questions small firms ask about client data and AI",
+    "items": [
+      {
+        "q": "Is it safe to put client data into ChatGPT?",
+        "a": "Not on a free or personal plan with the default settings, because OpenAI may use that content to train its models. Its business and API plans don't train on your data by default. Put your team on the firm's business account before any client data goes in."
+      },
+      {
+        "q": "Do AI tools train on my clients' data?",
+        "a": "Some do by default, usually on free and personal plans. Read each tool's terms for the plan you're on, and ask the first question on the checklist in writing."
+      },
+      {
+        "q": "What's the safest way for a small firm to use AI on client work?",
+        "a": "Keep client data with as few companies as possible, use AI that keeps nothing and trains on nothing, and keep your automations in one place. OGAC gives you all three, in your own walled-off workspace."
+      },
+      {
+        "q": "Does OGAC keep or train on my client data?",
+        "a": "No. Your data stays in your own walled-off workspace, and the AI runs on Boost with zero data retention, so no AI company keeps what your clients tell you or trains on it."
+      },
+      {
+        "q": "Can I keep client data on my own server?",
+        "a": "Yes. Self-install runs OGAC on your own server, and it's free for up to 25 people. Client data never leaves your server."
+      },
+      {
+        "q": "What does OGAC cost?",
+        "a": "Your first five automations are built in 14 days at no cost. After that, Managed is {managedPrice} a month, flat, for your whole team, with the AI on Boost credits."
+      }
+    ]
+  },
+  "close": {
+    "heading": "Hand AI your busywork without handing over your clients' data",
+    "body": "Book a call and tell us the chores your team keeps doing by hand. Your first five are built at no cost, in your own private workspace, and you see the hours come back before you pay a thing.",
+    "homeLink": "See how OGAC works"
+  }
+}

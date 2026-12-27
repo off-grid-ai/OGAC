@@ -79,6 +79,8 @@ const GUIDE_TOPICS: Record<string, TopicId> = {
   '/ai-automation-financial-planners-brokers': 'by-business',
   '/zapier-lindy-alternatives-client-data': 'compare-tools',
   '/who-builds-private-ai-automations-small-firm': 'by-business',
+  '/ai-automation-cost-small-business': 'pricing',
+  '/client-data-ai-tools-checklist': 'private-ai',
 };
 
 // Featured is three real articles. /pick-your-first-five is the offer page, so it lives in Getting started only.

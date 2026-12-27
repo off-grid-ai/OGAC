@@ -43,6 +43,8 @@ export const PUBLIC_EXACT = [
   '/ai-automation-financial-planners-brokers',
   '/zapier-lindy-alternatives-client-data',
   '/who-builds-private-ai-automations-small-firm',
+  '/ai-automation-cost-small-business',
+  '/client-data-ai-tools-checklist',
 ];
 export const PUBLIC_PREFIX = [
   '/architecture',

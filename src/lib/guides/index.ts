@@ -15,6 +15,8 @@ import agency from './done-for-you-ai-automation-agency.json' with { type: 'json
 import n8nAlternative from './n8n-alternative-managed.json' with { type: 'json' };
 import lawFirm from './private-ai-automation-law-firm.json' with { type: 'json' };
 import whoBuilds from './who-builds-private-ai-automations-small-firm.json' with { type: 'json' };
+import cost from './ai-automation-cost-small-business.json' with { type: 'json' };
+import clientData from './client-data-ai-tools-checklist.json' with { type: 'json' };
 import zapierAlternative from './zapier-alternative-done-for-you.json' with { type: 'json' };
 import privateAlternatives from './zapier-lindy-alternatives-client-data.json' with { type: 'json' };
 
@@ -35,6 +37,8 @@ export const GUIDES: readonly GuideCopy[] = [
   planners,
   privateAlternatives,
   whoBuilds,
+  cost,
+  clientData,
 ].map(withSteps);
 
 /** The guide at a path, for the route that renders it. Throws so a typo fails the build, not the visitor. */
