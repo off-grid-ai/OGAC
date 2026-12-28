@@ -48,3 +48,7 @@ docs/EY_USE_CASES_PLAN.md
 # Playwright
 test-results/
 playwright-report/
+
+# Scratch screenshots and one-off scripts never land in the repo root.
+/*.png
+/*.tmp.mjs
