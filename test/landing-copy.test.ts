@@ -89,7 +89,7 @@ test('the home page declares its canonical, like the article pages', async () =>
   const { absoluteUrl } = await import('../src/lib/site-meta.ts');
   const home = readFileSync(new URL('../src/app/page.tsx', import.meta.url), 'utf8');
   assert.match(home, /alternates: \{ canonical: absoluteUrl\('\/'\) \}/);
-  assert.equal(absoluteUrl('/'), 'https://console.getoffgridai.co/');
+  assert.equal(absoluteUrl('/'), 'https://ogac.getoffgridai.co/');
 });
 
 test('every footer link sits in a footer group, and every group has a link', () => {

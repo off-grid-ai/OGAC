@@ -1,9 +1,12 @@
 # Deploying the public site
 
-For maintainers. The public site, [console.getoffgridai.co](https://console.getoffgridai.co), is built from this repo
+For maintainers. The public site, [ogac.getoffgridai.co](https://ogac.getoffgridai.co), is built from this repo
 and serves the **public pages only**: `/`, `/pick-your-first-five`, `/ai-automation-flat-price`, `/ogac-vs-lindy`, `/ogac-vs-gumloop`, `/ogac-vs-zapier-agents`, `/ogac-vs-replit-and-lovable`,
 `/features`, `/journey`, `/fleet-control`, `/architecture/*`, `/handbook` and `/docs`. The signed-in app, its API
 and sign-in are not deployed there.
+
+The site moved here from `console.getoffgridai.co` on 29 Dec 2026. The old address stays on the Vercel project as a
+permanent redirect (308) that keeps the path and query, so old links and search results still land. Keep it there.
 
 ## How it deploys
 
@@ -36,8 +39,8 @@ Revert the `.gitignore` change; `.vercelignore` already keeps every `.env*.local
 public layout):
 
 ```bash
-for p in / /features /handbook /signin; do curl -s -o /dev/null -w "$p %{http_code}\n" https://console.getoffgridai.co$p; done
-curl -s https://console.getoffgridai.co/ | grep -c data-og-public
+for p in / /features /handbook /signin; do curl -s -o /dev/null -w "$p %{http_code}\n" https://ogac.getoffgridai.co$p; done
+curl -s https://ogac.getoffgridai.co/ | grep -c data-og-public
 ```
 
 ## If the build fails
