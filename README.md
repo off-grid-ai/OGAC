@@ -12,9 +12,9 @@
 </p>
 
 <p align="center">
-  <a href="https://console.getoffgridai.co/?utm_source=github&utm_medium=readme&utm_campaign=14-day-offer"><b>Book a call</b></a>
+  <a href="https://ogac.getoffgridai.co/?utm_source=github&utm_medium=readme&utm_campaign=14-day-offer"><b>Book a call</b></a>
   ·
-  <a href="https://console.getoffgridai.co/pick-your-first-five?utm_source=github&utm_medium=readme">Pick your first five</a>
+  <a href="https://ogac.getoffgridai.co/pick-your-first-five?utm_source=github&utm_medium=readme">Pick your first five</a>
   ·
   <a href="#price">Price</a>
   ·
@@ -35,7 +35,7 @@
 
 You tell us the chores. We build five automations on your real work and get them running within 14 days. You see the hours come back before you pay a thing.
 
-**[Book a call →](https://console.getoffgridai.co/?utm_source=github&utm_medium=readme&utm_campaign=14-day-offer)**
+**[Book a call →](https://ogac.getoffgridai.co/?utm_source=github&utm_medium=readme&utm_campaign=14-day-offer)**
 
 ## What you get
 
@@ -63,15 +63,15 @@ Five chores that each take a few hours a week pay for Managed in the first week.
 
 ## Not sure where to start?
 
-- **[Pick your first five](https://console.getoffgridai.co/pick-your-first-five?utm_source=github&utm_medium=readme)**: real busywork to hand over, by kind of business, from agencies and consultancies to law firms, financial planners and brokers.
-- **[AI automation built and run for one monthly fee](https://console.getoffgridai.co/ai-automation-flat-price?utm_source=github&utm_medium=readme)**: what $149.50 a month covers, and how the AI is paid for in Boost credits.
-- **[OGAC vs Lindy](https://console.getoffgridai.co/ogac-vs-lindy?utm_source=github&utm_medium=readme)**: who builds your automations, what a month costs and where the AI runs.
+- **[Pick your first five](https://ogac.getoffgridai.co/pick-your-first-five?utm_source=github&utm_medium=readme)**: real busywork to hand over, by kind of business, from agencies and consultancies to law firms, financial planners and brokers.
+- **[AI automation built and run for one monthly fee](https://ogac.getoffgridai.co/ai-automation-flat-price?utm_source=github&utm_medium=readme)**: what $149.50 a month covers, and how the AI is paid for in Boost credits.
+- **[OGAC vs Lindy](https://ogac.getoffgridai.co/ogac-vs-lindy?utm_source=github&utm_medium=readme)**: who builds your automations, what a month costs and where the AI runs.
 
 ## Who's behind it
 
 OGAC is made by [Wednesday](https://wednesday.is/?utm_source=github&utm_medium=ogac-readme), the team behind Off Grid AI. Over a hundred thousand people have downloaded it, and hundreds pay for it. Every line of OGAC's code is right here, so you can read it before we talk.
 
-**[Book a call and bring the busywork you want gone →](https://console.getoffgridai.co/?utm_source=github&utm_medium=readme&utm_campaign=14-day-offer)**
+**[Book a call and bring the busywork you want gone →](https://ogac.getoffgridai.co/?utm_source=github&utm_medium=readme&utm_campaign=14-day-offer)**
 
 ---
 
@@ -88,7 +88,7 @@ npm run db:push              # create the database schema
 npm run dev                  # http://localhost:3000
 ```
 
-`make -C deploy` lists every piece you can start on its own. The full setup and configuration guide is in [the docs](https://console.getoffgridai.co/docs?utm_source=github&utm_medium=readme), and in your own copy at `/docs`. What runs under the hood, and how to swap each piece, is in [`docs/STACK.md`](docs/STACK.md).
+`make -C deploy` lists every piece you can start on its own. The full setup and configuration guide is in [the docs](https://ogac.getoffgridai.co/docs?utm_source=github&utm_medium=readme), and in your own copy at `/docs`. What runs under the hood, and how to swap each piece, is in [`docs/STACK.md`](docs/STACK.md).
 
 Want to help? Read [`CONTRIBUTING.md`](CONTRIBUTING.md). Found a security issue? Follow [`SECURITY.md`](SECURITY.md) and tell us privately.
 

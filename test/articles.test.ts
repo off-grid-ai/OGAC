@@ -93,9 +93,9 @@ test('the hub structured data lists every article in order at its absolute URL',
     url: string;
     mainEntity: { itemListElement: Array<{ position: number; url: string }> };
   };
-  assert.equal(ld.url, 'https://console.getoffgridai.co/articles');
+  assert.equal(ld.url, 'https://ogac.getoffgridai.co/articles');
   assert.deepEqual(ld.mainEntity.itemListElement.map((i) => i.position), [1, 2, 3]);
-  assert.equal(ld.mainEntity.itemListElement[1].url, 'https://console.getoffgridai.co/a');
+  assert.equal(ld.mainEntity.itemListElement[1].url, 'https://ogac.getoffgridai.co/a');
 });
 
 test('a topic section shows "See all" only when it hides some articles, never "See all 1"', () => {

@@ -4,8 +4,8 @@ import { isMarketingHost } from '../src/lib/site-meta.ts';
 
 // /journey and /fleet-control are for the on-prem host's buyers; the marketing host sends owners to /features.
 test('isMarketingHost: the public marketing host, with any port or case', () => {
-  assert.equal(isMarketingHost('console.getoffgridai.co'), true);
-  assert.equal(isMarketingHost('Console.GetOffGridAI.co:443'), true);
+  assert.equal(isMarketingHost('ogac.getoffgridai.co'), true);
+  assert.equal(isMarketingHost('Ogac.GetOffGridAI.co:443'), true);
 });
 
 test('isMarketingHost: the on-prem host, other hosts and no host stay put', () => {

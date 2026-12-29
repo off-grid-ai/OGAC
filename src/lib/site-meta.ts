@@ -3,7 +3,7 @@
 // One place for the public origin and the link-unfurl cover, so the root layout, the sitemap, robots
 // and each article's canonical URL and JSON-LD can't disagree.
 
-export const SITE_URL = 'https://console.getoffgridai.co';
+export const SITE_URL = 'https://ogac.getoffgridai.co';
 
 // The link-unfurl cover. Hosted on the PUBLIC marketing origin on purpose: this app also serves
 // onprem-console.getoffgridai.co, which sits behind Cloudflare Access, so an image served from here
