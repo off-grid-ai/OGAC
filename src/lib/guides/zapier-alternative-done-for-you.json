@@ -63,7 +63,7 @@
           [
             "Free option",
             "Free plan with 100 tasks a month",
-            "Self-install free for up to 25 people on your own server"
+            "Your first five automations, built for you"
           ],
           [
             "AI agents",
@@ -98,8 +98,7 @@
       "id": "private",
       "heading": "Your clients' data stays private",
       "paragraphs": [
-        "If you hold client data you can't leak, as law firms, financial planners and brokers do, privacy goes all the way to the AI. Your automations run in your own walled-off workspace, separate from every other customer. The AI runs on Boost with zero data retention, so no AI company keeps what your clients tell you or trains on it.",
-        "If a client asks for it on your own server, self-install is free for up to 25 people, and the code is public on GitHub."
+        "If you hold client data you can't leak, as law firms, financial planners and brokers do, privacy goes all the way to the AI. Your automations run in your own walled-off workspace, separate from every other customer. The AI runs on Boost with zero data retention, so no AI company keeps what your clients tell you or trains on it."
       ]
     },
     {

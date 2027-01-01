@@ -113,7 +113,7 @@
       },
       {
         "q": "Where does my clients' data go?",
-        "a": "Into your own walled-off workspace. The AI runs on Boost with zero data retention, so no AI company keeps it or trains on it. Self-install on your own server is free for up to 25 people."
+        "a": "Into your own walled-off workspace. The AI runs on Boost with zero data retention, so no AI company keeps it or trains on it."
       }
     ]
   },

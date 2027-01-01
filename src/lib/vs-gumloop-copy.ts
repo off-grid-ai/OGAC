@@ -84,11 +84,6 @@ export const VS_GUMLOOP = {
           "Gumloop's cloud, on the AI model you pick from more than 35. A private cloud and custom data retention rules come on the custom plan.",
       },
       {
-        topic: 'On your own server',
-        ours: OGAC_PRIVATE.selfInstall,
-        rival: 'Gumloop runs in its own cloud.',
-      },
-      {
         topic: 'What you pay',
         ours: OGAC_PAYS,
         rival: `Pro is ${GUMLOOP.pro} a month for ${GUMLOOP.credits} credits. Extra credits are ${GUMLOOP.extraCredit} each, and each run carries an ${GUMLOOP.runFee} fee on what it uses (${GUMLOOP.runFeeOwnKeys} with your own AI keys).`,
@@ -142,7 +137,7 @@ export const VS_GUMLOOP = {
       },
       {
         q: "Where does my clients' data go?",
-        a: 'On Gumloop it runs in their cloud, on the AI model you pick. On OGAC your workspace is walled off and the AI runs on Boost with zero data retention, so no model provider keeps what your clients tell you. You can also run it on your own server.',
+        a: 'On Gumloop it runs in their cloud, on the AI model you pick. On OGAC your workspace is walled off and the AI runs on Boost with zero data retention, so no model provider keeps what your clients tell you.',
       },
       {
         q: 'What does each one cost?',

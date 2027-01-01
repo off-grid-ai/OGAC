@@ -8,7 +8,7 @@
 // for the Boost credits pricing; it picks up <CompareLinks> in that rework.
 
 import type { ArticlePageCopy } from './article-jsonld';
-import { MANAGED_PRICE, SELF_INSTALL_FREE_UP_TO } from './price';
+import { MANAGED_PRICE } from './price';
 
 export const COMPARE_PAGES = [
   { path: '/ogac-vs-lindy', label: 'OGAC vs Lindy', rival: 'Lindy' },
@@ -62,10 +62,9 @@ export const OGAC_PAYS = `${MANAGED_PRICE} a month on Managed for building, host
 /** The private-AI row and tile, the same on every page. */
 export const OGAC_PRIVATE = {
   row: 'Boost, our private AI, with zero data retention, in a workspace walled off from every other customer. No model provider keeps or trains on what your clients tell you.',
-  selfInstall: `Free for up to ${SELF_INSTALL_FREE_UP_TO} people, with the code public on GitHub`,
   point: {
     name: "Your clients' data stays private, all the way to the AI",
-    body: `Your workspace is walled off from every other customer, and the AI runs on Boost with zero data retention. Need it on your own server for a client who asks? Self-install is free for up to ${SELF_INSTALL_FREE_UP_TO} people.`,
+    body: `Your workspace is walled off from every other customer, and the AI runs on Boost with zero data retention.`,
   },
 } as const;
 

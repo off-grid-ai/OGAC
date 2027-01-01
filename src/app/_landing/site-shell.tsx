@@ -124,18 +124,6 @@ export function SiteFooter() {
                     </Link>
                   </li>
                 ))}
-              {g === 'Start' ? (
-                <li>
-                  <a
-                    href={LANDING.links.source}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="inline-flex min-h-11 items-center underline-offset-4 hover:text-[var(--o-text)] hover:underline"
-                  >
-                    {LANDING.price.selfInstall.name} on GitHub
-                  </a>
-                </li>
-              ) : null}
             </ul>
           </nav>
         ))}

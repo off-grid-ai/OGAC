@@ -70,7 +70,7 @@
       "heading": "The examples that touch client data",
       "paragraphs": [
         "Look back at the list. Intake forms, statements, engagement letters and review packs are full of things clients told you in confidence. When an automation uses AI to read or draft them, the question is where that text goes.",
-        "On OGAC each customer gets a workspace walled off from every other, and the AI runs on Boost, our private AI, with zero data retention. If a client wants it on your own server, self-install is free for up to 25 people."
+        "On OGAC each customer gets a workspace walled off from every other, and the AI runs on Boost, our private AI, with zero data retention."
       ]
     }
   ],

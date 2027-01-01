@@ -73,7 +73,7 @@
       "heading": "Where OGAC fits",
       "paragraphs": [
         "OGAC is for owners in the last group. You describe your busywork in plain words, and the automations are built and run for you. Your first five are built in 14 days at no cost. After that, Managed is {managedPrice} a month for building, hosting and keeping every automation running.",
-        "Client data stays private all the way to the AI. Your firm gets its own walled-off workspace, and the AI runs on Boost, our private AI, with zero data retention, paid for in Boost credits. If you'd rather keep everything on your own server, self-install is free for up to 25 people, and the code is public on GitHub."
+        "Client data stays private all the way to the AI. Your firm gets its own walled-off workspace, and the AI runs on Boost, our private AI, with zero data retention, paid for in Boost credits."
       ]
     }
   ],
@@ -106,11 +106,11 @@
       },
       {
         "q": "Is OGAC private enough for client data?",
-        "a": "Your firm gets its own walled-off workspace, and the AI runs on Boost with zero data retention, so no AI company keeps what your clients tell you. Self-install keeps it all on your own server."
+        "a": "Your firm gets its own walled-off workspace, and the AI runs on Boost with zero data retention, so no AI company keeps what your clients tell you."
       },
       {
         "q": "What does OGAC cost after the first five?",
-        "a": "Managed is {managedPrice} a month for your whole team, for building, hosting and upkeep. The AI runs on Boost credits. Self-install is free for up to 25 people."
+        "a": "Managed is {managedPrice} a month for your whole team, for building, hosting and upkeep. The AI runs on Boost credits."
       }
     ]
   },

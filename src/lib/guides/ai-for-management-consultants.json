@@ -74,7 +74,7 @@
       "heading": "Client confidentiality comes first",
       "paragraphs": [
         "Management consultants sign NDAs and see board papers, headcount plans and numbers nobody outside the room should see. Before any of that goes into an AI tool, you need to know where it ends up.",
-        "On OGAC your automations run in your own walled-off workspace, separate from every other customer. The AI runs on Boost, our private AI, with zero data retention, so no AI company keeps what your clients share or trains on it. If a client requires everything on your own server, self-install is free for up to 25 people, with the code public on GitHub."
+        "On OGAC your automations run in your own walled-off workspace, separate from every other customer. The AI runs on Boost, our private AI, with zero data retention, so no AI company keeps what your clients share or trains on it."
       ]
     },
     {

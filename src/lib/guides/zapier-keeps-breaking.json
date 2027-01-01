@@ -81,8 +81,7 @@
       "id": "why-ogac",
       "heading": "Why OGAC fits a small firm",
       "paragraphs": [
-        "OGAC is {managedPrice} a month for your whole team. It covers building your automations, hosting them, updates and fixing whatever breaks. Your automations run in your own walled-off workspace, and the AI runs on Boost with zero data retention, paid in Boost credits as it's used.",
-        "If you'd rather run it on your own server, self-install is free for up to 25 people, and the fixing is yours again."
+        "OGAC is {managedPrice} a month for your whole team. It covers building your automations, hosting them, updates and fixing whatever breaks. Your automations run in your own walled-off workspace, and the AI runs on Boost with zero data retention, paid in Boost credits as it's used."
       ]
     }
   ],

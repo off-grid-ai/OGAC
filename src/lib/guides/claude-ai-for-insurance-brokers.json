@@ -72,7 +72,7 @@
       "id": "why-ogac",
       "heading": "Why OGAC fits a brokerage that wants AI on client work",
       "paragraphs": [
-        "On OGAC your automations run in your own walled-off workspace, and the AI runs on Boost, our private AI, with zero data retention. No AI company keeps what your clients tell you or trains on it, and there's no personal-account risk because nobody pastes anything anywhere. Self-install on your own server is free for up to 25 people.",
+        "On OGAC your automations run in your own walled-off workspace, and the AI runs on Boost, our private AI, with zero data retention. No AI company keeps what your clients tell you or trains on it, and there's no personal-account risk because nobody pastes anything anywhere.",
         "You describe the chores on a short call, and your first five are running on your real work within 14 days, at no cost. Then it's {managedPrice} a month for your whole team, covering the building, hosting and upkeep, with the AI on Boost credits. Keep Claude for the one-off writing if you like it."
       ]
     }

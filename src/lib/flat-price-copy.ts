@@ -132,7 +132,6 @@ export const FLAT_PRICE = {
       'Fixing whatever breaks',
     ],
     ai: 'The AI runs on Boost credits, with zero data retention.',
-    selfInstall: 'Rather run it on your own server? Self-install is free for up to 25 people.',
   },
   faq: {
     heading: 'Questions owners ask about the monthly fee',
@@ -156,10 +155,6 @@ export const FLAT_PRICE = {
       {
         q: 'Do I have to move my tools over?',
         a: "No. Tell us what your current tools do and it's rebuilt for you. The apps your automations need get connected, and more whenever you ask.",
-      },
-      {
-        q: 'Can I run it on my own server instead?',
-        a: 'Yes. Self-install is free for up to 25 people. You set it up and keep it running yourself, and the code is public on GitHub.',
       },
     ],
   },

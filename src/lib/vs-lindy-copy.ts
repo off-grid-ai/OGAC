@@ -86,11 +86,6 @@ export const VS_LINDY = {
           "Lindy's cloud, on the AI model you pick for each task. Lindy says your data is encrypted and never used to train models.",
       },
       {
-        topic: 'On your own server',
-        ours: 'Free for up to 25 people, with the code public on GitHub',
-        lindy: 'Not offered. Lindy runs in its own cloud.',
-      },
-      {
         topic: 'Trying it',
         ours: 'Five working automations on your real work, in 14 days, at no cost',
         lindy: '$50 of free credits that last 7 days',
@@ -116,7 +111,7 @@ export const VS_LINDY = {
       },
       {
         name: "Your clients' data stays private, all the way to the AI",
-        body: 'Your workspace is walled off from every other customer, and the AI runs on Boost with zero data retention. Need it on your own server for a client who asks? Self-install is free for up to 25 people.',
+        body: 'Your workspace is walled off from every other customer, and the AI runs on Boost with zero data retention.',
       },
     ],
   },
@@ -154,7 +149,7 @@ export const VS_LINDY = {
       },
       {
         q: 'Does either one train AI on my data?',
-        a: 'Lindy says your data is encrypted, never sold and never used to train models. On OGAC the AI runs on Boost with zero data retention, so no model provider keeps what your clients tell you. If a client asks, you can run it on your own server too.',
+        a: 'Lindy says your data is encrypted, never sold and never used to train models. On OGAC the AI runs on Boost with zero data retention, so no model provider keeps what your clients tell you.',
       },
       {
         q: 'How do I try each one before paying?',

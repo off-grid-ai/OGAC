@@ -108,8 +108,7 @@
       "heading": "What OGAC costs, all of it",
       "paragraphs": [
         "Managed is {managedPrice} a month for your whole team. That pays for building your automations, hosting them and keeping them running when your apps change. The AI behind them runs privately on Boost and is paid for in Boost credits as your automations use it, with zero data retention.",
-        "Your first five are built for you in 14 days at no cost. If they don't earn their keep, you walk away and pay nothing. If they do, you stay on Managed and describe each new chore in plain words to get it built.",
-        "Want it on your own server instead? Self-install is free for up to 25 people. You set it up and keep it running yourself."
+        "Your first five are built for you in 14 days at no cost. If they don't earn their keep, you walk away and pay nothing. If they do, you stay on Managed and describe each new chore in plain words to get it built."
       ]
     }
   ],
@@ -134,7 +133,7 @@
       },
       {
         "q": "Is there a free way to start?",
-        "a": "Yes. With OGAC your first five automations are built in 14 days at no cost, and you only stay on Managed if they earn their keep. Self-install is also free for up to 25 people if you'd rather run it on your own server."
+        "a": "Yes. With OGAC your first five automations are built in 14 days at no cost, and you only stay on Managed if they earn their keep."
       },
       {
         "q": "Why does OGAC cost more than a $9 or $29.99 plan?",

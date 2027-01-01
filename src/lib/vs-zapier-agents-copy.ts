@@ -73,11 +73,6 @@ export const VS_ZAPIER_AGENTS = {
         rival: "Zapier's cloud, where the logins for every app you connect are kept.",
       },
       {
-        topic: 'On your own server',
-        ours: OGAC_PRIVATE.selfInstall,
-        rival: 'Zapier runs in its own cloud.',
-      },
-      {
         topic: 'What you pay',
         ours: OGAC_PAYS,
         rival: `Agents come with every Zapier plan. Team is ${ZAPIER.team.monthly} a month billed monthly (${ZAPIER.team.annual} billed yearly) for ${ZAPIER.team.tasks} tasks and up to ${ZAPIER.team.seats} people. Agents run on their own monthly allowance of activities, which doesn't touch your Zap tasks, and they stop when it runs out.`,
@@ -136,7 +131,7 @@ export const VS_ZAPIER_AGENTS = {
       },
       {
         q: "Where does my clients' data go?",
-        a: "On Zapier your agents run in Zapier's cloud, alongside the logins to your apps. On OGAC your workspace is walled off and the AI runs on Boost with zero data retention, so no model provider keeps what your clients tell you. You can also run it on your own server.",
+        a: "On Zapier your agents run in Zapier's cloud, alongside the logins to your apps. On OGAC your workspace is walled off and the AI runs on Boost with zero data retention, so no model provider keeps what your clients tell you.",
       },
       {
         q: 'What does each one cost?',

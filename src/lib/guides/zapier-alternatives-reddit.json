@@ -109,7 +109,7 @@
       "heading": "Why OGAC fits a small firm with client data",
       "paragraphs": [
         "OGAC is for owners under 10 people who hold client data they can't leak: consultancies, agencies, and practices like law and financial planning. Your automations run in your own walled-off workspace, and the AI runs on Boost with zero data retention.",
-        "Managed is {managedPrice} a month for building, hosting and keeping everything running, with the AI paid in Boost credits. If you'd rather run it yourself, self-install is free for up to 25 people and the code is public on GitHub."
+        "Managed is {managedPrice} a month for building, hosting and keeping everything running, with the AI paid in Boost credits."
       ]
     }
   ],
@@ -146,7 +146,7 @@
       },
       {
         "q": "Which Zapier alternative keeps client data private?",
-        "a": "On OGAC your automations run in your own walled-off workspace, and the AI runs on Boost with zero data retention. You can also run it on your own server, free for up to 25 people."
+        "a": "On OGAC your automations run in your own walled-off workspace, and the AI runs on Boost with zero data retention."
       },
       {
         "q": "How is OGAC's AI paid for?",

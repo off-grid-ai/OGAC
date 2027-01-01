@@ -79,7 +79,7 @@
       "heading": "Why OGAC fits a team under 10 with client data",
       "paragraphs": [
         "OGAC is done for you from one call. You describe the busywork in plain words, it's built and hosted, and it gets fixed when it breaks, for one monthly fee that covers as many automations as you add.",
-        "Your clients' data stays private wherever you are. The AI runs on Boost, our private AI, with zero data retention, in a workspace walled off from every other customer. If you want it on your own server, in your own office, self-install is free for up to 25 people."
+        "Your clients' data stays private wherever you are. The AI runs on Boost, our private AI, with zero data retention, in a workspace walled off from every other customer."
       ]
     }
   ],
@@ -114,10 +114,6 @@
       {
         "q": "What does OGAC cost?",
         "a": "Your first five automations are built in 14 days at no cost. After that, {managedPrice} a month covers building, hosting, updates and fixes for your whole team. The AI runs on Boost, paid for in Boost credits."
-      },
-      {
-        "q": "Can I keep it on a server in my own office?",
-        "a": "Yes. Self-install is free for up to 25 people. You set it up and keep it running yourself, and the code is public on GitHub."
       }
     ]
   },

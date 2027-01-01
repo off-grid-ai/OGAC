@@ -78,7 +78,7 @@
       "heading": "What OGAC costs, all of it",
       "paragraphs": [
         "OGAC is for owners with a team under 10 who hold client data they can't leak. Your first five automations are built in 14 days at no cost. Then Managed is {managedPrice} a month for your whole team, covering building, hosting, updates, fixing whatever breaks and every new automation you add.",
-        "The AI runs privately on Boost, paid for in Boost credits as your automations use it, with zero data retention, inside your own walled-off workspace. Self-install on your own server is free for up to 25 people."
+        "The AI runs privately on Boost, paid for in Boost credits as your automations use it, with zero data retention, inside your own walled-off workspace."
       ]
     }
   ],

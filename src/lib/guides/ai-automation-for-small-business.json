@@ -86,7 +86,7 @@
       "heading": "Why OGAC fits a small firm with client data",
       "paragraphs": [
         "OGAC is built for owners with a team under 10 who hold client data they can't leak. On a short call you name the chores you'd hand over first. Your first five are built, connected to the tools you already use and running on your real work within 14 days, at no cost.",
-        "After that, Managed is {managedPrice} a month for your whole team. That covers building, hosting and keeping every automation running. The AI runs privately on Boost, paid for in Boost credits, with zero data retention, inside your own walled-off workspace. Rather run it on your own server? Self-install is free for up to 25 people."
+        "After that, Managed is {managedPrice} a month for your whole team. That covers building, hosting and keeping every automation running. The AI runs privately on Boost, paid for in Boost credits, with zero data retention, inside your own walled-off workspace."
       ]
     }
   ],

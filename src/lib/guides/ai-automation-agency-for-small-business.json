@@ -83,7 +83,7 @@
         "You need a custom app or a client-facing tool, not admin automations.",
         "You have a one-off job, like moving years of records between systems.",
         "Someone on your team will own the automations after handover and wants them built in a tool they know.",
-        "You want everything on your own server and a team to set it up. Self-install of OGAC is free for up to 25 people, but you run it."
+        "You want everything on your own server and a team to set it up."
       ]
     }
   ],

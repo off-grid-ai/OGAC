@@ -109,7 +109,7 @@
       },
       {
         "q": "Is my clients' data safe?",
-        "a": "With OGAC your workspace is walled off from everyone else's, and the AI runs on Boost with zero data retention. Self-install on your own server is free for up to 25 people."
+        "a": "With OGAC your workspace is walled off from everyone else's, and the AI runs on Boost with zero data retention."
       }
     ]
   },

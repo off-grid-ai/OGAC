@@ -81,7 +81,7 @@
       "heading": "Why OGAC fits a team under 10 with client data",
       "paragraphs": [
         "Admin is where client data lives: names, money, contracts, health and family details. Pasting it into a chat assistant means trusting that company with it. On OGAC the AI runs on Boost, our private AI, with zero data retention, in a workspace walled off from every other customer.",
-        "And it's done for you. You describe the chore, it's built and hosted, and it gets fixed when it breaks, for one monthly fee that stays the same as you add more. Self-install on your own server is free for up to 25 people."
+        "And it's done for you. You describe the chore, it's built and hosted, and it gets fixed when it breaks, for one monthly fee that stays the same as you add more."
       ]
     }
   ],

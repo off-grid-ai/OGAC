@@ -104,10 +104,6 @@
         "a": "Gumloop adds 8% on top of the credits each run uses, or 16% if you bring your own AI keys. It's listed on Gumloop's credits page."
       },
       {
-        "q": "Is there a Gumloop alternative I can run on my own server?",
-        "a": "Yes. n8n's Community edition runs on your own server, and OGAC's self-install is free for up to 25 people, with the code public on GitHub."
-      },
-      {
         "q": "Can you move my Gumloop agents over?",
         "a": "Yes. Tell us what each agent does on the call and it's rebuilt for you as part of your first five, at no cost."
       },

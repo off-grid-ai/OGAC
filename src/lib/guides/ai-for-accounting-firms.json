@@ -75,7 +75,7 @@
       "heading": "Client financial data needs more care, not less",
       "paragraphs": [
         "Your clients hand you their income, their bank accounts and their tax IDs. The IRS says Federal Trade Commission rules require professional tax preparers to create and enact a security plan to protect client data, and points to its Publication 4557 for the detail. Any AI tool your staff use becomes part of that picture.",
-        "On OGAC your automations run in your own walled-off workspace, and the AI runs on Boost, our private AI, with zero data retention. No AI company keeps what your clients send you or trains on it. If you'd rather keep everything on your own server, self-install is free for up to 25 people, and the code is public on GitHub. OGAC doesn't write your security plan for you, but it gives you one clear answer about where client data goes."
+        "On OGAC your automations run in your own walled-off workspace, and the AI runs on Boost, our private AI, with zero data retention. No AI company keeps what your clients send you or trains on it. OGAC doesn't write your security plan for you, but it gives you one clear answer about where client data goes."
       ]
     },
     {

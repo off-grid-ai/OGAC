@@ -46,11 +46,10 @@ test('the four reasons are the settled four, in order', () => {
   assert.match(LANDING.reasons.items[1].body, /Boost credits/);
 });
 
-test('price: Managed is $149.50 a month, the AI on Boost credits; self-install is free for up to 25', () => {
+test('price: Managed is $149.50 a month, the AI on Boost credits; no self-install on the page', () => {
   assert.equal(LANDING.price.managed.price, '$149.50');
   assert.equal(LANDING.price.managed.suffix, 'a month');
-  assert.equal(LANDING.price.selfInstall.price, 'Free');
-  assert.match(LANDING.price.selfInstall.suffix, /25 people/);
+  assert.deepEqual(STRINGS.filter((s) => /self-?install|own server/i.test(s)), []);
   // Every place that states the Managed price states the same number.
   const prices = STRINGS.flatMap((s) => s.match(/\$\d[\d,.]*/g) ?? []);
   assert.ok(prices.length > 0);

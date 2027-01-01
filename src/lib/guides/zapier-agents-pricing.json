@@ -85,7 +85,7 @@
       "heading": "Why OGAC fits a small firm with client data",
       "paragraphs": [
         "An agent that reads client emails sees everything your clients tell you. On OGAC your automations run in your own walled-off workspace, and the AI runs on Boost, our private AI, with zero data retention, so no AI company keeps it or trains on it.",
-        "Managed is {managedPrice} a month for your whole team, covering building, hosting and upkeep, with the AI paid in Boost credits as it's used. Self-install on your own server is free for up to 25 people."
+        "Managed is {managedPrice} a month for your whole team, covering building, hosting and upkeep, with the AI paid in Boost credits as it's used."
       ]
     }
   ],
