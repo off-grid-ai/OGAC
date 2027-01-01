@@ -84,7 +84,7 @@
       "heading": "Why OGAC suits a team under 10 with client data",
       "paragraphs": [
         "OGAC is for consultancies, agencies, law firms, planners and brokers that want the hours back without learning a tool. Your first five automations are built in 14 days at no cost. If they earn their keep, Managed is {managedPrice} a month for your whole team, covering building, hosting and upkeep.",
-        "The AI runs privately on Boost, paid for in Boost credits, with zero data retention, inside your own walled-off workspace. Rather run it yourself? Self-install on your own server is free for up to 25 people, and the code is public on GitHub."
+        "The AI runs privately on Boost, paid for in Boost credits, with zero data retention, inside your own walled-off workspace. Rather run it yourself?"
       ]
     }
   ],
@@ -111,7 +111,7 @@
       },
       {
         "q": "Is there a free AI automation tool?",
-        "a": "Some tools have free tiers with small limits, and some can run free on your own server if you set them up. OGAC self-install is free for up to 25 people, and on Managed your first five are built at no cost."
+        "a": "Some tools have free tiers with small limits, and some can run free on your own server if you set them up."
       },
       {
         "q": "Why does OGAC cost more than a $9 plan?",

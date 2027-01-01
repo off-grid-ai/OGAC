@@ -19,7 +19,7 @@
       "You describe a chore in plain words, and it gets built for you.",
       "Your automations run on their own, and we keep them running.",
       "Your own walled-off workspace, with the AI on Boost and zero data retention.",
-      "{managedPrice} a month on Managed, or free on your own server for up to 25 people."
+      "{managedPrice} a month on Managed, for your whole team."
     ]
   },
   "sections": [
@@ -57,8 +57,7 @@
       "id": "private",
       "heading": "It keeps your clients' data private",
       "paragraphs": [
-        "If you hold client data, the worry with AI is where that data goes. With OGAC your workspace is walled off from everyone else's. The AI runs on Boost, our private AI with zero data retention, so no AI company keeps what your clients tell you or trains on it.",
-        "If you would rather keep everything on a machine you control, you can run OGAC on your own server for free, for up to 25 people. Our self-install guide shows how."
+        "If you hold client data, the worry with AI is where that data goes. With OGAC your workspace is walled off from everyone else's. The AI runs on Boost, our private AI with zero data retention, so no AI company keeps what your clients tell you or trains on it."
       ]
     },
     {
@@ -98,7 +97,7 @@
     "heading": "Questions owners ask about OGAC",
     "items": [
       { "q": "Do I need to know how to build automations?", "a": "No. You describe the chore in plain words and it is built for you. You never open a builder or learn a tool." },
-      { "q": "Do I need a server?", "a": "No. On Managed there is nothing for you to set up or buy. If you would rather run it on your own server, that is free for up to 25 people." },
+      { "q": "Do I need a server?", "a": "No. On Managed there is nothing for you to set up or buy." },
       { "q": "Does it work with the tools I already use?", "a": "Yes. Your automations are hooked up to the tools you already use, and more get added whenever you ask." },
       { "q": "What does it cost?", "a": "Your first five are built in 14 days at no cost. After that Managed is {managedPrice} a month for building, hosting and keeping them running, and the AI runs on Boost credits." },
       { "q": "Where does my clients' data go?", "a": "Into your own walled-off workspace. The AI runs on Boost with zero data retention, so no AI company keeps it or trains on it." },

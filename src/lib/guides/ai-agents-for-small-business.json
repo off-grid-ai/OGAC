@@ -85,7 +85,7 @@
       "heading": "Why OGAC fits a small team that holds client data",
       "paragraphs": [
         "Most agent tools hand you a builder and expect you to do the rest. OGAC is done for you: you describe the busywork in plain words, it gets built, hosted and fixed when it breaks, for one monthly fee that stays the same as you add more.",
-        "If your clients trust you with money, health or legal matters, where the AI runs matters. On OGAC the AI runs on Boost, our private AI, with zero data retention, so no AI company keeps what your clients tell you or trains on it. Your workspace is walled off from every other customer. If you'd rather run it on your own server, self-install is free for up to 25 people."
+        "If your clients trust you with money, health or legal matters, where the AI runs matters. On OGAC the AI runs on Boost, our private AI, with zero data retention, so no AI company keeps what your clients tell you or trains on it. Your workspace is walled off from every other customer."
       ]
     }
   ],

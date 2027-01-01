@@ -73,7 +73,7 @@
         "Here's how OGAC answers the same questions, so you can compare it with what you read.",
         "Who builds it? We do. On a short call you name the chores, and your first five are built, connected to the tools you already use and running on your real work within 14 days, at no cost.",
         "Who fixes it? We do. Managed is {managedPrice} a month for your whole team, and that covers building, hosting, updates and fixing whatever breaks. The AI runs on Boost, paid for in Boost credits as your automations use it.",
-        "Where does client data go? Into your own walled-off workspace. The AI runs privately on Boost with zero data retention. Self-install on your own server is free for up to 25 people, and the code is public on GitHub, so anyone can read it.",
+        "Where does client data go? Into your own walled-off workspace. The AI runs privately on Boost with zero data retention.",
         "Who's behind it? Wednesday, the team behind Off Grid AI, which has been downloaded over a hundred thousand times and is paid for by hundreds of people."
       ]
     }
@@ -106,7 +106,7 @@
       },
       {
         "q": "Can I see OGAC's code?",
-        "a": "Yes. The code is public on GitHub, and self-install on your own server is free for up to 25 people."
+        "a": "Yes. The code is public on GitHub."
       },
       {
         "q": "What if the first five don't work out?",

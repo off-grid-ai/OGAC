@@ -104,7 +104,7 @@
       "id": "why-ogac",
       "heading": "Why OGAC fits a small firm",
       "paragraphs": [
-        "OGAC is {managedPrice} a month for your whole team, covering building, hosting and keeping your automations running. Your automations run in your own walled-off workspace, and the AI runs on Boost with zero data retention, paid in Boost credits as it's used. Self-install is free for up to 25 people on your own server."
+        "OGAC is {managedPrice} a month for your whole team, covering building, hosting and keeping your automations running. Your automations run in your own walled-off workspace, and the AI runs on Boost with zero data retention, paid in Boost credits as it's used."
       ]
     }
   ],
@@ -149,7 +149,7 @@
       },
       {
         "q": "When do I need Zapier Team?",
-        "a": "When two or more people need to build or edit Zaps, or you want single sign-on. It starts at $69 a month billed yearly, or $103.50 billed monthly, for 2,000 tasks and up to 25 people."
+        "a": "When two or more people need to build or edit Zaps, or you want single sign-on."
       },
       {
         "q": "What happens if I run out of tasks?",

@@ -77,7 +77,7 @@
       "heading": "Why OGAC fits a firm that would rather not build",
       "paragraphs": [
         "Most owners looking at lifetime deals want the Zapier bill smaller. The bigger saving is usually the hours. OGAC builds your automations, hosts them and keeps them running for {managedPrice} a month for your whole team. The AI runs privately on Boost, paid in Boost credits as your automations use it, with zero data retention.",
-        "Your automations run in your own walled-off workspace, which matters if you hold client data. And if you want a price of zero for the software itself, self-install on your own server is free for up to 25 people, with the code public on GitHub."
+        "Your automations run in your own walled-off workspace, which matters if you hold client data."
       ]
     }
   ],
@@ -106,7 +106,7 @@
       },
       {
         "q": "Does OGAC have a lifetime deal?",
-        "a": "No. Managed is {managedPrice} a month for building, hosting and keeping your automations running, with the AI on Boost credits. Your first five are built at no cost, and self-install is free for up to 25 people."
+        "a": "No. Managed is {managedPrice} a month for building, hosting and keeping your automations running, with the AI on Boost credits."
       },
       {
         "q": "Can you move automations from a lifetime deal tool?",

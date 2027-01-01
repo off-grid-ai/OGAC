@@ -106,7 +106,7 @@
       "heading": "Invoices carry client data, so where the AI runs matters",
       "paragraphs": [
         "Supplier invoices often name your clients, their projects and what you spent on them. Pasting them into a free AI chat sends that to a company that may keep it. Each extra tool you connect is one more company holding the same file.",
-        "On OGAC your automations run in your own walled-off workspace, and the AI runs on Boost, our private AI, with zero data retention. No AI company keeps what's on your invoices or trains on it. If you'd rather keep everything on your own server, self-install is free for up to 25 people, and the code is public on GitHub."
+        "On OGAC your automations run in your own walled-off workspace, and the AI runs on Boost, our private AI, with zero data retention. No AI company keeps what's on your invoices or trains on it."
       ]
     },
     {

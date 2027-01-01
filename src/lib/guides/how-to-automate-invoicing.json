@@ -79,7 +79,7 @@
       "heading": "Why OGAC fits a small firm",
       "paragraphs": [
         "You describe how you bill on a short call, in plain words. There's no builder to learn and nothing to wire up. Your first five automations are built around chores like invoicing and chasing, and they're running on your real work within 14 days, at no cost.",
-        "Invoices name your clients and what they paid you, so the AI behind them matters. On OGAC it runs on Boost, our private AI, with zero data retention, in your own walled-off workspace. After the first 14 days it's {managedPrice} a month for your whole team, covering the building, hosting and upkeep, with the AI on Boost credits. Self-install on your own server is free for up to 25 people."
+        "Invoices name your clients and what they paid you, so the AI behind them matters. On OGAC it runs on Boost, our private AI, with zero data retention, in your own walled-off workspace. After the first 14 days it's {managedPrice} a month for your whole team, covering the building, hosting and upkeep, with the AI on Boost credits."
       ]
     }
   ],

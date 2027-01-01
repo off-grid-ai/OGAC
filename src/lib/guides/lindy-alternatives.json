@@ -116,7 +116,7 @@
       },
       {
         "q": "Is my clients' data safer on an alternative?",
-        "a": "Lindy says your data is never used to train models. On OGAC your workspace is walled off and the AI runs on Boost with zero data retention. If a client insists, self-install on your own server is free for up to 25 people."
+        "a": "Lindy says your data is never used to train models. On OGAC your workspace is walled off and the AI runs on Boost with zero data retention."
       },
       {
         "q": "What if the first five don't work out?",

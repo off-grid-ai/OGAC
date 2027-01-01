@@ -119,7 +119,7 @@
       },
       {
         "q": "How much does OGAC cost?",
-        "a": "Your first five automations are built in 14 days at no cost. Then it's {managedPrice} a month for your whole team, with the AI on Boost credits. Self-install on your own server is free for up to 25 people."
+        "a": "Your first five automations are built in 14 days at no cost. Then it's {managedPrice} a month for your whole team, with the AI on Boost credits."
       }
     ]
   },

@@ -95,11 +95,6 @@ export const VS_REPLIT_LOVABLE = {
           'Their cloud, plus whichever AI service your app calls. Securing the data in it is part of your build.',
       },
       {
-        topic: 'On your own server',
-        ours: OGAC_PRIVATE.selfInstall,
-        rival: 'You can take the code and host it yourself, and then you run the server too.',
-      },
-      {
         topic: 'What you pay',
         ours: OGAC_PAYS,
         rival: `Replit Core is ${REPLIT.core.monthly} a month (${REPLIT.core.annual} billed yearly) and Pro is ${REPLIT.pro.monthly}, with use past what's included billed as you go. Lovable plans are priced by credits, which pay for each change and for hosting busy apps.`,

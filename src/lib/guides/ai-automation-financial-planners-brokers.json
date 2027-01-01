@@ -18,8 +18,7 @@
     "items": [
       "Your first five automations, built for you in 14 days at no cost",
       "{managedPrice} a month for your whole team, with the AI on Boost credits",
-      "Private AI on Boost, with zero data retention",
-      "Free self-install on your own server for up to 25 people"
+      "Private AI on Boost, with zero data retention"
     ]
   },
   "sections": [
@@ -65,8 +64,7 @@
       "heading": "Your clients' financial data stays private, all the way to the AI",
       "paragraphs": [
         "Your clients trust you with their income, their savings, their debts and their policies, so where that goes matters. Your automations run on Boost, our private AI, with zero data retention. No AI company keeps what your clients tell you or trains on it.",
-        "Your workspace is walled off from every other customer, so your client files never sit next to anyone else's.",
-        "If you'd rather keep everything on your own server, self-install is free for up to 25 people. You set it up and keep it running, and the code is public on GitHub, so you or your IT person can read every line."
+        "Your workspace is walled off from every other customer, so your client files never sit next to anyone else's."
       ]
     },
     {
@@ -126,7 +124,7 @@
       },
       {
         "q": "Is my clients' financial data safe with AI?",
-        "a": "On OGAC it stays private all the way to the AI. The AI runs on Boost with zero data retention, so no AI company keeps it or trains on it, and your workspace is walled off from every other customer. You can also run it free on your own server for up to 25 people."
+        "a": "On OGAC it stays private all the way to the AI. The AI runs on Boost with zero data retention, so no AI company keeps it or trains on it, and your workspace is walled off from every other customer."
       },
       {
         "q": "Will the AI give advice to my clients?",

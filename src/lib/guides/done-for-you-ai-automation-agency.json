@@ -84,10 +84,6 @@
           [
             "The AI",
             "Private, on Boost credits, with zero data retention"
-          ],
-          [
-            "On your own server",
-            "Free for up to 25 people, you set it up and run it"
           ]
         ]
       }
@@ -97,7 +93,7 @@
       "heading": "How your client data stays private",
       "paragraphs": [
         "Your clients trust you with their ad accounts, their numbers and their plans. OGAC gives you your own walled-off workspace, kept separate from every other customer.",
-        "The AI runs on Boost, our private AI, with zero data retention. No AI company keeps what your clients send you or trains on it. If a client asks for it all on your own server, self-install is free for up to 25 people. You set it up and keep it running, and the code is public on GitHub."
+        "The AI runs on Boost, our private AI, with zero data retention. No AI company keeps what your clients send you or trains on it."
       ]
     },
     {
@@ -107,8 +103,7 @@
         "Building it yourself can make more sense if:"
       ],
       "bullets": [
-        "You enjoy building automations and want to tinker with every step yourself.",
-        "You have someone technical on the team with spare hours to set it up and keep it running on your own server, for free."
+        "You enjoy building automations and want to tinker with every step yourself."
       ],
       "outro": "If you'd rather have the building and upkeep done for you, book a call and start on your first five."
     }
@@ -153,7 +148,7 @@
       },
       {
         "q": "Is my clients' data safe?",
-        "a": "Yes. You get your own walled-off workspace, and the AI runs on Boost with zero data retention, so no AI company keeps or trains on what your clients send you. You can also run it on your own server, free for up to 25 people."
+        "a": "Yes. You get your own walled-off workspace, and the AI runs on Boost with zero data retention, so no AI company keeps or trains on what your clients send you."
       },
       {
         "q": "We already have some automations. Can you move them over?",

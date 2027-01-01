@@ -77,7 +77,7 @@
       "heading": "Keep client work private when you use AI",
       "paragraphs": [
         "Clients trust you with their numbers, plans and problems. Before you paste any of that into a chat tool, read what its terms say about keeping and training on your data, and make sure everyone on your team uses the same account settings.",
-        "On OGAC your automations run in your own walled-off workspace, separate from every other customer. The AI runs on Boost, our private AI, with zero data retention, so no AI company keeps what your clients tell you or trains on it. If a client insists on your own server, self-install is free for up to 25 people, with the code public on GitHub."
+        "On OGAC your automations run in your own walled-off workspace, separate from every other customer. The AI runs on Boost, our private AI, with zero data retention, so no AI company keeps what your clients tell you or trains on it."
       ]
     },
     {

@@ -63,7 +63,7 @@
       "heading": "Where OGAC fits, and where it doesn't",
       "paragraphs": [
         "OGAC builds and runs automations from plain-words descriptions, then hosts them and fixes them when they break. For a clinic, that suits the admin chores your adviser is comfortable with, for example sending a reminder the day before every appointment, chasing patients who still owe their forms, sorting the practice inbox and flagging what needs a person today, or sending the team last week's numbers every Friday.",
-        "It does not answer phone calls, it is not a medical record system, and it does not make clinical decisions. If you want the data to stay on your own machine, self-install on your own server is free for up to 25 people, and you set it up and keep it running."
+        "It does not answer phone calls, it is not a medical record system, and it does not make clinical decisions."
       ]
     },
     {
@@ -113,10 +113,6 @@
       {
         "q": "What does OGAC cost?",
         "a": "Your first five automations are built in 14 days at no cost. After that, {managedPrice} a month covers building, hosting, updates and fixes for your whole team. The AI runs on Boost, paid for in Boost credits."
-      },
-      {
-        "q": "Can I keep everything on my own server?",
-        "a": "Yes. Self-install is free for up to 25 people. You set it up and keep it running yourself, and the code is public on GitHub."
       }
     ]
   },

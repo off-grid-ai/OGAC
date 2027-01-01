@@ -87,7 +87,7 @@
       "heading": "Where OGAC fits",
       "paragraphs": [
         "OGAC builds the automations for you, across the tools you already use. You describe the chore in plain words on a short call, and your first five are built and running on your real work within 14 days, at no cost.",
-        "After that, Managed is {managedPrice} a month for your whole team, covering building, hosting, updates and fixes. Your firm gets its own walled-off workspace, and the AI runs on Boost, our private AI, with zero data retention, paid for in Boost credits. If a client wants everything on your own server, self-install is free for up to 25 people."
+        "After that, Managed is {managedPrice} a month for your whole team, covering building, hosting, updates and fixes. Your firm gets its own walled-off workspace, and the AI runs on Boost, our private AI, with zero data retention, paid for in Boost credits."
       ]
     }
   ],
@@ -136,7 +136,7 @@
       },
       {
         "q": "Can I run Google's tools on my own server?",
-        "a": "No. They run in Google's cloud. If you need automations on your own server, OGAC self-install is free for up to 25 people."
+        "a": "No. They run in Google's cloud."
       },
       {
         "q": "Does OGAC work with Google Workspace?",

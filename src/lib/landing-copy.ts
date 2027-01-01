@@ -6,7 +6,7 @@
 // rules: the owner's words, no enterprise or builder words, no hype, no em dashes, every button is
 // "Book a call". The company name is "Off Grid AI"; the product is "OGAC" (never "Off Grid AI Console" or "Console").
 
-import { MANAGED_PER, MANAGED_PRICE, SELF_INSTALL_FREE_UP_TO } from './price';
+import { MANAGED_PER, MANAGED_PRICE } from './price';
 
 const BOOK = 'Book a call';
 
@@ -29,7 +29,6 @@ export const LANDING = {
   footerLinks: [
     { label: 'What OGAC does', href: '/features', group: 'Start' },
     { label: 'Articles', href: '/articles', group: 'Start' },
-    { label: 'Self-install guide', href: '/handbook', group: 'Start' },
     { label: 'Pick your first five', href: '/pick-your-first-five', group: 'Start' },
     {
       label: 'AI automation built and run for one monthly fee',
@@ -143,14 +142,6 @@ export const LANDING = {
       },
     ],
     offer: 'Your first five cost nothing, so you watch them run before you pay.',
-    selfInstall: {
-      name: 'Self-install',
-      price: 'Free',
-      suffix: `up to ${SELF_INSTALL_FREE_UP_TO} people`,
-      description: 'Run it on your own server instead.',
-      features: ['The whole product', 'Public code on GitHub', 'You set it up and keep it running'],
-      link: 'See the code on GitHub',
-    },
   },
   questions: {
     heading: 'Questions owners ask',
@@ -159,7 +150,7 @@ export const LANDING = {
     items: [
       {
         q: 'Do I need a server?',
-        a: "No. On Managed there's nothing for you to set up or buy, and the AI stays private on Boost. If you'd rather run it on your own server, that's free.",
+        a: "No. On Managed there's nothing for you to set up or buy, and the AI stays private on Boost.",
       },
       {
         q: 'Will it really work?',

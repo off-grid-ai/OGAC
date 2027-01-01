@@ -1,6 +1,5 @@
 import {
   CheckIcon as Check,
-  GithubLogoIcon as GithubLogo,
   LockSimpleIcon as Lock,
 } from '@phosphor-icons/react/dist/ssr';
 import type { Metadata } from 'next';
@@ -131,16 +130,6 @@ export default function LandingPage() {
                 track="pricing"
               />
               <p className="o-read o-muted mt-4 hidden max-w-[40ch] md:block">{c.price.offer}</p>
-              <a
-                href={c.links.source}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="o-read o-muted mt-4 inline-flex min-h-11 items-center gap-2 underline-offset-4 hover:text-[var(--o-text)] hover:underline"
-              >
-                <GithubLogo className="size-4" />
-                {c.price.selfInstall.name}: {c.price.selfInstall.price.toLowerCase()}{' '}
-                {c.price.selfInstall.suffix}
-              </a>
             </div>
             <ul className="hidden gap-6 md:grid lg:col-span-7 lg:pt-6">
               {c.price.why.map((w) => (

@@ -92,7 +92,7 @@
       "heading": "Why OGAC fits a team under 10 with client data",
       "paragraphs": [
         "OGAC is done for you. You describe the chore in plain words, it gets built and hosted, and it gets fixed when it breaks. One monthly fee covers that for as many automations as you add.",
-        "The AI runs on Boost, our private AI, with zero data retention, in your own walled-off workspace. No AI company keeps what your clients tell you or trains on it. Self-install on your own server is free for up to 25 people, and the code is public on GitHub."
+        "The AI runs on Boost, our private AI, with zero data retention, in your own walled-off workspace. No AI company keeps what your clients tell you or trains on it."
       ]
     }
   ],

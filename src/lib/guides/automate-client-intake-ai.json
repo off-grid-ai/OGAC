@@ -117,8 +117,7 @@
       "id": "private",
       "heading": "What new clients tell you stays private",
       "paragraphs": [
-        "New clients share a lot in their first email, from money worries to family matters. On OGAC the AI runs on Boost, our private AI, with zero data retention, so no AI company keeps what your clients tell you or trains on it. Your workspace is walled off from every other customer.",
-        "If you'd rather keep it all on your own server, self-install is free for up to 25 people. You set it up and keep it running, and the code is public on GitHub."
+        "New clients share a lot in their first email, from money worries to family matters. On OGAC the AI runs on Boost, our private AI, with zero data retention, so no AI company keeps what your clients tell you or trains on it. Your workspace is walled off from every other customer."
       ]
     }
   ],
