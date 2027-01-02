@@ -154,7 +154,7 @@ test('toTraceRow maps fields and joins quality', () => {
   const t = trace({
     id: 't1',
     name: 'agent-run',
-    userId: 'analyst@absli',
+    userId: 'analyst@acme',
     latency: 1234,
     totalCost: 0.0021,
     observations: 5,
@@ -163,7 +163,7 @@ test('toTraceRow maps fields and joins quality', () => {
   assert.deepEqual(row, {
     id: 't1',
     name: 'agent-run',
-    userId: 'analyst@absli',
+    userId: 'analyst@acme',
     timestamp: '2026-07-20T10:00:00.000Z',
     latency: 1234,
     cost: 0.0021,
